@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — install the Studio, design, run, test, deploy and operate ETL / ELT / EL pipelines, troubleshoot them and get help.">
+        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -15,26 +15,28 @@
         <link rel="canonical" href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3/">
       
       
+        <link rel="prev" href="../flogo3-apps/convert/">
       
-        <link rel="next" href="get-started/">
+      
+        <link rel="next" href="../studio/">
       
       
         
       
       
-      <link rel="icon" href="images/logo.png">
+      <link rel="icon" href="../images/logo.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Home - Flogo Data Pipeline</title>
+        <title>How it works (design) - Flogo Data Pipeline</title>
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,9 +55,9 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/extra.css">
+      <link rel="stylesheet" href="../assets/stylesheets/extra.css">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,41 +82,14 @@
     <div data-md-component="skip">
       
         
-        <a href="#flogo-data-pipeline" class="md-skip">
+        <a href="#data-pipelines-in-flogo-3-apps" class="md-skip">
           Skip to content
         </a>
       
     </div>
     <div data-md-component="announce">
       
-        <aside class="md-banner">
-          <div class="md-banner__inner md-grid md-typeset">
-            
-              <button class="md-banner__button md-icon" aria-label="Don't show this again">
-                
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-              </button>
-            
-            
-  
-    <span class="dp-variant">
-      <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg></span>
-      <span>You are reading the <strong>Flogo 3</strong> manual (<code>flogo3</code>): data pipelines as resources of Flogo 3 apps, and standalone pipelines.</span>
-      <a href="./../master/">Only standalone <code>.datapipeline</code> projects? Read the standalone manual →</a>
-    </span>
-  
-
-          </div>
-          
-            <script>var el=document.querySelector("[data-md-component=announce]");if(el){var content=el.querySelector(".md-typeset");__md_hash(content.innerHTML)===__md_get("__announce")&&(el.hidden=!0)}</script>
-          
-        </aside>
-      
     </div>
-    
-      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
-        
-      </div>
     
     
       
@@ -123,9 +98,9 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="." title="Flogo Data Pipeline" class="md-header__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
+    <a href=".." title="Flogo Data Pipeline" class="md-header__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
       
-  <img src="images/logo.png" alt="logo">
+  <img src="../images/logo.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -142,7 +117,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Home
+              How it works (design)
             
           </span>
         </div>
@@ -252,11 +227,9 @@
   
   
   
-    
   
-  
-    <li class="md-tabs__item md-tabs__item--active">
-      <a href="." class="md-tabs__link">
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
         
   
   
@@ -277,7 +250,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="get-started/" class="md-tabs__link">
+        <a href="../get-started/" class="md-tabs__link">
           
   
   
@@ -293,11 +266,13 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="flogo3-apps/" class="md-tabs__link">
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../flogo3-apps/" class="md-tabs__link">
           
   
   
@@ -317,7 +292,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="studio/" class="md-tabs__link">
+        <a href="../studio/" class="md-tabs__link">
           
   
   
@@ -337,7 +312,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="guides/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
@@ -357,7 +332,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="pipeline-file/" class="md-tabs__link">
+        <a href="../pipeline-file/" class="md-tabs__link">
           
   
   
@@ -377,7 +352,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="deployment/" class="md-tabs__link">
+        <a href="../deployment/" class="md-tabs__link">
           
   
   
@@ -397,7 +372,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="troubleshooting/" class="md-tabs__link">
+        <a href="../troubleshooting/" class="md-tabs__link">
           
   
   
@@ -417,7 +392,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="FEATURES/" class="md-tabs__link">
+        <a href="../FEATURES/" class="md-tabs__link">
           
   
   
@@ -459,9 +434,9 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="." title="Flogo Data Pipeline" class="md-nav__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
+    <a href=".." title="Flogo Data Pipeline" class="md-nav__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
       
-  <img src="images/logo.png" alt="logo">
+  <img src="../images/logo.png" alt="logo">
 
     </a>
     Flogo Data Pipeline
@@ -485,37 +460,10 @@
       
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Home
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="." class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
         
   
   
@@ -531,138 +479,6 @@
   
 
       </a>
-      
-        
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#what-is-flogo-data-pipeline" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What is Flogo Data Pipeline?
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#why-flogo-data-pipeline" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Why Flogo Data Pipeline?
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#quick-start-paths" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Quick start paths
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#current-version" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Current version
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#supported-platforms" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Supported platforms
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-can-connect" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What you can connect
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#architecture-overview" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Architecture overview
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#where-things-live" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Where things live
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#getting-help" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting help
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#about-this-manual" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        About this manual
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -728,7 +544,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/" class="md-nav__link">
+      <a href="../get-started/" class="md-nav__link">
         
   
   
@@ -756,7 +572,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/install/" class="md-nav__link">
+      <a href="../get-started/install/" class="md-nav__link">
         
   
   
@@ -784,7 +600,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/first-pipeline/" class="md-nav__link">
+      <a href="../get-started/first-pipeline/" class="md-nav__link">
         
   
   
@@ -812,7 +628,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/concepts/" class="md-nav__link">
+      <a href="../get-started/concepts/" class="md-nav__link">
         
   
   
@@ -840,7 +656,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/command-line/" class="md-nav__link">
+      <a href="../get-started/command-line/" class="md-nav__link">
         
   
   
@@ -868,7 +684,7 @@
   
   
     <li class="md-nav__item">
-      <a href="get-started/examples/" class="md-nav__link">
+      <a href="../get-started/examples/" class="md-nav__link">
         
   
   
@@ -896,7 +712,7 @@
   
   
     <li class="md-nav__item">
-      <a href="getting-started/" class="md-nav__link">
+      <a href="../getting-started/" class="md-nav__link">
         
   
   
@@ -924,7 +740,7 @@
   
   
     <li class="md-nav__item">
-      <a href="why/" class="md-nav__link">
+      <a href="../why/" class="md-nav__link">
         
   
   
@@ -956,28 +772,31 @@
       
   
   
+    
   
   
+  
     
     
     
     
+      
+        
+        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -995,7 +814,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1013,7 +832,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/" class="md-nav__link">
+      <a href="../flogo3-apps/" class="md-nav__link">
         
   
   
@@ -1041,7 +860,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/first-app/" class="md-nav__link">
+      <a href="../flogo3-apps/first-app/" class="md-nav__link">
         
   
   
@@ -1069,7 +888,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/triggers/" class="md-nav__link">
+      <a href="../flogo3-apps/triggers/" class="md-nav__link">
         
   
   
@@ -1097,7 +916,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/connections-properties/" class="md-nav__link">
+      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
         
   
   
@@ -1125,7 +944,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/mapper/" class="md-nav__link">
+      <a href="../flogo3-apps/mapper/" class="md-nav__link">
         
   
   
@@ -1153,7 +972,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/build-run/" class="md-nav__link">
+      <a href="../flogo3-apps/build-run/" class="md-nav__link">
         
   
   
@@ -1181,7 +1000,7 @@
   
   
     <li class="md-nav__item">
-      <a href="flogo3-apps/convert/" class="md-nav__link">
+      <a href="../flogo3-apps/convert/" class="md-nav__link">
         
   
   
@@ -1206,10 +1025,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="flogo3/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How it works (design)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -1225,6 +1071,133 @@
   
 
       </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-a-user-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a user does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#standalone-pipelines-and-flogo-3-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standalone pipelines and Flogo 3 apps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-plugs-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it plugs in
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How it plugs in">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-pipelines-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The pipelines' REST API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verified-end-to-end" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verified end to end
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-flogo-3-would-adopt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Flogo 3 would adopt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flogo-3-issues-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flogo 3 issues found
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#not-yet-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Not yet done
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -1298,7 +1271,7 @@
   
   
     <li class="md-nav__item">
-      <a href="studio/" class="md-nav__link">
+      <a href="../studio/" class="md-nav__link">
         
   
   
@@ -1326,7 +1299,7 @@
   
   
     <li class="md-nav__item">
-      <a href="studio-reference/" class="md-nav__link">
+      <a href="../studio-reference/" class="md-nav__link">
         
   
   
@@ -1354,7 +1327,7 @@
   
   
     <li class="md-nav__item">
-      <a href="reference/studio-commands/" class="md-nav__link">
+      <a href="../reference/studio-commands/" class="md-nav__link">
         
   
   
@@ -1382,7 +1355,7 @@
   
   
     <li class="md-nav__item">
-      <a href="mcp/" class="md-nav__link">
+      <a href="../mcp/" class="md-nav__link">
         
   
   
@@ -1471,7 +1444,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/" class="md-nav__link">
+      <a href="../guides/" class="md-nav__link">
         
   
   
@@ -1553,7 +1526,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/connections-and-secrets/" class="md-nav__link">
+      <a href="../guides/connections-and-secrets/" class="md-nav__link">
         
   
   
@@ -1581,7 +1554,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/databases/" class="md-nav__link">
+      <a href="../guides/databases/" class="md-nav__link">
         
   
   
@@ -1609,7 +1582,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/files/" class="md-nav__link">
+      <a href="../guides/files/" class="md-nav__link">
         
   
   
@@ -1637,7 +1610,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/kafka/" class="md-nav__link">
+      <a href="../guides/kafka/" class="md-nav__link">
         
   
   
@@ -1665,7 +1638,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/rest-apis/" class="md-nav__link">
+      <a href="../guides/rest-apis/" class="md-nav__link">
         
   
   
@@ -1755,7 +1728,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/transform/" class="md-nav__link">
+      <a href="../guides/transform/" class="md-nav__link">
         
   
   
@@ -1783,7 +1756,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/data-quality/" class="md-nav__link">
+      <a href="../guides/data-quality/" class="md-nav__link">
         
   
   
@@ -1811,7 +1784,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/test-and-debug/" class="md-nav__link">
+      <a href="../guides/test-and-debug/" class="md-nav__link">
         
   
   
@@ -1901,7 +1874,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/incremental-and-resume/" class="md-nav__link">
+      <a href="../guides/incremental-and-resume/" class="md-nav__link">
         
   
   
@@ -1929,7 +1902,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/schedule/" class="md-nav__link">
+      <a href="../guides/schedule/" class="md-nav__link">
         
   
   
@@ -2019,7 +1992,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/deploy/" class="md-nav__link">
+      <a href="../guides/deploy/" class="md-nav__link">
         
   
   
@@ -2047,7 +2020,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/ci-cd/" class="md-nav__link">
+      <a href="../guides/ci-cd/" class="md-nav__link">
         
   
   
@@ -2075,7 +2048,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/monitor/" class="md-nav__link">
+      <a href="../guides/monitor/" class="md-nav__link">
         
   
   
@@ -2103,7 +2076,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/scale/" class="md-nav__link">
+      <a href="../guides/scale/" class="md-nav__link">
         
   
   
@@ -2131,7 +2104,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/security/" class="md-nav__link">
+      <a href="../guides/security/" class="md-nav__link">
         
   
   
@@ -2159,7 +2132,7 @@
   
   
     <li class="md-nav__item">
-      <a href="guides/ai/" class="md-nav__link">
+      <a href="../guides/ai/" class="md-nav__link">
         
   
   
@@ -2256,7 +2229,7 @@
   
   
     <li class="md-nav__item">
-      <a href="pipeline-file/" class="md-nav__link">
+      <a href="../pipeline-file/" class="md-nav__link">
         
   
   
@@ -2284,7 +2257,7 @@
   
   
     <li class="md-nav__item">
-      <a href="graph/" class="md-nav__link">
+      <a href="../graph/" class="md-nav__link">
         
   
   
@@ -2366,7 +2339,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/" class="md-nav__link">
+      <a href="../sources/" class="md-nav__link">
         
   
   
@@ -2394,7 +2367,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/" class="md-nav__link">
+      <a href="../sources/file/" class="md-nav__link">
         
   
   
@@ -2476,7 +2449,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/csv/" class="md-nav__link">
+      <a href="../sources/file/csv/" class="md-nav__link">
         
   
   
@@ -2504,7 +2477,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/fixedwidth/" class="md-nav__link">
+      <a href="../sources/file/fixedwidth/" class="md-nav__link">
         
   
   
@@ -2532,7 +2505,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/jsonlines/" class="md-nav__link">
+      <a href="../sources/file/jsonlines/" class="md-nav__link">
         
   
   
@@ -2560,7 +2533,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/parquet/" class="md-nav__link">
+      <a href="../sources/file/parquet/" class="md-nav__link">
         
   
   
@@ -2588,7 +2561,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/avro/" class="md-nav__link">
+      <a href="../sources/file/avro/" class="md-nav__link">
         
   
   
@@ -2616,7 +2589,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/xml/" class="md-nav__link">
+      <a href="../sources/file/xml/" class="md-nav__link">
         
   
   
@@ -2644,7 +2617,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/sectioned/" class="md-nav__link">
+      <a href="../sources/file/sectioned/" class="md-nav__link">
         
   
   
@@ -2680,7 +2653,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/file/stores/" class="md-nav__link">
+      <a href="../sources/file/stores/" class="md-nav__link">
         
   
   
@@ -2708,7 +2681,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/jdbc/" class="md-nav__link">
+      <a href="../sources/jdbc/" class="md-nav__link">
         
   
   
@@ -2736,7 +2709,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/kafka/" class="md-nav__link">
+      <a href="../sources/kafka/" class="md-nav__link">
         
   
   
@@ -2764,7 +2737,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/rest/" class="md-nav__link">
+      <a href="../sources/rest/" class="md-nav__link">
         
   
   
@@ -2792,7 +2765,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sources/podlog/" class="md-nav__link">
+      <a href="../sources/podlog/" class="md-nav__link">
         
   
   
@@ -2882,7 +2855,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/" class="md-nav__link">
+      <a href="../transforms/" class="md-nav__link">
         
   
   
@@ -2910,7 +2883,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/filter/" class="md-nav__link">
+      <a href="../transforms/filter/" class="md-nav__link">
         
   
   
@@ -2938,7 +2911,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/map/" class="md-nav__link">
+      <a href="../transforms/map/" class="md-nav__link">
         
   
   
@@ -2966,7 +2939,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/validate/" class="md-nav__link">
+      <a href="../transforms/validate/" class="md-nav__link">
         
   
   
@@ -2994,7 +2967,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/parse/" class="md-nav__link">
+      <a href="../transforms/parse/" class="md-nav__link">
         
   
   
@@ -3022,7 +2995,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/explode/" class="md-nav__link">
+      <a href="../transforms/explode/" class="md-nav__link">
         
   
   
@@ -3050,7 +3023,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/join/" class="md-nav__link">
+      <a href="../transforms/join/" class="md-nav__link">
         
   
   
@@ -3078,7 +3051,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/union/" class="md-nav__link">
+      <a href="../transforms/union/" class="md-nav__link">
         
   
   
@@ -3106,7 +3079,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/aggregate/" class="md-nav__link">
+      <a href="../transforms/aggregate/" class="md-nav__link">
         
   
   
@@ -3134,7 +3107,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/changes/" class="md-nav__link">
+      <a href="../transforms/changes/" class="md-nav__link">
         
   
   
@@ -3162,7 +3135,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/dedupe/" class="md-nav__link">
+      <a href="../transforms/dedupe/" class="md-nav__link">
         
   
   
@@ -3190,7 +3163,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/mask/" class="md-nav__link">
+      <a href="../transforms/mask/" class="md-nav__link">
         
   
   
@@ -3218,7 +3191,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/sort/" class="md-nav__link">
+      <a href="../transforms/sort/" class="md-nav__link">
         
   
   
@@ -3246,7 +3219,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/broadcast/" class="md-nav__link">
+      <a href="../transforms/broadcast/" class="md-nav__link">
         
   
   
@@ -3274,7 +3247,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/conditions/" class="md-nav__link">
+      <a href="../transforms/conditions/" class="md-nav__link">
         
   
   
@@ -3302,7 +3275,7 @@
   
   
     <li class="md-nav__item">
-      <a href="transforms/expression-language/" class="md-nav__link">
+      <a href="../transforms/expression-language/" class="md-nav__link">
         
   
   
@@ -3392,7 +3365,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/" class="md-nav__link">
+      <a href="../sinks/" class="md-nav__link">
         
   
   
@@ -3420,7 +3393,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/" class="md-nav__link">
+      <a href="../sinks/file/" class="md-nav__link">
         
   
   
@@ -3502,7 +3475,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/csv/" class="md-nav__link">
+      <a href="../sinks/file/csv/" class="md-nav__link">
         
   
   
@@ -3530,7 +3503,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/jsonlines/" class="md-nav__link">
+      <a href="../sinks/file/jsonlines/" class="md-nav__link">
         
   
   
@@ -3558,7 +3531,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/parquet/" class="md-nav__link">
+      <a href="../sinks/file/parquet/" class="md-nav__link">
         
   
   
@@ -3586,7 +3559,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/avro/" class="md-nav__link">
+      <a href="../sinks/file/avro/" class="md-nav__link">
         
   
   
@@ -3614,7 +3587,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/template/" class="md-nav__link">
+      <a href="../sinks/file/template/" class="md-nav__link">
         
   
   
@@ -3650,7 +3623,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/file/stores/" class="md-nav__link">
+      <a href="../sinks/file/stores/" class="md-nav__link">
         
   
   
@@ -3678,7 +3651,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/jdbc/" class="md-nav__link">
+      <a href="../sinks/jdbc/" class="md-nav__link">
         
   
   
@@ -3706,7 +3679,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/kafka/" class="md-nav__link">
+      <a href="../sinks/kafka/" class="md-nav__link">
         
   
   
@@ -3734,7 +3707,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/rest/" class="md-nav__link">
+      <a href="../sinks/rest/" class="md-nav__link">
         
   
   
@@ -3762,7 +3735,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/null/" class="md-nav__link">
+      <a href="../sinks/null/" class="md-nav__link">
         
   
   
@@ -3790,7 +3763,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sinks/dlq/" class="md-nav__link">
+      <a href="../sinks/dlq/" class="md-nav__link">
         
   
   
@@ -3826,7 +3799,7 @@
   
   
     <li class="md-nav__item">
-      <a href="connections/" class="md-nav__link">
+      <a href="../connections/" class="md-nav__link">
         
   
   
@@ -3854,7 +3827,7 @@
   
   
     <li class="md-nav__item">
-      <a href="data-quality/" class="md-nav__link">
+      <a href="../data-quality/" class="md-nav__link">
         
   
   
@@ -3882,7 +3855,7 @@
   
   
     <li class="md-nav__item">
-      <a href="data-contracts/" class="md-nav__link">
+      <a href="../data-contracts/" class="md-nav__link">
         
   
   
@@ -3910,7 +3883,7 @@
   
   
     <li class="md-nav__item">
-      <a href="sdk/" class="md-nav__link">
+      <a href="../sdk/" class="md-nav__link">
         
   
   
@@ -3938,7 +3911,7 @@
   
   
     <li class="md-nav__item">
-      <a href="extending/" class="md-nav__link">
+      <a href="../extending/" class="md-nav__link">
         
   
   
@@ -4027,7 +4000,7 @@
   
   
     <li class="md-nav__item">
-      <a href="deployment/" class="md-nav__link">
+      <a href="../deployment/" class="md-nav__link">
         
   
   
@@ -4055,7 +4028,7 @@
   
   
     <li class="md-nav__item">
-      <a href="configuration/" class="md-nav__link">
+      <a href="../configuration/" class="md-nav__link">
         
   
   
@@ -4083,7 +4056,7 @@
   
   
     <li class="md-nav__item">
-      <a href="reliability/" class="md-nav__link">
+      <a href="../reliability/" class="md-nav__link">
         
   
   
@@ -4111,7 +4084,7 @@
   
   
     <li class="md-nav__item">
-      <a href="delivery-guarantees/" class="md-nav__link">
+      <a href="../delivery-guarantees/" class="md-nav__link">
         
   
   
@@ -4139,7 +4112,7 @@
   
   
     <li class="md-nav__item">
-      <a href="scaling/" class="md-nav__link">
+      <a href="../scaling/" class="md-nav__link">
         
   
   
@@ -4167,7 +4140,7 @@
   
   
     <li class="md-nav__item">
-      <a href="performance/" class="md-nav__link">
+      <a href="../performance/" class="md-nav__link">
         
   
   
@@ -4195,7 +4168,7 @@
   
   
     <li class="md-nav__item">
-      <a href="observability/" class="md-nav__link">
+      <a href="../observability/" class="md-nav__link">
         
   
   
@@ -4223,7 +4196,7 @@
   
   
     <li class="md-nav__item">
-      <a href="security/" class="md-nav__link">
+      <a href="../security/" class="md-nav__link">
         
   
   
@@ -4251,7 +4224,7 @@
   
   
     <li class="md-nav__item">
-      <a href="rest-api/" class="md-nav__link">
+      <a href="../rest-api/" class="md-nav__link">
         
   
   
@@ -4279,7 +4252,7 @@
   
   
     <li class="md-nav__item">
-      <a href="review/" class="md-nav__link">
+      <a href="../review/" class="md-nav__link">
         
   
   
@@ -4368,7 +4341,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/" class="md-nav__link">
+      <a href="../troubleshooting/" class="md-nav__link">
         
   
   
@@ -4396,7 +4369,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/studio/" class="md-nav__link">
+      <a href="../troubleshooting/studio/" class="md-nav__link">
         
   
   
@@ -4424,7 +4397,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/design/" class="md-nav__link">
+      <a href="../troubleshooting/design/" class="md-nav__link">
         
   
   
@@ -4452,7 +4425,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/runs/" class="md-nav__link">
+      <a href="../troubleshooting/runs/" class="md-nav__link">
         
   
   
@@ -4480,7 +4453,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/connections/" class="md-nav__link">
+      <a href="../troubleshooting/connections/" class="md-nav__link">
         
   
   
@@ -4508,7 +4481,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/deployment/" class="md-nav__link">
+      <a href="../troubleshooting/deployment/" class="md-nav__link">
         
   
   
@@ -4536,7 +4509,7 @@
   
   
     <li class="md-nav__item">
-      <a href="troubleshooting/flogo3/" class="md-nav__link">
+      <a href="../troubleshooting/flogo3/" class="md-nav__link">
         
   
   
@@ -4564,7 +4537,7 @@
   
   
     <li class="md-nav__item">
-      <a href="help/faq/" class="md-nav__link">
+      <a href="../help/faq/" class="md-nav__link">
         
   
   
@@ -4592,7 +4565,7 @@
   
   
     <li class="md-nav__item">
-      <a href="help/get-help/" class="md-nav__link">
+      <a href="../help/get-help/" class="md-nav__link">
         
   
   
@@ -4681,7 +4654,7 @@
   
   
     <li class="md-nav__item">
-      <a href="FEATURES/" class="md-nav__link">
+      <a href="../FEATURES/" class="md-nav__link">
         
   
   
@@ -4709,7 +4682,7 @@
   
   
     <li class="md-nav__item">
-      <a href="reference/cli/" class="md-nav__link">
+      <a href="../reference/cli/" class="md-nav__link">
         
   
   
@@ -4737,7 +4710,7 @@
   
   
     <li class="md-nav__item">
-      <a href="reference/glossary/" class="md-nav__link">
+      <a href="../reference/glossary/" class="md-nav__link">
         
   
   
@@ -4765,7 +4738,7 @@
   
   
     <li class="md-nav__item">
-      <a href="reference/versions/" class="md-nav__link">
+      <a href="../reference/versions/" class="md-nav__link">
         
   
   
@@ -4793,7 +4766,7 @@
   
   
     <li class="md-nav__item">
-      <a href="ARCHITECTURE/" class="md-nav__link">
+      <a href="../ARCHITECTURE/" class="md-nav__link">
         
   
   
@@ -4875,7 +4848,7 @@
   
   
     <li class="md-nav__item">
-      <a href="design/engine-unification/" class="md-nav__link">
+      <a href="../design/engine-unification/" class="md-nav__link">
         
   
   
@@ -4903,7 +4876,7 @@
   
   
     <li class="md-nav__item">
-      <a href="design/monitoring/" class="md-nav__link">
+      <a href="../design/monitoring/" class="md-nav__link">
         
   
   
@@ -4931,7 +4904,7 @@
   
   
     <li class="md-nav__item">
-      <a href="stream-processing/" class="md-nav__link">
+      <a href="../stream-processing/" class="md-nav__link">
         
   
   
@@ -4967,7 +4940,7 @@
   
   
     <li class="md-nav__item">
-      <a href="ROADMAP/" class="md-nav__link">
+      <a href="../ROADMAP/" class="md-nav__link">
         
   
   
@@ -4995,7 +4968,7 @@
   
   
     <li class="md-nav__item">
-      <a href="development/" class="md-nav__link">
+      <a href="../development/" class="md-nav__link">
         
   
   
@@ -5023,7 +4996,7 @@
   
   
     <li class="md-nav__item">
-      <a href="help/about-docs/" class="md-nav__link">
+      <a href="../help/about-docs/" class="md-nav__link">
         
   
   
@@ -5069,6 +5042,46 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../flogo3-apps/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Flogo 3 Apps
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -5076,7 +5089,7 @@
 
 
   
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/edit/flogo3/docs/index.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/edit/master/docs/flogo3.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
     </a>
@@ -5085,396 +5098,726 @@
     
       
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/raw/flogo3/docs/index.md" title="View source of this page" class="md-content__button md-icon">
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/raw/master/docs/flogo3.md" title="View source of this page" class="md-content__button md-icon">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0 8a5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5 5 5 0 0 1-5 5m0-12.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5"/></svg>
     </a>
   
 
 
-<h1 id="flogo-data-pipeline">Flogo Data Pipeline<a class="headerlink" href="#flogo-data-pipeline" title="Permanent link">&para;</a></h1>
-<p>A one-stop manual for data engineers, integration developers and operators who design, run,
-deploy and operate data pipelines with <strong>Flogo Data Pipeline</strong> — the <strong>Studio</strong> for VS Code and
-the <strong>engine</strong> behind it. Start here, and come back here whenever you need help.</p>
-<div class="admonition tip">
-<p class="admonition-title">The Flogo 3 design line</p>
-<p>This manual documents the <strong><code>flogo3</code></strong> line: data pipelines as <strong>resources of Flogo 3 apps</strong> —
-started by the app's triggers, mapped in Flogo 3's mapper, built by Flogo 3 with the app's flows —
-and standalone pipelines too. Start with <a href="flogo3-apps/">Flogo 3 apps</a>.</p>
-</div>
-<p><img alt="The Studio: pipelines and connections in the side bar, a pipeline on the canvas after a run, and the run's summary in the panel under it" src="images/studio/overview.webp" /></p>
-<hr />
-<h2 id="what-is-flogo-data-pipeline">What is Flogo Data Pipeline?<a class="headerlink" href="#what-is-flogo-data-pipeline" title="Permanent link">&para;</a></h2>
-<p>Flogo Data Pipeline brings <strong>data integration — ETL, ELT and EL — to the Flogo platform</strong>. A
-pipeline reads rows from a <strong>source</strong>, transforms them in flight and loads them into one or more
-<strong>sinks</strong>, with failed rows kept in a <strong>dead-letter queue</strong>. It runs as a <strong>single static
-binary</strong>: no JVM, no cluster, no SaaS.</p>
-<p>It is made of three parts:</p>
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>What it does</th>
-<th>Where you use it</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Studio</strong></td>
-<td>The visual editor in VS Code: a canvas of stages, an inspector for each, preview, run, debug, stage tests, run history, a dead-letter inspector, and a Package page that builds the binary, the image and the Kubernetes YAML</td>
-<td>VS Code, on macOS, Linux or Windows — one VSIX per platform, with the engine inside</td>
-</tr>
-<tr>
-<td><strong>Engine</strong> (<code>flogo-datapipeline</code>)</td>
-<td>Runs any pipeline file: on its triggers as a service, once as a job (<code>-once</code>), as a check in CI (<code>-validate</code>, <code>-review</code>, <code>-test</code>), with a REST API for operations (<code>-port</code>)</td>
-<td>Your machine, CI, containers, Kubernetes</td>
-</tr>
-<tr>
-<td><strong>Pipeline binary</strong> (<code>dp-build</code>)</td>
-<td>A pipeline's own executable with only the stages it uses — about 14–21 MB — and the same flags as the engine</td>
-<td>Built by the Studio's <strong>Package</strong> page or by your CI, shipped as a distroless, non-root image</td>
-</tr>
-<tr>
-<td><strong>Flogo 3 apps</strong></td>
-<td>A pipeline as a resource of a Flogo 3 app, <code>pipelines/*.fgpipeline</code>: the app's triggers, connections and properties, Flogo 3's mapper and trigger panel</td>
-<td>VS Code with the Flogo 3 extension; built by Flogo 3 into the app's executable, with its flows</td>
-</tr>
-</tbody>
-</table>
-<p>The Studio talks to the engine over a local REST API. A pipeline is one JSON file
-(<code>&lt;name&gt;.datapipeline</code>) that you keep in Git; its secrets never are — they stay in VS Code's Secret
-Storage or in the environment where the pipeline runs.</p>
-<hr />
-<h2 id="why-flogo-data-pipeline">Why Flogo Data Pipeline?<a class="headerlink" href="#why-flogo-data-pipeline" title="Permanent link">&para;</a></h2>
-<p>Flogo already runs your integration flows. Flogo Data Pipeline adds bulk and incremental data
-movement to the <strong>same runtime, tooling and skills</strong>, so integration and data work run on one
-platform instead of two stacks.</p>
-<table>
-<thead>
-<tr>
-<th>Area</th>
-<th>A separate ETL stack or hand-written scripts</th>
-<th>Flogo Data Pipeline</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Runtime &amp; footprint</strong></td>
-<td>JVM servers, a cluster to run, or SaaS metered per connector or row</td>
-<td>One static binary per pipeline; runs as a job, a service, sharded or distributed</td>
-</tr>
-<tr>
-<td><strong>Authoring</strong></td>
-<td>A browser designer of another vendor, or code nobody can see running</td>
-<td>A canvas in VS Code with a dry-run preview at every stage, a row-by-row debugger and stage tests; the pipeline is a plain file in Git</td>
-</tr>
-<tr>
-<td><strong>Skills &amp; governance</strong></td>
-<td>A second vendor, licence and team</td>
-<td>Flogo's runtime, triggers and connections; the tools the integration team already uses</td>
-</tr>
-<tr>
-<td><strong>Reliability</strong></td>
-<td>Re-runs from scratch; duplicates or gaps after a failure</td>
-<td>Checkpoint and resume, high-water-mark incremental loads, documented delivery guarantees per sink, a dead-letter queue with replay</td>
-</tr>
-<tr>
-<td><strong>Data quality</strong></td>
-<td>An add-on, or found by the data's users</td>
-<td>Validation rules, expectations with a quality score and gate, schema-drift policies, data contracts</td>
-</tr>
-<tr>
-<td><strong>Operations</strong></td>
-<td>Custom scripts and blind spots</td>
-<td>Prometheus or OpenTelemetry metrics, traces, an audit log, OpenLineage, an ops REST API, a static review of production readiness in CI</td>
-</tr>
-<tr>
-<td><strong>Delivery</strong></td>
-<td>Hand-built images and manifests</td>
-<td>The Package page writes the binary, a non-root distroless image and Kubernetes YAML (a CronJob, or a StatefulSet with KEDA for Kafka)</td>
-</tr>
-</tbody>
-</table>
-<p>See <a href="why/">Why Flogo Data Pipeline</a> for the use cases it is designed for — mainframe offload,
-incremental database sync, Kafka to a database or a lake, quality checks at ingestion, lake
-ingestion in Parquet and schema-drift monitoring.</p>
-<hr />
-<h2 id="quick-start-paths">Quick start paths<a class="headerlink" href="#quick-start-paths" title="Permanent link">&para;</a></h2>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:5"><input checked="checked" id="flogo-3-app" name="__tabbed_1" type="radio" /><input id="new-to-the-studio" name="__tabbed_1" type="radio" /><input id="command-line--ci" name="__tabbed_1" type="radio" /><input id="deploy-to-production" name="__tabbed_1" type="radio" /><input id="something-is-wrong" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="flogo-3-app">Flogo 3 app</label><label for="new-to-the-studio">New to the Studio</label><label for="command-line--ci">Command line &amp; CI</label><label for="deploy-to-production">Deploy to production</label><label for="something-is-wrong">Something is wrong</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
+<h1 id="data-pipelines-in-flogo-3-apps">Data pipelines in Flogo 3 apps<a class="headerlink" href="#data-pipelines-in-flogo-3-apps" title="Permanent link">&para;</a></h1>
+<p>A Flogo 3 app can hold data pipelines beside its flows. A pipeline is a file of the app
+(<code>pipelines/*.fgpipeline</code>), started by the app's triggers, bound to the app's connections and
+properties, and built by Flogo 3 into the same executable as the flows. This page describes how
+that works today, what was verified end to end, and what Flogo 3 would adopt to make it native.
+It is written for the Flogo 3 team as much as for users.</p>
+<h2 id="what-a-user-does">What a user does<a class="headerlink" href="#what-a-user-does" title="Permanent link">&para;</a></h2>
 <ol>
-<li><a href="flogo3-apps/#what-you-need">Check what you need</a> — the Flogo 3 extension and a Studio of the <code>flogo3</code> line</li>
-<li><a href="flogo3-apps/first-app/">Add a pipeline to an app</a> — design it, start it from a REST trigger, build the app</li>
-<li><a href="flogo3-apps/triggers/">Triggers &amp; run parameters</a> and <a href="flogo3-apps/mapper/">Flogo 3's mapper</a></li>
-<li><a href="flogo3-apps/convert/">Convert a standalone project</a> you already have</li>
-</ol>
-</div>
-<div class="tabbed-block">
-<ol>
-<li><a href="get-started/">Check the prerequisites</a> — VS Code 1.83 or later, nothing else to run a pipeline</li>
-<li><a href="get-started/install/">Install the Studio</a> — one VSIX for your platform, the engine inside</li>
-<li><a href="get-started/first-pipeline/">Build your first pipeline</a> — the <strong>Starter</strong> template runs with no setup</li>
-<li><a href="get-started/concepts/">Learn the key concepts</a> — sources, stages, sinks, connections, properties, the dead-letter queue</li>
-<li>Pick a <a href="guides/">how-to guide</a> for what you need next: databases, files and object stores, Kafka, REST APIs</li>
-</ol>
-</div>
-<div class="tabbed-block">
-<ol>
-<li><a href="get-started/command-line/#get-the-engine">Get the engine</a> out of the VSIX, or build it from source</li>
-<li><a href="get-started/examples/">Run an example</a> once with <code>-once</code></li>
-<li><a href="guides/ci-cd/">Check pipelines in CI</a> with <code>-validate</code>, <code>-review</code> and golden tests (<code>-test</code>)</li>
-<li>Every flag and environment variable: <a href="reference/cli/">command-line reference</a></li>
-</ol>
-</div>
-<div class="tabbed-block">
-<ol>
-<li><a href="guides/incremental-and-resume/">Make it reliable</a> — checkpoints, incremental loads, a dead-letter queue</li>
-<li><a href="review/">Review production readiness</a> — <code>-review</code> or the Design Assistant</li>
-<li><a href="guides/deploy/">Package and deploy</a> — a binary, a container image, Kubernetes</li>
-<li><a href="guides/monitor/">Monitor and operate</a> — metrics, logs, the ops API, failed rows</li>
-<li><a href="guides/scale/">Scale out and tune</a> when one instance is not enough</li>
-</ol>
-</div>
-<div class="tabbed-block">
-<ul>
-<li><a href="troubleshooting/">Troubleshooting — start here</a>: find your symptom, then the fix</li>
-<li><a href="troubleshooting/studio/">Installation and the Studio</a></li>
-<li><a href="troubleshooting/design/">Design and validation problems</a></li>
-<li><a href="troubleshooting/runs/">Runs, results and failed rows</a></li>
-<li><a href="troubleshooting/connections/">Connections and connectivity</a></li>
-<li><a href="troubleshooting/deployment/">Containers and Kubernetes</a></li>
-<li>Still stuck? <a href="help/get-help/">Get help</a></li>
+<li>Opens a Flogo 3 app in VS Code with the Flogo 3 extension and the Flogo Data Pipeline Studio.
+    The Studio offers to add the pipeline engine to the user's Flogo 3 extensions (once).</li>
+<li><strong>Add New Pipeline</strong> (the explorer's Flogo menu, or an app in the Apps Explorer) writes
+    <code>pipelines/&lt;name&gt;.fgpipeline</code> from a template and opens it on the canvas.</li>
+<li>Designs the pipeline on the canvas: sources, transforms and sinks, with <strong>Run</strong>, preview and
+    debug on the canvas, and a <strong>Terminal</strong> under it (a shell in the app's folder, the Studio's engine
+    on its <code>PATH</code>). Every change is written to the pipeline's file as it is made — in Flogo's panels
+    too, which show no Save or Discard.<ul>
+<li><strong>Connections</strong> are the app's own (<code>connections/*.fgconn</code>), created and edited in Flogo 3's
+    connection editor: the engine's connection types are Flogo 3 connectors
+    (Data Pipeline: PostgreSQL, Amazon S3, SAP HANA, …), with <strong>Test</strong>. A setting bound to an app
+    property is resolved where the app runs, with that environment's value (the canvas's Problems,
+    runs, <strong>Test</strong> and table browsing take the Studio's environment's, as the engine reads it —
+    <code>FLOGO_APP_PROPS_ENV=auto</code> and a variable of the property's name — else the default
+    profile's); one the engine must know to build the
+    connection — one that decides how it connects (TLS, how it signs in), or that goes into its
+    address encoded or split (a schema, a list of brokers) — takes the build's value, which the
+    build notes. A secret (a password, an access key, a token) is kept encrypted in the connection
+    (<code>SECRET:</code>, Flogo 3's connection editor), or bound to an app property of type password — how
+    each environment gives its own, the property's value the environment's where the app runs
+    (<code>FLOGO_APP_PROPS_ENV</code>, a Kubernetes secret as a variable) or encrypted in <code>app.fgprops</code>. The
+    connection's file then holds no secret at all; a run where the property has no value is
+    refused, naming it, and <code>-validate</code> warns — so does Problems, before ▷ Run, for the
+    environment the Studio runs the pipeline in (<code>FLOGO_APP_PROPS_ENV=auto</code> and the variable, or
+    a value in <code>app.fgprops</code>). A secret in clear in the file is
+    refused. A stage can also bind a connection of one of the app's <strong>libraries</strong>
+    (<code>dependencies/&lt;name&gt;-&lt;version&gt;.fglib</code>, or
+    <code>flogolibs/</code>), read only: the connection pickers list it by its name and its library
+    (<code>db (payments)</code>), and the stage holds <code>"connection": "lib://&lt;library&gt;/&lt;path in it&gt;"</code>, as Flogo 3
+    links a library's entities. Runs, table browsing and the app Flogo 3 builds read it from the
+    library: a property it is bound to is the app's, else the library's own (<code>app.fgprops</code> in it),
+    and its secrets are decrypted as the app's are; <strong>⇄ Test</strong> tries it so, as a run of the app has
+    it. It is the library's: changed in the library's own app, exported and imported again. A
+    library's schemas are offered with the app's in <strong>Select Schema</strong> (a Map stage's Input
+    Settings, a handler's schemas), by their link: <code>schema://lib://&lt;library&gt;/&lt;path in it&gt;</code>, which the
+    app Flogo 3 builds adds from the library. The Studio reads a library archive Flogo 3 exports,
+    and one in the zip64 format. A link to a library, or a connection or schema the app doesn't
+    have, is an error in Problems. A library's flows have no part in a pipeline, which calls no
+    flow (and a library holds no API specs).</li>
+<li><strong>Properties</strong> are the app's (<code>app.fgprops</code>), with its profiles, in Flogo 3's App Properties
+    editor (passwords encrypted by Flogo 3): any setting can be bound to one (<strong>⚡ bind</strong>). The canvas
+    has no Properties, Package or Settings views of its own in a Flogo 3 app.</li>
+<li><strong>Map stages</strong> open in <strong>Flogo 3's own mapper</strong>, as a flow's Mapper activity does, on the stage's
+    <strong>Config</strong> tab: <strong>Settings</strong>
+    (Keep input columns, On error, Fail scope, Drop columns, Column types), <strong>Input Settings</strong> (the
+    schema of the rows the stage builds: a JSON schema or a sample row — or one of the app's
+    schemas, <code>schemas/**</code>, picked with <strong>Select Schema</strong> and kept linked, as
+    <code>"outputSchema": "schema://&lt;path&gt;"</code>), <strong>Output</strong> (read only: the
+    row the stage passes on — the fields it builds, typed as Input Settings has them, and the columns
+    it keeps) and <strong>Input</strong>: Available
+    data <code>$pipeline</code> (the columns the stage reads) and <code>$property</code>, mapped onto <strong>Stage input</strong> by
+    drag and drop, with Flogo's expression editor, operators (<code>==</code>, <code>&amp;&amp;</code>, <code>? :</code>, <code>-</code> and <code>!</code> on any
+    expression, …), validation and Functions — the engine's own (<code>sap.*</code>, <code>regex.*</code>, …) among
+    Flogo's. Where nothing declares the columns the stage reads (a JSON source, a join's right
+    side), <code>$pipeline</code> has the rows' of the stage before it once <strong>Preview Data</strong> took them, else
+    those the stages' expressions read: an object's fields (<code>$.ship_to.city</code>), a list's elements'
+    (<code>@foreach($lines, …)</code> with <code>$loop.sku</code>), and a value they compare typed as what it is compared
+    with or how else they use it (a date passed to <code>datetime.format</code> is text) — so Flogo's mapper
+    checks a working mapping without flagging it. The input the stage reads is its main one, a
+    join's left side, whatever order the graph lists its links in. Conditional mappings (<strong>if</strong>, <strong>else if</strong>, <strong>else</strong>), a list's loop name and filter
+    (<code>array.forEach($pipeline.items, "it", $loop.qty &gt; 1)</code>), an enclosing list's element
+    (<code>$loop[it].sku</code>) and <code>$loop.index</code> are the engine's too
+    (<a href="../transforms/map/#nested-output-objects-and-lists">nested output</a>). Each change writes the
+    stage's <code>fields</code> (<code>=$pipeline.VBELN</code>, <code>tier.@when1</code>, …), <code>outputSchema</code> and settings as it is
+    made, and the stage opens again as it was mapped; what a map cannot hold (a merged list, a
+    variable, conditions on the whole row or on a list's element itself) is not written, and why
+    shows in Flogo's panel and above it on the Config tab until a change fixes it. The stage keeps
+    the Studio's other tabs: <strong>Schema</strong> (the columns after it) and <strong>Test</strong> (the stage alone, on rows
+    seeded from the source or typed in); Input Settings and Output take the place of the <strong>I/O
+    Schemas</strong> tab a Map stage has outside a Flogo 3 app.</li>
+<li><strong>⚙ Pipeline settings</strong>, under the pipeline's name, opens the pipeline's own config panel: how it
+    runs (mode, checkpoint and resume, incremental loads, contract, performance, scaling,
+    observability), saved in its file; <strong>⚡ bind</strong> makes a setting an app property
+    (<code>&lt;pipeline&gt;.&lt;section&gt;.&lt;setting&gt;</code>), a value per profile — a number, a text, or a choice of a store
+    or a policy (the checkpoint store: a file in <code>dev</code>, Redis in <code>prod</code>), the build linking each store
+    the property may name. The choices that decide what else the pipeline is configured with — its
+    mode, its scaling, its incremental load — are the pipeline's own.</li>
+<li><strong>Functions</strong>: a Map stage's functions are listed in Flogo's mapper by namespace; one the
+    pipeline's file calls without one shows by its namespaced name, which the engine reads alike
+    (<code>coalesce</code> as <code>logic.coalesce</code>, <code>upper</code> as <code>string.toUpper</code>), so Flogo's mapper checks
+    it. The canvas validates Flogo flow functions in mappings (<code>string.toUpper</code>,
+    <code>datetime.formatDatetime</code>, …), TIBCO's own ones included (<code>string.toTitleCase</code>,
+    <code>utility.renderJSON</code>, …). Those run in the app Flogo 3 builds, and in the Studio's Run,
+    preview, debug and tests: a pipeline calling one runs on an engine built with Flogo 3's
+    function modules in place of Flogo's own, as the app links them (<code>dp-build -functions</code>; built
+    once, with Go, and kept until Flogo 3 or the Studio changes).</li>
 </ul>
-</div>
-</div>
-</div>
-<hr />
-<h2 id="current-version">Current version<a class="headerlink" href="#current-version" title="Permanent link">&para;</a></h2>
+</li>
+<li><strong>Triggers</strong>: as in Flogo 3's flow designer, the canvas has a Triggers column at its left, one
+    tile per trigger that starts the pipeline, showing its endpoint or schedule. <strong>Add Trigger</strong> offers
+    the app's existing triggers or <strong>Create new trigger…</strong> (Flogo 3's Add New Trigger, linked as soon
+    as it exists). Clicking a tile opens <strong>Flogo 3's own trigger panel</strong>, the one its flow designer
+    shows for a flow's trigger, in the canvas's config panel: Trigger Settings, Output Settings (a REST
+    trigger's query parameters, path parameters, headers and request schema), <strong>Map to Pipeline
+    Inputs</strong> (Flogo's mapper: <code>$trigger</code>, the app's properties as <code>$property</code> from <code>app.fgprops</code>, and
+    Flogo's functions, mapped to the pipeline's run parameters by drag and drop), Reply Settings and
+    <strong>Map from Pipeline Outputs</strong> (the run's summary, <code>$pipeline.result</code>, as a REST reply's body). Each
+    change writes the handler to the pipeline's file as it is made; ⤢ widens it over the editor.
+    <strong>Select Schema</strong> lists the app's schemas (<code>schemas/**</code>): one picked stays linked, the handler's
+    <code>schemas</code> holding <code>schema://&lt;path&gt;</code> as a flow's handler does. A REST trigger configured with an
+    API spec (Configure Using API Specs, in Flogo 3's trigger editor, which lists the app's OpenAPI
+    specs in <code>specs/</code>) offers the spec's paths and methods in the handler's Path and Method, and fills
+    the handler's schemas from it, as for a flow. A link to a schema the app does not have is a warning
+    in Problems, on the handler or the Map stage. <strong>Pipeline Inputs &amp;
+    Outputs</strong>, on the column's edge, is Flogo 3's inputs-and-outputs panel: its <strong>Inputs</strong> are the
+    pipeline's run parameters — declared there (List or JSON Schema view, each change saved as it is
+    made, as the pipeline's own <a href="../pipeline-file/#parameters-optional"><code>parameters</code></a>), and those its
+    sources declare and its object keys name, which are theirs to change —, its <strong>Outputs</strong> the run's
+    summary, read only. A jdbc source's filter refers to an input as <code>:name</code> (its inspector and
+    <strong>ƒx Build…</strong> list them), an object key as <code>${params.name}</code>. A REST trigger starts the
+    pipeline on <code>POST /&lt;pipeline&gt;</code> by default, each run parameter mapped from the query string; a
+    Timer trigger starts it on a schedule. A handler's problems (a required setting left empty, a
+    trigger the app doesn't have, a run parameter without a default that no input maps) show on its
+    tile and in Problems. Once Flogo's panel is open, Flogo validates the handlers as its flow designer
+    validates a flow's triggers — a mapping to a pipeline output there is not, a setting its trigger's
+    contribution refuses —: the panel marks the fields, and Problems lists what the Studio's own
+    checks do not say already, as the handlers change.</li>
+<li><strong>Build Executable</strong>, <strong>Run As Executable</strong> and <strong>Run In Docker</strong> (Flogo 3's own commands) build
+    one app with the flows and the pipelines; the Studio's own Build is not offered in a Flogo 3 app.
+    A trigger only pipelines use is an endpoint of the app, as a flow's is (<code>metadata.endpoints</code>):
+    Run In Docker publishes its port. In a container <code>localhost</code> is the container: give a pipeline
+    the address of what it reads in an app property, and set it where the app runs —
+    <code>FLOGO_APP_PROPS_ENV=auto</code> and the property's name as a variable
+    (<code>API_BASE=http://host.docker.internal:58080</code>).
+    A pipeline's tests (the Testing view) and the Design Assistant's tools (validate, review,
+    describe, preview, run, test a stage) read its file as the app runs it — the app's properties
+    and connections; the assistant does not rewrite a <code>.fgpipeline</code> (the canvas edits it), and a deploy
+    copy is not made of one: Flogo 3 builds and deploys the app. Flogo 3's unit tests (<code>.fgtest</code>) are
+    a flow's; an app with pipelines builds for them.
+    Where the app runs with <code>PIPELINE_API_ADDR</code> set, it serves the pipelines'
+    <a href="#the-pipelines-rest-api">REST API</a>.
+    With App Executions on (<code>flogo3.extension.flogoAppExecutions</code>), Run As Executable records each
+    run of a pipeline in <strong>Flogo 3 App Executions</strong> as it records a flow's, its stages as the
+    activities: what each read, gave, wrote and failed, its time, the stage whose failure stopped the
+    run, and the links between them. The pipeline's <strong>History</strong> has those runs as they happen,
+    started by <em>Flogo 3 app · <trigger></em>, with each stage's rows and time; the run made last shows on
+    the canvas, each stage badged with its rows as after a run of the Studio's (<strong>◎ Show it on the
+    canvas</strong> shows another). Opening one in Flogo 3 App Executions opens it so (Flogo 3 patched, see
+    <a href="#how-it-plugs-in">How it plugs in</a>); a flow's opens in Flogo 3's viewer.</li>
+</ol>
+<h2 id="standalone-pipelines-and-flogo-3-apps">Standalone pipelines and Flogo 3 apps<a class="headerlink" href="#standalone-pipelines-and-flogo-3-apps" title="Permanent link">&para;</a></h2>
+<p>A pipeline is one of two things, and the canvas follows the file:</p>
+<ul>
+<li><strong>A standalone pipeline</strong>, a <code>.datapipeline</code> file: the engine runs it on its own — from the command
+    line, in a container, on Kubernetes. The canvas has its own <strong>Properties</strong>, <strong>Package</strong> and
+    <strong>Settings</strong> views and a <strong>Starter</strong> tab, and says <strong>Standalone ▾</strong> in its breadcrumb. The
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/README.md">examples</a> are standalone projects: they are the engine's tests and
+    documentation, and open as such.</li>
+<li><strong>A pipeline of a Flogo 3 app</strong>, <code>pipelines/*.fgpipeline</code> in a folder with <code>app.fgmd</code>: the app's
+    properties and profiles, Flogo 3's triggers, connections and mapper, and Flogo 3's Build, as
+    described above.</li>
+</ul>
+<p><strong>Convert to Flogo 3 App…</strong> makes standalone pipelines the pipelines of a Flogo 3 app — a new one,
+beside the project in its workspace folder (the folders New Flogo 3 App makes), or one the workspace
+has. It is on the canvas's <strong>Standalone ▾</strong>, on a <code>.datapipeline</code> file, a folder or a selection in
+the explorer, and in the Command Palette. It lists the pipelines it was given (a file's folder's
+pipelines with it, a folder's every pipeline, none of a deployment's copies), all picked. The
+<code>.datapipeline</code> files stay as they are, no file of an existing app is overwritten (its <code>app.fgprops</code>
+is merged), the first pipeline opens on the canvas, and what was converted and what to check goes to
+the <strong>Flogo Data Pipeline: Convert to Flogo 3</strong> output.</p>
+<p><strong>Converted again</strong> into the same app — after a change to the <code>.datapipeline</code> file — it asks
+whether to <strong>update</strong> the pipelines converted from those files before (each says what it was
+converted from: <code>"ui": {"convertedFrom": "&lt;file&gt;#&lt;resource&gt;"}</code>; one made before it said so, by its
+file's name) or to add them as new ones beside them. Updated, a pipeline's stages and settings are
+the file's, and what the app made its own is kept: its handlers (the file's starter is not
+converted again: change the handlers on the canvas), its parameters (one the file adds is added),
+its layout of the stages it still has, and the app's connections and triggers.</p>
 <table>
 <thead>
 <tr>
-<th>Component</th>
-<th>Version</th>
+<th>Standalone project</th>
+<th>Flogo 3 app</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Latest release</td>
-<td><strong>v0.4.0</strong> (November 2026) — <a href="https://github.com/mpandav-tibco/flogo-datapipeline/releases/tag/v0.4.0">release notes</a></td>
+<td><code>&lt;name&gt;.datapipeline</code></td>
+<td><code>pipelines/&lt;name&gt;.fgpipeline</code>, the same pipeline</td>
 </tr>
 <tr>
-<td>Studio (VSIX)</td>
-<td>0.4.0, for <code>darwin-arm64</code>, <code>darwin-x64</code>, <code>linux-x64</code>, <code>linux-arm64</code>, <code>win32-x64</code>, <code>win32-arm64</code></td>
+<td>A connection the pipeline binds, from the first <code>connections/</code> folder at or above it (as the engine finds it)</td>
+<td><code>connections/&lt;id&gt;.fgconn</code>, of the engine's connector for its type, bound as <code>conn://&lt;id&gt;.fgconn</code>. A secret the Studio keeps (Secret Storage) is encrypted by Flogo 3 (<code>SECRET:</code>); one it does not keep (read from the environment where the engine ran) is left empty, and said in the notes and in Problems, for Flogo 3's connection editor</td>
 </tr>
 <tr>
-<td>Engine</td>
-<td>0.4.0, inside the VSIX (<code>extension/bin/</code>) — built on Flogo core 1.6.20</td>
+<td>The pipeline's properties</td>
+<td>Properties of <code>app.fgprops</code> (a <code>number</code> a <code>float64</code>, the type of Flogo 3's Number, whole or not — Flogo 3 has no <code>int</code>, and converting again retypes one an earlier Studio wrote; a <code>password</code> encrypted by Flogo 3). An app has one value of a property: a pipeline converted with others that give the same property another value binds one of its own, named with its file's (<code>LAKE_KEY_DELIVERIES_TO_LAKE</code>), with its value and its environments' — the notes say so</td>
 </tr>
 <tr>
-<td>VS Code</td>
-<td>1.83 or later (1.101 or later for the Design Assistant's automatic tool discovery)</td>
+<td>Its environments: <code>&lt;pipeline&gt;.&lt;env&gt;.props.json</code> beside it, the files of an <code>env/</code> folder beside it</td>
+<td>Profiles of <code>app.fgprops</code>, the default one the file's own values. An environment's <code>&lt;connection&gt;.&lt;field&gt;</code> becomes an app property the connection's field is bound to (<code>=$property["&lt;connection&gt;.&lt;field&gt;"]</code>)</td>
 </tr>
 <tr>
-<td>Go</td>
-<td>1.26.10 or later — only to build a pipeline's own binary</td>
+<td>Its starter (the Starter tab's), else the triggers the file holds, as the engine runs it</td>
+<td>Flogo 3 triggers (<code>triggers/*.fgtrigger</code>, as Add New Trigger writes them) and the pipeline's handlers on them: <strong>REST</strong> (its method, path and port — a property stays one —, the run parameters from the body's <code>params</code>, the whole body or the query string, the run's summary as the reply), <strong>Timer</strong> (its interval and delayed start; one that never fires has no handler), <strong>Schedule</strong> (Timer's Cron Job, <code>CRON_TZ=&lt;zone&gt; &lt;cron&gt;</code>), <strong>File Poller</strong>, <strong>App Startup</strong>, <strong>App Shutdown</strong> and <strong>Kafka</strong> (Flogo 3's Kafka Consumer: its topic, start offset and partition, in a consumer group of the app's and the pipeline's name, each message read as JSON — each run parameter from the message's field of its name —, through a TIBCO Kafka connection made of the project's Kafka connection, <code>connections/&lt;id&gt;-consumer.fgconn</code>: its brokers, its sign-in — none, TLS, SASL PLAIN or SCRAM — and user, its password encrypted; a certificate file is said in the notes, for Flogo 3's connection editor)</td>
 </tr>
 <tr>
-<td>Flogo 3 extension</td>
-<td>Verified with 3.0.2 (tech preview) — for Flogo 3 apps</td>
+<td>Relative paths: the files a stage reads and writes</td>
+<td>Rebased onto where Flogo 3 runs the app (the workspace folder that holds it), so the pipeline reads and writes the same files. A path bound to a property rebases the property's values</td>
 </tr>
 </tbody>
 </table>
-<div class="admonition note">
-<p class="admonition-title">This manual follows the <code>flogo3</code> branch</p>
-<p>The releases are of the standalone line (<code>master</code>). The Flogo 3 line ships as builds of the
-<code>flogo3</code> branch — see <a href="flogo3-apps/#install-the-studio-for-flogo-3">Install the Studio for Flogo 3</a>.
-Flogo 3 apps are verified with the Flogo 3 extension 3.0.2 (tech preview). See
-<a href="reference/versions/">Versions and compatibility</a>.</p>
-</div>
-<hr />
-<h2 id="supported-platforms">Supported platforms<a class="headerlink" href="#supported-platforms" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Platform</th>
-<th style="text-align: center;">Studio</th>
-<th style="text-align: center;">Engine &amp; pipeline binaries</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>macOS</strong> (Apple silicon, Intel)</td>
-<td style="text-align: center;">✅</td>
-<td style="text-align: center;">✅</td>
-<td><code>darwin-arm64</code>, <code>darwin-x64</code></td>
-</tr>
-<tr>
-<td><strong>Linux</strong> (x64, arm64)</td>
-<td style="text-align: center;">✅</td>
-<td style="text-align: center;">✅</td>
-<td><code>linux-x64</code>, <code>linux-arm64</code></td>
-</tr>
-<tr>
-<td><strong>Windows</strong> (x64, arm64)</td>
-<td style="text-align: center;">✅</td>
-<td style="text-align: center;">✅</td>
-<td><code>win32-x64</code>, <code>win32-arm64</code></td>
-</tr>
-<tr>
-<td><strong>Docker</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">✅</td>
-<td>A distroless image running as non-root (uid 65532), built by the Package page or your CI</td>
-</tr>
-<tr>
-<td><strong>Kubernetes</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">✅</td>
-<td>CronJob for a schedule, StatefulSet otherwise, KEDA for Kafka lag; pods meet the <em>restricted</em> Pod Security Standard</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2 id="what-you-can-connect">What you can connect<a class="headerlink" href="#what-you-can-connect" title="Permanent link">&para;</a></h2>
+<p>Not converted, and said in the notes: a Kafka starter whose connection signs in as a TIBCO Kafka
+connection does not (SASL GSSAPI), a connection of an extension's type that has no Flogo 3 connector,
+and the project's connections no converted pipeline binds. A run parameter a REST call does not give is
+refused by Flogo 3's REST trigger (400), where the engine's trigger answered with a failed run.</p>
+<h2 id="the-model">The model<a class="headerlink" href="#the-model" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th></th>
-<th>Supported</th>
+<th>Flow</th>
+<th>Pipeline</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Files</strong></td>
-<td>CSV, TSV, fixed-width (EBCDIC mainframe files included), JSON Lines, Parquet, Avro, XML, sectioned text documents — read; CSV, TSV, JSON Lines, Parquet, Avro, templated text — written</td>
+<td>File</td>
+<td><code>flows/*.fgflow</code></td>
+<td><code>pipelines/*.fgpipeline</code></td>
 </tr>
 <tr>
-<td><strong>File stores</strong></td>
-<td>A local file or folder (watched for new files), Amazon S3 and S3-compatible stores, Google Cloud Storage, Azure Data Lake Storage, SFTP</td>
+<td>Type</td>
+<td><code>flogo:flow</code></td>
+<td><code>flogo:pipeline</code></td>
 </tr>
 <tr>
-<td><strong>Databases</strong></td>
-<td>PostgreSQL, MySQL, SQL Server, Oracle, SAP HANA — tables, views and queries in; insert, upsert, delete and exactly-once loads out</td>
+<td>Resource</td>
+<td><code>res://flow:&lt;name&gt;</code></td>
+<td><code>res://pipeline:&lt;path in pipelines/&gt;</code></td>
 </tr>
 <tr>
-<td><strong>Streams</strong></td>
-<td>Kafka — JSON, Avro with a Schema Registry, Debezium change events; SASL and TLS</td>
+<td>Started by</td>
+<td><code>data.triggerHandlers</code> on <code>trigger://&lt;file&gt;.fgtrigger</code></td>
+<td>the same: <code>data.triggerHandlers</code>, the same handler shape (settings, <code>action.input</code> / <code>action.output</code>, <code>reply</code>, <code>schemas</code>)</td>
 </tr>
 <tr>
-<td><strong>APIs</strong></td>
-<td>REST APIs — paginated JSON in, per-row or batched requests out (reverse ETL), lookups per key</td>
+<td>Action</td>
+<td>the flow action</td>
+<td><code>github.com/mpandav-tibco/flogo-datapipeline/action/pipeline</code>, setting <code>pipelineRef</code></td>
 </tr>
 <tr>
-<td><strong>Logs</strong></td>
-<td>Kubernetes pod logs, with multi-line stack traces stitched</td>
+<td>Connections</td>
+<td><code>conn://&lt;file&gt;.fgconn</code>; a library's <code>lib://&lt;library&gt;/&lt;path&gt;</code></td>
+<td>the same, of the engine's connectors (<code>github.com/mpandav-tibco/flogo-datapipeline/connector/&lt;type&gt;</code>)</td>
+</tr>
+<tr>
+<td>Properties</td>
+<td><code>=$property["NAME"]</code></td>
+<td>the same (<code>$property[NAME]</code> in settings)</td>
+</tr>
+<tr>
+<td>Schemas</td>
+<td><code>schema://&lt;path in schemas/&gt;</code> in a task's or a handler's <code>schemas</code></td>
+<td>the same in a handler's <code>schemas</code>, and a Map stage's <code>outputSchema</code>; a library's as <code>schema://lib://&lt;library&gt;/&lt;path&gt;</code></td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td><code>SECRET:</code> values in connections and properties</td>
+<td>the same</td>
 </tr>
 </tbody>
 </table>
-<p>In between, <strong>13 transforms</strong> — filter, map, validate, parse, explode, join, union, aggregate
-(including event-time windows and pivots), detect changes (SCD type 1 and 2), dedupe, mask,
-sort / top N and broadcast — and a <a href="graph/">graph</a> to branch, fan out and combine. The
-<a href="FEATURES/">feature matrix</a> lists everything on one page.</p>
-<hr />
-<h2 id="architecture-overview">Architecture overview<a class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>graph LR
-    subgraph IDE["VS Code"]
-        Studio["Studio&lt;br/&gt;canvas · inspector · preview · run · debug · package"]
-    end
-
-    subgraph Engine["Engine — one static binary"]
-        Triggers["Triggers&lt;br/&gt;schedule · timer · REST · Kafka"]
-        Source["Source"]
-        Stages["Transforms"]
-        Sinks["Sinks"]
-        DLQ["Dead-letter queue"]
-        State[("Checkpoints&lt;br/&gt;&amp; watermarks")]
-        Obs["Metrics · traces&lt;br/&gt;audit · lineage"]
-    end
-
-    Studio -- "REST API (localhost)" --&gt; Engine
-    Triggers --&gt; Source --&gt; Stages --&gt; Sinks
-    Stages -. "failed rows" .-&gt; DLQ
-    Stages -.- State
-    Sinks -.- Obs
-
-    Engine -- "Package: dp-build" --&gt; Deploy["Binary · Docker image&lt;br/&gt;Kubernetes YAML"]</code></pre>
-<p>See the <a href="get-started/concepts/">key concepts</a> for each part, and the
-<a href="ARCHITECTURE/">architecture</a> for how the engine runs a pipeline.</p>
-<hr />
-<h2 id="where-things-live">Where things live<a class="headerlink" href="#where-things-live" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Location</th>
-<th>What it holds</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/studio/vscode"><code>studio/vscode</code></a></td>
-<td>The Studio, a VS Code extension</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/cmd/flogo-datapipeline"><code>cmd/flogo-datapipeline</code></a></td>
-<td>The engine's command line</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/cmd/dp-build"><code>cmd/dp-build</code></a></td>
-<td>The builder of a pipeline's own binary</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples"><code>examples/</code></a></td>
-<td>100+ runnable, self-checking examples, each with its Dockerfile and Kubernetes manifests</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/docs"><code>docs/</code></a></td>
-<td>This manual</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline/releases">Releases</a></td>
-<td>The Studio's VSIX for each platform, with their SHA-256 sums</td>
-</tr>
-<tr>
-<td><a href="https://github.com/mpandav-tibco/flogo-datapipeline-monitor">flogo-datapipeline-monitor</a></td>
-<td>dp-monitor, a monitor that the engine reports its pipelines and runs to</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2 id="getting-help">Getting help<a class="headerlink" href="#getting-help" title="Permanent link">&para;</a></h2>
-<div class="admonition question">
-<p class="admonition-title">Need help?</p>
+<p>A pipeline's file keeps <code>imports</code> and <code>contrib</code> as Flogo 3 writes them for its other files. Its <code>data</code>
+is the pipeline: <code>name</code>, <code>description</code>, <code>graph</code> (nodes and edges), its settings, and
+<code>triggerHandlers</code>.</p>
+<p>A pipeline handler maps the pipeline's run parameters as a flow's handler maps a flow's inputs: each
+its own input, <code>action.input</code> <code>{"load_id": "=$.queryParams.load_id"}</code>. The pipeline's run parameters
+are those the pipeline declares itself (its <code>parameters</code>: Pipeline Inputs &amp; Outputs), those its
+sources declare (a JDBC source's <code>parameters</code>) and those its object keys name (<code>${params.NAME}</code>): an input of one of those names is the run's parameter, one mapped to nothing keeps
+its default. A REST handler declares its query parameters in <code>schemas.output.queryParams</code> (TIBCO's
+REST trigger passes on only declared query parameters, and refuses a request without a required one),
+its <code>required</code> list written even when empty — Flogo's panel reads the parameters by it. A Timer
+handler has no trigger output to map from; it maps a run parameter with Flogo's functions, as
+ENT-04's maps the statement's date to the day before:
+<code>datetime.format(datetime.sub(datetime.current(), 0, 0, 1), "yyyy-MM-dd")</code>.
+The pipeline action's own inputs stay: <code>params</code> (all run parameters as one object), <code>runId</code>,
+<code>inputPath</code>, <code>headers</code>, <code>scheduledTime</code>. A handler written before maps <code>params</code> to <code>=$.queryParams</code>:
+the engine still reads it, and Flogo's panel shows it mapped parameter by parameter, written so when
+saved. The action's output is the run's summary (<code>result</code>, and each of its counts); a REST handler
+replies with it as <code>action.output</code> <code>{"code": 200, "data": "=$.result"}</code>, its body declared in
+<code>schemas.reply.data</code> as Flogo 3 writes a Response Schema.</p>
+<h2 id="how-it-plugs-in">How it plugs in<a class="headerlink" href="#how-it-plugs-in" title="Permanent link">&para;</a></h2>
+<p>Everything except four small changes to Flogo 3 is contributed by the Studio, which is a separate
+VS Code extension.</p>
+<p><strong>The Studio contributes</strong></p>
+<ul>
+<li>The canvas: the custom editor for <code>*.fgpipeline</code> (and the standalone <code>*.datapipeline</code>).</li>
+<li><strong>Add New Pipeline</strong> in Flogo 3's explorer menu (<code>flogo3.explorerMenu</code>) and on an app in the Apps
+    Explorer.</li>
+<li>The Triggers column: the handlers read and written in the pipeline's file. Add Trigger uses the same
+    quick pick as Flogo 3's flow designer.</li>
+<li><strong>The Flogo panel</strong> (<code>studio/flogo-ui</code>): Flogo 3's own UI, built from Flogo 3's UI sources
+    (<code>flogo3-ui-core</code>, <code>flogo3-ui-vsc-extension</code>) by <code>studio/flogo-ui/build.mjs</code> into
+    <code>studio/vscode/media/flogo-ui</code>. It is a small app beside flow-ui (<code>pipeline-ui</code>) that hosts Flogo's
+    trigger panel (<code>wi-task-properties</code>) and inputs-and-outputs panel (<code>wi-config-flowio</code>) with
+    flow-ui's own providers. The canvas loads it in a frame of its own (a frame at the webview's
+    <code>fake.html</code>, the page written into it, as VS Code loads a webview's content), and passes its
+    messages to the Studio, which answers them as Flogo 3's extension answers its flow editor's: the
+    contributions (collected as Flogo 3 collects them: its own and the user's extensions), the app's
+    properties, its schemas (<code>schemas/**</code>, resolved and written back as links, <code>schema://&lt;path&gt;</code>, by
+    Flogo's own import and export, as a flow's are) and its API specs (<code>specs/**</code>: an OpenAPI spec's
+    content, and the spec read as Flogo 3's extension reads it — checked, its local <code>$ref</code>s replaced by
+    what they point to, a circular one left as it is; a GraphQL schema's Query and Mutation operations,
+    each with its arguments' and its result's JSON schemas, as Flogo 3's extension reads them with
+    <code>graphql</code>'s <code>buildSchema</code> (the Studio reads the schema itself, to the same result; a type that holds
+    itself is <code>any</code> where it recurs, where Flogo 3's reading fails; a gRPC <code>.proto</code> is given as it is, as
+    Flogo 3 gives it). The pipeline is sent as a flow
+    (<code>pipelineAsFlow</code>): its run parameters its
+    inputs, its run's summary its outputs, its handlers. Flogo's own import makes the panel's model of
+    it, and Flogo's own export writes the handlers back. The mapping-expression parser, which Flogo 3's
+    sources take from a private registry, is taken from the Flogo 3 extension installed. Without the
+    panel built (no Flogo 3 UI sources), the Studio configures a handler in a form of its own.</li>
+<li>The engine's connectors: <code>connector/&lt;type&gt;/connector.json</code> and <code>connector.module.js</code> in the engine's
+    module. <strong>Test</strong> posts the form's values, through Flogo 3's request proxy, to an endpoint the Studio
+    serves on localhost with a per-window token (<code>studio-endpoint.mjs</code>, written beside the connectors).
+    Flogo 3's editor posts a field bound to an app property as the property's value in the app's profile
+    (a blank one not at all): the Studio puts back the binding the connection's file holds (the one open
+    in the editor) and reads it as a run in the Studio does, so a password property the environment
+    gives tests as it runs; one with no value anywhere is named, not sent blank.</li>
+<li>The engine's module among the user's Flogo 3 extensions (<code>flogo3.extensions.local</code>): the Studio
+    carries it and installs it there before Flogo 3 builds an app with pipelines, or when asked
+    (<strong>Add the Pipeline Engine to Flogo 3 Extensions</strong>).</li>
+<li><code>*.fgconn</code> files: the Studio's connection editor is their default (the Studio's own connections are
+    <code>.fgconn</code> files too). It hands a Flogo 3 app's connection to Flogo 3's editor, so VS Code doesn't ask
+    which editor to use; and a connection of the Studio's opened in Flogo 3's editor (<strong>Reopen Editor
+    With…</strong>, or <code>*.fgconn</code> set to Flogo 3's editor in the user's settings), which cannot read it, opens
+    in the Studio's.</li>
+<li>Secrets: the canvas's Run, Test and table browsing decrypt the app's <code>SECRET:</code> values (and its
+    libraries') with Flogo 3's CLI (<code>flogo-vscode-cli secret decrypt</code>) and hand them to the engine in
+    its environment. In the app Flogo 3 builds, they are decoded as in any Flogo 3 app.</li>
+<li>The build: <code>prepareBuild(args, {contributions})</code> in the Studio's extension exports. Given the app
+    Flogo 3 is about to build, it returns the app's runtime form with its pipelines added: the engine
+    (<code>flogo-datapipeline -flogo3-app</code>) adds each pipeline as a resource, its handlers to the app's
+    triggers, the packages it needs to <code>imports</code> (Flogo function packages included, and the
+    <a href="#the-pipelines-rest-api">pipelines' REST API</a>'s), the
+    contributions to <code>contrib</code>, and to <code>schemas</code> the app's schemas its handlers link (from <code>schemas/</code>,
+    as Flogo 3's build adds those a flow links, which it does only for flows): each link resolves when
+    the app starts. A trigger only pipelines use is given the endpoint Flogo 3's build gives a flow's
+    (<code>metadata.endpoints</code>: its protocol and port, and for a REST trigger the API of its handlers), which
+    Run In Docker publishes; a trigger a flow uses has its endpoint already, the pipelines' paths added
+    to its API. A connection a pipeline binds in a library (<code>lib://…</code>) is inlined from the
+    library's archive as an app's is, and the library's properties the app lacks are added to the
+    app's, with the library in <code>metadata.flogoLibs</code>, as Flogo 3's build does for a flow's.</li>
+</ul>
+<p><strong>Flogo 3 is patched</strong> (<code>scripts/flogo3-showcase/patch-flogo3.mjs</code>, see its
+<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/scripts/flogo3-showcase/README.md">README</a>): its compile step calls <code>prepareBuild</code>; its workspace
+index knows <code>*.fgpipeline</code> as an entity; its Apps Explorer shows Pipelines; a new app gets a
+<code>pipelines/</code> folder; its Debug History, opening an execution, asks the Studio first
+(<code>openExecution</code>, in its extension exports): a pipeline's run opens in the pipeline's History and on
+its canvas, a flow's in Flogo 3's viewer.</p>
+<p><strong>App Executions.</strong> An app run in debug mode (<code>--debug --o &lt;folder&gt;</code>: Run As Executable with App
+Executions on) has Flogo's runner hand each run its debug options and write, once the run is done,
+a report of it to <code>&lt;folder&gt;/&lt;app&gt;/&lt;handler&gt;-&lt;instance&gt;.json</code>. The pipeline action records its stages
+in them as a flow records its activities (<code>action/pipeline/appexec.go</code>): each stage an activity, its
+kind, type and rows in as its input, its rows out (a sink's written), dropped, errored and sent to
+the dead-letter queue, its time and its top reasons as its output, and the run's error on the stage
+that failed (<code>graphexec.NodeError</code>); each link of the graph a link. The Studio watches Flogo 3's
+debug folder (<code>&lt;tmp&gt;/vsflogo3-debug/&lt;the first workspace folder's sha256, 8 characters&gt;</code>) and keeps
+each report of a pipeline's run, once, in the History of the pipeline (by its app and its name,
+which its handlers are named), with its shape as it is; a run History was cleared of does not come
+back, unless it is opened again.</p>
+<h3 id="the-pipelines-rest-api">The pipelines' REST API<a class="headerlink" href="#the-pipelines-rest-api" title="Permanent link">&para;</a></h3>
+<p>The app Flogo 3 builds serves the pipelines' <a href="../rest-api/">REST API</a> as the engine does, where it
+runs with <code>PIPELINE_API_ADDR</code> set (<code>:9080</code>); unset, it serves none. <code>-flogo3-app</code> imports the
+package that serves it (<code>api/inapp</code>: a Flogo managed service, started before the app's triggers and
+stopped after them), and the API reads the engine's variables:</p>
+<ul>
+<li>on an address beyond loopback (<code>:9080</code>, a container's) it serves in <a href="../rest-api/#modes">ops mode</a>:
+    the probes, the pipelines and their runs — those the app's triggers start too —, and with
+    <code>DP_API_TOKEN</code> the actions (run, cancel, suspend, resume);</li>
+<li><code>DP_API_DOCS=on</code> serves its OpenAPI spec and Swagger UI (<code>/docs/</code>);</li>
+<li><code>GET /v1/health</code> and <code>GET /v1/ready</code> are Kubernetes' liveness and readiness probes, with no
+    credential;</li>
+<li><code>DP_MONITOR_URL</code> pushes the app's snapshot to a monitor, the API served or not.</li>
+</ul>
+<p>As the app stops (SIGTERM, Kubernetes ending its pod), its pipelines' runs in flight drain as the
+engine's do, within <code>PIPELINE_SHUTDOWN_TIMEOUT</code> (<code>30s</code>): Flogo's app event <code>Stopping</code>, before the
+app's triggers stop, starts the drain — each run stops reading, writes what it read and ends with its
+final checkpoint; one still running at ¾ of the time is cancelled. <code>GET /v1/ready</code> answers 503
+<code>stopping</code> meanwhile, so a load balancer sends the app no more work; the API stops once the runs have
+ended, then the last snapshot is pushed and the pipelines' metrics, audit logs and lineage are
+flushed. A run its REST trigger started answers its request as it ends.</p>
+<p>Each of these variables may be an app property instead, of the same name, in the app's
+<code>app.fgprops</code> — a profile's value: a <code>dev</code> profile with <code>PIPELINE_API_ADDR</code> <code>127.0.0.1:9080</code> and
+<code>DP_API_DOCS</code> <code>true</code>, say, and a <code>prod</code> profile with neither. Where the app runs, the environment's
+value wins over the property's; the app logs which it took from its properties (their names, not
+their values: a token is a credential, best a property of type password).</p>
+<p>It listens on a port of its own, beside Flogo's HTTP service (<code>FLOGO_HTTP_SERVICE_PORT</code>). The engine
+serves the API itself: neither it nor a binary <code>dp-build</code> builds links the package.</p>
+<h2 id="verified-end-to-end">Verified end to end<a class="headerlink" href="#verified-end-to-end" title="Permanent link">&para;</a></h2>
+<p><strong>SAP HANA to the data lake, built from scratch</strong> in a new app (Flogo 3's New Flogo 3 App), the
+Leonardo use case on HANA Express and MinIO:</p>
+<ul>
+<li><strong>Add New Pipeline</strong> (Blank); a Database (JDBC) source with <strong>New connection… → SAP HANA</strong>, made in
+    Flogo 3's connection editor (password encrypted by Flogo 3), Test passing in both editors.</li>
+<li><strong>Tables</strong> listed the schema's tables, views and HDI calculation views before the pipeline had a
+    sink; the view <code>ZV_OUTBOUND_DELIVERIES</code> was picked, its 15 columns read, a run parameter <code>load_id</code>
+    declared and the filter set to <code>LOAD_ID = :load_id</code>.</li>
+<li>A Mapper with <code>sap.alphaOut</code>, <code>sap.timestamp</code>, <code>sap.date</code> and Flogo's <code>datetime.currentDatetime</code>,
+    its errors routed to the DLQ.</li>
+<li>A File sink writing Parquet to an S3 connection of the app (MinIO), made the same way and bound on
+    its own; its key bound to an app property, <code>LAKE_KEY</code>, in <code>app.fgprops</code>.</li>
+<li><strong>Add Trigger → Create new trigger…</strong> (Receive HTTP Message), <code>POST /sap/deliveries/run</code>, <code>load_id</code>
+    from the query string.</li>
+<li>Run on the canvas: 8 rows read, 6 written to the lake, 2 to the DLQ (an impossible date and an
+    impossible time, each with the <code>sap.timestamp</code> call that failed), shown in Dead letters.</li>
+<li><strong>Run As Executable</strong>: the built app refused a request without <code>load_id</code> (400), wrote the delta
+    load's 2 rows, and resent the first load (6 written, 2 to the DLQ). The Parquet objects held the
+    converted values: <code>0080001001</code> → <code>80001001</code>, SAP's initial date <code>00000000</code> → null.</li>
+</ul>
+<p><strong>The handler in Flogo 3's own trigger panel</strong>, on the same app:</p>
+<ul>
+<li>Clicking the <code>http</code> tile opened Flogo's trigger panel in the config panel, its sections and its
+    REST settings as the flow designer shows a flow's; ⤢ widened it over the editor.</li>
+<li>Output Settings: <code>plant</code> added as a required query parameter in Flogo's grid. Map to Pipeline
+    Inputs: <code>$trigger.queryParams.load_id</code> and <code>.plant</code> dragged onto the pipeline's inputs, Flogo
+    drawing the connection lines; <code>$property</code> listed <code>LAKE_KEY</code> from <code>app.fgprops</code>. Reply Settings: a
+    response schema from a sample; Map from Pipeline Outputs: <code>$flow.result</code> dragged onto <code>data</code>.
+    Save wrote the handler as Flogo 3 writes a flow's: <code>action.input</code> <code>load_id</code>/<code>plant</code> from
+    <code>$.queryParams</code>, <code>action.output</code> <code>data</code> from <code>$.result</code>, the schemas with their <code>fe_metadata</code>.</li>
+<li>Pipeline Inputs &amp; Outputs showed <code>load_id</code> and <code>plant</code>, and the run's summary, in Flogo's JSON Schema
+    and List views, read only.</li>
+<li><strong>Run As Executable</strong>: <code>POST /sap/deliveries/run?load_id=L20261120-01&amp;plant=1000</code> read 6 rows from
+    HANA, wrote 4 to the lake and 2 to the DLQ, and replied 200 with the run's summary; <code>plant=9999</code> read
+    none; a request without <code>plant</code> was refused by the REST trigger (400).</li>
+</ul>
+<p><strong>The pipelines' REST API</strong>, on the same app built by Flogo 3's <code>app build</code>:</p>
+<ul>
+<li>Run with <code>PIPELINE_API_ADDR=127.0.0.1:19482 DP_API_DOCS=on</code>: <code>/v1/health</code>, <code>/v1/ready</code>,
+    <code>/v1/pipelines</code> (<code>deliveries-to-lake</code>), <code>/openapi.json</code> and <code>/docs/</code> answered 200. The run
+    <code>POST /sap/deliveries/run</code> started on the app's REST trigger (6 rows read, 4 written, 2 to the DLQ)
+    was in <code>…/status</code> and <code>…/run/{runId}</code> with its counts, beside a run started with <code>POST …/run</code>.</li>
+<li>With <code>DP_API_MODE=ops</code> and <code>DP_API_TOKEN</code>: the probes answered with no token, <code>/v1/pipelines</code> <code>401</code>
+    without it, a design-time endpoint <code>404</code>; <code>DP_MONITOR_URL</code> got the app's snapshot as it started, as
+    its runs started and ended, and <code>stopping</code> as it stopped.</li>
+<li>Without <code>PIPELINE_API_ADDR</code>, the app listened on its trigger's port alone.</li>
+</ul>
+<p><strong>A flow and pipelines in one app</strong>, an earlier app:</p>
+<p>On Flogo 3 3.0.2 (tech preview), with a test app holding a flow (<code>GET /hello</code>) and two pipelines,
+using Flogo 3's own <strong>Run As Executable</strong>:</p>
+<ul>
+<li>One executable served the flow and both pipelines.</li>
+<li>REST handler: <code>POST /customers-sync</code> replied 200 with the run's summary.</li>
+<li>Run parameters from the query string: <code>POST /orders/export?minQty=99</code> read 0 rows, the default
+    (<code>minQty</code> 1) read 5; <code>?minQty=abc</code> was refused with the engine's error.</li>
+<li>Timer handler: a one-off Timer ran its pipeline when the app started.</li>
+<li>A Flogo 3 connection created in Flogo 3's editor (password <code>SECRET:</code> encrypted) was used by the
+    built app and by the canvas's Run, Test and table browsing; the pipeline's query was bound to an
+    app property (<code>LIMIT</code>).</li>
+<li>A pipeline's mapping using TIBCO's <code>string.toTitleCase</code> ran in the built app.</li>
+<li>The engine's module installed by the Studio built the app; a trigger made with Add Trigger's
+    <strong>Create new trigger…</strong> was linked to the pipeline at once.</li>
+<li>The SAP HANA source's filter built in <strong>ƒx Build…</strong>: the view's columns listed with their HANA
+    types, columns and <code>:load_id</code> dragged and clicked in, <code>==</code>, <code>&amp;&amp;</code> and <code>"1000"</code> put right by their
+    fixes; <strong>▷ Test</strong> read 8, then 7, then 6 rows from HANA as the filter narrowed, and showed HANA's
+    own error for a column that does not exist. On the client-dependent <code>ZDELIVERY_ITEMS</code> it offered
+    <code>MANDT = :client</code> (client 200's row left out); <strong>Apply</strong> declared <code>client</code> with the filter, in
+    one edit.</li>
+<li>The S3 sink's key, the app property <code>LAKE_KEY</code>, built in <strong>ƒx Build…</strong>: <code>dt=${date}/</code> and
+    <code>part-{uuid}.parquet</code> put in from its layouts, <strong>Apply</strong> set <code>LAKE_KEY</code> in <code>app.fgprops</code>; the canvas's
+    Run then wrote <code>src20/deliveries/load_id=L20261120-01/dt=&lt;the day&gt;/part-&lt;uuid&gt;.parquet</code>, as the
+    builder said it would, and <strong>▷ List objects</strong> listed it from MinIO. Typed in the field, <code>{LOAD_ID}</code>,
+    a trailing <code>/</code> and a leading <code>/</code> were each put right by their fix.</li>
+<li>The SAP HANA source read with a SQL query built in <strong>ƒx Build…</strong>: HANA's tables and views listed,
+    <code>ZV_OUTBOUND_DELIVERIES</code> opened to its columns and put in with <strong>SELECT…</strong>, <code>:load_id</code> and <code>:plant</code>
+    clicked in; <strong>▷ Test</strong> read its 6 rows. Paged by <code>VBELN, POSNR</code> two rows at a time, the query's
+    <code>WHERE</code> on a line of its own was refused by HANA on the second page (SQL error 257, near <code>WHERE</code>)
+    before the engine's fix, and read in full after it.</li>
+<li>A stage from an extension: a Go module <code>example.com/acme/upper</code> with a <code>descriptor.json</code> of type
+    <code>flogo:pipeline-transform</code> put among <code>flogo3.extensions.local</code>. The palette offered <strong>Upper case</strong>
+    (badge <em>Acme</em>); dropped on the link between the Mapper and the S3 sink, its inspector showed
+    <em>Columns</em> as a column chooser of the Mapper's 15 columns and <em>Case</em> as <code>upper</code>/<code>title</code>; Problems
+    said it needed Columns until <code>item_text</code> was picked. Flogo 3's <code>app build</code> linked the package
+    (<code>-flogo3-app</code> imported it), and the built app's run upper-cased <code>item_text</code> in the Parquet it wrote
+    to MinIO (<code>PALLET 1 OF 2</code>). In a project of <code>.datapipeline</code> files, the canvas's ▷ Run ran a pipeline
+    of the module's own source (<em>Acme orders</em>, bound to a connection of the module's own type) through
+    a Filter and <strong>Upper case</strong> on an engine the Studio built with the module linked: 5 rows read, 1
+    dropped, 4 written upper-cased; the next run reused the engine. In the Flogo 3 app, <strong>＋ New</strong> on
+    the source made <code>connections/acme-api.fgconn</code> through the connector the Studio added for the type,
+    Flogo 3's connection editor opened it, and its <strong>Test</strong> passed (and, pointed elsewhere, failed with
+    the endpoint's own <code>403 Forbidden</code>).</li>
+<li>A connection's host and port bound to app properties (<code>=$property["HANA_HOST"]</code>,
+    <code>=$property["HANA_PORT"]</code>): Problems took them with <code>app.fgprops</code>' values (and said so when
+    <code>HANA_PORT</code> had none), table browsing listed the schema's 7 tables, the canvas's Run read 6 rows and
+    wrote 4, and the app <code>-flogo3-app</code> built kept both bindings in its DSN
+    (<code>hdb://DATAPIPE@$property[HANA_HOST]:$property[HANA_PORT]?…</code>).</li>
+</ul>
+<p><strong>A standalone project converted</strong> (Convert to Flogo 3 App…), the SAP HANA example
+(<code>examples/sources/20-sap-hana-deliveries</code>) opened with <code>examples/</code> as the workspace:</p>
+<ul>
+<li>Its canvas said <strong>Standalone ▾</strong>; <strong>Convert to Flogo 3 App…</strong> there listed both its pipelines and
+    made the app <code>sap-deliveries</code> beside the project: its two pipelines, the two connections they bind
+    (SAP HANA and the MinIO lake), the REST trigger (<code>POST /sap/deliveries/run</code> on <code>TRIGGER_PORT</code>, the
+    run's <code>load_id</code> and <code>runId</code> from the body) and a Timer (a daily run, as the file's 24-hour timer),
+    and <code>app.fgprops</code> with <code>TRIGGER_PORT</code> and <code>LAKE_KEY</code>. The converted pipeline opened with Flogo 3's
+    Triggers column, and no problems.</li>
+<li>The connections' secrets, saved in their Studio forms, were encrypted by Flogo 3 in the app's
+    connections (Flogo 3's CLI decrypted them back). Converted without them, the S3 sink's problem
+    named the connection's missing <code>secretAccessKey</code>.</li>
+<li>Flogo 3's <code>create-runtime-app</code>, the engine's <code>-flogo3-app</code> and Flogo 3's <code>app build</code> built the
+    converted app; run from the workspace folder, the IDoc call for load <code>L20261120-01</code> read 8 rows
+    from HANA, wrote 6 to the lake as Parquet and 2 to the DLQ at the rebased path, and the Timer ran
+    the read-back as the app started.</li>
+<li>Every example's pipelines convert with the same problems in Problems as the standalone files
+    (the Studio's tests).</li>
+</ul>
+<p><strong>Build Executable and Run In Docker</strong>, an app of one pipeline (a REST source paging 250 customers
+from the examples' CRM mock, a Filter keeping the gold tier, a REST sink posting them back in bulk;
+<code>POST /crm/sync</code> on Flogo 3's REST trigger), from the Apps Explorer's menu:</p>
+<ul>
+<li><strong>Build Executable</strong> (darwin/arm64) built <code>bin/crm-sync</code>; <strong>Run As Executable</strong> ran it, and
+    <code>POST /crm/sync</code> replied with the run's summary: 250 read, 187 dropped, 63 written, which the CRM
+    received.</li>
+<li><strong>Run In Docker</strong> built for linux/amd64, made the image <code>tibco.cloud.com/flogo/crm-sync:1.0.0</code> and
+    ran it with <code>-p 9999:9999</code>; in the container the run read 250 and wrote 63. The same image run with
+    <code>FLOGO_APP_PROPS_ENV=auto</code> and <code>API_BASE</code> set read the API at <code>host.docker.internal</code>.</li>
+<li>Run As Executable records each run in Flogo 3's <strong>Flogo 3 App Executions</strong> (Run and Debug), as a
+    flow's, its stages as the activities (see App Executions below).</li>
+<li>The app built for unit tests (<code>app build --testMode</code>, what Flogo 3's unit tests build) with its
+    pipeline.</li>
+</ul>
+<p><strong>A Map stage's conditions and loops, and the pipeline's own inputs</strong>, an app of one pipeline (a
+JSON Lines file of orders, each with a list of items, a Map stage, a file sink keyed by run
+parameters), in the Studio:</p>
+<ul>
+<li>In Flogo's mapper on the Map stage: <strong>Add Condition</strong> on <code>tier</code> (<code>$pipeline.amount &gt; 1000</code>), its If
+    branch <code>"gold"</code>, <strong>Add Else</strong> <code>"standard"</code>; on the list <code>lines</code>, <strong>Filter By</strong> <code>$loop.qty &gt; 1</code> and
+    the loop renamed <code>it</code>; <code>sku</code> mapped <code>$loop[it].sku</code>, <code>qty</code> <code>-$loop.qty</code>. Each change was saved as
+    made (<code>tier.@when1</code>, <code>tier.@else.*</code>, <code>"lines[]": "=@foreach($pipeline.items, it, $loop.qty &gt; 1)"</code>),
+    reopened as mapped after a reload, with no problems. The stage's <strong>Test</strong> on the source's 3 rows:
+    <code>gold</code>/<code>standard</code>/<code>standard</code>, each order's lines filtered, <code>sku</code> from the named loop, <code>qty</code> negated.
+    <code>-"abc"</code> is still marked (<code>- and + take a number, ! a boolean</code>).</li>
+<li><strong>Pipeline Inputs &amp; Outputs</strong>, List View: <strong>+Parameter</strong> added <code>inputs1</code>, renamed <code>region</code> and typed
+    <code>number</code> — each saved as made (<code>"parameters": [{"name": "region", "type": "decimal"}]</code>). Deleting
+    <code>day</code>, which the sink's key names, was refused, said why, and <code>day</code> came back; a parameter added
+    to the file by hand appeared in the open panel. A rename kept the parameter's default and place.
+    <strong>⚙ Pipeline settings › Run parameters</strong> set the defaults (<code>batch</code> 10, <code>region_code</code> <code>EU</code>).</li>
+<li><strong>▷ Run</strong> asked for <code>batch</code>, <code>region_code</code> and <code>day</code> (their defaults offered) and wrote
+    <code>by/EU/2026-11-28.jsonl</code>: <code>region_code</code> its default, <code>day</code> as given.</li>
+</ul>
+<p><strong>A library</strong>, <code>dependencies/shared-1.2.0.fglib</code> in the zip64 format (Info-ZIP's <code>zip -fz</code>), holding
+a PostgreSQL connection whose host is the library's own property and a schema:</p>
+<ul>
+<li>A JDBC source bound <code>lib://shared/connections/orders-db.fgconn</code> (listed <code>orders-db (shared) ·
+    PostgreSQL · library</code>), with no problems; <strong>⇄ Test</strong> answered <em>Connected to postgres database</em>.</li>
+<li><strong>Select Schema</strong> in a Map stage's Input Settings listed <code>lib://shared/schemas/order-out.json</code>;
+    selected, the stage linked <code>schema://lib://shared/schemas/order-out.json</code> and its Stage input had
+    the schema's fields, the mappings kept. The engine's build adds such a schema from the library
+    (its tests).</li>
+</ul>
+<p><strong>Converted again, and a Kafka starter</strong>, the triggers example's <code>kafka-chosen-sales.datapipeline</code>
+(a Kafka starter on <code>dpx-kafka</code>):</p>
+<ul>
+<li>Converted into a new app: <code>triggers/kafka-consumer.fgtrigger</code> (Flogo 3's Kafka Consumer, its
+    <code>kafkaConnection</code> <code>conn://dpx-kafka-consumer.fgconn</code>), that TIBCO Kafka connection (the brokers
+    <code>localhost:59092</code>, no sign-in) and the handler: topic <code>adv26.run-requests</code>, consumer group
+    <code>kafka-demo-flogo3.kafka-chosen-sales</code>, JSON, Newest, the message the run's params. Flogo's own
+    panel showed the handler as such, with no problems.</li>
+<li>The file's description changed and the handler's consumer group changed in the app, <strong>Convert to
+    Flogo 3 App…</strong> into the same app asked to update the pipeline converted from the file before;
+    updated, the pipeline had the file's description and the app's consumer group, and no trigger was
+    added.</li>
+</ul>
+<p><strong>TIBCO's functions in the Studio's runs</strong>, the same app's pipeline with a Map field
+<code>label: =string.toTitleCase(string.toLower($pipeline.region))</code> (<code>string.toTitleCase</code> is TIBCO's):</p>
+<ul>
+<li>Problems listed nothing for it. <strong>▷ Run</strong> built an engine with Flogo 3's functions (<em>Building an
+    engine with Flogo 3's functions: once, with Go</em>) and ran on it: 4 read, 3 written, the labels
+    <code>Us</code>, <code>Eu</code>, <code>Apac</code>. The Map's <strong>Preview Data</strong> showed the column, on the same engine.</li>
+<li>The engine the Studio carries refuses the pipeline (<code>unknown function: "string.toTitleCase"</code>);
+    one built with <code>dp-build -all -functions &lt;Flogo 3's runtime&gt;/wi-contrib/function</code> runs it, built
+    offline from the Studio's sources.</li>
+</ul>
+<p><strong>App Executions</strong>, an app of one pipeline (a CSV file of 4 orders, a Filter keeping <code>amount &gt; 15</code>, a
+Map parsing the amounts with <code>onError</code> fail, a file sink; <code>POST /orders/run</code> on Flogo 3's REST
+trigger, the input file a query parameter), with App Executions on and Flogo 3 patched:</p>
+<ul>
+<li><strong>Run As Executable</strong> ran the app with <code>--debug --o &lt;Flogo 3's debug folder&gt;</code>. <code>POST /orders/run</code>
+    wrote 3 rows; its report in Flogo 3 App Executions had the 4 stages as activities (the source 4
+    rows out, the Filter 4 in, 3 out, 1 dropped, the Map 3 in and out, the sink 3 written, each with
+    its time) and the 3 links. <code>POST /orders/run?file=…/bad.csv</code> failed: its report had the error on
+    the Map (<code>transform "t1": map: row 0: amount: number.parsefloat("x") gave no result</code>, 2 rows
+    errored and their reason).</li>
+<li>The open pipeline's History listed both as they ended, started by <em>Flogo 3 app · http</em>, with the
+    trends; a run's details had its stages' rows and time, the failure on the Map, and <strong>◎ Show it on
+    the canvas</strong>, which badged the stages with the run's rows (the Map ringed, 2 errored). The Run tab
+    showed the last one.</li>
+<li>History cleared, the reports did not come back; a run made then showed in History and on the
+    canvas at once.</li>
+<li>In Flogo 3 App Executions, opening the failed run (cleared from History) brought the pipeline's
+    editor forward with the run in History and on the canvas; a flow's report opened in Flogo 3's
+    viewer.</li>
+</ul>
+<h2 id="what-flogo-3-would-adopt">What Flogo 3 would adopt<a class="headerlink" href="#what-flogo-3-would-adopt" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Search this manual — press <span class="keys"><kbd class="key-slash">/</kbd></span> or <span class="keys"><kbd class="key-s">S</kbd></span> and type the message you see.</li>
-<li>Look up your symptom in <a href="troubleshooting/">Troubleshooting</a> and the <a href="help/faq/">FAQ</a>.</li>
-<li>Ask the Studio: <strong>✦ Design Assistant</strong> on a problem, a failed run or a failed build explains it and proposes a fix.</li>
-<li>Still stuck? <a href="help/get-help/">Ask for help or report a bug</a> — the page says what to include so we can answer the first time.</li>
+<li><strong>Entity types from extensions.</strong> A contribution point for an entity type: its file pattern
+    (<code>pipelines/**/*.fgpipeline</code>), type (<code>flogo:pipeline</code>), resource scheme, explorer category and
+    icon, the editor that opens it, and its boilerplate folder. That replaces the index, explorer
+    and new-app patches.</li>
+<li><strong>Building other entities.</strong> <code>create-runtime-app</code> knows flows only. A contribution point (an
+    extension API like <code>prepareBuild</code>, or a CLI plugin) to add an app's other entities to its runtime
+    form, used by Build, Run, Debug, Run In Docker and unit tests alike. That replaces the build patch.</li>
+<li><strong>Extensions that bring a module.</strong> A VS Code extension should be able to register a folder of
+    Flogo 3 extensions (its connectors, activities, triggers and Go module), instead of copying its
+    module into <code>flogo3.extensions.local</code>.</li>
+<li><strong>Handlers for other actions.</strong> The trigger editor and the Apps Explorer could list a pipeline's
+    handlers next to a flow's (a trigger's handlers are written by both).</li>
+<li>
+<p><strong>Activities and data scopes from extensions.</strong> A Map stage is shown as a flow of one activity:
+    the Map activity (<code>studio/vscode/src/model/mapAsFlow.ts</code>: a <code>flogo:activity</code> descriptor the Studio
+    adds to the panel's contributions, with the engine's functions as <code>flogo:function</code>
+    contributions), the stage's columns its flow inputs. Flogo's mapper calls a flow's inputs <code>$flow</code>;
+    the panel, built from Flogo 3's sources, renames that scope <code>$pipeline</code> and the target "Stage
+    input" (<code>studio/flogo-ui/wording.json</code>). The engine reads Flogo's expressions as written —
+    <code>$pipeline.X</code>, <code>$flow.X</code>, <code>$pipeline["unit price"]</code>, <code>$loop</code> in a list, and Flogo's operators —
+    and the Studio's checker (<code>mapArith.ts</code>) follows it (<code>arith_vectors.json</code>, <code>flogo_forms.json</code>). A
+    map's nested paths are Flogo's object mapping, a list <code>@foreach(source, name)</code>. What would make it
+    Flogo 3's: activity contributions a VS Code extension registers, a scope name a host can give its
+    flow inputs, and the mapper as a shared web component.</p>
+<p>A JDBC source's filter is different: it is SQL its database runs, not a mapping, so it has a
+builder of its own laid out as the mapper is (<strong>ƒx Build…</strong>: the table's columns and the run
+parameters dragged in, the database's own functions, a test on the database). So has an object
+store sink's key, a template the engine fills as it writes (<strong>ƒx Build…</strong>: the date, the run, its
+parameters, the rows' fields and app properties dragged in, what it resolves to, the objects it
+names listed from the store).</p>
+</li>
+<li>
+<p><strong>Stages as contributions.</strong> A pipeline's stage from a user's extension is a Go module with a
+    <code>descriptor.json</code> of type <code>flogo:pipeline-source</code>, <code>-transform</code> or <code>-sink</code>, its settings an
+    activity's; the Studio offers it and draws its settings, and the engine imports its package as it
+    adds the app's pipelines to the app (<code>internal/flogo3</code> <code>StagesOf</code>). What would make it Flogo 3's:
+    the contribution types registered with Flogo 3 itself, so its contributions view lists them and
+    its build links them as it does activities.</p>
+</li>
+<li><strong>Flogo 3's UI, hostable.</strong> The pipeline's trigger panel is Flogo 3's own, built from its sources:
+    its UI libraries are packaged to be hosted (<code>wi-task-properties</code> takes a task and an app model;
+    flow-ui's providers carry the rest). What would make it a supported part of Flogo 3 rather than a
+    build of it: the UI libraries and <code>@tibco/wi-mapper-parser</code> published where extensions can depend
+    on them; the trigger panel, the mapper and the inputs-and-outputs panel as embeddable web
+    components with a documented message protocol; and Flogo 3's flow import and export
+    (<code>@tibco/flogo-import</code>, <code>@tibco/flogo-export</code>) as an extension API, so a host sends Flogo 3's files
+    and gets them back rather than bundling the converters.</li>
+<li><strong>Executions of other entities.</strong> Flogo 3's execution viewer draws a flow: it finds the run's
+    flow among the app's <code>.fgflow</code> files. A pipeline's run is reported as a flow's (its stages the
+    activities), and the Studio shows it on the pipeline. What would make it Flogo 3's: a
+    contribution point for which extension opens an execution of an entity of its own. That
+    replaces the executions patch.</li>
 </ol>
-</div>
-<hr />
-<h2 id="about-this-manual">About this manual<a class="headerlink" href="#about-this-manual" title="Permanent link">&para;</a></h2>
-<p>This manual is built from the <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/docs"><code>docs/</code></a>
-folder of the repository: the same pages you read on GitHub, plus the guides, troubleshooting and
-help pages written for this site. It has one version per design line — <strong><code>master</code></strong> (standalone
-<code>.datapipeline</code> projects) and <strong><code>flogo3</code></strong> (pipelines in Flogo 3 apps) — chosen in the header. See
-<a href="help/about-docs/">About these docs</a> to suggest a change.</p>
-<div class="admonition info">
-<p class="admonition-title">Support disclaimer</p>
-<p>Flogo Data Pipeline is an <strong>internal prototype</strong>: private, not open source, and not a supported
-TIBCO product. Help is given on a best-effort basis by the team that builds it — see
-<a href="help/get-help/">Get help</a>.</p>
-</div>
+<h2 id="flogo-3-issues-found">Flogo 3 issues found<a class="headerlink" href="#flogo-3-issues-found" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>REST trigger</strong>: a query parameter declared <code>integer</code> makes the trigger panic (<code>trigger.go</code>: the
+    request-URI loop handles <code>int</code>, <code>float32</code>, <code>float64</code>, <code>bool</code>; an <code>int64</code> reaches <code>.(string)</code>). The
+    request gets an empty reply. Pipelines declare query parameters as strings to avoid it.</li>
+<li><strong>Connectors from user extensions</strong>:<ul>
+<li>their icons don't resolve;</li>
+<li>without a <code>connector.module.js</code> the editor says "Contrib service is not found" and saves nothing;</li>
+<li>Test success always says "Connection successfully created";</li>
+<li>every autosave shows a "Connection details saved" toast.</li>
+</ul>
+</li>
+<li><strong>Connection editor</strong>: text inputs are narrow (<code>wi-form-control</code> is set only when the form is full
+    width, i.e. fixed height or wizard mode). TIBCO's own connectors look the same.</li>
+<li><strong><code>secret decrypt</code></strong>: on a failure the JSON includes <code>err</code> together with every plaintext decrypted;
+    with <code>--use-stderr</code>, a success goes to stderr too. A caller that logs failures can leak secrets.</li>
+<li><strong>Build Executable</strong> skips the build ("File building was skipped") when it thinks nothing changed.
+    It should consider every entity of the app, not only flows.</li>
+<li><strong>A Flogo 3 extension folder that is a symbolic link</strong> fails a build with the user's extensions:
+    the CLI writes an extension's <code>replace</code> relative to the link's path, which Go resolves from the
+    folder linked to (<code>replacement directory ../../…/flogo-datapipeline does not exist</code>).</li>
+<li><strong>Libraries</strong>: Flogo 3's sources keep them in <code>dependencies/</code> as <code>&lt;name&gt;-&lt;version&gt;.fglib</code>, a library
+    named by its file; the extension 3.0.2 keeps them in <code>flogolibs/</code>, named by its <code>app.fgmd</code>, and its
+    build looks only there. The Studio and the engine read both (<code>dependencies/</code> first).</li>
+<li><strong>Timer's Cron Expression</strong>: a schedule other than the Timer's default (<code>CRON_TZ=&lt;zone&gt; * * * * *</code>)
+    is read from its input before Flogo's form has made it, which throws at every check of the panel:
+    the field shows empty (it keeps its value) and the handler's other categories (Map to Flow Inputs)
+    do not open — in Flogo 3's flow designer as in the pipeline's panel. In a dark theme the field and
+    its builder's lists are white on white. The Studio's panel reads the field's value until the input
+    is there (<code>studio/flogo-ui/patches.json</code>) and styles them as its other fields.</li>
+<li><strong>Query parameters by their required list</strong>: Flogo's panel reads a REST handler's query
+    parameters (<code>schemas.output.queryParams</code>) by the schema's <code>required</code> list: one without the list
+    has none, and its mapper flags a mapping of one ("Property 'x' does not exist in
+    'queryParams'"). The Studio writes the list, empty when every parameter has a default, and shows a
+    handler written without it with an empty one.</li>
+<li><strong>Mapper validation of arithmetic in a comparison</strong>: <code>$pipeline.a * $pipeline.b &gt; $pipeline.c</code>
+    (or <code>&gt;=</code>, <code>==</code>, … — parentheses don't help) fails in the mapper's own checker ("Unexpected error
+    while validating expression": its member-path lookup throws). The Map stage runs it as written;
+    a call keeps the mapper's check: <code>number.multiply($pipeline.a, $pipeline.b) &gt; $pipeline.c</code>
+    (<code>*</code> computes as <code>number.multiply</code> does).</li>
+<li><strong>Mapper checks no comparison of a value without a type</strong> (<code>any</code>), nor of an object or a list
+    ("Comparison not allowed between objects or arrays or anys"). The Studio types the columns a
+    Map stage compares where nothing declares them, so it shows none of these for a working
+    mapping; a function's result of no type compared — the engine's <code>logic.coalesce(…) == 0</code>, Flogo's
+    own <code>array.get(…)</code> — is still flagged, though the stage runs it: compare the column
+    (<code>$x == null || $x == 0</code>), or a typed function's result (<code>number.abs(coalesce($x, 0)) == 0</code>).</li>
+</ul>
+<h2 id="not-yet-done">Not yet done<a class="headerlink" href="#not-yet-done" title="Permanent link">&para;</a></h2>
+<p>Of what this page describes, nothing is left on the Studio's or the engine's side. What remains is
+Flogo 3's: <a href="#flogo-3-issues-found">the issues found</a>, and
+<a href="#what-flogo-3-would-adopt">what Flogo 3 would adopt</a> in place of the patches.</p>
 
 
 
 
 
 
-
-  
-  
 
 
 
@@ -5505,15 +5848,31 @@ TIBCO product. Help is given on a best-effort basis by the team that builds it �
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
+          
+          <a href="../flogo3-apps/convert/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Convert a standalone project">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Convert a standalone project
+              </div>
+            </div>
+          </a>
+        
         
           
-          <a href="get-started/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview &amp; checklist">
+          <a href="../studio/" class="md-footer__link md-footer__link--next" aria-label="Next: Studio guide">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Overview & checklist
+                Studio guide
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5575,10 +5934,10 @@ TIBCO product. Help is given on a best-effort basis by the team that builds it �
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.action.edit", "content.action.view", "content.tooltips", "toc.integrate"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.action.edit", "content.action.view", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

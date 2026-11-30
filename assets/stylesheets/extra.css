@@ -1,0 +1,24 @@
+/* Flogo Data Pipeline manual — small additions to Material's teal theme. */
+
+/* Screenshots: a hairline frame so a white UI does not melt into a white page. */
+.md-typeset img[src*="images/"] {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.2rem;
+}
+.md-typeset img[src*="images/logo"] {
+  border: none;
+}
+
+/* Wide reference tables scroll instead of squeezing their cells. */
+.md-typeset__table {
+  min-width: 100%;
+}
+.md-typeset table:not([class]) {
+  display: table;
+}
+
+/* Keyboard keys and UI labels in step lists read a little tighter. */
+.md-typeset .keys kbd {
+  font-size: 0.75em;
+}
+
