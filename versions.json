@@ -3,5 +3,10 @@
     "version": "master",
     "title": "master \u2014 standalone pipelines",
     "aliases": []
+  },
+  {
+    "version": "flogo3",
+    "title": "flogo3 \u2014 Flogo 3 apps",
+    "aliases": []
   }
 ]

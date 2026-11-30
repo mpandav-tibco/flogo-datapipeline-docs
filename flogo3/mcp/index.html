@@ -1,0 +1,5797 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+      
+      
+        <meta name="author" content="Flogo Data Pipeline team">
+      
+      
+        <link rel="canonical" href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3/mcp/">
+      
+      
+        <link rel="prev" href="../reference/studio-commands/">
+      
+      
+        <link rel="next" href="../guides/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../images/logo.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>AI assistants (MCP) - Flogo Data Pipeline</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ai-assistants-mcp" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+              <button class="md-banner__button md-icon" aria-label="Don't show this again">
+                
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+              </button>
+            
+            
+  
+    <span class="dp-variant">
+      <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg></span>
+      <span>You are reading the <strong>Flogo 3</strong> manual (<code>flogo3</code>): data pipelines as resources of Flogo 3 apps, and standalone pipelines.</span>
+      <a href="../../master/">Only standalone <code>.datapipeline</code> projects? Read the standalone manual →</a>
+    </span>
+  
+
+          </div>
+          
+            <script>var el=document.querySelector("[data-md-component=announce]");if(el){var content=el.querySelector(".md-typeset");__md_hash(content.innerHTML)===__md_get("__announce")&&(el.hidden=!0)}</script>
+          
+        </aside>
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Flogo Data Pipeline" class="md-header__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
+      
+  <img src="../images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Flogo Data Pipeline
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              AI assistants (MCP)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/mpandav-tibco/flogo-datapipeline" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    mpandav-tibco/flogo-datapipeline
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../get-started/" class="md-tabs__link">
+          
+  
+  
+  Get Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../flogo3-apps/" class="md-tabs__link">
+          
+  
+  
+  Flogo 3 Apps
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../studio/" class="md-tabs__link">
+          
+  
+  
+  Studio
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../guides/" class="md-tabs__link">
+          
+  
+  
+  Guides
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../pipeline-file/" class="md-tabs__link">
+          
+  
+  
+  Build Pipelines
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../deployment/" class="md-tabs__link">
+          
+  
+  
+  Deploy & Operate
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../troubleshooting/" class="md-tabs__link">
+          
+  
+  
+  Troubleshooting
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../FEATURES/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Flogo Data Pipeline" class="md-nav__button md-logo" aria-label="Flogo Data Pipeline" data-md-component="logo">
+      
+  <img src="../images/logo.png" alt="logo">
+
+    </a>
+    Flogo Data Pipeline
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/mpandav-tibco/flogo-datapipeline" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    mpandav-tibco/flogo-datapipeline
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Get Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview & checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install the Studio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/first-pipeline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Key concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run from the command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../get-started/examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explore the examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started on one page
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../why/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Why Flogo Data Pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flogo 3 Apps
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Flogo 3 Apps
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/first-app/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first pipeline in an app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Triggers & run parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connections, properties & secrets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map stages in Flogo 3's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build, run & deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3-apps/convert/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Convert a standalone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flogo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How it works (design)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts & settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#cancelling-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cancelling requests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tools">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#connections-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connections first
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#writing-pipelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Writing pipelines
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prompts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prompts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#set-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Set up">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-remote-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A remote server
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect to your data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Connect to your data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/connections-and-secrets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connections, properties & secrets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/databases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Databases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Files & object stores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/kafka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kafka streams
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/rest-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shape and check the data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Shape and check the data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/transform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transform & route rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/data-quality/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data quality & failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/test-and-debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview, test & debug
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run it reliably
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Run it reliably
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/incremental-and-resume/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incremental loads & recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule & trigger runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ship and operate
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ship and operate
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Package & deploy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/ci-cd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automate with CI/CD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitor & operate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/scale/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scale & tune
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protect sensitive data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design with AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build Pipelines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pipeline-file/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The pipeline file
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Graph (DAG) execution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3_3" id="__nav_6_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File formats
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    File formats
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/csv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSV & TSV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/fixedwidth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fixed-width
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/jsonlines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JSON Lines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/parquet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parquet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/avro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Avro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/xml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    XML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/sectioned/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sectioned text
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/file/stores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File stores & watch mode
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/jdbc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Database (JDBC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/kafka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kafka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/rest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/podlog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kubernetes pod logs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transforms
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Transforms
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/validate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Validate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/parse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/explode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explode
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/join/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Join
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/union/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Union
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/aggregate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aggregate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/changes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/dedupe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dedupe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/mask/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mask
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/broadcast/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Broadcast
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/conditions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conditions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transforms/expression-language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Expression language
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sinks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sinks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_5_3" id="__nav_6_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File formats
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    File formats
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/csv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSV & TSV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/jsonlines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JSON Lines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/parquet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parquet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/avro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Avro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/file/stores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File stores, keys & rolling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/jdbc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Database (JDBC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/kafka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kafka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/rest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/null/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Null sink — null
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sinks/dlq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dead-letter queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connections
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-quality/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data quality
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-contracts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data contracts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deploy & Operate
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Deploy & Operate
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reliability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reliability & incremental load
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../delivery-guarantees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delivery guarantees
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scaling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scaling & coordination
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance tuning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Observability
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rest-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline review
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Troubleshooting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start here
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation & the Studio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design & validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/runs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Runs & results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connections & connectivity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Containers & Kubernetes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/flogo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flogo 3 apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../help/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../help/get-help/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Get help
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line & environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions & compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ARCHITECTURE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Design notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../design/engine-unification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Engine unification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../design/monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stream-processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stream processing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ROADMAP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../help/about-docs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About these docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../studio/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Studio
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/edit/flogo3/docs/mcp.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+    
+      
+    
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/raw/flogo3/docs/mcp.md" title="View source of this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0 8a5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5 5 5 0 0 1-5 5m0-12.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5"/></svg>
+    </a>
+  
+
+
+<h1 id="ai-assistants-mcp">AI assistants (MCP)<a class="headerlink" href="#ai-assistants-mcp" title="Permanent link">&para;</a></h1>
+<p><code>flogo-datapipeline -mcp</code> serves the <a href="https://modelcontextprotocol.io">Model Context Protocol</a>
+over stdio, so an AI assistant — GitHub Copilot in VS Code, Claude, Cursor or any
+MCP client — can understand, write, check, try and run your <code>.datapipeline</code> files
+with the engine itself rather than guessing from the JSON.</p>
+<h2 id="cancelling-requests">Cancelling requests<a class="headerlink" href="#cancelling-requests" title="Permanent link">&para;</a></h2>
+<p>Clients can send MCP <code>notifications/cancelled</code> with the original <code>requestId</code>.
+Cancelled tool calls still waiting in the server's queue do not execute. Running
+tools propagate cancellation to context-aware pipeline execution, previews, source
+inspection and golden tests; interrupted calls return <code>isError</code>. Cancellation
+during a golden run prevents recording that run as a new baseline, and stops
+starting further pipelines and stage cases.</p>
+<p>Cancellation is cooperative: connectors or initialization/cleanup operations that
+do not honor contexts may take longer to stop. Already completed writes, output
+cleanup and external effects are <strong>not rolled back</strong>. Check the sinks before
+retrying a cancelled run. A full tool queue returns an explicit protocol error
+rather than blocking Stop or ping requests. Request IDs must be strings or
+integer JSON literals (without fractions or exponents); duplicate IDs that are
+already executing or queued are rejected.
+Protocol fields are case-sensitive: conflicting aliases such as <code>method</code> and
+<code>Method</code>, or tool <code>name</code> and <code>Name</code>, are rejected before any tool executes.</p>
+<p>Closing the server's input is the stdio transport's shutdown. The server still
+answers the tool calls it has for 60 s — a script piping its requests in gets
+their replies — then stops: a run drains, as on the engine's shutdown (its source
+stops reading, everything read is written, its final checkpoint is saved) and ends
+<code>cancelled</code>, <code>stopped by the MCP server's shutdown</code>; a call still queued does not
+start. A run that cannot drain within 7.5 s is cancelled, as is any other call
+still running at 11 s; one that ignores that too is abandoned at 15 s and the
+server exits 1, so a client that went away does not leave a server holding a
+pipeline's high-water mark or checkpoint.</p>
+<h2 id="tools">Tools<a class="headerlink" href="#tools" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+<th>Side effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>list_types</code></td>
+<td>Source, sink, transform and data-quality expectation types, each sink's <a href="../delivery-guarantees/">delivery guarantee</a>, and a pipeline's own settings beside its graph (<code>pipelineSettings</code>: <code>dlq</code>, <code>checkpoint</code>, <code>restart</code>, <code>triggers</code>, …)</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>validate</code></td>
+<td>Validates every pipeline in a file as <a href="../configuration/#validating-in-ci--validate"><code>-validate</code></a> does: as the engine loads it, then the stage types this engine has (the closest one for a typo), each transform's config, the settings each source and sink requires when the run starts (object-store buckets, containers, hosts and credentials, Kafka SASL and TLS; also the DLQ's and the sources and sinks a stage opens of its own), the connections the stages bind (one with no file is an error, a secret's environment variable that is not set a warning), the columns each stage reads (a filter's or rule's condition, a validate rule's <code>field</code>, a sort's keys, …) and the triggers — and warnings for settings that run but not as meant (a JDBC upsert without a conflict key, an object store that does not roll under a streaming source, rows routed to a DLQ the pipeline lacks, a key a stage or section does not take (<code>unknown setting "wher" — did you mean "where"?</code>), …), and notes for a stage that sets a connection's settings itself (<a href="#connections-first">Connections first</a>). Each issue has a severity (<code>error</code> / <code>warn</code> / <code>note</code>), a stage (<code>source</code>, a stage's id <code>t&lt;n&gt;</code>, <code>sink</code>, <code>dlq</code>, <code>trigger:&lt;id&gt;</code>, …) and a message</td>
+<td>none (opens no connection)</td>
+</tr>
+<tr>
+<td><code>review_pipeline</code></td>
+<td>Reviews a pipeline against production best practices, beyond <code>validate</code>: secrets in the file, connections and endpoints without TLS, personal data not masked (or masked after other stages), no dead-letter queue, no checkpoint (a Kafka source then loses messages), state in the temp folder, a database sink inserting rows twice when a run resumes or re-runs, a stream without a restart policy, no quality gate or schema-drift policy, <code>SELECT *</code>, small batches, no metrics, a schedule without a timezone. Each finding: rule, category, severity (<code>high</code>/<code>medium</code>/<code>low</code>), stage, why, the fix with an example and its doc page; <code>passed</code> lists the checks met; validate's issues included. Static and deterministic — see <a href="../review/">Pipeline review</a></td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>describe_pipeline</code></td>
+<td>Stages and their settings (secrets left out — DSNs, passwords, keys and tokens, also in the sources and sinks a stage embeds), the sink's delivery guarantee, checkpoint and dead-letter setup, the <strong>column-level lineage</strong> of the output — which source columns each output column comes from and how (<code>amount_usd ← amount (transformation: =divide($.amount, 100))</code>) — and the connections its stages bind (<code>connections</code>: each with its stages and its secrets, by the variable a run reads each from and whether it is set, never the value — the <code>${ORDERS_DB_PASSWORD}</code> a setting written by hand, such as a <code>dsn</code>, uses) — with <code>full: true</code> its <code>definition</code> as the file has it, secrets redacted (what <code>update_pipeline</code> patches) — what runs it (<code>triggers</code>: its chosen trigger, the file's own triggers, and what its deploy copy runs: a schedule's cron and timezone, a timer's interval) — and every environment variable it reads (<code>variables</code>: the name in a key ending in <code>Env</code>, such as a <code>mask</code> stage's <code>hashKeyEnv</code>, and each <code>${NAME}</code> elsewhere — or a run's parameter — with where it is used and whether it is set). Each stage is listed with its <code>id</code> (<code>t&lt;n&gt;</code>), which <code>preview</code> and <code>test_stage</code> take</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td>Dry run: the rows that would reach the sink, the funnel, and per stage the rows failed or rejected with the top reasons. <code>node</code> returns the rows entering the stage of that id instead (<code>after</code>: leaving it) — a stage's id (<code>t&lt;n&gt;</code>), <code>sink</code> or a node of the pipeline's graph (<code>source</code> with <code>after</code>: the rows it reads); <code>byRead</code> limits the rows read instead; <code>params</code> gives the run parameters a run would have (<code>{"load_id": "4711"}</code> — one given none takes its default, else null)</td>
+<td>reads the source (read-only: no Kafka offset committed, no file moved)</td>
+</tr>
+<tr>
+<td><code>test_stage</code></td>
+<td>Runs one stage (<code>node</code>: its id, <code>t&lt;n&gt;</code>, or a stage of the pipeline's graph with a config of its own) on rows you give and reports each row: kept (with the output), dropped, rejected (rule broken) or failed (error)</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>run</code></td>
+<td>Runs the pipeline once to completion — <code>params</code>: its run parameters (<code>{"load_id": "4711"}</code>), which its jdbc sources bind (one without a value or a default fails the run); returns the funnel, the time per stage and the error — and the values stages set to null because computing them failed (<code>onError: "null"</code>), where (<code>nulled</code>) and why; with a validate stage with expectations, its verdict on the run (<code>dataQuality</code>; with several, the first's, and <code>dataQualityReports</code> each one's, naming its stage); with a data contract that declares a <code>version</code>, <code>contract</code> (<code>{version}</code>). A run still going at <code>timeoutSeconds</code> (default 600) drains, as on shutdown — its source stops reading, everything it read is written and its final checkpoint saved (Kafka offsets committed there), so the next run resumes exactly where it stopped — and ends <code>cancelled</code> (<code>stopped by its time limit after draining</code>), not <code>failed</code>: the way to try a streaming pipeline, whose source never ends. One that cannot drain within a grace of a quarter of the limit (2 to 30 s), or whose plan cannot drain (windows), is cancelled without a final checkpoint. A run ended <code>skipped</code> — a distributed run that found another run in progress — says why it read nothing (<code>Skipped: …</code>), not an error to diagnose. A run of a <a href="../scaling/#distributed">distributed</a> pipeline has an id of its own: it joins a run in progress</td>
+<td><strong>writes to the sinks</strong></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>The runs started through this server</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>explain_failure</code></td>
+<td>Validates and previews the pipeline and reports each problem with its stage, the top reasons and a suggested fix (missing file, unknown column, unreachable endpoint, credentials, missing table, constraint violations…)</td>
+<td>reads the source (read-only: no Kafka offset committed, no file moved)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="connections-first">Connections first<a class="headerlink" href="#connections-first" title="Permanent link">&para;</a></h3>
+<p><a href="../connections/">Connections</a> own every endpoint and credential: a stage that talks to
+an external system binds one by name and holds only its dataset's settings — a table,
+a topic, a key or prefix, a path under an API's base URL. The tools that write a
+pipeline, <code>write_pipeline</code> and <code>update_pipeline</code>, hold an assistant to it:</p>
+<ul>
+<li><strong>Each stage that talks to an external system binds a connection</strong>,
+    <code>"connection": "&lt;name&gt;"</code>: a <code>jdbc</code>, <code>kafka</code> or <code>rest</code> source or sink, a <code>file</code> source or
+    sink of an object store or an SFTP server (its <code>store</code> <code>s3</code>, <code>gcs</code>, <code>adls</code> or <code>sftp</code> — the
+    connection's type, which it may leave out; a local file or directory binds none), and the
+    sources and sinks a stage embeds — a
+    join's <code>right</code> and <code>http</code>, a <code>changes</code> stage's <code>against</code>, a union's <code>with</code>, an
+    expectation's <code>referenceDataset</code>, an <code>errorSinkConfig</code>, <code>rejectSinkConfig</code> or
+    <code>reportSinkConfig</code>, a broadcast's <code>sinks[].sinkConfig</code> —, the <code>dlq</code>'s <code>options</code> and the
+    sink a <code>dlq</code> sink wraps (its <code>innerOptions</code>).</li>
+<li><strong>So does each of the pipeline's own settings that must talk to a system of its own
+    where it applies</strong> (<a href="../connections/#bind-a-pipelines-own-settings">Bind a pipeline's own settings</a>):
+    a redis or postgres <code>incremental.storeOptions</code>, a redis <code>checkpoint</code>, a redis or
+    postgres <code>scaling.coordinator</code> — unbound, a redis one would connect to
+    <code>localhost:6379</code> — and the kafka trigger the pipeline chose (<code>trigger.settings</code>), as
+    does a hand-written app's own Flogo Kafka connection (<code>connections.&lt;id&gt;.settings</code>). The
+    metrics' collector (<code>observability.options</code>, an <code>otlp</code> connection) and lineage
+    (<code>observability.lineage</code>, an <code>http</code> connection) may bind none, the platform's
+    <code>FLOGO_OTEL_*</code> and <code>OPENLINEAGE_URL</code> giving them, but hold no endpoint or credential of
+    their own either. One whose selector is a placeholder (<code>"transport":
+    "$property[LINEAGE_TRANSPORT]"</code>) holds none, whatever it resolves to. A refusal names
+    each by its place (<code>checkpoint (redis checkpoint store) sets addr itself</code>), and a
+    connection that does not fit its place — lineage written to a file binding one, a
+    postgres connection at a redis store, or at a checkpoint whose type is a placeholder,
+    none of whose values takes postgres — is refused too. <code>write_connection</code> writes their connections as it writes a stage's: a <code>redis</code>
+    one (host, port, username, db, TLS, a password secret), an <code>otlp</code> one (endpoint,
+    insecure, a headers secret).</li>
+<li><strong>None of them sets a setting a connection owns</strong>
+    (<a href="../connections/#what-each-connection-gives-a-stage">What each connection gives a stage</a>;
+    <code>ownedSettings</code> in <code>internal/enginecli/connection_types.json</code>): a <code>dsn</code>, <code>password</code> or
+    <code>driver</code>, <code>brokers</code> and the SASL, TLS and Schema Registry settings, a bucket, region,
+    endpoint and keys, a host and user, an API's <code>baseUrl</code>, sign-in and TLS files; at the
+    pipeline's own settings, a Redis <code>addr</code>, <code>username</code> and <code>db</code>, a collector's <code>endpoint</code>
+    and <code>headers</code>, a Kafka trigger's <code>brokerUrls</code> (<code>owns</code> of each location in
+    <code>connection_types.json</code>) —, the variable naming one (<code>passwordEnv</code>, <code>saslPasswordEnv</code>,
+    …), in its config or its <code>options</code>, or a full URL as a REST stage's or lineage's <code>url</code>
+    (bound, its <code>url</code> is the path under the connection's base URL: <code>"/orders"</code>).</li>
+<li><strong>The connection each binds holds the fields its type needs</strong>
+    (<a href="../connections/#the-fields-a-connection-needs">The fields a connection needs</a>): those
+    the engine cannot do without — a database's host and user, an SFTP server's host and
+    user, an HTTP API's base URL, a Redis server's host, a SASL mechanism's user, an S3
+    connection's access key ID signing in with keys, … —, without which it would fail or
+    connect elsewhere (<code>localhost</code>, the user the engine runs as). A field it has a default or
+    another way for is optional: a database's name, an SFTP host key (known_hosts), the keys
+    an S3 role is assumed with. <code>write_connection</code> writes no connection lacking a needed
+    one, and a pipeline binding one is refused as <code>-validate</code> refuses it (<code>the connection
+    "orders-db" (…): host and user are not set, and a connection of type postgres needs
+    them</code>). Nor one whose address names no host — <code>http://:18080</code>, a broker <code>:9093</code>: a
+    client dials this machine for it (<code>baseUrl names no host ("http://:18080"), and a
+    connection of type http needs one</code>).</li>
+</ul>
+<p>A pipeline that breaks either is refused — nothing is written — and the error names
+each config, what it sets, the connection types that fit it and the project's
+connections:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Not written: connections own every endpoint and credential — a stage that talks to an external system binds a connection by name and holds only its dataset's settings (…):
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>- source (jdbc source) sets driver, dsn, password itself, which a connection owns: create the connection with write_connection (type postgres, mysql, sqlserver, oracle or hana) and bind it on the stage — "connection": "&lt;its name&gt;" — without driver, dsn, password.
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>- enrich right (kafka source) binds no connection: create one with write_connection (type kafka) and bind it on the stage — "connection": "&lt;its name&gt;".
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>- ask http (HTTP reference) sets url itself, which a connection owns: … A full URL belongs to the connection: its base URL (baseUrl "https://api.example.com"), the stage's url the path under it ("url": "/v1/customers/{id}").
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>- events (kafka source) binds the connection "kafka-prod" and also sets brokers, tlsCACertFile itself: the connection gives brokers — remove it from the stage; it does not give tlsCACertFile — add it to the connection "kafka-prod" (write_connection), then remove it from the stage.
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>The project's connections: "kafka-prod" (kafka), "orders-db" (postgres).
+</span></code></pre></div>
+<p>A stage that binds a connection and sets some of its settings too is told what to do
+with each: remove those the bound connection gives — what it holds (<a href="../connections/#what-each-connection-gives-a-stage">What each
+connection gives a stage</a>) —, and add
+the others to the connection with <code>write_connection</code> before removing them. Removing a
+setting the connection does not give — a Kafka connection's TLS files, an S3
+connection's region — would leave the run without it. A bound stage's full URL is called
+as it is, overriding the connection's base URL: the refusal gives the path under the
+base URL to set instead, as the connection's base URL has it (its own path kept):</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>- source (rest source) binds the connection "orders-api" and also sets url itself: url "https://api.example.com/v1/orders" is a full URL, which the stage calls as it is: it overrides the connection's base URL (https://api.example.com/v1) — give the path under it instead, "url": "/orders".
+</span></code></pre></div>
+<p>A URL holding a user and password (<code>https://svc:…@api.example.com/v1/orders</code>) is quoted
+with the password redacted (<code>&lt;redacted&gt;</code>), in the refusal and in <code>validate</code>'s note, and
+the advice says where they go: the connection's basic sign-in — <code>authType: "basic"</code>,
+<code>basicUser</code> and the password as the secret <code>basicPassword</code> —; the base URL it suggests
+holds neither.</p>
+<p>The structured result lists them under <code>connections</code>, each with its <code>pipeline</code>,
+<code>stage</code>, <code>where</code> (its place under the stage: <code>right</code>, <code>rejectSinkConfig</code>,
+<code>sinks[0].sinkConfig</code>), <code>kind</code>, <code>type</code>, <code>connectionTypes</code>, the <code>settings</code> it sets and
+the <code>connection</code> it binds — and of those settings, the ones the connection gives
+(<code>given</code>) and the ones it does not (<code>notGiven</code>); <code>projectConnections</code> names the
+project's. So an assistant
+writes each connection first with <code>write_connection</code> — its settings, never a secret: it
+names the variable a run reads each secret from — and binds it. <code>update_pipeline</code> holds
+the stage configs its patch adds or changes to the rule; one it leaves as it was stays
+so (a pipeline written before), and <code>validate</code> notes it (<code>NOTE</code>). <code>describe_stage_type</code>
+says which connection a type binds (<code>connection</code>: the types that fit it and the settings
+it owns), and <code>inspect_source</code> and <a href="../configuration/#testing-a-connection--check-connection"><code>-check-connection</code></a>
+resolve a binding as a run does. The engine itself still runs a stage with those settings — a deploy copy and the
+Studio's run copies have them, a Go program may build one — and <code>-validate</code> notes it
+only in a file written by hand.</p>
+<h3 id="writing-pipelines">Writing pipelines<a class="headerlink" href="#writing-pipelines" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+<th>Side effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>describe_stage_type</code></td>
+<td><code>{kind, type, store?, format?, full?}</code> — <code>kind</code> is <code>source</code>, <code>sink</code>, <code>transform</code>, <code>expectation</code> (a validate stage's data-quality expectation) or <code>pipeline</code>; of a <code>file</code> source or sink, <code>store</code> (<code>local</code>, <code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>) and <code>format</code> (<code>csv</code>, <code>jsonlines</code>, <code>parquet</code>, …) narrow its settings, connection and delivery guarantee to theirs. A type's settings — name, type, default, whether required, what it does; a key inside another named by its path (<code>pagination.pageParam</code>, <code>rules[].method</code>), a key of one variant with its <code>section</code> (a parse mode, a file stage's store or format) — and an example config, read from the engine's own reference page for the type (<a href="../sources/"><code>docs/sources</code></a>, <a href="../sinks/"><code>docs/sinks</code></a>, <a href="../transforms/"><code>docs/transforms</code></a>, embedded in the binary); whether this binary has the type, a transform's ports, a sink's delivery guarantee on resume, and for a source or sink that talks to an external system the connection it binds (<code>connection</code>: <code>required</code>, the connection <code>types</code> that fit and the settings it <code>owns</code>, which the stage leaves out). <code>full: true</code> adds the whole page (<code>reference</code>: its Markdown, a line per item, so a client that keeps a long result as a file shows it whole): the behaviour a settings table does not say — errors, safety, delivery, limits (a <code>mask</code> stage's <em>Safe by default</em>). With <code>kind: pipeline</code>, <code>type</code> is one of a pipeline's own settings beside its graph — <code>dlq</code>, <code>checkpoint</code>, <code>restart</code> (run again after a failure, with backoff), <code>triggers</code> (schedule, timer), <code>incremental</code>, <code>performance</code>, <code>schemaDrift</code>, <code>mode</code>, … — described from its section of <a href="../pipeline-file/">The <code>.datapipeline</code> file</a>: its keys, its examples and the section's text (<code>reference</code>, its lines). A misspelt type or setting gets the closest one (a word such as <code>retry</code> or <code>schedule</code> the setting it means)</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>inspect_source</code></td>
+<td><code>{type, config, file?, folder?, timeoutSeconds?}</code> — connects with a source's config (its settings flat; the <code>connection</code> it binds resolved as a run resolves it — the connection read from the nearest <code>connections</code> folder of <code>folder</code>, by default the pipeline file's, else the server's working directory, its secrets from their variables, its connection properties overridden as a run's are (<a href="../connections/#connection-properties">Connection properties</a>), and the app properties of the config resolved as a run of the pipeline in <code>file</code> resolves them, with none from the overrides alone; a placeholder left with no value is an error naming it) and returns its columns (name and pipeline type) — of an SAP HANA view read with parameters, those too (<code>parameters</code>: read it with a <code>query</code> that gives them) —, or for a <code>jdbc</code> source naming no <code>table</code> or <code>query</code> the database's tables — as the REST API's introspection does (read-only: no Kafka offset committed, no file moved; default 15 s, at most 60 s)</td>
+<td>reads the source</td>
+</tr>
+<tr>
+<td><code>write_pipeline</code></td>
+<td><code>{path, pipeline, overwrite?}</code> — validates the pipeline as <code>validate</code> does and writes the <code>.datapipeline</code> file <strong>only when it has no error</strong>; when it has one, nothing is written and the result is an error (<code>isError</code>) that still lists every issue (and <code>valid</code>, <code>written: false</code>). A stage that talks to an external system and binds no connection, or sets a connection's settings itself, is refused first (<a href="#connections-first">Connections first</a>). <code>pipeline</code> is a whole app (with <code>resources</code>), or a pipeline's data object (<code>name</code>, <code>graph</code>, …), each pipeline given as its graph (<a href="../pipeline-file/#file-anatomy">the pipeline file</a>; one giving its <code>source</code>, <code>transforms</code> or <code>sink</code> apart from its graph is refused, and nothing is written): put into the file's app when the file has one (in place of the pipeline of that name, or of its only pipeline — the triggers running it follow a rename), else wrapped in a new app with a daily timer trigger, as the Studio writes it; its keys keep the order they were sent in. A whole app written to a <strong>new</strong> file has each pipeline resource named by its pipeline's name, as the Studio names it (<code>pipeline:main</code> → <code>pipeline:orders-quality</code>, the triggers and actions running it following; <code>renamed</code> lists them): the resource id keys a pipeline's high-water mark, metrics and dead-letter envelopes, so two files must not share one. An existing file keeps its ids. A whole app missing its <code>name</code>, <code>type</code>, <code>version</code> or <code>appModel</code> — or the app of the file a pipeline is put into — gets the Studio's (<code>filled</code> lists them; the name is the file's): the engine refuses to start an app with no name or version</td>
+<td><strong>writes the file</strong> — only under the server's working directory, and a file it cannot read as a <code>.datapipeline</code> app only with <code>overwrite: true</code></td>
+</tr>
+<tr>
+<td><code>update_pipeline</code></td>
+<td>Changes one pipeline of a file with a JSON Patch (RFC 6902) on its data — as <code>describe_pipeline</code> with <code>full: true</code> shows it (<code>definition</code>, a secret written into the file shown as <code>&lt;redacted&gt;</code>) — so what the patch does not touch stays as it is: other stages, the dead-letter queue, the checkpoint, connection bindings, secrets it never saw. <code>add</code>, <code>remove</code>, <code>replace</code>, <code>move</code>, <code>copy</code>, <code>test</code> with JSON Pointers (<code>/trigger/settings/cron</code>, <code>/graph/nodes/1/config/rules/0/fields/-</code> — a setting of node 1 of the graph as <code>definition</code> lists its nodes; a <code>test</code> of <code>/graph/nodes/1/id</code> first makes sure it is the stage meant); validated like <code>write_pipeline</code> — a stage config the patch adds or changes binds its connection, as <code>write_pipeline</code>'s do (<a href="#connections-first">Connections first</a>) — and written, all operations or none, only when the pipeline it changes has no error and no other pipeline of the file gets one — an error another pipeline already had is no reason to refuse (<code>stillInvalid</code> lists those). An app with no <code>name</code> or <code>version</code> gets the Studio's (<code>filled</code>): a patch reaches a pipeline's data only, and the engine refuses to start such an app. A value <code>&lt;redacted&gt;</code> is refused (it would replace the secret)</td>
+<td><strong>writes the pipeline file</strong></td>
+</tr>
+<tr>
+<td><code>write_connection</code></td>
+<td>Writes <code>connections/&lt;id&gt;.fgconn</code> — a connection stages bind by name; every stage that talks to an external system binds one, so it comes before the pipeline — as the Studio's New Connection saves it, byte for byte (a Studio save with only its secret entered leaves it as it is): its settings, checked against the type's fields and allowed values (in any case; a flag is <code>true</code> or <code>false</code>, a port a whole number) and holding the fields its type needs (<a href="../connections/#the-fields-a-connection-needs">The fields a connection needs</a>), and the names of the secret fields it uses (<code>secrets</code>), never a value (a secret passed in <code>fields</code> is refused). A connection holds its own values: a placeholder (<code>${VAR}</code>, <code>$property[name]</code>) is refused, saying which variable overrides the field instead. Each field is a connection property, <code>&lt;id&gt;.&lt;field&gt;</code>, that an environment overrides where the engine runs — <code>FLOGO_APP_PROPS_OVERRIDE</code>, its variable (<code>ORDERS_DB_HOST</code>), <code>FLOGO_APP_PROPS_JSON</code> (<a href="../connections/#connection-properties">Connection properties</a>) —, which the result lists (<code>properties</code>). The result names the variable a run reads each secret from (<code>ORDERS_DB_PASSWORD</code>) and whether it is set; see <a href="../connections/#without-the-studio">Connections</a>. A URL — <code>baseUrl</code>, <code>schemaRegistryUrl</code>, <code>endpoint</code>, <code>serviceURL</code>, <code>tokenUrl</code> — never holds a user or password: <code>https://user:…@host</code> is refused, the password never repeated, and the type's sign-in named instead (an HTTP API's <code>authType: "basic"</code> with <code>basicUser</code> and the secret <code>basicPassword</code>; a Schema Registry's <code>schemaRegistryAuth: "basic"</code> with <code>schemaRegistryUser</code> and the secret <code>schemaRegistryPassword</code>)</td>
+<td><strong>writes a connection file</strong> under the working directory (an existing one only with <code>overwrite</code>)</td>
+</tr>
+<tr>
+<td><code>record_tests</code></td>
+<td><code>{path}</code> — runs every pipeline of the file once (isolated; the rows it dead-letters counted, not written to the DLQ) and records <code>&lt;file&gt;.expect.json</code> and its golden output files, as <code>-test -update</code> does; stage cases already there are kept</td>
+<td><strong>writes to the sinks</strong>, and the expectations next to the file — which must be under the server's working directory</td>
+</tr>
+<tr>
+<td><code>run_tests</code></td>
+<td><code>{path}</code> — runs every pipeline and compares with <code>&lt;file&gt;.expect.json</code>, as <code>-test</code> does; returns <code>pass</code> or <code>fail</code> and each check (pipeline counts, output files, stage cases). Tests that cannot run (no expectations recorded yet, or expectations naming a file the pipeline does not write) are an error (<code>isError</code>, status <code>error</code>)</td>
+<td><strong>writes to the sinks</strong> (not the DLQ, unless the expectations compare its file); deletes only the files the pipeline's sinks write</td>
+</tr>
+<tr>
+<td><code>trace_rows</code></td>
+<td><code>{path, rows, fromStage?}</code> — follows rows you give through a pipeline stage by stage, down one path from where they enter (a stage sending rows down several links, or a conditional one, ends it): for each row and stage, kept (with the row passed on), dropped, rejected (the rule), failed (the error) or held, and <code>written</code> at the sink</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>read_dlq</code></td>
+<td><code>{path, limit?}</code> — the newest rows the pipeline's dead-letter queue kept (a file, table or object store; at most 1000, default 50), newest first, each with its parsed error envelope (<code>stage</code>, <code>stageType</code>, <code>errorMessage</code>, <code>runId</code>, <code>routedAt</code>, …) and the row as it was where it failed; counts by stage and by reason (<code>byStage</code>, <code>byReason</code> in the structured result, over the rows read)</td>
+<td>reads the DLQ</td>
+</tr>
+<tr>
+<td><code>next_runs</code></td>
+<td><code>{cron, timezone?, count?, from?}</code> — the next times a schedule trigger fires (daylight saving included; at most 50, default 5) and the schedule in words</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>deploy_copy</code></td>
+<td><code>{path, out?, connections?}</code> — writes the deploy copy, as <code>-deploy-copy</code> does: each connection a pipeline of the file binds inlined, its secrets as <code>${VAR}</code> placeholders, the chosen trigger applied, marked as a copy (<code>"generated": "deploy-copy"</code>); returns the file, the variables to set where it runs, and the connection properties a deployment may override (<code>properties</code>: each one's connection, name, variable and default). Nothing is written when a bound connection is missing — but for one only a graph node no link touches binds, which a run leaves out</td>
+<td><strong>writes the copy</strong> — only under the server's working directory</td>
+</tr>
+</tbody>
+</table>
+<p><code>run</code>, <code>write_pipeline</code>, <code>record_tests</code>, <code>run_tests</code> and <code>deploy_copy</code> are marked
+destructive (<code>destructiveHint</code>); approval behavior depends on the client and its
+settings, so these annotations are not authorization controls. The others are
+marked read-only, but may access external systems or return real data. A failing tool returns its error as the tool result (<code>isError</code>), so the
+assistant can read it and act on it; a write refused because the pipeline has errors
+and tests that cannot run keep their structured result alongside. A tool that stops
+on an internal error (a Go panic, a bug in the engine) fails that call alone: its
+result is <code>isError</code> with the panic's message, the server logs where it happened to
+stderr — the functions and lines, the message without the environment's secret values
+or a DSN's or URL's password — and goes on serving the calls after it. What the tool
+did before it stopped is not rolled back.</p>
+<p>Arguments are checked against the advertised tool schemas <strong>before execution</strong>.
+Missing required fields, unknown argument names, wrong JSON types, fractional
+indices/timeouts and out-of-range numbers return <code>isError</code> without running the
+tool. Invalid timeouts are not replaced with a longer default: <code>run</code>,
+<code>record_tests</code> and <code>run_tests</code> accept 1–3600 seconds (default 600 when omitted);
+<code>inspect_source</code> accepts 1–60 seconds (default 15). Use either <code>stage</code> or <code>node</code>,
+not both; <code>after: true</code> requires <code>node</code>, and <code>byRead: true</code> cannot be combined
+with either selector. Duplicate pipeline resource IDs are rejected rather than
+silently choosing one definition. <code>write_pipeline</code> also accepts <code>pipeline</code> as
+JSON text, preserving the existing object-or-text input behavior.</p>
+<p>Duplicate JSON fields are refused in tool parameters and authored/read pipeline
+files instead of letting the last value silently win. Explicit <code>columns</code> for
+synthetic tests must be nonblank and unique. A supplied <code>node</code> must not be blank;
+omit it for a full preview. <code>preview</code> stage indices must name an existing
+transform and follow its actual graph inputs, just like the corresponding
+<code>node: "t&lt;i&gt;"</code> selector. A preview with a source/runtime error returns <code>isError</code>
+and preserves any partial structured preview instead of reporting an empty success.</p>
+<p>Golden recording and comparison check existing expectations before running:
+duplicate JSON fields, non-object baselines, malformed stage-case structures
+and unreadable baselines are errors, not permission to overwrite the baseline
+or run against the sinks.
+Golden JSON-line comparisons preserve exact numeric values: large integers and
+precise decimals are not rounded through floating point, while equivalent forms
+such as <code>100</code>, <code>100.0</code> and <code>1e2</code> still compare equal. Missing or non-file golden
+snapshots, invalid recording destinations and invalid pipeline definitions are
+rejected before output cleanup or execution. Output cleanup errors are explicit.
+Recording requires every pipeline to produce a summary and every selected file
+output to be readable; incomplete runs do not silently drop checks or replace
+the baseline. This also means a configured file sink that produces no file
+cannot be recorded as if that output had been verified.
+Fixed local sink paths (including graph, DLQ and embedded stage sinks) must not
+target the pipeline file, its expectations file or its golden directory. This is
+checked before output cleanup or execution, including existing symbolic-link and
+hard-link aliases. This is a preflight safeguard, not a filesystem sandbox or a
+rollback guarantee. Distinct output paths that flatten to the same golden
+filename receive deterministic, distinct snapshot names when recorded.</p>
+<p>Updating a pipeline by its data object matches its exact <code>name</code> first and
+preserves the existing resource ID, including custom IDs used by trigger
+references. If several pipelines have that name, or a new name's slug collides
+with another pipeline in a multi-pipeline app, the update is refused without
+changing the file. Send a whole app with explicit resource IDs to disambiguate.
+The existing single-pipeline rename behavior remains supported.</p>
+<p>A completed tool response is not proof of a successful run or passing tests:
+inspect <code>run.status</code>, its error and counts, or the golden-test <code>status</code> and
+checks. A runtime failure remains a structured run result, and a golden
+comparison mismatch returns <code>status: "fail"</code>.</p>
+<p>Sampling and diagnostic tools (<code>test_stage</code>, <code>trace_rows</code>, <code>preview</code> and
+<code>explain_failure</code>) do not start run observability: no audit/lineage files or
+metrics exporters, even when enabled in the pipeline or environment. This does
+not remove their documented source/transform data access. Actual runs retain
+their configured observability.</p>
+<p>A typical session writing a pipeline: <code>list_types</code>, then <code>describe_stage_type</code> for the
+settings of each stage — and with <code>kind: pipeline</code> for the pipeline's own settings the
+requirements call for (a dead-letter queue, restarts after a failure, a schedule) —
+<code>write_connection</code> for each system it talks to, <code>inspect_source</code> for the source's
+columns (declared in its <code>columns</code>, they let <code>validate</code> check every column a stage
+reads), <code>write_pipeline</code> —
+which answers with the issues to fix until the pipeline is valid — then <code>trace_rows</code>
+on a few sample rows, <code>run</code> or <code>preview</code>, and <code>record_tests</code> / <code>run_tests</code> for its
+golden test.</p>
+<p>Tools build the pipeline in-process from the file — no engine boot, no triggers —
+and run one at a time, from the folder the Studio runs the pipeline from, so
+relative paths resolve exactly as they do for a Studio run and Test Explorer: a
+pipeline in the <code>pipelines/</code> folder of the server's working directory (a Studio
+project, with <code>data/</code> and <code>out/</code> beside <code>pipelines/</code>) runs from that working
+directory, any other pipeline from its own folder (<code>inspect_source</code>, which takes
+no file, resolves them against the server's working directory). The Studio also
+gives each server its workspace folders (<code>FLOGO_DATA_PIPELINE_STUDIO_ROOTS</code>), so in
+a multi-root workspace a pipeline resolves against its own folder whichever
+folder's server runs it. <code>describe_pipeline</code> reports that folder as <code>runDir</code>. Logs go to stderr; stdout carries only
+the protocol (JSON-RPC 2.0, one message per line; MCP 2025-06-18, 2025-03-26 and
+2024-11-05).</p>
+<p>They read a file as the engine does: a connection a stage binds (<code>"connection":
+"orders-db"</code>) is inlined from the nearest <code>connections</code> folder, its secrets read from
+the <strong>server's environment</strong> — the variables a deployment sets, such as
+<code>ORDERS_DB_PASSWORD</code> (<code>deploy_copy</code> lists them; see <a href="../connections/#running-from-the-command-line">Running from the command
+line</a>). <code>run</code>, <code>record_tests</code> and
+<code>run_tests</code> stop before they start when a variable is not set or a connection has no
+file, naming it; so does <code>preview</code>, but not for the connections of the high-water mark's
+store, the checkpoint, the coordinator, the metrics' collector or lineage, which a
+preview — keeping no state, recording nothing — does not open; <code>test_stage</code> does for the
+stage it tests and <code>trace_rows</code> for the
+transforms it traces (they read and write nothing, so the source's and sink's
+connections need not be usable); <code>read_dlq</code> does for the connection of the
+dead-letter queue; <code>validate</code> warns of a variable not set; <code>explain_failure</code> reports
+each as a problem with its fix; <code>describe_pipeline</code> needs none. The Studio starts its
+server with VS Code's environment plus the secrets saved with the project's connections
+in its Secret Storage, each under the variable the engine reads it from
+(<code>ORDERS_DB_PASSWORD</code>) — as the Studio's own runs have them — so a pipeline binding a
+connection previews, tests and runs from chat with nothing else to set up. It adds them
+only as VS Code starts the server (they are not in the server definition VS Code keeps),
+only in a trusted workspace, and starts a running server again when a connection
+changes. A secret the connection lists but this machine has not saved (a cloned
+project) is not set: save it in the Connections view. To give the tools only VS Code's
+environment, as another MCP client has, turn off
+<code>flogoDataPipelineStudio.designAssistant.connectionSecrets</code>. Other variables a pipeline
+reads — a <code>mask</code> stage's <code>hashKeyEnv</code> key, a <code>${VAR}</code> in a setting — come from the
+environment VS Code starts with, for the server as for the Studio's runs.</p>
+<p><strong>Tool results never show a secret.</strong> The server replaces with <code>***</code>, in every result it
+sends, the value of each variable the Studio gives it as a secret
+(<code>FLOGO_DATA_PIPELINE_SECRET_ENV</code> names them) and of every variable of its environment
+whose name says it holds one (<code>…PASSWORD</code>, <code>…SECRET…</code>, <code>…TOKEN…</code>, <code>…API_KEY</code>,
+<code>…ACCESS_KEY</code>, <code>…PRIVATE_KEY</code>, <code>…CREDENTIAL…</code>, <code>…_KEY</code>; values of at least 6
+characters, and not <code>true</code>, <code>false</code>, <code>null</code>, a number or a word the tools print themselves, such as <code>postgres</code>) — so a pipeline that reaches one
+with <code>${VAR}</code> and is previewed, or an error that repeats a DSN, shows <code>***</code> instead.</p>
+<h2 id="prompts">Prompts<a class="headerlink" href="#prompts" title="Permanent link">&para;</a></h2>
+<p>The server also offers the Studio's <strong>Design Assistant</strong> workflows as MCP prompts, so
+an assistant without the Studio — Copilot CLI, Claude, Cursor, VS Code without the
+extension — works the same way: the same steps and the same safety rules (validate
+first; ask before reading real data, running a pipeline or recording golden tests;
+explain a change before writing it; never ask for or show a secret).</p>
+<table>
+<thead>
+<tr>
+<th>Prompt</th>
+<th>Argument</th>
+<th>What the assistant does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create</code></td>
+<td><code>workspace</code> (optional: the server's working folder)</td>
+<td>asks for the source, destination, transformations and delivery needs, proposes a design, writes it once approved, validates and reviews it, offers synthetic stage tests</td>
+</tr>
+<tr>
+<td><code>explain</code></td>
+<td><code>file</code></td>
+<td>explains the stages, mappings, triggers, delivery guarantees, checkpointing and dead letters; changes nothing</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td><code>file</code></td>
+<td>makes the change asked for, keeping what must stay the same; validates, reviews and tests it before offering a run</td>
+</tr>
+<tr>
+<td><code>validate</code></td>
+<td><code>file</code></td>
+<td>reports the errors and warnings by stage with their fixes; static</td>
+</tr>
+<tr>
+<td><code>test</code></td>
+<td><code>file</code></td>
+<td>tests stages with synthetic normal, boundary and invalid rows against stated expectations; golden tests with approval</td>
+</tr>
+<tr>
+<td><code>run</code></td>
+<td><code>file</code></td>
+<td>shows what the run reads and writes, asks for approval, runs it bounded and reports the actual result</td>
+</tr>
+<tr>
+<td><code>fix</code></td>
+<td><code>file</code></td>
+<td>diagnoses the problems and proposes focused, validated fixes</td>
+</tr>
+<tr>
+<td><code>review</code></td>
+<td><code>file</code></td>
+<td><code>review_pipeline</code>, then ranks the findings and explains their fixes; changes nothing</td>
+</tr>
+</tbody>
+</table>
+<p>In VS Code chat a prompt is a slash command: <code>/mcp.&lt;server&gt;.review</code>. The prompts are
+generated from the Studio's own (<code>studio/vscode/src/model/askAgent.ts</code>), so both stay
+the same.</p>
+<h2 id="set-up">Set up<a class="headerlink" href="#set-up" title="Permanent link">&para;</a></h2>
+<p><strong>VS Code 1.101+ with the Studio extension</strong> — in a trusted workspace, the extension
+registers the server (<em>Flogo Data Pipeline</em> in <strong>MCP: List Servers</strong>), using the
+engine from the <code>flogoDataPipelineStudio.binaryPath</code> setting or the bundled one.
+Each workspace folder gets a stdio definition with that folder as its working
+directory; multi-root definitions include the folder name and index, which the
+server also reports as its title (<code>FLOGO_DATA_PIPELINE_MCP_TITLE</code>), so VS Code's
+tool picker and server approvals name the folder. No local
+HTTP port or configuration file is needed. Registration does not mean tools are
+enabled or the server is running: use VS Code's native MCP controls to inspect it
+and approve access.</p>
+<p>Open <strong>Flogo Data Pipelines → Design Assistant (Preview)</strong> to create, update,
+validate, test, run, explain, diagnose or review a pipeline in VS Code chat. Each
+task opens a new chat in VS Code's own agent, which has these tools, rather than in
+a Copilot CLI, Codex or cloud agent session (VS Code versions without that command
+use the chat you used last); requests ask the agent to say so and stop when the
+tools are unavailable, not to improvise checks with file reads or commands. The
+Studio starts the folder's server and waits for its tools before sending a request,
+and sends it even before chat has a model: VS Code sets chat up (signing in) or gets
+it ready, then runs it. With MCP servers turned off (<code>chat.mcp.access: none</code>), the
+notification offers <strong>Turn On MCP and Run</strong>.
+Update/Test/Run prompts guide an iterative development cycle: explicit expected
+outputs, scoped source/sink access approval, bounded runs, and inspection of actual
+results before claiming success. These are agent requests, not enforced workflow
+steps. The selected pipeline is
+attached with an absolute path and its workspace folder; unsaved changes require
+saving before handoff. Existing contextual assistant buttons use the same path.
+Runs from the Studio-managed MCP server appear in the Studio's run history (under
+the engine's run id, which their dead-letter rows carry) and in its status bar, and
+golden-test outcomes update Test Explorer from the tool's actual structured result;
+recording new expectations marks checks for rerun, not passed. Results are applied
+once each, in the order they happened, to the pipeline as the workspace names it
+(another letter case or a link to it is the same file). The bridge stores run
+summaries, a failed run's error message (at most 500 characters, credentials in URLs
+and <code>key=value</code> settings masked) and check names/statuses — not rows or the
+connections' secrets — as small files in the extension's private workspace storage,
+deleted once applied; results older than seven days are not applied. Independently
+launched MCP processes do not write Studio events.
+For older VS Code versions or another AI client, use <strong>Copy request for another AI
+client</strong> and <strong>Copy MCP server config</strong>. See the <a href="../studio/#design-assistant-preview">Studio guide</a>.</p>
+<p><strong>Any other MCP client</strong> — run the binary with <code>-mcp</code>:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"flogo-datapipeline"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/path/to/flogo-datapipeline"</span><span class="p">,</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-mcp"</span><span class="p">]</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>(Claude Desktop's <code>claude_desktop_config.json</code>, Cursor's <code>.cursor/mcp.json</code>; for VS
+Code without the extension, <code>.vscode/mcp.json</code> with <code>"servers"</code> instead of
+<code>"mcpServers"</code>.) Pass file paths as absolute paths, or relative to the server's
+working directory.</p>
+<p>The server names itself to clients by its title: <code>FLOGO_DATA_PIPELINE_MCP_TITLE</code>
+when set, otherwise <em>Flogo Data Pipeline (host)</em> with the name of the host it runs
+on. VS Code shows that title, not the name you configured, in its tool picker and
+in <strong>Allow Tools from … in this Session</strong>, so a server you add is not mistaken for
+the Studio's own.</p>
+<h3 id="a-remote-server">A remote server<a class="headerlink" href="#a-remote-server" title="Permanent link">&para;</a></h3>
+<p>The engine speaks MCP over stdio. To use it from another machine or a container,
+run it in the project folder behind an MCP stdio-to-HTTP gateway that requires
+authentication (for example, supergateway's Streamable HTTP transport with an API
+key), and add it to VS Code as an <code>http</code> server whose key comes from a password
+input — never written in the file:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"inputs"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"promptString"</span><span class="p">,</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo-key"</span><span class="p">,</span><span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Flogo Data Pipeline MCP server key"</span><span class="p">,</span><span class="w"> </span><span class="nt">"password"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="p">],</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"servers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nt">"flogo-shared-dev"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://flogo-mcp.example.com/mcp"</span><span class="p">,</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer ${input:flogo-key}"</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="p">}</span>
+</span></code></pre></div>
+<ul>
+<li>The tools read and write the <strong>server's</strong> file system with the server's
+    environment (credentials, connections). Design Assistant requests name the
+    pipeline by its absolute path and, for a server that cannot open it, by its path
+    relative to the workspace folder: mount the project at the same path, or make it
+    the server's working directory.</li>
+<li>Only the Studio's own server reports to the Studio: runs and golden tests through a
+    remote server are not shown in History, the Run view, the status bar or Test
+    Explorer.</li>
+<li>With several Flogo Data Pipeline servers enabled (the Studio's and yours), chat
+    may use any of them, since their tools have the same names: in chat's <strong>Configure
+    Tools</strong>, enable only the one you want. Each tool call shows the server's name.
+    Set <code>FLOGO_DATA_PIPELINE_MCP_TITLE</code> in the server's environment to give it a
+    meaningful title (VS Code shows a changed title after <strong>MCP: Reset Cached Tools</strong>).</li>
+<li>With a wrong key, VS Code may wait, then ask for OAuth client details: press
+    Escape, hover the masked input value in <code>mcp.json</code>, choose <strong>Edit</strong>, enter the
+    right key and restart the server.</li>
+</ul>
+<h2 id="security">Security<a class="headerlink" href="#security" title="Permanent link">&para;</a></h2>
+<p>The server can read any file the user running it can, and <code>run</code>, <code>record_tests</code> and
+<code>run_tests</code> write to the pipeline's sinks with the credentials the pipeline uses
+(environment variables, connections). <code>write_pipeline</code> and <code>deploy_copy</code> write files
+only under the server's working directory (symbolic links followed), and <code>record_tests</code>
+records only for a file there: start the server in the project's folder. <code>describe_pipeline</code> leaves out settings whose names look like
+secrets (<code>dsn</code>, <code>password</code>, <code>token</code>, …), but <code>preview</code> returns data rows: treat
+the assistant as having the same access to the data as you. No result shows a secret of
+the server's environment — the connections' secrets the Studio gives it, and any
+variable whose name says it holds one — the server sends <code>***</code> in its place (see
+<a href="#writing-pipelines">Writing pipelines</a>); a pipeline can still use them, so review
+what a pipeline writes, and where, before approving a run.</p>
+<p>Design Assistant prompts request static inspection first and approval before real-data
+access or writes. These requests are not an enforcement mechanism. Review tool
+permissions in your client. <code>write_pipeline</code> writes validated files directly, not
+to a proposed-diff buffer; golden tests can write to sinks as well as local files.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../reference/studio-commands/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Commands, shortcuts &amp; settings">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Commands, shortcuts & settings
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../guides/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Overview
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Flogo Data Pipeline — an internal prototype · private, not open source
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline" target="_blank" rel="noopener" title="Source on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.action.edit", "content.action.view", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
