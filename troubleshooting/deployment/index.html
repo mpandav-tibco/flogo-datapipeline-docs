@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Fix Build binary and Docker Build failures, connections that fail only in a container, pods that are refused or cannot write, missing secrets, wrong architectures, missing triggers, and REST API errors.">
+        <meta name="description" content="Fix Build App with Pipelines failures, executables for the wrong platform, connections that fail only in a container, properties and secrets in a pod, pods that cannot write or stop too soon, and errors from the pipelines' REST API.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Containers &amp; Kubernetes - Flogo Data Pipeline</title>
+        <title>Builds, containers &amp; Kubernetes - Flogo Data Pipeline</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#containers--kubernetes" class="md-skip">
+        <a href="#builds-containers--kubernetes" class="md-skip">
           Skip to content
         </a>
       
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Containers &amp; Kubernetes
+              Builds, containers &amp; Kubernetes
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -304,20 +304,7 @@
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -329,30 +316,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +341,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +436,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +482,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +510,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +567,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +663,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +684,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +743,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +936,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1115,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1136,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1231,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1259,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1287,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1308,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1361,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1958,19 +1578,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -1981,12 +1599,487 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2034,35 +2127,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2096,12 +2161,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2119,8 +2182,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2206,12 +2269,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2229,8 +2290,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2612,12 +2673,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2635,8 +2694,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3122,12 +3181,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3145,8 +3202,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3232,12 +3289,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3255,8 +3310,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3540,7 +3595,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3674,71 +3729,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3757,19 +3757,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3780,12 +3778,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4071,6 +4069,302 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4103,17 +4397,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4124,12 +4418,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4149,7 +4443,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4298,7 +4592,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4316,7 +4610,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4344,105 +4638,284 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#build-binary-fails" class="md-nav__link">
+  <a href="#build-app-with-pipelines-fails" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Build binary fails
+        Build App with Pipelines fails
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Build App with Pipelines fails">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flogo-3-is-not-installed-its-cli-builds-the-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flogo 3 is not installed: its CLI builds the app.
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#docker-build-fails" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#flogo-could-not-make-the-runtime-form" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Docker Build fails
+        Flogo 3 could not make the app's runtime form: …
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#run-locally-tries-to-pull-the-image" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#the-pipelines-could-not-be-added" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Run locally tries to pull the image
+        The app's pipelines could not be added: …
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#connection-refused-from-a-container" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#flogo-could-not-build-the-app" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Connection refused from a container
+        Flogo 3 could not build &lt;app&gt;: …
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#kafka-from-a-container" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#the-builds-value" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Kafka from a container
+        The build warns that a connection takes the build's value of the app property …
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#a-pod-is-refused-or-cannot-write" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A pod is refused or cannot write
-      
-    </span>
-  </a>
+        
+      </ul>
+    </nav>
   
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-executable-does-not-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The executable does not start
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The executable does not start">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#exec-format-error-in-a-container" class="md-nav__link">
     <span class="md-ellipsis">
       
-        exec format error in a container
+        exec format error
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#in-a-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In a container
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="In a container">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#connection-refused-from-a-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        connection refused from a container
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kafka-from-a-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kafka works on your machine, not from a container
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-file-is-not-found-in-the-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A file is not found in the container
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#files-written-are-gone-after-a-restart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Files written are gone after a restart
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#on-kubernetes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On Kubernetes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="On Kubernetes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#a-secret-is-missing-in-the-pod" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A secret is missing in the pod
+        A password property has no value in the pod
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#the-app-startup-or-shutdown-trigger-is-missing" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#a-property-takes-a-service-address" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The App Startup or Shutdown trigger is missing
+        A property's value looks like tcp://10.0.0.1:5432
       
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#a-pod-is-refused-or-cannot-write" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        permission denied writing a checkpoint, a spool or a file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-pod-is-oomkilled" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The pod is OOMKilled
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-pod-is-killed-while-its-runs-drain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The pod is killed while its runs drain
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#the-pipelines-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The pipelines' REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The pipelines' REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-app-serves-no-v1-api-or-its-probes-fail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The app serves no /v1/… API, or its probes fail
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-api-does-not-list-a-pipeline-or-answers-no-pipeline-registered-for-ref" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The API does not list a pipeline, or answers no pipeline registered for ref
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-v1ready-answers-503" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /v1/ready answers 503
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-rest-api-refuses-a-request" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4452,15 +4925,9 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#a-cronjobs-run-fails" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A CronJob's run fails
-      
-    </span>
-  </a>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -4487,7 +4954,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4564,465 +5031,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5069,7 +5077,7 @@
         <a href="../" class="md-path__link">
           
   <span class="md-ellipsis">
-    Troubleshooting
+    Help
   </span>
 
         </a>
@@ -5088,165 +5096,184 @@
 
 
 
-<h1 id="containers--kubernetes">Containers &amp; Kubernetes<a class="headerlink" href="#containers--kubernetes" title="Permanent link">¶</a></h1>
-<p>The <strong>Package</strong> page's cards stream every step into the <strong>Log</strong> tab (<strong>≡ Log</strong> on a card) and say which
-step failed. Start there.</p>
-<hr>
-<h2 id="build-binary-fails">Build binary fails<a class="headerlink" href="#build-binary-fails" title="Permanent link">¶</a></h2>
-<table>
-<thead>
-<tr>
-<th>Message</th>
-<th>Fix</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>The card asks for <strong>Go 1.26 or later</strong></td>
-<td>Install Go 1.26.10 or later — only building needs it, not running</td>
-</tr>
-<tr>
-<td>A download of the <code>go1.26.10</code> toolchain fails</td>
-<td>Your Go is older and the machine is offline: install Go 1.26.10 or later</td>
-</tr>
-<tr>
-<td><code>dp-build: go.mod not found from / upward</code> (by hand)</td>
-<td>dp-build runs inside the engine's sources — a clone, or the VSIX's <code>extension/media/dp-src</code> — with <code>-f</code> the pipeline's absolute path</td>
-</tr>
-<tr>
-<td>The build fails on a stage of an extension</td>
-<td>The engine must be built with your extensions — see <a href="../../extending/">Extending</a></td>
-</tr>
-</tbody>
-</table>
-<p>The binary is rebuilt only when the pipeline, a connection it binds or the engine changed
-(<code>bin/&lt;pipeline&gt;.build.json</code> records what it was built from).</p>
-<h2 id="docker-build-fails">Docker Build fails<a class="headerlink" href="#docker-build-fails" title="Permanent link">¶</a></h2>
-<ul>
-<li><strong>Docker is not running</strong> — start Docker Desktop (or the daemon); the card says so.</li>
-<li><strong>Your edited Dockerfile</strong> is built as it is: the card says it is yours. <strong>Reset to default</strong> (asked
-  first) writes the Studio's again.</li>
-<li>Build from the <strong>project folder</strong>, which is the build context: <code>docker build -f deploy/&lt;pipeline&gt;.Dockerfile .</code></li>
-</ul>
-<h2 id="run-locally-tries-to-pull-the-image">Run locally tries to pull the image<a class="headerlink" href="#run-locally-tries-to-pull-the-image" title="Permanent link">¶</a></h2>
-<p><code>docker run</code> of an image that is not on this machine tries to pull it, which a registry refuses. <strong>Run
-locally</strong> builds it first — <em>No image orders:dev here yet: building it first</em>. By hand, build before you
-run, or push it to a registry you can pull from.</p>
-<h2 id="connection-refused-from-a-container">Connection refused from a container<a class="headerlink" href="#connection-refused-from-a-container" title="Permanent link">¶</a></h2>
-<p>Inside a container, <strong><code>localhost</code> and <code>127.0.0.1</code> are the container itself</strong>. A database on your machine
-is not there.</p>
-<ul>
-<li><strong>Run locally</strong>: the card names each such connection; <strong>Use host.docker.internal</strong> runs with a <code>docker</code>
-  environment pointing them at your machine (Docker Desktop's name for it; on Linux the Studio adds
-  <code>--add-host=host.docker.internal:host-gateway</code>).</li>
-<li><strong>Kubernetes</strong>: give the connection the database's in-cluster name (<code>postgres.data.svc</code>), through the
-  environment's value (<code>orders-db.host</code>) or the variable <code>ORDERS_DB_HOST</code>. The Package page warns of an
-  environment that leaves a connection on <code>localhost</code>.</li>
-</ul>
-<h2 id="kafka-from-a-container">Kafka from a container<a class="headerlink" href="#kafka-from-a-container" title="Permanent link">¶</a></h2>
-<p>A Kafka client asks a broker for the cluster's addresses, and connects to the address the broker
-<strong>advertises</strong>. A broker on your machine advertising <code>localhost:9092</code> sends the container back to
-itself. Give the broker a listener advertised as <code>host.docker.internal</code> (or its in-cluster name) for
-clients in containers.</p>
-<h2 id="a-pod-is-refused-or-cannot-write">A pod is refused or cannot write<a class="headerlink" href="#a-pod-is-refused-or-cannot-write" title="Permanent link">¶</a></h2>
-<table>
-<thead>
-<tr>
-<th>Symptom</th>
-<th>Cause</th>
-<th>Fix</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>The pod is refused by a namespace enforcing the <em>restricted</em> Pod Security Standard</td>
-<td>An image built by an earlier Studio runs as root</td>
-<td>Build the image again — it runs as <code>nonroot</code> (uid 65532)</td>
-</tr>
-<tr>
-<td><code>permission denied</code> writing a checkpoint, a spool or a file</td>
-<td>The volume is not writable by uid 65532</td>
-<td>Add <code>fsGroup: 65532</code> to the pod's <code>securityContext</code></td>
-</tr>
-<tr>
-<td>Files written vanish when the pod restarts</td>
-<td>They were in the container's own filesystem</td>
-<td>Put checkpoints, spools and file outputs on a volume — or use Redis and object stores</td>
-</tr>
-<tr>
-<td><code>OOMKilled</code></td>
-<td>The memory limit (1 GiB in the Studio's YAML)</td>
-<td>Raise it, or lower what the pipeline holds — see <a href="../runs/#the-engine-runs-out-of-memory">Memory</a></td>
-</tr>
-</tbody>
-</table>
-<p>Relative paths resolve under <code>/home/nonroot</code>, the image's working directory.</p>
-<h2 id="exec-format-error-in-a-container">exec format error in a container<a class="headerlink" href="#exec-format-error-in-a-container" title="Permanent link">¶</a></h2>
-<p>The image holds a binary for another processor: the Package page builds <code>linux-amd64</code>. For arm64 nodes
-(AWS Graviton, Apple silicon clusters), build the binary with <code>GOOS=linux GOARCH=arm64</code> and the image for
-<code>linux/arm64</code> (<code>docker buildx build --platform linux/arm64 …</code>).</p>
-<h2 id="a-secret-is-missing-in-the-pod">A secret is missing in the pod<a class="headerlink" href="#a-secret-is-missing-in-the-pod" title="Permanent link">¶</a></h2>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>… the connection "orders-db" takes its password from ORDERS_DB_PASSWORD, which is not set
+<h1 id="builds-containers--kubernetes">Builds, containers &amp; Kubernetes<a class="headerlink" href="#builds-containers--kubernetes" title="Permanent link">¶</a></h1>
+<p>These problems come from building a Flogo app with its pipelines, and from running it on a server, in a
+container or on Kubernetes. Start with the app's log: the terminal that <strong>Run in Terminal</strong> opened,
+<code>docker logs</code>, or <code>kubectl logs</code>. For an app that runs its flows but none of its pipelines, see
+<a href="../flogo3/#the-built-app-runs-its-flows-but-none-of-its-pipelines">Flogo apps</a>.</p>
+<h2 id="build-app-with-pipelines-fails">Build App with Pipelines fails<a class="headerlink" href="#build-app-with-pipelines-fails" title="Permanent link">¶</a></h2>
+<p><strong>Flogo: Build App with Pipelines…</strong> says why in a notification. <strong>Show Log</strong> opens the <strong>Flogo Data
+Pipeline</strong> output, where each step of the build is logged.</p>
+<h3 id="flogo-3-is-not-installed-its-cli-builds-the-app"><em>Flogo 3 is not installed: its CLI builds the app.</em><a class="headerlink" href="#flogo-3-is-not-installed-its-cli-builds-the-app" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> Flogo's CLI, which comes with the Flogo extension, builds the app. The extension is not installed,
+or not enabled.</p>
+<p><strong>Fix:</strong> install and enable the TIBCO Flogo extension 3.0.2, then build again.</p>
+<h3 id="flogo-could-not-make-the-runtime-form"><em>Flogo 3 could not make the app's runtime form: …</em><a class="headerlink" href="#flogo-could-not-make-the-runtime-form" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> Flogo's CLI first makes the app's runtime form from its flows and triggers, and it could not. Its
+reason follows the message.</p>
+<p><strong>Fix:</strong> fix what the reason names in the app, in Flogo's own editors. Then build again.</p>
+<h3 id="the-pipelines-could-not-be-added"><em>The app's pipelines could not be added: …</em><a class="headerlink" href="#the-pipelines-could-not-be-added" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the engine refused a pipeline as it added it to the app. The reason names the pipeline and the
+stage. Examples: a handler on a trigger the app does not have, a connection that is not found, or a secret
+in clear.</p>
+<p><strong>Fix:</strong> open the pipeline: <strong>Problems</strong> lists the same problem. Or run <code>flogo-datapipeline -validate -f
+pipelines/&lt;name&gt;.fgpipeline</code> in the canvas's <strong>Terminal</strong> tab. See <a href="../design/">Design &amp; validation</a> and
+<a href="../connections/">Connections &amp; connectivity</a>.</p>
+<h3 id="flogo-could-not-build-the-app"><em>Flogo 3 could not build &lt;app&gt;: …</em><a class="headerlink" href="#flogo-could-not-build-the-app" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> Go failed to build the app. The message gives Go's first error, and how many more there are:
+<em>(and 2 more — &lt;app&gt;-build.log in bin)</em>.</p>
+<p><strong>Fix:</strong> click <strong>Show Log</strong>: the output lists each of Go's errors. The whole build log is in the app's
+<code>bin/&lt;app&gt;-build.log</code>.</p>
+<h3 id="the-builds-value">The build warns that a connection <em>takes the build's value of the app property …</em><a class="headerlink" href="#the-builds-value" title="Permanent link">¶</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>warning: pipeline orders: stage source: the connection "conn://db.fgconn" takes the build's value of the app property TLS_ON (tls): the engine needs it to build the connection, so where the app runs a different value of it is not used
 </span></code></pre></div>
-<ul>
-<li>The YAML's <code>&lt;pipeline&gt;-secrets</code> Secret ends the file with <strong>placeholders</strong>: fill them in, or delete
-  that part and create the Secret in the cluster with the same keys.</li>
-<li>The variable's <strong>name</strong> must be the one the message says — <code>&lt;CONNECTION_ID&gt;_&lt;FIELD&gt;</code>. <code>DEPLOY.md</code> and
-  <code>.env.example</code> list them all.</li>
-<li><code>kubectl -n &lt;ns&gt; describe pod &lt;pod&gt;</code> shows the variables the pod gets.</li>
-</ul>
-<div class="admonition warning">
-<p class="admonition-title">Kubernetes service links override connection properties</p>
-<p>Kubernetes gives every pod variables for the Services of its namespace — <code>&lt;SERVICE&gt;_SERVICE_HOST</code>,
-<code>&lt;SERVICE&gt;_PORT=tcp://…</code> and more. A Service named like a connection — <code>orders-db</code> — sets
-<code>ORDERS_DB_PORT=tcp://…</code>, which <strong>overrides the connection's port</strong>. The Studio's YAML sets
-<code>enableServiceLinks: false</code>; do the same in manifests you write.</p>
-</div>
-<h2 id="the-app-startup-or-shutdown-trigger-is-missing">The App Startup or Shutdown trigger is missing<a class="headerlink" href="#the-app-startup-or-shutdown-trigger-is-missing" title="Permanent link">¶</a></h2>
-<p>Released VSIXs are built without TIBCO's Flogo <em>General</em> module, so they lack the <strong>App Startup</strong> and
-<strong>App Shutdown</strong> triggers. Either build the Studio with it (<code>FLOGO_GENERAL_SRC</code>, see
-<a href="../../deployment/#tibco-general-hooks-app-startupshutdown-triggers">Deployment</a>), or start a stream with a
-<strong>timer</strong> that fires once: <code>"trigger": {"kind": "timer", "settings": {"repeating": false}}</code>.</p>
-<h2 id="the-rest-api-refuses-a-request">The REST API refuses a request<a class="headerlink" href="#the-rest-api-refuses-a-request" title="Permanent link">¶</a></h2>
+<p><strong>Why:</strong> the engine needs the value of some connection settings to build the connection, even when an app
+property holds them. Examples are TLS, how it signs in, a schema or a list of brokers. Such a setting
+keeps the value that the build had: the app's default profile's.</p>
+<p><strong>Fix:</strong> give the property the value the app runs with before you build. A different value where the app
+runs is not used for that setting.</p>
+<h2 id="the-executable-does-not-start">The executable does not start<a class="headerlink" href="#the-executable-does-not-start" title="Permanent link">¶</a></h2>
+<h3 id="exec-format-error-in-a-container"><code>exec format error</code><a class="headerlink" href="#exec-format-error-in-a-container" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the executable was built for another processor or operating system.</p>
+<p><strong>Fix:</strong> build again with <strong>Build App with Pipelines…</strong>, and pick where the app runs:</p>
+<table>
+<thead>
+<tr>
+<th>Where it runs</th>
+<th>Pick</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>This computer</td>
+<td><strong>This machine</strong></td>
+</tr>
+<tr>
+<td>Most servers, container images and Kubernetes nodes</td>
+<td><strong>Linux (amd64)</strong></td>
+</tr>
+<tr>
+<td>AWS Graviton, or containers on Apple silicon</td>
+<td><strong>Linux (arm64)</strong></td>
+</tr>
+<tr>
+<td>A Windows server</td>
+<td><strong>Windows (amd64)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>An image must be for the same platform: <code>docker buildx build --platform linux/arm64 …</code> for arm64.</p>
+<h2 id="in-a-container">In a container<a class="headerlink" href="#in-a-container" title="Permanent link">¶</a></h2>
+<h3 id="connection-refused-from-a-container"><em>connection refused</em> from a container<a class="headerlink" href="#connection-refused-from-a-container" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> in a container, <code>localhost</code> and <code>127.0.0.1</code> are the container itself. A database on your machine
+is not there.</p>
+<p><strong>Fix:</strong> put the address in an app property, and set it where the app runs: <code>FLOGO_APP_PROPS_ENV=auto</code>
+and a variable named like the property.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>docker<span class="w"> </span>run<span class="w"> </span>-e<span class="w"> </span><span class="nv">FLOGO_APP_PROPS_ENV</span><span class="o">=</span>auto<span class="w"> </span>-e<span class="w"> </span><span class="nv">DB_HOST</span><span class="o">=</span>host.docker.internal<span class="w"> </span>orders-app:1.0
+</span></code></pre></div>
+<p><code>host.docker.internal</code> is your machine under Docker Desktop. On Linux, add
+<code>--add-host=host.docker.internal:host-gateway</code>. On Kubernetes, use the service's name in the cluster, such
+as <code>postgres.data.svc</code>.</p>
+<h3 id="kafka-from-a-container">Kafka works on your machine, not from a container<a class="headerlink" href="#kafka-from-a-container" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> a Kafka client asks a broker for the cluster's addresses, and connects to the address that the
+broker <strong>advertises</strong>. A broker on your machine that advertises <code>localhost:9092</code> sends the container back
+to itself.</p>
+<p><strong>Fix:</strong> give the broker a listener advertised as <code>host.docker.internal</code>, or as its name in the cluster,
+for clients in containers.</p>
+<h3 id="a-file-is-not-found-in-the-container">A file is not found in the container<a class="headerlink" href="#a-file-is-not-found-in-the-container" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> a relative path starts at the container's working directory, and the file is not in the image.</p>
+<p><strong>Fix:</strong> copy the file into the image, or mount it. See <a href="../runs/#a-file-is-not-found">A file is not found</a>.</p>
+<h3 id="files-written-are-gone-after-a-restart">Files written are gone after a restart<a class="headerlink" href="#files-written-are-gone-after-a-restart" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> they were in the container's own filesystem, which a new container does not have.</p>
+<p><strong>Fix:</strong> put checkpoints, spools and output files on a volume. Or keep them in Redis and object stores.</p>
+<h2 id="on-kubernetes">On Kubernetes<a class="headerlink" href="#on-kubernetes" title="Permanent link">¶</a></h2>
+<h3 id="a-secret-is-missing-in-the-pod">A password property has no value in the pod<a class="headerlink" href="#a-secret-is-missing-in-the-pod" title="Permanent link">¶</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>… takes its password from the app property DPX_POSTGRES_PASSWORD, which has no value
+</span></code></pre></div>
+<p><strong>Why:</strong> the pod does not give the property a value. <code>FLOGO_APP_PROPS_ENV=auto</code> may be missing, the
+variable's name may differ from the property's, or the Secret may lack the key.</p>
+<p><strong>Fix:</strong></p>
+<ol>
+<li>Set <code>FLOGO_APP_PROPS_ENV=auto</code> in the pod.</li>
+<li>Name the variable exactly as the property. Flogo also tries the name with dots as underscores, then in
+   capitals.</li>
+<li>Put the secret in a Kubernetes Secret, and give it to the pod with <code>envFrom</code> or <code>secretKeyRef</code>.</li>
+</ol>
+<p><code>kubectl -n &lt;namespace&gt; describe pod &lt;pod&gt;</code> lists the variables that the pod gets.</p>
+<h3 id="a-property-takes-a-service-address">A property's value looks like <code>tcp://10.0.0.1:5432</code><a class="headerlink" href="#a-property-takes-a-service-address" title="Permanent link">¶</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>… port must be a whole number from 1 to 65535 (a number, or text of one), got "tcp://10.0.0.1:5432" (the value of the app property DB_PORT it is bound to)
+</span></code></pre></div>
+<p><strong>Why:</strong> Kubernetes gives each pod variables for the Services of its namespace. A Service named <code>db</code> sets
+<code>DB_PORT=tcp://…</code> and <code>DB_SERVICE_HOST</code>. With <code>FLOGO_APP_PROPS_ENV=auto</code>, an app property named <code>DB_PORT</code>
+takes that value.</p>
+<p><strong>Fix:</strong> set <code>enableServiceLinks: false</code> in the pod's spec. Or give your properties names that no Service's
+variables have.</p>
+<h3 id="a-pod-is-refused-or-cannot-write"><code>permission denied</code> writing a checkpoint, a spool or a file<a class="headerlink" href="#a-pod-is-refused-or-cannot-write" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the container's user may not write to the volume.</p>
+<p><strong>Fix:</strong> set an <code>fsGroup</code> in the pod's <code>securityContext</code> that the container's user belongs to. Or run the
+container as a user that may write there.</p>
+<h3 id="the-pod-is-oomkilled">The pod is <code>OOMKilled</code><a class="headerlink" href="#the-pod-is-oomkilled" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the app went over the container's memory limit.</p>
+<p><strong>Fix:</strong> raise the limit, or lower what the pipeline holds in memory: see
+<a href="../runs/#the-engine-runs-out-of-memory">The app runs out of memory</a>.</p>
+<h3 id="the-pod-is-killed-while-its-runs-drain">The pod is killed while its runs drain<a class="headerlink" href="#the-pod-is-killed-while-its-runs-drain" title="Permanent link">¶</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>shutdown: 1 of 1 pipeline runs still running after 30s; stopping anyway
+</span></code></pre></div>
+<p><strong>Why:</strong> when the app stops, its runs in flight drain within <code>PIPELINE_SHUTDOWN_TIMEOUT</code> (<code>30s</code> by default).
+Kubernetes kills the pod after <code>terminationGracePeriodSeconds</code>, drained or not.</p>
+<p><strong>Fix:</strong> raise <code>PIPELINE_SHUTDOWN_TIMEOUT</code>, and set <code>terminationGracePeriodSeconds</code> above it. A clean stop
+logs <em>shutdown: 1 in-flight pipeline run(s) ended and closed cleanly</em>.</p>
+<h2 id="the-pipelines-rest-api">The pipelines' REST API<a class="headerlink" href="#the-pipelines-rest-api" title="Permanent link">¶</a></h2>
+<h3 id="the-app-serves-no-v1-api-or-its-probes-fail">The app serves no <code>/v1/…</code> API, or its probes fail<a class="headerlink" href="#the-app-serves-no-v1-api-or-its-probes-fail" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the app serves the pipelines' REST API only where it runs with <code>PIPELINE_API_ADDR</code> set. It has no
+default: unset, the app serves no API. An API on <code>127.0.0.1</code> answers only inside the container.</p>
+<p><strong>Fix:</strong> set <code>PIPELINE_API_ADDR</code> to the address to serve the API on, for example <code>:9080</code>. Set it as a
+variable, or as an app property of that name. Point the probes at that port: <code>GET /v1/health</code> and
+<code>GET /v1/ready</code>. The app's log then says, for <code>:9080</code>:
+<code>Pipeline API   →  http://localhost:9080/v1/pipelines  (ops mode)</code>.</p>
+<h3 id="the-api-does-not-list-a-pipeline-or-answers-no-pipeline-registered-for-ref">The API does not list a pipeline, or answers <em>no pipeline registered for ref</em><a class="headerlink" href="#the-api-does-not-list-a-pipeline-or-answers-no-pipeline-registered-for-ref" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the built app's API lists and runs only the pipelines that have a trigger handler. A pipeline
+that no trigger starts is not in it, so <code>POST …/run</code> answers <code>404</code> for it.</p>
+<p><strong>Fix:</strong> give the pipeline a trigger: <strong>＋ Add Trigger</strong> on its canvas. Then build the app again with
+<strong>Build App with Pipelines…</strong>. See <a href="../../guides/triggers/">Start a pipeline from a trigger</a>.</p>
+<h3 id="get-v1ready-answers-503"><code>GET /v1/ready</code> answers <code>503</code><a class="headerlink" href="#get-v1ready-answers-503" title="Permanent link">¶</a></h3>
+<p><strong>Why:</strong> the app is stopping, on <code>SIGTERM</code> for example. Its runs in flight drain, and the readiness probe
+answers <code>503</code> meanwhile, so that no more work is sent to it.</p>
+<p><strong>Fix:</strong> none: this is expected while the app stops. See <a href="../../guides/deploy/">Deploy the app</a>.</p>
+<h3 id="the-rest-api-refuses-a-request">The REST API refuses a request<a class="headerlink" href="#the-rest-api-refuses-a-request" title="Permanent link">¶</a></h3>
 <table>
 <thead>
 <tr>
 <th>Status</th>
-<th>Cause</th>
+<th>Why</th>
 <th>Fix</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>401</code></td>
-<td><code>DP_API_TOKEN</code> is set and the request has no matching credential</td>
-<td>Send <code>Authorization: Bearer &lt;token&gt;</code> or <code>X-Api-Key: &lt;token&gt;</code></td>
+<td><code>401</code>, <em>missing or invalid API credential</em></td>
+<td><code>DP_API_TOKEN</code> is set, and the request has no matching credential</td>
+<td>Send <code>Authorization: Bearer &lt;token&gt;</code>, or <code>X-Api-Key: &lt;token&gt;</code></td>
 </tr>
 <tr>
-<td><code>403</code></td>
-<td>An action (run, cancel, suspend, log level) in <strong>ops</strong> mode without a token configured</td>
-<td>Set <code>DP_API_TOKEN</code> on the engine — ops mode refuses actions without one</td>
+<td><code>403</code>, <em>in ops mode, actions (run, cancel, suspend, resume, the log level) need a token set on the engine</em></td>
+<td>An action in <strong>ops</strong> mode, with no token set</td>
+<td>Set <code>DP_API_TOKEN</code> where the app runs, and send it with the request</td>
 </tr>
 <tr>
-<td><code>404</code>, <code>"code": "not_served"</code></td>
-<td>A design-time endpoint (preview, introspect, schedule/next) in <strong>ops</strong> mode</td>
-<td>Expected off loopback; use the Studio, or an engine on <code>127.0.0.1</code></td>
+<td><code>404</code>, <code>"code": "not_served"</code>, <em>… is a design-time endpoint, not served in ops mode</em></td>
+<td>A design-time endpoint, such as a preview, in <strong>ops</strong> mode</td>
+<td>Expected beyond loopback. Use the Studio for design work</td>
 </tr>
 <tr>
-<td><code>409</code>, <code>"code": "run_in_flight"</code></td>
+<td><code>409</code>, <code>"code": "run_in_flight"</code>, <em>run … is already in flight</em></td>
 <td>A run with that <code>runId</code> is still going</td>
-<td>Wait for it (<code>GET …/run/{runId}</code>), or use another id</td>
+<td>Wait for it: <code>GET …/run/{runId}</code>. Or use another run id</td>
 </tr>
 </tbody>
 </table>
-<p>The probes <code>GET /v1/health</code> and <code>GET /v1/ready</code> never need a token. See <a href="../../rest-api/">REST API</a> and
-<a href="../../rest-api/#errors">Errors</a>.</p>
-<h2 id="a-cronjobs-run-fails">A CronJob's run fails<a class="headerlink" href="#a-cronjobs-run-fails" title="Permanent link">¶</a></h2>
-<p>The Studio's CronJob runs <code>-once</code> with <code>backoffLimit: 0</code> and <code>concurrencyPolicy: Forbid</code>: a run that
-ends <code>partial</code> (exit <code>2</code>) or <code>failed</code> (exit <code>1</code>) fails its Job, which is <strong>not retried</strong>, and a schedule
-that fires while the last Job runs is skipped. Read the Job's log: <code>kubectl -n &lt;ns&gt; logs job/&lt;job&gt;</code>. To
-retry by hand and resume, give the new Job the same run id (<code>DP_RUN_ID</code>) — see
-<a href="../../deployment/#kubernetes">Deployment</a>.</p>
+<p>The probes <code>GET /v1/health</code> and <code>GET /v1/ready</code> never need a token. See <a href="../../rest-api/">REST API</a> and its
+<a href="../../rest-api/#modes">modes</a>.</p>
 
 
 
@@ -5304,13 +5331,13 @@ retry by hand and resume, give the new Job the same run id (<code>DP_RUN_ID</cod
         
         
           
-          <a href="../flogo3/" class="md-footer__link md-footer__link--next" aria-label="Next: Flogo 3 apps">
+          <a href="../flogo3/" class="md-footer__link md-footer__link--next" aria-label="Next: Flogo apps">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Flogo 3 apps
+                Flogo apps
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5345,7 +5372,7 @@ retry by hand and resume, give the new Job the same run id (<code>DP_RUN_ID</cod
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5364,7 +5391,7 @@ retry by hand and resume, give the new Job the same run id (<code>DP_RUN_ID</cod
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

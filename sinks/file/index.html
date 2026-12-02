@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Write CSV, TSV, JSON Lines, Parquet, Avro or a template's text to a local file, a folder, Amazon S3, Google Cloud Storage, Azure Data Lake or an SFTP server.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>File - Flogo Data Pipeline</title>
+        <title>File sink - Flogo Data Pipeline</title>
       
     
     
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              File
+              File sink
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2166,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2194,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2281,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2611,22 +2678,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2706,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3126,20 +3188,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3157,8 +3216,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3263,6 +3322,17 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#add-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add it
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#settings" class="md-nav__link">
@@ -3431,10 +3501,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#on-resume" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On resume
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#a-run-of-no-row" class="md-nav__link">
     <span class="md-ellipsis">
       
         A run of no row
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Messages
       
     </span>
   </a>
@@ -3492,12 +3584,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3515,8 +3605,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3800,7 +3890,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3934,71 +4024,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -4009,27 +4044,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -4040,12 +4076,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4331,6 +4367,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4358,19 +4696,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4381,12 +4717,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4406,7 +4742,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4546,7 +4882,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4574,7 +4910,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4651,465 +4987,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5152,11 +5029,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5194,26 +5097,69 @@
 
 
 <h1 id="file-sink--file">File sink — <code>file</code><a class="headerlink" href="#file-sink--file" title="Permanent link">¶</a></h1>
-<p>Writes files of a format to a store: one local file (<code>store: local</code>, the default), the objects of a
-key in a local directory (<code>dir</code>), an object store or an SFTP server (<code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>: the
-type of the <a href="../../connections/">connection</a> the stage binds). The store alone decides how the files
-are written, the format what each holds. Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/sink/file/file.go"><code>sink/file</code></a>: one
-local file is written by the writer of its format, the objects of a key by the key-mode writer of
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/sink/objstore/sink.go"><code>sink/objstore</code></a> — date macros, a <code>{column}</code> partition, rolls, manifests,
-a durable spool —, which writes each object with that writer.</p>
-<ul>
-<li><strong>Writes:</strong> one local file at <code>path</code>; or the objects its <code>key</code> names, each written by its <code>format</code></li>
-<li><strong>On resume</strong> (<a href="../../delivery-guarantees/">delivery guarantees</a>): one local file of <code>csv</code>, <code>tsv</code> or <code>jsonlines</code> is cut back to the checkpoint and continued — <strong>exactly once</strong>; of <code>parquet</code>, <code>avro</code> or a <code>template</code>, written whole — <strong>reprocess</strong>; the objects of a key are published when the sink closes — <strong>reprocess</strong> —, or at every checkpoint when they roll — <strong>at least once</strong></li>
-<li><strong>Dead-letter queue:</strong> a local text file keeps every run's rows (<code>append</code> on by default)</li>
-</ul>
-<p><em>In the Studio: <strong>File</strong> under <strong>Sinks</strong> in the component palette. Dropped on the canvas, it asks where the files go, in one pick: a local file, a local folder, a storage or SFTP connection of the workspace, or a new connection. Its <strong>Format</strong> is a dropdown of the formats a file sink writes, showing the settings of the one chosen.</em></p>
-<p><em>Its messages</em> — <code>-validate</code>'s and Problems', an error opening it, the reason of a row it refused in the
-dead-letter queue — name it as the file sink in its
-store, of its format: <code>file sink (local, parquet): row 0, column "unit_price": "n/a" is not a float</code>. One in a store a connection gives that binds none says so:
-<code>file sink (gcs, csv): it has no connection — bind a Google Cloud Storage connection …</code>.</p>
+<p>Writes files of a format to a store: one local file, or the objects of a key in a local folder, an
+object store or an SFTP server. The store decides how the files are written, the format what each
+holds.</p>
+<!-- shot: The File sink just added on the canvas: the quick pick "Where the file sink's files are", listing Local file, Local folder, the app's storage and SFTP connections, and New connection… -->
+
+<h2 id="add-it">Add it<a class="headerlink" href="#add-it" title="Permanent link">¶</a></h2>
+<ol>
+<li>Click the output dot of the last stage's card, and pick <strong>File</strong> under <strong>Sink</strong>. Or drag it from
+   the palette's <strong>Sinks</strong> tab onto the canvas, and drag a link to it.</li>
+<li>Pick where the files go: <strong>Local file</strong>, <strong>Local folder</strong>, one of the app's storage or SFTP
+   connections, or <strong>New connection…</strong>. Dismissed, the sink writes a local file.</li>
+<li>In the inspector's <strong>Config</strong> tab, pick the <strong>Format</strong>. Then set the <strong>File path</strong> of a local
+   file, or the <strong>Key template</strong> of the objects.</li>
+<li>In the panel's <strong>Preview Data</strong> tab, click <strong>▷ Preview Sample</strong>. Its last hop,
+   <strong>Pipeline output</strong>, shows the rows the sink gets. A preview writes nothing.</li>
+<li>Click <strong>▷ Run</strong>. Then <strong>▤ See what was written</strong> in the inspector shows the rows written: any
+   format but <code>template</code>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#settings">Settings</a></td>
+<td>The store, the format and the connection</td>
+</tr>
+<tr>
+<td><a href="#store-local">Store <code>local</code></a> · <a href="#store-dir">Store <code>dir</code></a></td>
+<td>One local file, or the keys of a local folder</td>
+</tr>
+<tr>
+<td><a href="#keys--stores-dir-s3-gcs-adls-sftp">Keys</a></td>
+<td>The keys of every store but <code>local</code>: rolls, manifests, the spool</td>
+</tr>
+<tr>
+<td><a href="#store-s3--given-by-the-connection">Stores <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></a></td>
+<td>What each store's connection gives</td>
+</tr>
+<tr>
+<td><a href="#formats">Formats</a></td>
+<td>Each format's own settings</td>
+</tr>
+<tr>
+<td><a href="#on-resume">On resume</a></td>
+<td>What a run resumed from a checkpoint writes</td>
+</tr>
+<tr>
+<td><a href="#a-run-of-no-row">A run of no row</a></td>
+<td>What a run that writes nothing leaves</td>
+</tr>
+<tr>
+<td><a href="#messages">Messages</a> · <a href="#example">Example</a></td>
+<td>How errors name the sink; a sink node's settings</td>
+</tr>
+</tbody>
+</table>
 <h2 id="settings">Settings<a class="headerlink" href="#settings" title="Permanent link">¶</a></h2>
-<p><code>store</code> and <code>format</code> come first: what else a file sink takes is its store's and its format's, below.
-A setting of another store or format is said by <code>-validate</code> and in the Studio, and ignored.</p>
+<p><code>store</code> and <code>format</code> come first. Every other setting is its store's or its format's, below. A
+setting of another store or format is ignored: <code>-validate</code> and the Studio say so.</p>
 <table>
 <thead>
 <tr>
@@ -5230,26 +5176,26 @@ A setting of another store or format is said by <code>-validate</code> and in th
 <td>string</td>
 <td><code>local</code></td>
 <td style="text-align: center;">—</td>
-<td>Where the files go: <code>local</code> (one file at <code>path</code>), <code>dir</code> (the objects of <code>key</code> under a local directory), <code>s3</code>, <code>gcs</code>, <code>adls</code> or <code>sftp</code> (an object store or an SFTP server). Bound to a <a href="../../connections/">connection</a>, the store is the connection's type: leave it out, or write that type — another is refused, as is a connection on <code>local</code> or <code>dir</code>, which bind none.</td>
+<td>Where the files go: <code>local</code> (one file at <code>path</code>), <code>dir</code> (the objects of <code>key</code> under a local directory), <code>s3</code>, <code>gcs</code>, <code>adls</code> or <code>sftp</code> (an object store or an SFTP server). Bound to a <a href="../../connections/#bind-on-a-stage">connection</a>, the store is the connection's type: leave it out, or write that type. Another type is refused, as is a connection on <code>local</code> or <code>dir</code>, which bind none.</td>
 </tr>
 <tr>
 <td><code>format</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>What each file holds: <code>csv</code>, <code>tsv</code> (CSV whose delimiter is a tab), <code>jsonlines</code>, <code>parquet</code>, <code>avro</code> or <code>template</code> (text a Go template renders) — <a href="#formats">the formats</a> below, each with settings of its own; or a plugin's format (<a href="../../extending/">extending</a>). A type that writes no file (<code>jdbc</code>, <code>kafka</code>, <code>rest</code>, <code>null</code>) is refused.</td>
+<td>What each file holds: <code>csv</code>, <code>tsv</code> (CSV whose delimiter is a tab), <code>jsonlines</code>, <code>parquet</code>, <code>avro</code> or <code>template</code> (text a Go template renders). Each has settings of its own: see <a href="#formats">Formats</a>. A plugin's format works too (<a href="../../extending/">Extending</a>). A type that writes no file (<code>jdbc</code>, <code>kafka</code>, <code>rest</code>, <code>null</code>) is refused.</td>
 </tr>
 <tr>
 <td><code>connection</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;"><code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></td>
-<td>The <a href="../../connections/">connection</a> of the store, by name: an S3, GCS, ADLS or SFTP one. It gives the store's settings below — where it is and how it signs in (<a href="../../connections/#what-each-connection-gives-a-stage">What each connection gives a stage</a>) — and the store itself. None of them reaches the format's settings, so neither its errors nor its logs.</td>
+<td>The app's <a href="../../connections/#bind-on-a-stage">connection</a> of the store, by its file: <code>conn://lake.fgconn</code>. An S3, GCS, ADLS or SFTP one. It gives the store, and the store's settings below: where it is and how it signs in. None of them reaches the format's settings, so neither its errors nor its logs. The engine also finds a connection by its name alone, <code>"connection": "lake"</code>, but the Studio does not: write its file.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="store-local">Store <code>local</code><a class="headerlink" href="#store-local" title="Permanent link">¶</a></h3>
-<p>One file on the engine's disk (or a mounted share), written by the writer of its format.</p>
+<p>One file on the engine's disk, or on a mounted share, written by the writer of its format.</p>
 <table>
 <thead>
 <tr>
@@ -5266,13 +5212,13 @@ A setting of another store or format is said by <code>-validate</code> and in th
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>The file to write (parent directories are created); of a <code>template</code>, itself a Go template over the rows. A <code>${NAME}</code> in it is an environment variable; <code>${date}</code> is written as is — date and run macros are for keys.</td>
+<td>The file to write. Parent directories are created. A relative path starts at the folder the app runs in. In the Studio, that is the workspace folder: the app's folder when you open the app itself. Of a <code>template</code>, <code>path</code> is itself a Go template over the rows. <code>$property[NAME]</code> in it is an app property, <code>${NAME}</code> an environment variable. <code>${date}</code> is written as is: date and run macros are for keys.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="store-dir">Store <code>dir</code><a class="headerlink" href="#store-dir" title="Permanent link">¶</a></h3>
-<p>A directory on the engine's disk (or a mounted share), written like a bucket: the objects of <code>key</code>
-under <code>dir</code>, each written whole under a temporary name and moved into place.</p>
+<p>A directory on the engine's disk, or on a mounted share, written like a bucket. Each object of <code>key</code>
+under <code>dir</code> is written whole under a temporary name, then moved into place.</p>
 <table>
 <thead>
 <tr>
@@ -5294,8 +5240,9 @@ under <code>dir</code>, each written whole under a temporary name and moved into
 </tbody>
 </table>
 <h3 id="keys--stores-dir-s3-gcs-adls-sftp">Keys — stores <code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code><a class="headerlink" href="#keys--stores-dir-s3-gcs-adls-sftp" title="Permanent link">¶</a></h3>
-<p>Every store but <code>local</code> writes the objects its <code>key</code> names: <a href="stores/#key-template-macros">key macros</a>,
-a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#single-vs-partitioned-vs-rolling">single, partitioned, rolling</a>).</p>
+<p>Every store but <code>local</code> writes the objects its <code>key</code> names. See
+<a href="stores/#key-template-macros">key macros</a>, and
+<a href="stores/#single-vs-partitioned-vs-rolling">single, partitioned and rolling objects</a>.</p>
 <table>
 <thead>
 <tr>
@@ -5312,68 +5259,69 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>Destination object-key template (macros below).</td>
+<td>The object-key template: <a href="stores/#key-template-macros">key macros</a>.</td>
 </tr>
 <tr>
 <td><code>rollMaxBytes</code></td>
 <td>int</td>
 <td><code>0</code></td>
 <td style="text-align: center;">—</td>
-<td>Roll (close + upload) the object at this size. <code>0</code> = no size roll. A Parquet object's size is told without ending its row group in progress — its rows at the bytes per row written so far — so its row groups keep <code>rowGroupSize</code> rows (but an object's last, which the roll ends, and the run's first batch, written to learn its size: once a run for each partition key, whatever the checkpoints). A compressed CSV or JSON Lines object's size is the bytes compressed so far: up to a compression block of its rows (about 64 KiB for gzip, 128 KiB for zstd) is still in the compressor, so it rolls up to that block's compressed size later.</td>
+<td>Roll (close and upload) the object at this size. <code>0</code>: no size roll. A Parquet object's size is told without ending its row group in progress, from the bytes per row written so far. So its row groups keep <code>rowGroupSize</code> rows, but for an object's last, which the roll ends, and the run's first batch, written to learn its size: once a run for each partition key. A compressed CSV or JSON Lines object's size is the bytes compressed so far. Up to a compression block of its rows (about 64 KiB for gzip, 128 KiB for zstd) is still in the compressor, so it rolls up to that block's compressed size later.</td>
 </tr>
 <tr>
 <td><code>rollMaxSeconds</code></td>
 <td>int</td>
 <td><code>0</code></td>
 <td style="text-align: center;">—</td>
-<td>Roll the object at this age (seconds). <code>0</code> = no time roll.</td>
+<td>Roll the object at this age, in seconds. <code>0</code>: no time roll.</td>
 </tr>
 <tr>
 <td><code>manifest</code></td>
 <td>bool</td>
 <td><code>true</code></td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks: a <code>&lt;key&gt;.manifest.json</code> sidecar for each rolled object (record count, bytes, open and close times), for auditing; the <a href="../../sources/file/">file source</a> skips them. <code>false</code> = none: one PUT for an object instead of two — half the requests of small objects.</td>
+<td>Rolling sinks: a <code>&lt;key&gt;.manifest.json</code> sidecar for each rolled object (record count, bytes, open and close times), for auditing. The <a href="../../sources/file/">file source</a> skips them. <code>false</code>: none, so one PUT for an object instead of two: half the requests of small objects.</td>
 </tr>
 <tr>
 <td><code>backgroundUploads</code></td>
 <td>int</td>
 <td><code>4</code></td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks without a spool: objects uploaded in the background at once — a rolled object is closed, uploaded and its manifest written while the next ones are written, instead of the write waiting for its upload (a partitioned sink's keys share them; the <a href="stores/#durable-spool-rolling">spool</a> uploads 4 at once too). A flush (a checkpoint) and <code>Close</code> still wait for every upload. Over a slow link more uploads at once send faster — to S3 from a laptop, 100 objects of 2 MiB took 88 s instead of 315, four of 64 MiB 30 s instead of 50. Each holds its temp file until uploaded (so up to this many objects of <code>rollMaxBytes</code> on local disk), and objects may land out of their <code>{seq}</code> order. <code>0</code> = upload each object as it rolls, before the write returns.</td>
+<td>Rolling sinks without a spool: objects uploaded in the background at once. A rolled object is closed and uploaded, with its manifest, while the next ones are written. The keys of a partitioned sink share them, and the <a href="stores/#durable-spool-rolling">spool</a> uploads 4 at once too. A flush (a checkpoint) and the close still wait for every upload. Over a slow link, more uploads at once send faster: to S3 from a laptop, 100 objects of 2 MiB took 88 s instead of 315, and four of 64 MiB 30 s instead of 50. Each holds its temporary file until uploaded, so up to this many objects of <code>rollMaxBytes</code> are on local disk. Objects may land out of their <code>{seq}</code> order. <code>0</code>: upload each object as it rolls, before the write returns.</td>
 </tr>
 <tr>
 <td><code>spoolDir</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks only: durable local spool directory (see <a href="stores/#durable-spool-rolling">Durable spool</a>). Empty or <code>none</code> = no spool: upload synchronously at each flush (use <code>none</code> when the value comes from a property, because resolvers treat an empty value as unset).</td>
+<td>Rolling sinks only: a durable local spool directory (see <a href="stores/#durable-spool-rolling">Durable spool</a>). Empty or <code>none</code>: no spool, so each flush uploads before it returns. Write <code>none</code> when the value comes from a property: an empty value counts as unset.</td>
 </tr>
 <tr>
 <td><code>spoolMaxBytes</code></td>
 <td>int</td>
 <td><code>5368709120</code></td>
 <td style="text-align: center;">—</td>
-<td>Spool capacity (bytes of sealed, not-yet-uploaded objects). When full, flushes fail (back-pressure) until uploads catch up.</td>
+<td>Spool capacity: bytes of sealed objects not uploaded yet. When it is full, flushes fail (back-pressure) until uploads catch up.</td>
 </tr>
 <tr>
 <td><code>spoolMinFreePercent</code></td>
 <td>int</td>
 <td><code>20</code></td>
 <td style="text-align: center;">—</td>
-<td>While uploads are failing (a backlog builds up), stop growing the spool when the filesystem has less free space than this percentage. Checked once per checkpoint. While uploads succeed, a low disk alone does not stop checkpoints, because sealed objects leave the disk within seconds. Flushes then fail (back-pressure) instead of driving the node into DiskPressure, where kubelet evicts pods (default thresholds: 10% nodefs, 15% imagefs). <code>0</code> disables the check. Linux/macOS.</td>
+<td>While uploads fail and a backlog builds up, stop growing the spool when the filesystem has less free space than this percentage. Checked once per checkpoint. While uploads succeed, a low disk alone does not stop checkpoints: sealed objects leave the disk within seconds. Flushes then fail (back-pressure) instead of driving the node into DiskPressure, where kubelet evicts pods (default thresholds: 10% nodefs, 15% imagefs). <code>0</code> turns the check off. Linux and macOS.</td>
 </tr>
 <tr>
 <td><code>spoolCloseWaitSeconds</code></td>
 <td>int</td>
 <td><code>10</code></td>
 <td style="text-align: center;">—</td>
-<td>On sink close, how long to wait for the spool to finish uploading. Whatever remains stays on disk and is uploaded by the next process.</td>
+<td>When the sink closes, how long to wait for the spool to finish uploading. What remains stays on disk, and the next process uploads it.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="store-s3--given-by-the-connection">Store <code>s3</code> — given by the connection<a class="headerlink" href="#store-s3--given-by-the-connection" title="Permanent link">¶</a></h3>
-<p>Amazon S3, or an S3-compatible store (MinIO, LocalStack). Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/objstore/s3/store.go"><code>objstore/s3</code></a>.</p>
+<p>Amazon S3, or an S3-compatible store (MinIO, LocalStack). The connection's TLS and checksum settings
+are on <a href="stores/#s3-keys">S3 keys</a>.</p>
 <table>
 <thead>
 <tr>
@@ -5397,7 +5345,7 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td><code>us-east-1</code></td>
 <td style="text-align: center;">given by the connection</td>
-<td>AWS region. With <code>auth</code> set (a connection always sets it), empty is the environment's (<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>.</td>
+<td>AWS region. With <code>auth</code> set, which a connection always sets, empty is the environment's (<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>.</td>
 </tr>
 <tr>
 <td><code>endpoint</code></td>
@@ -5418,21 +5366,21 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>inferred</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How the store signs in: <code>default</code>, <code>keys</code>, <code>assumeRole</code>, <code>webIdentity</code>, <code>profile</code> or <code>anonymous</code> — see <a href="stores/#signing-in-s3">Signing in</a>.</td>
+<td>How the store signs in: <code>default</code>, <code>keys</code>, <code>assumeRole</code>, <code>webIdentity</code>, <code>profile</code> or <code>anonymous</code>. See <a href="stores/#signing-in-s3">Signing in</a>.</td>
 </tr>
 <tr>
 <td><code>accessKeyIdEnv</code> / <code>secretAccessKeyEnv</code> / <code>sessionTokenEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var names</strong> holding credentials.</td>
+<td>The names of the environment variables that hold the credentials.</td>
 </tr>
 <tr>
 <td><code>accessKeyId</code> / <code>secretAccessKey</code> / <code>sessionToken</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The credentials inline — a connection gives them this way, as <code>${ENV}</code> placeholders in a deploy copy.</td>
+<td>The credentials themselves. The connection gives them so: encrypted in the connection, or from a password app property.</td>
 </tr>
 <tr>
 <td><code>roleArn</code></td>
@@ -5460,14 +5408,14 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>number</td>
 <td>900</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How long the role's credentials last, 900–43200 seconds; they are renewed before they expire.</td>
+<td>How long the role's credentials last, 900–43200 seconds. They are renewed before they expire.</td>
 </tr>
 <tr>
 <td><code>webIdentityTokenFile</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The file holding the OIDC token the role trusts (<code>webIdentity</code>).</td>
+<td>The file that holds the OIDC token the role trusts (<code>webIdentity</code>).</td>
 </tr>
 <tr>
 <td><code>profile</code></td>
@@ -5488,7 +5436,7 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>int</td>
 <td><code>5</code></td>
 <td style="text-align: center;">—</td>
-<td>S3: an object is uploaded from its temp file in parts of about this many MiB, read from the file as they are sent (none held in memory), as even as can be (at least 5, the least S3 allows; an object of one part is a single PUT). Over a slow or uneven link smaller parts send faster — the slowest connection holds back only a part: 207 MiB went in parts of 5 MiB at 8.6 MiB/s, of 14 MiB at 7.4 — and larger parts take fewer requests. A single object, sent while it is written, goes in parts of 5 MiB (<a href="stores/#uploaded-while-written">uploaded while written</a>).</td>
+<td>S3: an object is uploaded from its temporary file in parts of about this many MiB, read from the file as they are sent, none held in memory. The parts are as even as can be, at least 5 MiB, the least S3 allows. An object of one part is a single PUT. Over a slow or uneven link smaller parts send faster, as the slowest connection holds back only a part: 207 MiB went at 8.6 MiB/s in parts of 5 MiB, at 7.4 in parts of 14. Larger parts take fewer requests. A single object, sent while it is written, goes in parts of 5 MiB (<a href="stores/#uploaded-while-written">Uploaded while written</a>).</td>
 </tr>
 <tr>
 <td><code>uploadConcurrency</code></td>
@@ -5500,7 +5448,7 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 </tbody>
 </table>
 <h3 id="store-gcs--given-by-the-connection">Store <code>gcs</code> — given by the connection<a class="headerlink" href="#store-gcs--given-by-the-connection" title="Permanent link">¶</a></h3>
-<p>Google Cloud Storage. Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/objstore/gcs/store.go"><code>objstore/gcs</code></a>.</p>
+<p>Google Cloud Storage.</p>
 <table>
 <thead>
 <tr>
@@ -5524,14 +5472,14 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding the path to the service-account JSON. Naming <code>GOOGLE_APPLICATION_CREDENTIALS</code> itself (the Studio's default) leaves its file to Application Default Credentials, which take any kind they know. Without it (or <code>credentialsJson</code>), Application Default Credentials (Workload Identity, <code>gcloud auth</code>, any kind of credentials in <code>GOOGLE_APPLICATION_CREDENTIALS</code>).</td>
+<td>The name of the environment variable that holds the path to the service-account JSON. Naming <code>GOOGLE_APPLICATION_CREDENTIALS</code> itself leaves its file to Application Default Credentials, which take any kind they know. Without it or <code>credentialsJson</code>: Application Default Credentials (Workload Identity, <code>gcloud auth</code>, any kind of credentials in <code>GOOGLE_APPLICATION_CREDENTIALS</code>).</td>
 </tr>
 <tr>
 <td><code>credentialsJson</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service-account JSON inline — a connection gives it this way. Either option takes a service-account key only: other kinds of credentials (an external account's, a user's) are refused — they are Application Default Credentials' (in <code>GOOGLE_APPLICATION_CREDENTIALS</code>, named in <code>credentialsFileEnv</code> or not).</td>
+<td>The service-account JSON itself: the connection gives it so. Either setting takes a service-account key only. Other kinds of credentials, an external account's or a user's, are refused: they are Application Default Credentials' (in <code>GOOGLE_APPLICATION_CREDENTIALS</code>, named in <code>credentialsFileEnv</code> or not).</td>
 </tr>
 <tr>
 <td><code>endpoint</code></td>
@@ -5543,7 +5491,7 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 </tbody>
 </table>
 <h3 id="store-adls--given-by-the-connection">Store <code>adls</code> — given by the connection<a class="headerlink" href="#store-adls--given-by-the-connection" title="Permanent link">¶</a></h3>
-<p>Azure Data Lake Storage Gen2. Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/objstore/adls/store.go"><code>objstore/adls</code></a>.</p>
+<p>Azure Data Lake Storage Gen2.</p>
 <table>
 <thead>
 <tr>
@@ -5574,42 +5522,42 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>inferred</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How it signs in (<a href="stores/#signing-in-adls">Signing in (ADLS)</a>): <code>default</code> (the Azure default credentials: workload identity, a managed identity, the environment, the Azure CLI), <code>workloadIdentity</code>, <code>managedIdentity</code>, <code>clientSecret</code>, <code>clientCertificate</code>, <code>sas</code>, <code>accountKey</code>, <code>cli</code> or <code>anonymous</code>. Unset: as the settings say — a SAS token or account key, else the default credentials.</td>
+<td>How it signs in (<a href="stores/#signing-in-adls">Signing in (ADLS)</a>): <code>default</code> (the Azure default credentials: workload identity, a managed identity, the environment, the Azure CLI), <code>workloadIdentity</code>, <code>managedIdentity</code>, <code>clientSecret</code>, <code>clientCertificate</code>, <code>sas</code>, <code>accountKey</code>, <code>cli</code> or <code>anonymous</code>. Unset: as the settings say, a SAS token or an account key, else the default credentials.</td>
 </tr>
 <tr>
 <td><code>sasTokenEnv</code> / <code>accountKeyEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var names</strong> holding the SAS token / account key.</td>
+<td>The names of the environment variables that hold the SAS token and the account key.</td>
 </tr>
 <tr>
 <td><code>sasToken</code> / <code>accountKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The SAS token or account key inline — a connection gives them this way (a SAS token without a <code>sig=</code> signature is used as an account key).</td>
+<td>The SAS token or the account key itself: the connection gives them so. A SAS token without a <code>sig=</code> signature is used as an account key.</td>
 </tr>
 <tr>
 <td><code>tenantId</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's Microsoft Entra tenant; <code>workloadIdentity</code>: empty takes <code>AZURE_TENANT_ID</code>.</td>
+<td>The service principal's Microsoft Entra tenant. <code>workloadIdentity</code>: empty takes <code>AZURE_TENANT_ID</code>.</td>
 </tr>
 <tr>
 <td><code>clientId</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's application ID; <code>managedIdentity</code>: a user-assigned identity's client ID (empty: the system-assigned one); <code>workloadIdentity</code>: empty takes <code>AZURE_CLIENT_ID</code>.</td>
+<td>The service principal's application ID. <code>managedIdentity</code>: a user-assigned identity's client ID, empty for the system-assigned one. <code>workloadIdentity</code>: empty takes <code>AZURE_CLIENT_ID</code>.</td>
 </tr>
 <tr>
 <td><code>clientSecret</code> / <code>clientSecretEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's client secret, inline (usually <code>${ENV}</code>) or the <strong>env var name</strong> holding it.</td>
+<td>The service principal's client secret itself, or the name of the environment variable that holds it.</td>
 </tr>
 <tr>
 <td><code>clientCertificatePath</code></td>
@@ -5623,7 +5571,7 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The certificate's password, inline or the <strong>env var name</strong> holding it.</td>
+<td>The certificate's password itself, or the name of the environment variable that holds it.</td>
 </tr>
 <tr>
 <td><code>federatedTokenFile</code></td>
@@ -5642,7 +5590,8 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 </tbody>
 </table>
 <h3 id="store-sftp--given-by-the-connection">Store <code>sftp</code> — given by the connection<a class="headerlink" href="#store-sftp--given-by-the-connection" title="Permanent link">¶</a></h3>
-<p>An SFTP server, written like a bucket: the keys are paths under <code>basePath</code>, each written under a hidden temporary name and renamed into place. Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/objstore/sftp/store.go"><code>objstore/sftp</code></a>.</p>
+<p>An SFTP server, written like a bucket. The keys are paths under <code>basePath</code>. Each is written under a
+hidden temporary name, then renamed into place.</p>
 <table>
 <thead>
 <tr>
@@ -5680,49 +5629,49 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding the password (or the password inline, for Studio/dev).</td>
+<td>The name of the environment variable that holds the password, or the password itself.</td>
 </tr>
 <tr>
 <td><code>privateKeyEnv</code> / <code>privateKeyPath</code> / <code>privateKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>PEM private key from an env var, a file, or inline. A key whose line breaks were lost (pasted on one line, or <code>\n</code> in an env var) is accepted.</td>
+<td>The PEM private key: from an environment variable, from a file, or itself. A key whose line breaks were lost is accepted: pasted on one line, or with <code>\n</code> in a variable.</td>
 </tr>
 <tr>
 <td><code>passphraseEnv</code> / <code>passphrase</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The passphrase of an encrypted private key: an env var name, or inline.</td>
+<td>The passphrase of an encrypted private key: an environment variable's name, or itself.</td>
 </tr>
 <tr>
 <td><code>basePath</code></td>
 <td>string</td>
 <td>login dir</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Remote directory keys are relative to, e.g. <code>/outbound</code> (<code>/</code> is the server's root; a symlinked directory is followed).</td>
+<td>The remote directory keys are relative to, e.g. <code>/outbound</code>. <code>/</code> is the server's root. A symlinked directory is followed.</td>
 </tr>
 <tr>
 <td><code>hostKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Expected host key fingerprint(s), <code>SHA256:…</code>, comma-separated (<code>ssh-keyscan host \| ssh-keygen -lf -</code>). Any one of the server's keys is enough: when the key negotiated first is another type, the handshake is retried with the remaining key types.</td>
+<td>Expected host key fingerprints, <code>SHA256:…</code>, comma-separated (<code>ssh-keyscan host \| ssh-keygen -lf -</code>). Any one of the server's keys is enough: when the key negotiated first is of another type, the handshake is tried again with the other key types.</td>
 </tr>
 <tr>
 <td><code>knownHostsPath</code></td>
 <td>string</td>
 <td><code>~/.ssh/known_hosts</code></td>
 <td style="text-align: center;">one check</td>
-<td><code>known_hosts</code> file to verify the server against.</td>
+<td>The <code>known_hosts</code> file to verify the server against.</td>
 </tr>
 <tr>
 <td><code>insecureIgnoreHostKey</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Skip host verification — testing only.</td>
+<td>Skip host verification: testing only.</td>
 </tr>
 <tr>
 <td><code>timeoutMs</code></td>
@@ -5734,11 +5683,13 @@ a <code>{column}</code> partition, rolls and a durable spool (<a href="stores/#s
 </tbody>
 </table>
 <h2 id="formats">Formats<a class="headerlink" href="#formats" title="Permanent link">¶</a></h2>
-<p>Each format's settings are those of its writer, handed every setting of the stage but the store's
-and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a href="jsonlines/">JSON Lines</a>,
-<a href="parquet/">Parquet</a>, <a href="avro/">Avro</a>, <a href="template/">template</a>.</p>
+<p>Each format's settings are those of its writer. The writer gets every setting of the stage but the
+store's and the keys'. Each format's page says how it writes: <a href="csv/">CSV and TSV</a>,
+<a href="jsonlines/">JSON Lines</a>, <a href="parquet/">Parquet</a>, <a href="avro/">Avro</a>,
+<a href="template/">Template</a>.</p>
 <h3 id="format-csv-tsv">Format <code>csv</code>, <code>tsv</code><a class="headerlink" href="#format-csv-tsv" title="Permanent link">¶</a></h3>
-<p><code>tsv</code> is CSV whose delimiter is a tab, whatever <code>delimiter</code> says. <code>append</code> is a local file's; <code>compression</code> compresses a local file, or each object, whole.</p>
+<p><code>tsv</code> is CSV whose delimiter is a tab, whatever <code>delimiter</code> says. <code>append</code> is a local file's.
+<code>compression</code> compresses a local file, or each object, whole.</p>
 <table>
 <thead>
 <tr>
@@ -5762,26 +5713,27 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 <td>bool</td>
 <td><code>true</code></td>
 <td style="text-align: center;">—</td>
-<td>Write column names as the first row.</td>
+<td>Write the column names as the first row.</td>
 </tr>
 <tr>
 <td><code>append</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Keep the file across runs: each run appends its rows instead of recreating it. The header is written only into an empty file — by the first of its writers to write, decided under the lock they share, so that two pipelines starting on a new file write one between them; rows added to a file that has one go under it by column name. On by default for a <a href="../dlq/">DLQ</a> file; a <a href="../../rest-api/#replaying-rows-from-a-stage">replay</a> always appends.</td>
+<td>Keep the file across runs: each run appends its rows instead of recreating it. The header is written only into an empty file, by the first of its writers to write. That is decided under the lock they share, so two pipelines starting on a new file write one header between them. Rows added to a file that has one go under it by column name. On by default for a <a href="../dlq/">DLQ</a> file. A <a href="../../rest-api/">replay</a> always appends.</td>
 </tr>
 <tr>
 <td><code>compression</code></td>
 <td>string</td>
 <td><code>none</code></td>
 <td style="text-align: center;">—</td>
-<td><code>gzip</code> or <code>zstd</code>: the whole file compressed — about 6× smaller for JSON Lines, 3× for CSV of IDs and amounts (see <a href="csv/#compressed-files">Compressed files</a>). A Parquet or Avro codec (<code>snappy</code>…) leaves it plain, as it always did.</td>
+<td><code>gzip</code> or <code>zstd</code>: the whole file compressed, about 6× smaller for JSON Lines and 3× for CSV of IDs and amounts. See <a href="csv/#compressed-files">Compressed files</a>. A Parquet or Avro codec (<code>snappy</code>…) leaves it plain: <code>-validate</code> and the Studio warn of it.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="format-jsonlines">Format <code>jsonlines</code><a class="headerlink" href="#format-jsonlines" title="Permanent link">¶</a></h3>
-<p>One JSON object a line. <code>append</code> is a local file's; <code>compression</code> compresses a local file, or each object, whole.</p>
+<p>One JSON object on each line. <code>append</code> is a local file's. <code>compression</code> compresses a local file, or
+each object, whole.</p>
 <table>
 <thead>
 <tr>
@@ -5798,14 +5750,14 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Keep the file across runs: each run appends its rows instead of recreating it. On by default for a <a href="../dlq/">DLQ</a> file; a <a href="../../rest-api/#replaying-rows-from-a-stage">replay</a> always appends.</td>
+<td>Keep the file across runs: each run appends its rows instead of recreating it. On by default for a <a href="../dlq/">DLQ</a> file. A <a href="../../rest-api/">replay</a> always appends.</td>
 </tr>
 <tr>
 <td><code>compression</code></td>
 <td>string</td>
 <td><code>none</code></td>
 <td style="text-align: center;">—</td>
-<td><code>gzip</code> or <code>zstd</code>: the whole file compressed — about 6× smaller for JSON Lines, 3× for CSV of IDs and amounts (see <a href="csv/#compressed-files">Compressed files</a>). A Parquet or Avro codec (<code>snappy</code>…) leaves it plain, as it always did.</td>
+<td><code>gzip</code> or <code>zstd</code>: the whole file compressed, about 6× smaller for JSON Lines and 3× for CSV of IDs and amounts. See <a href="csv/#compressed-files">Compressed files</a>. A Parquet or Avro codec (<code>snappy</code>…) leaves it plain: <code>-validate</code> and the Studio warn of it.</td>
 </tr>
 </tbody>
 </table>
@@ -5826,14 +5778,14 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 <td>string</td>
 <td><code>snappy</code></td>
 <td style="text-align: center;">—</td>
-<td><code>snappy</code>, <code>gzip</code>, <code>zstd</code>, or <code>uncompressed</code>/<code>none</code> (any case); any other value is <code>snappy</code>. <code>zstd</code> writes 38% fewer bytes — the SAP HANA benchmark's 10 million orders in 215 MB, not 344 — for about 140 MB more memory while it writes (a run's peak 304–318 MB, not 167–173): less to upload to a store <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/23-enterprise-benchmark/reports/sap-hana-remote-benchmark.md#source-and-target-both-across-a-network">across a network</a>.</td>
+<td><code>snappy</code>, <code>gzip</code>, <code>zstd</code>, or <code>uncompressed</code> or <code>none</code>, in any case. Any other value is <code>snappy</code>. <code>zstd</code> writes 38% fewer bytes for about 140 MB more memory while it writes. In the SAP HANA benchmark, 10 million orders took 215 MB, not 344, and a run's peak memory was 304–318 MB, not 167–173. So there is less to upload to a store across a network.</td>
 </tr>
 <tr>
 <td><code>rowGroupSize</code></td>
 <td>int</td>
 <td><code>100000</code></td>
 <td style="text-align: center;">—</td>
-<td>Rows per row group.</td>
+<td>Rows in each row group.</td>
 </tr>
 </tbody>
 </table>
@@ -5854,19 +5806,20 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 <td>string</td>
 <td><code>snappy</code></td>
 <td style="text-align: center;">—</td>
-<td><code>snappy</code>, <code>deflate</code> (or <code>gzip</code>), <code>zstandard</code> (or <code>zstd</code>), or <code>null</code>/<code>none</code>/<code>uncompressed</code> (any case); any other value is <code>snappy</code>.</td>
+<td><code>snappy</code>, <code>deflate</code> (or <code>gzip</code>), <code>zstandard</code> (or <code>zstd</code>), or <code>null</code>, <code>none</code> or <code>uncompressed</code>, in any case. Any other value is <code>snappy</code>.</td>
 </tr>
 <tr>
 <td><code>recordName</code></td>
 <td>string</td>
 <td><code>Row</code></td>
 <td style="text-align: center;">—</td>
-<td>Avro record name written into the schema.</td>
+<td>The Avro record name written into the schema.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="format-template">Format <code>template</code><a class="headerlink" href="#format-template" title="Permanent link">¶</a></h3>
-<p>Text a Go template renders from the rows once they are all in: a report, a legacy layout. Of store <code>local</code>, <code>path</code> is itself a template over the rows (<code>.Rows</code>, <code>.Count</code>, <code>.Columns</code>, <code>.Attr</code>).</p>
+<p>Text a Go template renders from the rows once they are all in: a report, a legacy layout. With store
+<code>local</code>, <code>path</code> is itself a template over the rows (<code>.Rows</code>, <code>.Count</code>, <code>.Columns</code>, <code>.Attr</code>).</p>
 <table>
 <thead>
 <tr>
@@ -5883,47 +5836,90 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅*</td>
-<td>Inline template body.</td>
+<td>The template itself.</td>
 </tr>
 <tr>
 <td><code>templatePath</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅*</td>
-<td>Path to a template file.</td>
+<td>The path of a template file.</td>
 </tr>
 </tbody>
 </table>
+<p>* Give one of <code>template</code> or <code>templatePath</code>.</p>
+<h2 id="on-resume">On resume<a class="headerlink" href="#on-resume" title="Permanent link">¶</a></h2>
+<p>What a run resumed from a checkpoint writes again (<a href="../../delivery-guarantees/">Delivery guarantees</a>):</p>
+<table>
+<thead>
+<tr>
+<th>What the sink writes</th>
+<th>On resume</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One local <code>csv</code>, <code>tsv</code> or <code>jsonlines</code> file</td>
+<td><strong>Exactly once.</strong> The checkpoint records the file's size, and the resumed run cuts the file back to it and appends. A scaled run appends: at least once. So is a file kept across runs that another pipeline wrote to after the checkpoint: it is not cut back, so as not to remove that pipeline's rows.</td>
+</tr>
+<tr>
+<td>One local <code>parquet</code>, <code>avro</code> or <code>template</code> file</td>
+<td><strong>Reprocessed</strong> from the start: the file is written whole when the sink closes.</td>
+</tr>
+<tr>
+<td>The objects of a key, not rolled</td>
+<td><strong>Reprocessed</strong> from the start: the objects are published when the sink closes.</td>
+</tr>
+<tr>
+<td>The objects of a key, rolled (<code>rollMaxBytes</code>, <code>rollMaxSeconds</code>)</td>
+<td><strong>At least once.</strong> Each checkpoint uploads, or spools, the open objects. The rows replayed after it go into new objects.</td>
+</tr>
+</tbody>
+</table>
+<p>As a <a href="../dlq/">dead-letter queue</a>, a local text file keeps every run's rows: <code>append</code> is on by
+default.</p>
 <h2 id="a-run-of-no-row">A run of no row<a class="headerlink" href="#a-run-of-no-row" title="Permanent link">¶</a></h2>
-<p>A run that writes no row — none came, or the format refused each one, which the
-<a href="../dlq/">dead-letter queue</a> keeps — leaves what its store's naming says:</p>
+<p>A run that writes no row leaves what its store's naming says. No row came, or the format refused
+each one, which the <a href="../dlq/">dead-letter queue</a> keeps.</p>
 <ul>
-<li><strong>One local file</strong> (<code>local</code>): its <code>path</code> holds the output of the last run that completed. One that
-    completes with no row leaves there its format's output of no row — an empty JSON Lines or CSV file,
-    a template's report of none; a file kept across runs (<code>append</code>) as it was — and no Parquet or Avro
-    file, which needs a row's columns: the previous run's is removed rather than pass for this one's.</li>
-<li><strong>The objects of a key</strong> (<code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>): an object is made once it has a row.
-    A run, a <a href="../../rest-api/#replaying-rows-from-a-stage">replay</a> or a roll that writes none makes no
-    object at a key named per run (<code>{uuid}</code>, <code>${uuid}</code>, <code>${runId}</code>, <code>{ts}</code>, <code>${ts}</code>, <code>{ss}</code>, <code>${run.id}</code>,
-    <code>${params.NAME}</code>), nor a rolled
-    or <code>{column}</code> partition's object, and deletes none. A key without one names the same object every
-    run, which a run that completes with no row replaces as a local file's is replaced — see
-    <a href="stores/#a-run-of-no-row">A run of no row</a>.</li>
+<li><strong>One local file</strong> (<code>local</code>): its <code>path</code> holds the output of the last run that completed. A run
+  that completes with no row leaves its format's output of no row there: an empty JSON Lines or CSV
+  file, a template's report of none. A file kept across runs (<code>append</code>) stays as it was. Parquet and
+  Avro write no file, as they need a row's columns: the previous run's file is removed, rather than
+  pass for this one's.</li>
+<li><strong>The objects of a key</strong> (<code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>): an object is made once it has a
+  row. A run, a <a href="../../rest-api/">replay</a> or a roll that writes none makes no object at a key named
+  for each run: <code>{uuid}</code>, <code>${uuid}</code>, <code>${runId}</code>, <code>{ts}</code>, <code>${ts}</code>, <code>{ss}</code>, <code>${run.id}</code>,
+  <code>${params.NAME}</code>. Nor does it make a rolled object, or a <code>{column}</code> partition's, and it deletes
+  none. A key without such a macro names the same object every run. A run that completes with no
+  row replaces it, as a local file's is replaced. See
+  <a href="stores/#a-run-of-no-row">A run of no row</a>.</li>
 </ul>
+<h2 id="messages">Messages<a class="headerlink" href="#messages" title="Permanent link">¶</a></h2>
+<p>Every message names the sink by its store and format: <code>-validate</code>'s, the Studio's <strong>Problems</strong>, an
+error opening it, and the reason of a row it refused in the dead-letter queue.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>file sink (local, parquet): row 0, column "unit_price": "n/a" is not a float
+</span></code></pre></div>
+<p>A sink of a store a connection gives, with no connection bound, says so:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>file sink (gcs, csv): it has no connection — bind a Google Cloud Storage connection …
+</span></code></pre></div>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">¶</a></h2>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"out/orders.jsonl"</span><span class="w"> </span><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"out/orders.jsonl"</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>Rolling Parquet objects of an S3 bucket, partitioned by a column, and a dead-letter queue of a local JSON Lines file:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"lake"</span><span class="p">,</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders/{region}/{YYYY}/{MM}/{DD}/part-{uuid}.parquet"</span><span class="p">,</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"rollMaxSeconds"</span><span class="p">:</span><span class="w"> </span><span class="mi">300</span><span class="p">,</span><span class="w"> </span><span class="nt">"spoolDir"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./spool"</span><span class="w"> </span><span class="p">}</span>
+<p>Rolling Parquet objects of an S3 bucket, partitioned by a column:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://lake.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders/{region}/{YYYY}/{MM}/{DD}/part-{uuid}.parquet"</span><span class="p">,</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"rollMaxSeconds"</span><span class="p">:</span><span class="w"> </span><span class="mi">300</span><span class="p">,</span><span class="w"> </span><span class="nt">"spoolDir"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./spool"</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">"dlq"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./dlq/orders.jsonl"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<p>A dead-letter queue of a local JSON Lines file, in the pipeline's <code>dlq</code> block:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"dlq"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./dlq/orders.jsonl"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="stores/">Keys of a store</a>: key macros, partitions, rolls, the durable spool, compressed objects, signing in.</li>
+<li><a href="stores/">File stores, keys &amp; rolling</a>: key macros, partitions, rolls, the durable spool,
+  compressed objects, signing in.</li>
 <li><a href="../../sources/file/">The file source</a>, which reads back what a file sink wrote.</li>
-<li><a href="../../delivery-guarantees/">Delivery guarantees</a> · <a href="../dlq/">The dead-letter queue</a>.</li>
+<li><a href="../../guides/files/">Files &amp; object stores</a> · <a href="../../delivery-guarantees/">Delivery guarantees</a> ·
+  <a href="../dlq/">Dead-letter queue</a></li>
 </ul>
 
 
@@ -5931,6 +5927,9 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
 
 
 
+
+  
+  
 
 
 
@@ -6020,7 +6019,7 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -6039,7 +6038,7 @@ and the keys'. Its page tells how it writes: <a href="csv/">CSV / TSV</a>, <a hr
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

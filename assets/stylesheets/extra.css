@@ -1,12 +1,25 @@
 /* Flogo Data Pipeline manual — small additions to Material's teal theme. */
 
-/* Screenshots: a hairline frame so a white UI does not melt into a white page. */
+/* Screenshots: a hairline frame and a soft shadow, so a dark UI sits apart from the page. */
 .md-typeset img[src*="images/"] {
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 0.2rem;
+  border-radius: 0.3rem;
+  box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.12);
 }
 .md-typeset img[src*="images/logo"] {
   border: none;
+  box-shadow: none;
+}
+/* A picture under a step keeps clear of the text around it. */
+.md-typeset li > p > a.glightbox,
+.md-typeset li > a.glightbox {
+  display: inline-block;
+  margin: 0.4rem 0 0.6rem;
+}
+
+/* Numbered steps breathe a little: one action per step, often with a picture. */
+.md-typeset ol > li + li {
+  margin-top: 0.5em;
 }
 
 /* Wide reference tables scroll instead of squeezing their cells. */
@@ -22,3 +35,30 @@
   font-size: 0.75em;
 }
 
+/* A link into the private repository: a small lock says it needs access. */
+.md-typeset a.repo-link::after {
+  content: "";
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-left: 0.2em;
+  vertical-align: -0.05em;
+  background-color: currentColor;
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2h-1V6a5 5 0 0 0-5-5zm-3 5a3 3 0 0 1 6 0v3H9V6z"/></svg>') no-repeat center / contain;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2h-1V6a5 5 0 0 0-5-5zm-3 5a3 3 0 0 1 6 0v3H9V6z"/></svg>') no-repeat center / contain;
+  opacity: 0.6;
+}
+
+/* The home page: a lead paragraph, and buttons side by side. */
+.md-typeset p.lead {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.md-typeset .md-button {
+  margin: 0.2rem 0.4rem 0.6rem 0;
+}
+
+/* Cards: the whole card reads as one target. */
+.md-typeset .grid.cards > ul > li {
+  transition: border-color 125ms, box-shadow 125ms;
+}

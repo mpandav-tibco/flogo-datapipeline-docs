@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Find a pipeline's slowest stage, then tune its batch size, workers, memory and checkpoints, and each source's and sink's settings, with what each one measured.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,43 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../pipeline-file/" class="md-tabs__link">
-          
-  
-  
-  Build Pipelines
-
-        </a>
-      </li>
-    
-  
-
-      
-        
   
   
   
@@ -347,14 +316,17 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../deployment/" class="md-tabs__link">
+        <a href="../pipeline-file/" class="md-tabs__link">
           
   
   
-  Deploy &amp; Operate
+  Reference
 
         </a>
       </li>
+    
+  
+
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1958,19 +1580,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -1981,12 +1601,495 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2034,35 +2137,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2096,12 +2171,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2119,8 +2192,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2206,12 +2279,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2229,8 +2300,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2612,12 +2683,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2635,8 +2704,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3122,12 +3191,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3145,8 +3212,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3232,12 +3299,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3255,8 +3320,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3540,7 +3605,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3674,86 +3739,31 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
     
       
-      
-  
-  
-    
-  
-  
-  
-    
-    
-    
-    
       
         
-        
-      
-      
+          
+          
         
       
     
@@ -3762,17 +3772,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3783,12 +3793,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4449,6 +4459,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4476,19 +4788,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4499,12 +4809,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4524,7 +4834,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4664,7 +4974,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4692,7 +5002,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4769,465 +5079,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5270,11 +5121,37 @@
   
     
     
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../deployment/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Deploy &amp; Operate
+    Run &amp; operate
   </span>
 
         </a>
@@ -5294,60 +5171,163 @@
 
 
 <h1 id="performance-tuning">Performance tuning<a class="headerlink" href="#performance-tuning" title="Permanent link">¶</a></h1>
-<p>What makes a pipeline fast, and what each source's and sink's settings buy. Most pipelines
-need few of them: <a href="#find-the-slowest-stage">find the slowest stage</a> first, then tune that one.</p>
-<p>Every number here was measured, and where is said with it. Unless another measurement is named:
-the engine in a Linux container limited to 4 CPUs and 2 GiB (<code>docker run --cpus 4 --memory 2g</code>)
-on an Apple M1 Pro, reading 3 million order rows of 10 columns (a 307 MB CSV), best of 3 runs
-taken in turn (of 2 for PostgreSQL, Kafka and REST). The absolute numbers depend on the machine
-and the data; the differences between settings are what carry over.</p>
+<p>What makes a pipeline fast, and what each setting buys. Most pipelines need few of them: find the
+slowest stage first, then tune that one.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#find-the-slowest-stage">Find the slowest stage</a></td>
+<td><strong>Where the time went</strong>, the run's log, the metrics</td>
+</tr>
+<tr>
+<td><a href="#settings-of-every-pipeline">Settings of every pipeline</a></td>
+<td>The <code>performance</code> block, the checkpoint interval, scaling out, rows a sink refuses</td>
+</tr>
+<tr>
+<td><a href="#sources">Sources</a></td>
+<td><a href="#csv-and-tsv">CSV</a> · <a href="#json-lines">JSON Lines</a> · <a href="#parquet">Parquet</a> · <a href="#avro-xml-fixed-width-sectioned">Avro, XML, fixed width, sectioned</a> · <a href="#object-stores-and-directories">object stores and directories</a> · <a href="#jdbc">JDBC</a> · <a href="#kafka">Kafka</a> · <a href="#rest">REST</a> · <a href="#pod-logs">pod logs</a></td>
+</tr>
+<tr>
+<td><a href="#sinks">Sinks</a></td>
+<td><a href="#parquet-1">Parquet</a> · <a href="#csv-and-json-lines">CSV and JSON Lines</a> · <a href="#avro">Avro</a> · <a href="#object-stores">object stores</a> · <a href="#jdbc-1">JDBC</a> · <a href="#kafka-1">Kafka</a> · <a href="#rest-1">REST</a> · <a href="#template-dlq-null">template, DLQ, null</a></td>
+</tr>
+<tr>
+<td><a href="#checklist">Checklist</a></td>
+<td>The tuning steps, in order</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">How it was measured</p>
+<p>Unless a table says otherwise, the engine ran in a Linux container limited to 4 CPUs and 2 GiB
+(<code>docker run --cpus 4 --memory 2g</code>) on an Apple M1 Pro. It read 3 million order rows of 10
+columns, a 307 MB CSV. Each time is the best of 3 runs taken in turn, or of 2 for PostgreSQL,
+Kafka and REST.</p>
+<p>Two other setups are named where they apply:</p>
 <ul>
-<li><a href="#find-the-slowest-stage">Find the slowest stage</a></li>
-<li><a href="#settings-of-every-pipeline">Settings of every pipeline</a>: checkpoint interval, batch size,
-    transform workers, memory, buffers, scaling out, rows a sink refuses</li>
-<li><a href="#sources">Sources</a>: <a href="#csv-and-tsv">CSV</a> · <a href="#json-lines">JSON Lines</a> · <a href="#parquet">Parquet</a> ·
-    <a href="#avro-xml-fixed-width-sectioned">Avro, XML, fixed width, sectioned</a> ·
-    <a href="#object-stores-and-directories">object stores and directories</a> · <a href="#jdbc">JDBC</a> ·
-    <a href="#kafka">Kafka</a> · <a href="#rest">REST</a> · <a href="#pod-logs">pod logs</a></li>
-<li><a href="#sinks">Sinks</a>: <a href="#parquet-1">Parquet</a> · <a href="#csv-and-json-lines">CSV and JSON Lines</a> ·
-    <a href="#avro">Avro</a> · <a href="#object-stores">object stores</a> · <a href="#jdbc-1">JDBC</a> · <a href="#kafka-1">Kafka</a> ·
-    <a href="#rest-1">REST</a> · <a href="#template-dlq-null">template, DLQ, null</a></li>
-<li><a href="#checklist">Checklist</a></li>
+<li><strong>The laptop</strong>: a 10-core laptop, the engine run natively, 2 million rows, the median of 3 runs
+  taken in turn.</li>
+<li><strong>The pod-log collector</strong>: pod logs → parse → map → validate → S3, on 2 CPUs unless said.</li>
 </ul>
+<p>Absolute numbers depend on the machine and the data. The differences between settings carry
+over.</p>
+</div>
+<hr>
 <h2 id="find-the-slowest-stage">Find the slowest stage<a class="headerlink" href="#find-the-slowest-stage" title="Permanent link">¶</a></h2>
+<p>After <strong>▷ Run</strong>, the <strong>Run</strong> tab's <strong>Where the time went</strong> has a bar for each stage: the time it
+spent working, and its share. The stage that spent the most is marked <strong>bottleneck</strong>. A stage much
+slower or faster than in the previous run shows <strong>▲</strong> or <strong>▼</strong> and how many times. Click a row to
+show the stage on the canvas.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/run-summary.webp" data-desc-position="bottom"><img alt="The Run tab after a run: read = written + dropped + failed, Where the time went with a bar for each stage, and the validation rules" src="../images/studio/run-summary.webp"></a></p>
 <ul>
+<li>Stages run at once, so their times overlap: <strong>the largest is the bottleneck</strong>. The <strong>whole run</strong>
+  time is the run on the wall clock. What went outside the stages' work is said below the bars:
+  opening and closing the source and sinks, starting the run, waiting for input.</li>
 <li>
-<p><strong>The run's log</strong> ends with the time each stage spent working — reading, transforming or
-    writing, without its waits for input or for room downstream:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>time by stage — source csv 2648ms (49%) · sink parquet 2718ms (51%)
+<p><strong>The run's log</strong> ends with the same times, its stages' work without their waits for input or for
+  room downstream. The run's result has them as <code>stageTimings</code>:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>time by stage — source file 0.20ms (6%) · t0 filter 0.00ms (0%) · t1 map 2.83ms (84%) · sink file 0.34ms (10%)
 </span></code></pre></div>
-<p>Stages run at once, so the times overlap; <strong>the largest is the bottleneck</strong>. The run result
-has them as <code>stageTimings</code>.</p>
 </li>
 <li>
-<p><strong><code>flogo_pipeline_queue_fill_ratio{node}</code></strong> (<a href="../observability/">metrics</a>) is how full each
-    stage's input queue is: a queue that stays full is a stage that cannot keep up with the
-    ones before it.</p>
+<p><strong><code>flogo_pipeline_queue_fill_ratio{node}</code></strong> (<a href="../observability/">metrics</a>) is how full each stage's
+  input queue is. A queue that stays full is a stage that cannot keep up with the ones before it.</p>
 </li>
-<li><strong>Swap the sink for <a href="../sinks/null/"><code>null</code></a></strong>, which writes nothing, to see what the source
-    and transforms do on their own; set <a href="../configuration/#execution-mode-etl--elt--el"><code>mode: el</code></a>
-    to skip the transforms.</li>
+<li><strong>Swap the sink for a <a href="../sinks/null/">null</a> sink</strong>, which writes nothing, to see what the source
+  and the transforms do on their own. Set <a href="../configuration/#execution-mode-etl--elt--el"><code>mode: el</code></a>
+  to skip the transforms.</li>
 <li><strong>Source and sink metrics</strong> say what a slow stage waits for: a Kafka source's lag
-    (<code>flogo_pipeline_source_lag_records</code>), a pod-log source's (<code>podlog_lag_seconds</code>), an object
-    S3 store's requests, bytes and seconds (<code>flogo_objstore_requests_total</code> …).</li>
-<li><strong>CPUs:</strong> the engine uses as many as the container is limited to. Its stages run at once,
-    so a pipeline uses a few: 1–2 in most measurements here, up to about 4 with several
-    <a href="#transform-workers">transform workers</a> or a Parquet source decoding in parallel. A higher limit
-    helps only when the slowest stage can use it.</li>
+  (<code>flogo_pipeline_source_lag_records</code>), a pod-log source's (<code>podlog_lag_seconds</code>), an S3 store's
+  requests, bytes and seconds (<code>flogo_objstore_requests_total</code>, …).</li>
+<li><strong>CPUs</strong>: the engine uses as many as the container is limited to. Its stages run at once, so a
+  pipeline uses a few: 1–2 in most measurements here. It reaches about 4 with several
+  <a href="#transform-workers">transform workers</a>, or a Parquet source decoding in parallel. A higher limit
+  helps only when the slowest stage can use it.</li>
 </ul>
+<hr>
 <h2 id="settings-of-every-pipeline">Settings of every pipeline<a class="headerlink" href="#settings-of-every-pipeline" title="Permanent link">¶</a></h2>
+<p>The <code>performance</code> block sets how rows move through the pipeline. In the Studio: <strong>⚙ Pipeline
+settings</strong> → <strong>Load strategy · Performance</strong>. <strong>⚡ bind</strong> makes any of them an app property, with a
+value for each profile.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">"performance"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"batchSize"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span><span class="p">,</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"transformWorkers"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"sourceBufferBatches"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"sinkBufferBatches"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="nt">"maxMemoryMB"</span><span class="p">:</span><span class="w"> </span><span class="mi">512</span><span class="p">,</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="nt">"rowGroupParallelism"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>In the Studio</th>
+<th>Default</th>
+<th>What it does</th>
+<th>Change it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>batchSize</code></td>
+<td>Batch size (rows)</td>
+<td><code>5000</code></td>
+<td>The rows in a batch, for every source and every stage after it</td>
+<td>Lower it for wide rows or several workers: see <a href="#batch-size">Batch size</a></td>
+</tr>
+<tr>
+<td><code>transformWorkers</code></td>
+<td>Transform workers</td>
+<td><code>1</code></td>
+<td>The workers that run the stages that keep no state, each on its own batches, in read order</td>
+<td>The transforms are the slowest stage: see <a href="#transform-workers">Transform workers</a></td>
+</tr>
+<tr>
+<td><code>sourceBufferBatches</code></td>
+<td>Read-ahead buffer (batches)</td>
+<td><code>4</code></td>
+<td>The batches the source reads ahead, so reads overlap the transforms and the writes</td>
+<td>The source reads in spurts</td>
+</tr>
+<tr>
+<td><code>sinkBufferBatches</code></td>
+<td>Sink buffer (batches)</td>
+<td><code>4</code></td>
+<td>The transformed batches queued for the sink. Writes stay in order, and are drained before every checkpoint</td>
+<td>The sink pauses, for a flush or an upload</td>
+</tr>
+<tr>
+<td><code>maxMemoryMB</code></td>
+<td>Max in-flight memory (MB)</td>
+<td><code>512</code></td>
+<td>Back-pressure: the source waits while the batches it read, and the next stage has not taken, exceed this</td>
+<td>See <a href="#memory">Memory</a>. It does not bound the process</td>
+</tr>
+<tr>
+<td><code>rowGroupParallelism</code></td>
+<td>Parquet row-group parallelism</td>
+<td><code>4</code></td>
+<td>The row groups, or a large row group's columns, decoded at once by the file sources of format <code>parquet</code> that set none of their own</td>
+<td>See <a href="#parquet">Parquet</a>. Shown when a source reads Parquet</td>
+</tr>
+</tbody>
+</table>
+<p>The run's log names the values in force as it starts:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>run config — mode=etl batchSize=5000 bufferBatches=4 maxMemoryMB=512 transformWorkers=1 scaling=single checkpoint=none(rows=10000,secs=30) incremental=none metrics=none
+</span></code></pre></div>
 <h3 id="checkpoint-interval">Checkpoint interval<a class="headerlink" href="#checkpoint-interval" title="Permanent link">¶</a></h3>
-<p>A <a href="../reliability/">checkpoint</a> is taken every <code>checkpoint.intervalRows</code> rows (default
-<strong>10,000</strong>) or <code>intervalSeconds</code> (30), whichever comes first. Each one pauses the source and
-flushes every sink and the DLQ before it is saved — and a flush ends what a sink is building:
-a Parquet row group, a compressed file's member, a rolling object-store object (closed and
-uploaded). At a few hundred thousand rows a second, every 10,000 rows is dozens of times a
-second.</p>
+<p>A <a href="../reliability/#checkpointing">checkpoint</a> is taken every <code>checkpoint.intervalRows</code> rows (default
+<strong>10,000</strong>) or <code>intervalSeconds</code> (default 30), whichever comes first. Each one pauses the source,
+and flushes every sink and the DLQ before it is saved. A flush ends what a sink is building: a
+Parquet row group, a compressed file's member, a rolling object (closed and uploaded). At a few
+hundred thousand rows a second, every 10,000 rows is dozens of times a second.</p>
 <table>
 <thead>
 <tr>
@@ -5373,21 +5353,24 @@ second.</p>
 <td>12.76 s</td>
 </tr>
 <tr>
-<td>Pod logs → S3, 1 GB at 2 CPUs (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/177">#177</a>)</td>
+<td>Pod logs → S3, 1 GB, 2 CPUs</td>
 <td>55.5 s; 1,141 S3 requests</td>
 <td>45.0 s; 399</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Set <code>intervalRows</code> so that a checkpoint comes every few seconds at the pipeline's peak
-rate</strong> — 500,000 for 100,000 rows a second and more — and let <code>intervalSeconds</code> bound the
-latency at lower rates. With a Parquet sink, make it a multiple of its <code>rowGroupSize</code>. In
-exchange, a crash replays up to that many rows (duplicates, for an at-least-once sink: see
-<a href="../delivery-guarantees/">delivery guarantees</a>), and the stage buffers stay fuller between
-checkpoints: more memory in use (see <a href="#memory">memory</a>).</p>
+<ul>
+<li><strong>Set <code>intervalRows</code> so that a checkpoint comes every few seconds at the pipeline's peak rate</strong>:
+  500,000 for 100,000 rows a second and more. Let <code>intervalSeconds</code> bound the latency at lower
+  rates.</li>
+<li>With a Parquet sink, make it a multiple of the sink's <code>rowGroupSize</code>.</li>
+<li>The cost: a crash replays up to that many rows, which are duplicates for an at-least-once sink
+  (see <a href="../delivery-guarantees/">Delivery guarantees</a>). The stage buffers also stay fuller between
+  checkpoints: more memory in use (see <a href="#memory">Memory</a>).</li>
+</ul>
 <h3 id="batch-size">Batch size<a class="headerlink" href="#batch-size" title="Permanent link">¶</a></h3>
-<p><code>performance.batchSize</code> (default <strong>5,000</strong>) is the rows in a batch, for every source (the
-Kafka source's own <code>batchSize</code> only sizes its read-ahead) and every stage after it.</p>
+<p><code>performance.batchSize</code> is the rows in a batch, for every source and every stage after it. The
+Kafka source's own <code>batchSize</code> only sizes its read-ahead.</p>
 <table>
 <thead>
 <tr>
@@ -5404,18 +5387,26 @@ Kafka source's own <code>batchSize</code> only sizes its read-ahead) and every s
 <td>2.74 s, 93–108 MiB</td>
 <td>2.68 s, 131–145 MiB</td>
 </tr>
+<tr>
+<td>The pod-log collector, 4 workers: peak memory</td>
+<td>140–160 MiB</td>
+<td>about 450 MiB</td>
+<td></td>
+</tr>
 </tbody>
 </table>
-<p>Larger batches cost memory and rarely time: keep the default, and lower it for wide rows or
-several transform workers (the <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/09-k8s-log-shipping#sizing">pod-log collector</a>
-peaked at about 450 MiB with 5,000-row batches and 4 workers, 140–160 MiB with 1,000). A
-<a href="#rest-1">REST</a> sink in <code>batch</code> mode sends one request for each batch: over a slow network,
-larger batches are fewer round trips. The <a href="#kafka-1">Kafka</a> sink gained nothing from 20,000-row
-batches, nor the <a href="#jdbc-1">JDBC</a> sink from writing 50,000 rows at once.</p>
+<ul>
+<li>Larger batches cost memory, and rarely time: keep the default.</li>
+<li>Lower it for wide rows, or for several transform workers.</li>
+<li>A <a href="#rest-1">REST</a> sink in <code>batch</code> mode sends one request for each batch: over a slow network,
+  larger batches make fewer round trips.</li>
+<li>The <a href="#kafka-1">Kafka</a> sink gained nothing from 20,000-row batches, nor the <a href="#jdbc-1">JDBC</a> sink
+  from writing 50,000 rows at once.</li>
+</ul>
 <h3 id="transform-workers">Transform workers<a class="headerlink" href="#transform-workers" title="Permanent link">¶</a></h3>
-<p><code>performance.transformWorkers</code> (default <strong>1</strong>) runs the transforms that keep no state on that
-many workers, each on its own batches, in read order (<a href="../configuration/#performance-tuning">details</a>).
-It helps only when the transforms are the slowest stage:</p>
+<p><code>performance.transformWorkers</code> runs the transforms that keep no state on that many workers, each on
+its own batches. The output stays in read order: the engine puts the workers' results back in the
+order they were read. It helps only when the transforms are the slowest stage:</p>
 <table>
 <thead>
 <tr>
@@ -5431,7 +5422,7 @@ It helps only when the transforms are the slowest stage:</p>
 <td>2.72 s</td>
 </tr>
 <tr>
-<td>Pod logs → parse → map → validate → S3 (parsing and mapping 56% of it), 2 CPUs</td>
+<td>The pod-log collector (parsing and mapping 56% of the stage time), 2 CPUs</td>
 <td>51.0 s</td>
 <td>47.1 s</td>
 </tr>
@@ -5442,218 +5433,476 @@ It helps only when the transforms are the slowest stage:</p>
 </tr>
 </tbody>
 </table>
-<p>Each worker holds the batches it works on: about 50 MiB more with 4 workers in the pod-log
-collector.</p>
+<ul>
+<li>A stage runs on every worker when it keeps no state across batches, and writes to no sink of its
+  own. It must also take no second input, and send no rows down an error link.</li>
+<li>The others run on one worker: an aggregate, by window or not, a dedupe, an incremental mark, a
+  quality gate, a schema drift check, a union… The log names both.</li>
+<li>The workers share a join's reference table, or its HTTP reference's cache and rate cap.</li>
+<li>Raise it for CPU-heavy transforms: a join asking an API, a map, a validate.</li>
+<li>It is safe with a sink that deletes rows, such as a JDBC sink with <code>opColumn</code>: the sink's writes
+  never run in parallel, only the transforms do.</li>
+<li>Each worker holds the batches it works on: about 50 MiB more with 4 workers in the pod-log
+  collector.</li>
+</ul>
 <h3 id="memory">Memory<a class="headerlink" href="#memory" title="Permanent link">¶</a></h3>
-<p><code>performance.maxMemoryMB</code> (default <strong>512</strong>) bounds the estimated bytes of the batches a source
-has read that the next stage has not taken yet: the source waits for room before it reads
-more — or, for a <a href="../transforms/join/">join</a> whose two ports take rows from one node, what it
-holds of its left side while its right side loads (past it, the run fails). It does not
-bound the process: the batches being transformed and written, a sink's
-buffers and the Go runtime's headroom come on top — the pod-log collector, with 128, peaked
-at 141–158 MiB, and at about 450 MiB with 5,000-row batches. Measure the peak
-(<code>container_memory_working_set_bytes</code>, or VmHWM) under load, size the container's limit from
-it, and bring it down with a smaller <code>batchSize</code> or fewer workers.</p>
-<p><code>sourceBufferBatches</code> and <code>sinkBufferBatches</code> (default <strong>4</strong> each) are the batches queued
-between stages and before a sink: room to absorb bursts — a sink that pauses for a flush or
-an upload, a source that reads in spurts — paid for in memory.</p>
+<p><code>performance.maxMemoryMB</code> bounds the estimated bytes of the batches a source has read that the next
+stage has not taken yet. The source waits for room before it reads more. For a
+<a href="../transforms/join/">join</a> whose two ports take rows from one node, it bounds what the join holds of
+its left side while its right side loads. Past the bound, that run fails.</p>
+<p>It does not bound the process. The batches being transformed and written, a sink's buffers and the
+Go runtime's headroom come on top:</p>
+<table>
+<thead>
+<tr>
+<th>Pod-log collector</th>
+<th>Peak memory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxMemoryMB</code> 128</td>
+<td>141–158 MiB</td>
+</tr>
+<tr>
+<td><code>maxMemoryMB</code> 128, 5,000-row batches, 4 workers</td>
+<td>about 450 MiB</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Measure the peak under load: <code>container_memory_working_set_bytes</code>, or <code>VmHWM</code>.</li>
+<li>Size the container's limit from it.</li>
+<li>Bring it down with a smaller <code>batchSize</code>, or fewer workers.</li>
+</ol>
+<p><code>sourceBufferBatches</code> and <code>sinkBufferBatches</code> are the batches queued between stages and before a
+sink. They absorb bursts, such as a sink that pauses for a flush or an upload, or a source that
+reads in spurts. They are paid for in memory.</p>
 <h3 id="scaling-out">Scaling out<a class="headerlink" href="#scaling-out" title="Permanent link">¶</a></h3>
-<p>In <a href="../scaling/">sharded or distributed mode</a> several instances divide a source — only the
-object-store and directory sources (by file) and JDBC (by key or offset range); every other
-source is read whole by each instance. A Kafka source scales by consumer group instead: its
-replicas share the topic's partitions, at most one for each partition.</p>
+<p>In <a href="../scaling/">sharded or distributed mode</a>, several instances of the app divide a source:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Divided by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Object stores and directories</td>
+<td>File</td>
+</tr>
+<tr>
+<td>JDBC</td>
+<td>Key range or offset range</td>
+</tr>
+<tr>
+<td>Kafka</td>
+<td>Its consumer group: the replicas share the topic's partitions, at most one for each partition</td>
+</tr>
+<tr>
+<td>Any other</td>
+<td>Not divided: each instance reads it whole</td>
+</tr>
+</tbody>
+</table>
 <h3 id="rows-a-sink-refuses">Rows a sink refuses<a class="headerlink" href="#rows-a-sink-refuses" title="Permanent link">¶</a></h3>
-<p>When a sink fails a batch, the engine finds the failing rows to <a href="../sinks/dlq/">dead-letter</a>
-them: by halving the batch for a JDBC sink (without <code>opColumn</code>) and a local CSV, JSON Lines,
-Parquet or Avro file — which write a batch whole or not at all, and are not flushed meanwhile,
-so a bad row does not end a row group, block or compressed member per row — <strong>one row at a
-time — each its own write and flush — for every other sink</strong>. A bad row in a 5,000-row batch
-to a REST API is 5,000 single-row writes. The Kafka sink says which messages its send did not
-deliver: only those are written again, one at a time — and, after one that failed for a
-reason that may pass (not a message too large or invalid), the later messages with its key,
-so that the key's messages land in their order. Stop bad rows before the sink — a
-<a href="../transforms/validate/">validate</a> or <a href="../data-quality/">data quality</a> stage, a map's <code>onError</code>
-— so that the sink sees good rows only. An error no row can avoid — a schema the registry
-refuses, a <a href="../sinks/jdbc/#concurrent-copy-concurrency">concurrent <code>COPY</code></a> committed in part —
-fails the run instead, at the first write or while the rows are being found. A sink that holds
-rows across writes (JDBC below its <code>batchSize</code>) hands back the earlier writes' rows when a
-flush fails: they are written again first, before the rows of the write that failed, so that an
-upsert keeps each key's newest value.</p>
-<p>The sinks a stage writes to of its own — a <a href="../transforms/broadcast/">broadcast's</a> sinks, a
-validate's error sink, a window's late rows — are treated the same way when they hand rows back or deliver part of a write: those
-rows are written again one by one, also at a checkpoint's flush and at the run's last one, and
-only the rows refused again go to the dead-letter queue — why (<code>copy sink "db" refused the row:
-…</code>) and the stage in their envelope —, failed and no longer written (a stage's <code>sinks[].refused</code>
-in the <a href="../rest-api/#run-a-pipeline">run's report</a>). Without a DLQ they are lost, counted as failed,
-the run <code>partial</code>. Any other error from such a sink fails the batch the stage was writing, as
-before. A <code>dlq</code> error sink whose own sink hands rows back stops the run instead: those rows are
-in their envelopes already, and a restart writes them again from the last checkpoint.</p>
-<p><strong>A destination that is unavailable is not refusing rows.</strong> A write or flush that fails for a
-reason that may pass — a refused or reset connection, a timeout, a database restarting or taking
-no writes (a standby after a failover), a Kafka cluster without a broker or a leader for the
-partition, HTTP 429 or 5xx once the REST sink's own retries run out — is not isolated: written one by one, every row would fail the same way and be
-dead-lettered (or lost, without a DLQ) while the run went on and its source moved past them. The
-run stops with the error instead — <code>the sink's destination is unavailable, so its rows are not
-dead-lettered …</code> (<code>the sink's write lost to another transaction …</code> for a deadlock a database
-sink could not get past by writing its flush again) — no row dead-lettered, and a source with
-offsets has committed only rows written: up to the last checkpoint, or, a Kafka source in
-<code>commitMode: auto</code> with none, those the sinks had written by its last commit. Set a
-<a href="../pipeline-file/#restart-optional"><code>restart</code></a> policy (<code>retryOn: "transient"</code>) so a run rides out
-an outage: once the destination is back it reads again what it had not written.</p>
+<p>When a sink fails a batch, the engine finds the failing rows to <a href="../sinks/dlq/">dead-letter</a> them:</p>
+<table>
+<thead>
+<tr>
+<th>Sink</th>
+<th>How it finds them</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A JDBC sink without <code>opColumn</code>; a local CSV, JSON Lines, Parquet or Avro file</td>
+<td>By halving the batch. These write a batch whole or not at all, and are not flushed meanwhile: a bad row does not end a row group, a block or a compressed member per row</td>
+</tr>
+<tr>
+<td>Kafka</td>
+<td>Only the messages its send did not deliver are written again, one at a time. After one that failed for a reason that may pass, the later messages with its key follow, so that the key's messages land in order</td>
+</tr>
+<tr>
+<td>Every other sink</td>
+<td><strong>One row at a time, each its own write and flush.</strong> A bad row in a 5,000-row batch to a REST API is 5,000 single-row writes</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Stop bad rows before the sink</strong>, so that it sees good rows only: a
+  <a href="../transforms/validate/">validate</a> or <a href="../data-quality/">data quality</a> stage, a map's <code>onError</code>.</li>
+<li>An error no row can avoid fails the run instead, at the first write or while the rows are being
+  found. A schema the registry refuses is one. So is a
+  <a href="../sinks/jdbc/">concurrent <code>COPY</code></a> committed in part.</li>
+<li>A sink that holds rows across writes, such as JDBC below its <code>batchSize</code>, hands back the earlier
+  writes' rows when a flush fails. They are written again first, before the rows of the write that
+  failed, so that an upsert keeps each key's newest value.</li>
+</ul>
+<p><strong>The sinks a stage writes to of its own</strong> are treated the same way: a
+<a href="../transforms/broadcast/">broadcast's</a> sinks, a validate's error sink, a window's late rows.</p>
+<ul>
+<li>When they hand rows back, or deliver part of a write, those rows are written again one by one. That
+  includes a checkpoint's flush and the run's last one.</li>
+<li>Only the rows refused again go to the dead-letter queue, with why (<code>copy sink "db" refused the
+  row: …</code>) and the stage in their envelope. They count as failed, and are no longer written: a
+  stage's <code>sinks[].refused</code> in the <a href="../rest-api/">run's report</a>.</li>
+<li>Without a DLQ they are lost, counted as failed, and the run is <code>partial</code>.</li>
+<li>Any other error from such a sink fails the batch the stage was writing.</li>
+<li>A <code>dlq</code> error sink whose own sink hands rows back stops the run instead. Those rows are in their
+  envelopes already, and a restart writes them again from the last checkpoint.</li>
+</ul>
+<p><strong>A destination that is unavailable is not refusing rows.</strong> A write or a flush may fail for a reason
+that may pass:</p>
+<ul>
+<li>a refused or reset connection, or a timeout;</li>
+<li>a database restarting, or taking no writes, such as a standby after a failover;</li>
+<li>a Kafka cluster without a broker or a leader for the partition;</li>
+<li>HTTP 429 or 5xx, once the REST sink's own retries run out.</li>
+</ul>
+<p>Written one by one, every row would fail the same way and be dead-lettered, while the source moved
+past them. So the run stops with the error instead, and no row is dead-lettered: <code>the sink's
+destination is unavailable, so its rows are not dead-lettered …</code>. A deadlock a database sink could
+not get past by writing its flush again says <code>the sink's write lost to another transaction …</code>.</p>
+<p>A source with offsets has then committed only rows written: up to the last checkpoint. A Kafka
+source in <code>commitMode: auto</code> with no checkpoint has committed those the sinks had written by its
+last commit. Set a <a href="../pipeline-file/#restart-optional"><code>restart</code></a> policy, <code>retryOn: "transient"</code>,
+so a run rides out an outage: once the destination is back, it reads again what it had not written.</p>
+<hr>
 <h2 id="sources">Sources<a class="headerlink" href="#sources" title="Permanent link">¶</a></h2>
 <h3 id="csv-and-tsv">CSV and TSV<a class="headerlink" href="#csv-and-tsv" title="Permanent link">¶</a></h3>
-<p><a href="../sources/file/csv/"><code>csv</code>, <code>tsv</code></a> — the fastest text source: 1.07 million rows a second here
-(2.79 s for the 3M rows into <code>null</code>), one goroutine for each file.</p>
+<p><a href="../sources/file/csv/"><code>csv</code>, <code>tsv</code></a>: the fastest text source, one goroutine for each file.</p>
+<table>
+<thead>
+<tr>
+<th>Read</th>
+<th>Time</th>
+<th>Rows a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3M rows into <code>null</code>, column types declared</td>
+<td>2.79 s</td>
+<td>1.07 million</td>
+</tr>
+<tr>
+<td>The same, every column a string</td>
+<td>2.52 s</td>
+<td></td>
+</tr>
+<tr>
+<td>A zstd file, 63 MB (4.9× smaller)</td>
+<td>2.90 s</td>
+<td></td>
+</tr>
+<tr>
+<td>A gzip file, 64 MB</td>
+<td>3.54 s</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>Declared column types</strong> are converted as the rows are read: 2.79 s, against 2.52 s with
-    every column a string. Declare the types the sink needs.</li>
-<li><strong>Compressed files</strong> are read decompressed, by their first bytes. A zstd file (63 MB, 4.9×
-    smaller) read in 2.90 s, a gzip one (64 MB) in 3.54 s: prefer zstd for files you produce.</li>
-<li><strong>To read faster than one file at a time</strong>, write several files and read them with a
-    file source of store <a href="../sources/file/stores/"><code>dir</code></a> scaled out by file (above).</li>
+<li><strong>Declared column types</strong> are converted as the rows are read. Declare the types the sink needs.</li>
+<li><strong>Compressed files</strong> are read decompressed, by their first bytes. Prefer zstd for files you
+  produce.</li>
+<li><strong>To read faster than one file at a time</strong>, write several files and read them with a file source
+  of store <a href="../sources/file/stores/"><code>dir</code></a>, scaled out by file.</li>
 </ul>
 <h3 id="json-lines">JSON Lines<a class="headerlink" href="#json-lines" title="Permanent link">¶</a></h3>
-<p><a href="../sources/file/jsonlines/"><code>jsonlines</code></a> — each line is decoded straight into the row's
-fields, as <code>encoding/json</code> decodes it into a map — the same values — without making the map; a
-line with what that does not cover (an escaped key, a nested value) is decoded by
-<code>encoding/json</code>. On a 10-core laptop, the engine run natively (2M rows of the
-enterprise benchmark (since retired; its method lives on in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/06-scaling-vertical-tuning">ADV-06</a> and <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/sinks/08-null-throughput-dryrun">SNK-08</a>) into <code>null</code>, the median of 3 runs
-taken in turn), <strong>957,000 rows a second, 3.3× the 293,000</strong> of a map for each line — and two
-thirds of CSV's 1.49 million there.</p>
-<p>When you choose the format, prefer CSV or Parquet for bulk loads. A JSON Lines file is read by
-one goroutine: split large inputs into files and scale out by file to go faster. Compressed
-files are read as CSV's are.</p>
-<h3 id="parquet">Parquet<a class="headerlink" href="#parquet" title="Permanent link">¶</a></h3>
-<p><a href="../sources/file/parquet/"><code>parquet</code></a> — the fastest source: 2.37 million rows a second here (1.26 s
-for 30 row groups of 100,000 rows).</p>
+<p><a href="../sources/file/jsonlines/"><code>jsonlines</code></a>: each line is decoded straight into the row's fields, the
+same values <code>encoding/json</code> would give, without making a map. A line with what that does not cover,
+such as an escaped key or a nested value, is decoded by <code>encoding/json</code>.</p>
+<table>
+<thead>
+<tr>
+<th>On the laptop, 2M rows into <code>null</code></th>
+<th>Rows a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JSON Lines, decoded straight into rows</td>
+<td>957,000</td>
+</tr>
+<tr>
+<td>JSON Lines, a map for each line</td>
+<td>293,000</td>
+</tr>
+<tr>
+<td>CSV</td>
+<td>1.49 million</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong><code>rowGroupParallelism</code></strong> — set on the source, or for the pipeline's Parquet sources under
-    <code>performance</code> (default <strong>4</strong>) — is how many row groups are decoded at once, or, for a row
-    group decoded alone, how many of its columns. A row group of more than 262,144 values (rows ×
-    columns read: the sink's 100,000-row groups once there are 3 columns) is always decoded alone,
-    in slices. Here, 100,000-row groups of 10 columns: 2.52 s with 1, 1.26 s with 4, 1.22 s with 8
-    (on 4 CPUs). Keep it at most the CPUs the pipeline may use.</li>
-<li><strong><code>columns</code></strong> reads only those columns' chunks from the file — 3 of the 10 columns in 0.40 s
-    instead of 1.27 s — and <strong><code>filter</code></strong> skips row groups by their statistics before reading
-    them.</li>
-<li><strong>Memory</strong> is bounded: at most 262,144 values are decoded at once, whatever the row groups'
-    size (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/159">#159</a>: 625 → 139 MB for
-    row groups of 100,000 rows).</li>
+<li>Prefer CSV or Parquet for bulk loads.</li>
+<li>A JSON Lines file is read by one goroutine: split large inputs into files, and scale out by file.</li>
+<li>Compressed files are read as CSV's are.</li>
+</ul>
+<h3 id="parquet">Parquet<a class="headerlink" href="#parquet" title="Permanent link">¶</a></h3>
+<p><a href="../sources/file/parquet/"><code>parquet</code></a>: the fastest source, 2.37 million rows a second here (1.26 s
+for 30 row groups of 100,000 rows).</p>
+<table>
+<thead>
+<tr>
+<th><code>rowGroupParallelism</code></th>
+<th>1</th>
+<th>4 (default)</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100,000-row groups of 10 columns, 4 CPUs</td>
+<td>2.52 s</td>
+<td>1.26 s</td>
+<td>1.22 s</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong><code>rowGroupParallelism</code></strong>, set on the source or under <code>performance</code>, is how many row groups are
+  decoded at once. For a row group decoded alone, it is how many of its columns. Keep it at most the
+  CPUs the pipeline may use.</li>
+<li>A row group of more than 262,144 values (rows × columns read) is always decoded alone, in slices:
+  the sink's 100,000-row groups once there are 3 columns.</li>
+<li><strong><code>columns</code></strong> reads only those columns' chunks from the file: 3 of the 10 columns in 0.40 s,
+  instead of 1.27 s.</li>
+<li><strong><code>filter</code></strong> skips row groups by their statistics, before reading them.</li>
+<li><strong>Memory</strong> is bounded: at most 262,144 values are decoded at once, whatever the row groups' size.</li>
 <li>From an object store, see <a href="#object-stores-and-directories">Parquet objects</a>.</li>
 </ul>
 <h3 id="avro-xml-fixed-width-sectioned">Avro, XML, fixed width, sectioned<a class="headerlink" href="#avro-xml-fixed-width-sectioned" title="Permanent link">¶</a></h3>
-<ul>
-<li><a href="../sources/file/avro/"><code>avro</code></a>: records decoded one by one, compressed as the file says —
-    490,000 rows a second here (6.1 s; 2.2× CSV's time, 4.8× Parquet's). No settings.</li>
-<li><a href="../sources/file/xml/"><code>xml</code></a>: a streaming scan for each <code>recordElement</code>; the cost grows with the
-    <code>fields</code> extracted from each record.</li>
-<li><a href="../sources/file/fixedwidth/"><code>fixedwidth</code></a>: fields sliced by position; a non-UTF-8
-    <code>encoding</code> (EBCDIC …) decodes every field, and typed columns are converted.</li>
-<li><a href="../sources/file/sectioned/"><code>sectioned</code></a>: <strong>reads the whole file when it opens</strong>, keeping every
-    body row in memory — size the memory for the largest file, or split it.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>How it reads</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../sources/file/avro/"><code>avro</code></a></td>
+<td>Records decoded one by one, compressed as the file says</td>
+<td>490,000 rows a second here (6.1 s): 2.2× CSV's time, 4.8× Parquet's. No settings</td>
+</tr>
+<tr>
+<td><a href="../sources/file/xml/"><code>xml</code></a></td>
+<td>A streaming scan for each <code>recordElement</code></td>
+<td>Grows with the <code>fields</code> extracted from each record</td>
+</tr>
+<tr>
+<td><a href="../sources/file/fixedwidth/"><code>fixedwidth</code></a></td>
+<td>Fields sliced by position</td>
+<td>A non-UTF-8 <code>encoding</code>, such as EBCDIC, decodes every field. Typed columns are converted</td>
+</tr>
+<tr>
+<td><a href="../sources/file/sectioned/"><code>sectioned</code></a></td>
+<td><strong>Reads the whole file when it opens</strong>, keeping every body row in memory</td>
+<td>Size the memory for the largest file, or split it</td>
+</tr>
+</tbody>
+</table>
 <p>None of them is partitioned: a large file is read by one goroutine.</p>
 <h3 id="object-stores-and-directories">Object stores and directories<a class="headerlink" href="#object-stores-and-directories" title="Permanent link">¶</a></h3>
-<p>A file source listing a store — <a href="../sources/file/stores/"><code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></a> — reads the
-files under a <code>prefix</code> one after another, each with the reader of its <code>format</code> (above). In sharded or distributed mode the
-instances divide them by file: that is how to read many files faster.</p>
+<p>A file source listing a store reads the files under a <code>prefix</code> one after another, each with the
+reader of its <code>format</code>: <a href="../sources/file/stores/"><code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></a>. In sharded or
+distributed mode, the instances divide them by file: that is how to read many files faster.</p>
 <ul>
-<li><strong>Parquet objects</strong> (S3, GCS, ADLS) are read with ranged GETs, without downloading them:
-    only the footer and the column chunks read, each row group's chunks in a few large GETs
-    (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/157">#157</a>: 4,405 GETs → 203 for a
-    42 MiB file; 228 s → 11.5 s over a 195 ms link). With <code>columns</code>, only those chunks.</li>
-<li><strong>CSV and JSON Lines objects</strong> are streamed, not downloaded first (<code>download: true</code> would
-    spool each to a temp file before reading it). Gzip or zstd objects take a sixth of the GETs
-    and bytes of plain ones (<a href="../sinks/file/stores/#compressed-objects">measured</a>).</li>
-<li><strong>Watching a prefix</strong> (<a href="../sources/file/stores/#watch-mode--files-as-they-arrive"><code>watch: true</code></a>)
-    lists it every <code>pollIntervalMs</code> (5 s): some 17,000 LIST requests a day for each 1,000 files
-    under it, whether files come or not.<ul>
-<li><code>pollBackoffMaxMs</code> lists less often while nothing comes (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/162">#162</a>:
-    87% fewer LISTs).</li>
-<li><code>listAfterLastKey</code>, for keys that sort in arrival order, lists only the keys after the last
-    one done (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/168">#168</a>: 92 LISTs →
-    32, listings 14.9 → 1.9 MB).</li>
-<li><code>notificationQueueUrl</code> (S3): the bucket's notifications through SQS say when a file came;
-    a file is read at once, and the prefix is listed every 5 minutes only
-    (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/171">#171</a>: about $2.60 a month of
-    LISTs for an idle prefix → $0.10).</li>
-<li>Keep an archive (<code>afterRead: move</code>) <strong>outside</strong> the watched prefix: under it, every poll
-    lists it again.</li>
-<li><code>settleMs</code> (2 s) waits for a file to stop changing: <code>0</code> when the producer writes
-    atomically (a temporary name, then a rename), as the object-store sinks do.</li>
+<li><strong>Parquet objects</strong> (S3, GCS, ADLS) are read with ranged GETs, without downloading them. Only the
+  footer and the column chunks are read, each row group's chunks in a few large GETs. A 42 MiB file
+  took 203 GETs, and 11.5 s over a link of 195 ms. With <code>columns</code>, only those chunks.</li>
+<li><strong>CSV and JSON Lines objects</strong> are streamed, not downloaded first. <code>download: true</code> would spool
+  each one to a temporary file before reading it.</li>
+<li><strong>Gzip or zstd objects</strong> take a sixth of the GETs and bytes of plain ones
+  (<a href="../sinks/file/stores/">measured</a>).</li>
 </ul>
-</li>
-</ul>
+<p><strong>Watching a prefix</strong> (<a href="../sources/file/stores/#watch-mode--files-as-they-arrive"><code>watch: true</code></a>)
+lists it every <code>pollIntervalMs</code>, 5 s by default. That is some 17,000 LIST requests a day for each
+1,000 files under it, whether files come or not.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it saves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pollBackoffMaxMs</code></td>
+<td>Lists less often while nothing comes: 87% fewer LISTs</td>
+</tr>
+<tr>
+<td><code>listAfterLastKey</code></td>
+<td>For keys that sort in arrival order, lists only the keys after the last one done: 92 LISTs → 32, listings 14.9 → 1.9 MB</td>
+</tr>
+<tr>
+<td><code>notificationQueueUrl</code> (S3)</td>
+<td>The bucket's notifications, through SQS, say when a file came. A file is read at once, and the prefix is listed every 5 minutes only: about $2.60 a month of LISTs for an idle prefix → $0.10</td>
+</tr>
+<tr>
+<td><code>settleMs</code> (default 2 s)</td>
+<td>Waits for a file to stop changing. Set <code>0</code> when the producer writes atomically, a temporary name then a rename, as the object-store sinks do</td>
+</tr>
+</tbody>
+</table>
+<p>Keep an archive (<code>afterRead: move</code>) <strong>outside</strong> the watched prefix: under it, every poll lists it
+again.</p>
 <h3 id="jdbc">JDBC<a class="headerlink" href="#jdbc" title="Permanent link">¶</a></h3>
-<p><a href="../sources/jdbc/"><code>jdbc</code></a> reads a table or query over at most 4 connections for each
-instance. PostgreSQL 16 in a container, the 3M rows into <code>null</code>:</p>
+<p><a href="../sources/jdbc/"><code>jdbc</code></a> reads a table or a query over at most 4 connections for each instance.
+PostgreSQL 16 in a container, the 3M rows into <code>null</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Read</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Without <code>orderKey</code>: one query streams every row</td>
+<td>2.93 s</td>
+</tr>
+<tr>
+<td>With <code>orderKey</code>: each batch a query of its own</td>
+<td>3.29 s</td>
+</tr>
+<tr>
+<td>With <code>orderKey</code>, the source's <code>batchSize</code> 50,000</td>
+<td>3.41 s</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>Without <code>orderKey</code></strong>, one query streams every row: the fastest single read (2.93 s). But it
-    is one long query — on PostgreSQL a transaction open for the whole read — and a resumed run,
-    or each partition of a scaled one, starts with a <code>LIMIT</code>/<code>OFFSET</code> that has no <code>ORDER BY</code>: it
-    reads the rows it skips again, and the database may return the rows in another order, so
-    rows can be skipped or read twice.</li>
-<li><strong>With <code>orderKey</code></strong> — a unique key, such as the primary key — each batch is a query of its own
-    (<code>WHERE key &gt; last ORDER BY key LIMIT n</code>, <code>n</code> the pipeline's <code>batchSize</code>): short queries and
-    index seeks (3.29 s here). A resumed run goes on after the last key its checkpoint read.
-    <strong>Set it whenever a run may resume or is scaled out.</strong> The source's own
-    <code>batchSize</code> does not change the pages of a run (3.41 s with 50,000).</li>
-<li><strong><code>columns</code> and <code>where</code></strong> leave the database the work of choosing: fewer bytes over the
-    network and fewer values converted.</li>
-<li><strong><a href="../reliability/">Incremental reads</a></strong> (<code>incremental.mode: hwm</code>) read only the rows newer than
-    the last run.</li>
-<li>Scaled out, the instances divide the table — each with its 4 connections. Distributed ones
-    by key range (with <code>orderKey</code>) or by offset: the database reads each row once. Sharded ones
-    by a shard of <code>orderKey</code> that each computes the same, whenever it starts (see
-    <a href="../scaling/#sharded">Scaling</a>): each page of an instance reads a range of the key as wide as
-    a page of every instance, so the database reads every row once for each instance. Here, the
-    source alone over the 3M rows: 1.1–1.2 s for each of 4 sharded instances' 750,000 rows,
-    0.5–0.8 s for a distributed instance's key range of as many, 2.7 s for one instance reading
-    them all.</li>
+<li><strong>Without <code>orderKey</code></strong>: one long query, and on PostgreSQL a transaction open for the whole read. A
+  resumed run, or each partition of a scaled one, starts with a <code>LIMIT</code>/<code>OFFSET</code> that has no
+  <code>ORDER BY</code>. It reads the rows it skips again, and the database may return the rows in another
+  order: rows can be skipped or read twice.</li>
+<li><strong>With <code>orderKey</code></strong>, a unique key such as the primary key, each batch is
+  <code>WHERE key &gt; last ORDER BY key LIMIT n</code>, <code>n</code> the pipeline's <code>batchSize</code>. Short queries and index
+  seeks. A resumed run goes on after the last key its checkpoint read. <strong>Set it whenever a run may
+  resume or is scaled out.</strong></li>
+<li>The source's own <code>batchSize</code> does not change the pages of a run.</li>
+<li><strong><code>columns</code> and <code>where</code></strong> leave the database the work of choosing: fewer bytes over the network
+  and fewer values converted.</li>
+<li><strong><a href="../reliability/">Incremental reads</a></strong> (<code>incremental.mode: hwm</code>) read only the rows newer than the
+  last run.</li>
 </ul>
+<p>Scaled out, the instances divide the table, each with its 4 connections:</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Divides by</th>
+<th>The database reads each row</th>
+<th>The 3M rows, source alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distributed</td>
+<td>Key range with <code>orderKey</code>, else offset</td>
+<td>Once</td>
+<td>0.5–0.8 s for an instance's key range of 750,000 rows</td>
+</tr>
+<tr>
+<td>Sharded</td>
+<td>A shard of <code>orderKey</code> that each instance computes the same (<a href="../scaling/">Scaling</a>)</td>
+<td>Once for each instance: each page reads a range of the key as wide as a page of every instance</td>
+<td>1.1–1.2 s for each of 4 instances' 750,000 rows</td>
+</tr>
+<tr>
+<td>One instance</td>
+<td></td>
+<td>Once</td>
+<td>2.7 s</td>
+</tr>
+</tbody>
+</table>
 <h3 id="kafka">Kafka<a class="headerlink" href="#kafka" title="Permanent link">¶</a></h3>
-<p><a href="../sources/kafka/"><code>kafka</code></a> — a batch is <code>performance.batchSize</code> messages, or those that came
-within <code>pollTimeoutMs</code> (500 ms). The source's own <code>batchSize</code> (1,000) sizes its read-ahead: up
-to twice that many messages wait in memory.</p>
+<p><a href="../sources/kafka/"><code>kafka</code></a>: a batch is <code>performance.batchSize</code> messages, or those that came within
+<code>pollTimeoutMs</code> (500 ms). The source's own <code>batchSize</code> (1,000) sizes its read-ahead: up to twice
+that many messages wait in memory.</p>
+<table>
+<thead>
+<tr>
+<th>3M JSON messages, a 4-partition topic</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defaults, on 1.5 cores: about 200,000 messages a second</td>
+<td>15.0 s</td>
+</tr>
+<tr>
+<td>The source's <code>batchSize</code> 10,000, so 20,000 messages read ahead: 17 MiB more</td>
+<td>13.6 s</td>
+</tr>
+<tr>
+<td>The pipeline's <code>batchSize</code> 1,000</td>
+<td>14.0 s</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li>About 200,000 JSON messages a second on 1.5 cores here (3M in 15.0 s from a 4-partition
-    topic). A larger read-ahead — <code>batchSize</code> 10,000, so 20,000 messages — read 9% faster
-    (13.6 s) for 17 MiB more; the pipeline's <code>batchSize</code> made no difference (1,000: 14.0 s).</li>
-<li><strong>JSON messages are decoded straight into rows</strong>, as <a href="#json-lines">JSON Lines</a> lines are: on
-    the laptop measured there, 2M messages from one partition into <code>null</code> read at 283,000 a second
-    on 3.1 CPU-seconds a million, against 231,000 on 6.2 with a map for each message — half the
-    CPU, so a scaled-out pipeline needs half the cores. So they are with
-    <a href="../sources/kafka/">incremental load</a>, but on a partition the group has no committed offset
-    for (its first run): there each message is decoded into a map first, for the high-water mark
-    to be read from it — about 3.5 times as long a message in <code>BenchmarkReadBatchJSON</code>.</li>
-<li><strong>Scale out by consumer group:</strong> replicas of the pipeline with one <code>groupId</code> share the topic's
-    partitions — no more replicas than partitions. The Studio writes a
-    <a href="../scaling/#autoscale-on-kafka-lag-keda">KEDA ScaledObject</a> that follows the lag.</li>
+<li><strong>JSON messages are decoded straight into rows</strong>, as <a href="#json-lines">JSON Lines</a> are. On the laptop,
+  2M messages from one partition into <code>null</code> read at 283,000 a second on 3.1 CPU-seconds a million.
+  With a map for each message: 231,000, on 6.2. Half the CPU, so a scaled-out pipeline needs half
+  the cores.</li>
+<li>With <a href="../sources/kafka/">incremental load</a>, a partition the group has no committed offset for is
+  read another way on its first run. Each message is decoded into a map first, so that the
+  high-water mark can be read from it. That takes about 3.5 times as long a message.</li>
+<li><strong>Scale out by consumer group</strong>: replicas of the app with one <code>groupId</code> share the topic's
+  partitions. Run no more replicas than partitions. To follow the lag, see <a href="../scaling/">Scaling</a>.</li>
 <li>With a checkpoint, offsets are committed at checkpoints (<code>commitMode: checkpoint</code>): the
-    <a href="#checkpoint-interval">checkpoint interval</a> applies. Without one (<code>commitMode: auto</code>), a run
-    pauses its reads every second until its sinks have written what it read, and commits that —
-    a checkpoint's drain without its token: 600,000 messages into <code>null</code> read as fast as before.</li>
+  <a href="#checkpoint-interval">checkpoint interval</a> applies.</li>
+<li>Without one (<code>commitMode: auto</code>), a run pauses its reads every second until its sinks have written
+  what it read, and commits that. 600,000 messages into <code>null</code> read as fast as before.</li>
 </ul>
 <h3 id="rest">REST<a class="headerlink" href="#rest" title="Permanent link">¶</a></h3>
-<p><a href="../sources/rest/"><code>rest</code></a> — pages are fetched one after another, each up to
-<code>maxResponseBytes</code> (64 MiB). The larger <code>pagination.pageSize</code> (default <strong>100</strong>), the fewer
-requests and round trips; take the largest page the API serves. A resumed run fetches its
-pages again from the start, skipping the rows already done.</p>
-<h3 id="pod-logs">Pod logs<a class="headerlink" href="#pod-logs" title="Permanent link">¶</a></h3>
-<p><a href="../sources/podlog/"><code>podlog</code></a> — measured and sized with the
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/09-k8s-log-shipping#sizing">Kubernetes log shipping use case</a>:
-about 21 MB/s of BWCE logs (93,000 records a second) on 2 CPUs.</p>
+<p><a href="../sources/rest/"><code>rest</code></a>: pages are fetched one after another, each up to <code>maxResponseBytes</code>
+(64 MiB).</p>
 <ul>
-<li><code>includeNamespaces</code> / <code>excludeNamespaces</code> skip what you do not collect, before it is read.</li>
-<li><code>pollMs</code> (500): how often files read to their end are looked at again.</li>
-<li>The <a href="#checkpoint-interval">checkpoint interval</a> matters most: at its default the collector
-    checkpointed several times a second at peak; every 500,000 rows it read 23% faster, with a
-    third of the S3 requests.</li>
-<li><code>rotationBacklogBytes</code> lets it fall behind a burst without losing rotated files.</li>
+<li>The larger <code>pagination.pageSize</code> (default <strong>100</strong>), the fewer requests and round trips. Take the
+  largest page the API serves.</li>
+<li>A resumed run fetches its pages again from the start, skipping the rows already done.</li>
 </ul>
+<h3 id="pod-logs">Pod logs<a class="headerlink" href="#pod-logs" title="Permanent link">¶</a></h3>
+<p><a href="../sources/podlog/"><code>podlog</code></a>: about 21 MB/s of BWCE logs, 93,000 records a second, on 2 CPUs.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>includeNamespaces</code>, <code>excludeNamespaces</code></td>
+<td>Skip what you do not collect, before it is read</td>
+</tr>
+<tr>
+<td><code>pollMs</code> (default 500)</td>
+<td>How often files read to their end are looked at again</td>
+</tr>
+<tr>
+<td><code>rotationBacklogBytes</code></td>
+<td>Lets it fall behind a burst without losing rotated files</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="#checkpoint-interval">checkpoint interval</a> matters most. At its default, the collector
+checkpointed several times a second at peak. Every 500,000 rows, it read 23% faster, with a third of
+the S3 requests.</p>
+<hr>
 <h2 id="sinks">Sinks<a class="headerlink" href="#sinks" title="Permanent link">¶</a></h2>
 <h3 id="parquet-1">Parquet<a class="headerlink" href="#parquet-1" title="Permanent link">¶</a></h3>
-<p><a href="../sinks/file/parquet/"><code>parquet</code></a> — rows are buffered until a row group (<code>rowGroupSize</code>, default
+<p><a href="../sinks/file/parquet/"><code>parquet</code></a>: rows are buffered until a row group (<code>rowGroupSize</code>, default
 <strong>100,000</strong> rows) is complete, then compressed and written.</p>
 <table>
 <thead>
@@ -5691,14 +5940,15 @@ about 21 MB/s of BWCE logs (93,000 records a second) on 2 CPUs.</p>
 </tr>
 </tbody>
 </table>
-<p>Snappy costs nothing measurable and writes 3× less than none; zstd writes half of snappy's
-bytes for a quarter more time and twice the memory; gzip is as slow as zstd and larger.</p>
 <ul>
-<li><strong><code>rowGroupSize</code></strong>: a row group's rows are held in memory until it closes, so smaller groups
-    hold less; larger ones compress a little better (99.6 MB in groups of 100,000 rows, 100.8 MB
-    in groups of 10,000). Every checkpoint ends the group in progress — see the
-    <a href="#checkpoint-interval">checkpoint interval</a>, which at its default made every group 10,000
-    rows.</li>
+<li>Snappy costs nothing measurable, and writes 3× less than <code>none</code>.</li>
+<li>Zstd writes half of snappy's bytes, for a quarter more time and twice the memory.</li>
+<li>Gzip is as slow as zstd, and larger.</li>
+<li><strong><code>rowGroupSize</code></strong>: a row group's rows are held in memory until it closes, so smaller groups hold
+  less. Larger ones compress a little better: 99.6 MB in groups of 100,000 rows, 100.8 MB in groups
+  of 10,000.</li>
+<li>Every checkpoint ends the group in progress. At the default
+  <a href="#checkpoint-interval">checkpoint interval</a>, every group was 10,000 rows.</li>
 </ul>
 <h3 id="csv-and-json-lines">CSV and JSON Lines<a class="headerlink" href="#csv-and-json-lines" title="Permanent link">¶</a></h3>
 <p><a href="../sinks/file/csv/"><code>csv</code>, <code>tsv</code></a>, <a href="../sinks/file/jsonlines/"><code>jsonlines</code></a>:</p>
@@ -5726,12 +5976,14 @@ bytes for a quarter more time and twice the memory; gzip is as slow as zstd and 
 </tr>
 </tbody>
 </table>
-<p><strong>Compress JSON Lines</strong>: 9× smaller, and faster, for there is that much less to write. CSV
-compresses 4.6–4.8× for a fifth (zstd) to a quarter (gzip) more time. Each checkpoint flushes
-the file and ends a compressed member: gzip JSON Lines took 5.43 s with checkpoints every
-10,000 rows, 3.22 s every 500,000 (best of 5).</p>
+<ul>
+<li><strong>Compress JSON Lines</strong>: 9× smaller, and faster, for there is that much less to write.</li>
+<li>CSV compresses 4.6–4.8×, for a fifth (zstd) to a quarter (gzip) more time.</li>
+<li>Each checkpoint flushes the file and ends a compressed member. Gzip JSON Lines took 5.43 s with
+  checkpoints every 10,000 rows, 3.22 s every 500,000 (best of 5).</li>
+</ul>
 <h3 id="avro">Avro<a class="headerlink" href="#avro" title="Permanent link">¶</a></h3>
-<p><a href="../sinks/file/avro/"><code>avro</code></a> — <strong>2.5× slower than Parquet</strong> for the same rows (6.86 s): each row is
+<p><a href="../sinks/file/avro/"><code>avro</code></a>: <strong>2.5× slower than Parquet</strong> for the same rows, since each row is
 encoded on its own.</p>
 <table>
 <thead>
@@ -5764,41 +6016,60 @@ encoded on its own.</p>
 </tr>
 </tbody>
 </table>
-<p>Prefer zstandard to deflate: the same size in half the time.</p>
+<p>Prefer <code>zstandard</code> to <code>deflate</code>: the same size, in half the time.</p>
 <h3 id="object-stores">Object stores<a class="headerlink" href="#object-stores" title="Permanent link">¶</a></h3>
-<p>A file sink writing a store's keys — <a href="../sinks/file/stores/"><code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></a> — writes
-its objects in its <code>format</code> (above): the format's settings apply to every object.</p>
-<ul>
-<li><strong>Objects close at every checkpoint.</strong> A rolling sink closes its open objects at
-    <code>rollMaxBytes</code> or <code>rollMaxSeconds</code> and at each checkpoint: at a high rate the
-    <a href="#checkpoint-interval">checkpoint interval</a> decides their size, and so the requests.</li>
-<li><strong><code>uploadPartSizeMB</code></strong> (S3, default <strong>5</strong>): an object larger than that is uploaded in parts,
-    each a request (and two more to start and complete it). Set it above <code>rollMaxBytes</code> for one
-    PUT per object: in the pod-log collector, 2,435 requests a GB with 32 MiB objects in 5 MiB
-    parts, 1,140 in one PUT each.</li>
-<li><strong><code>manifest: false</code></strong> writes no <code>.manifest.json</code> beside each object: half the requests for
-    small objects.</li>
-<li><strong>Compress text objects</strong> (<code>compression: gzip</code> or <code>zstd</code>): 1M rows of JSON Lines to S3 from a
-    laptop took 32 PUTs instead of 200, 33 MiB instead of 207, and 8.6–10 s instead of 28–43
-    (<a href="../sinks/file/stores/#compressed-objects">measured</a>).</li>
-<li><strong>Uploads overlap the writing</strong>: a single object is sent to the store while it is written,
-    so its upload no longer follows the read — 215 MB of Parquet from beside SAP HANA in
-    Frankfurt to S3 in Oregon, 25.9 s instead of 31.8; on an office line, where the upload
-    competes with the read, less (<a href="../sinks/file/stores/#uploaded-while-written">uploaded while written</a>); without
-    a spool, <code>backgroundUploads</code> (4) rolled objects upload while
-    the next are written (100 objects of 2 MiB took 88 s instead of 315); a
-    <a href="../sinks/file/stores/#durable-spool-rolling">spool</a> seals them on local disk at a checkpoint and
-    4 uploaders send them, so a checkpoint does not wait for the store.</li>
-<li><strong>Partitioned keys</strong>: each distinct value of a key's fields is an object of its own, open at
-    once (compressed, each with its encoder: about 1 MB for gzip, 4 MB for zstd) — a key of many
-    values is many small objects and requests.</li>
-<li><strong>Parquet objects</strong> keep <code>rowGroupSize</code> when they roll by size
-    (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/pull/160">#160</a>).</li>
-</ul>
+<p>A file sink writing a store's keys writes its objects in its <code>format</code>, whose settings apply to every
+object: <a href="../sinks/file/stores/"><code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code></a>.</p>
+<table>
+<thead>
+<tr>
+<th>Setting or behaviour</th>
+<th>What it costs or saves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Objects close at every checkpoint</strong></td>
+<td>A rolling sink closes its open objects at <code>rollMaxBytes</code> or <code>rollMaxSeconds</code>, and at each checkpoint. At a high rate, the <a href="#checkpoint-interval">checkpoint interval</a> decides their size, and so the requests</td>
+</tr>
+<tr>
+<td><strong><code>uploadPartSizeMB</code></strong> (S3, default <strong>5</strong>)</td>
+<td>An object larger than that is uploaded in parts, each a request, plus two to start and complete it. Set it above <code>rollMaxBytes</code> for one PUT per object. Pod-log collector: 2,435 requests a GB with 32 MiB objects in 5 MiB parts, 1,140 in one PUT each</td>
+</tr>
+<tr>
+<td><strong><code>manifest: false</code></strong></td>
+<td>Writes no <code>.manifest.json</code> beside each object: half the requests for small objects</td>
+</tr>
+<tr>
+<td><strong>Compressed text objects</strong> (<code>compression: gzip</code> or <code>zstd</code>)</td>
+<td>1M rows of JSON Lines to S3 from a laptop: 32 PUTs instead of 200, 33 MiB instead of 207, 8.6–10 s instead of 28–43 (<a href="../sinks/file/stores/">measured</a>)</td>
+</tr>
+<tr>
+<td><strong>Uploads overlap the writing</strong></td>
+<td>A single object is sent while it is written: 215 MB of Parquet from beside SAP HANA in Frankfurt to S3 in Oregon took 25.9 s instead of 31.8. Less on an office line, where the upload competes with the read</td>
+</tr>
+<tr>
+<td><strong><code>backgroundUploads</code></strong> (default 4)</td>
+<td>Without a spool, rolled objects upload while the next are written: 100 objects of 2 MiB took 88 s instead of 315</td>
+</tr>
+<tr>
+<td><strong>A <a href="../sinks/file/stores/">spool</a></strong></td>
+<td>Seals objects on local disk at a checkpoint, and 4 uploaders send them: a checkpoint does not wait for the store</td>
+</tr>
+<tr>
+<td><strong>Partitioned keys</strong></td>
+<td>Each distinct value of a key's fields is an object of its own, open at once, each compressed with its encoder: about 1 MB for gzip, 4 MB for zstd. A key of many values is many small objects and requests</td>
+</tr>
+<tr>
+<td><strong>Parquet objects</strong></td>
+<td>Keep <code>rowGroupSize</code> when they roll by size</td>
+</tr>
+</tbody>
+</table>
 <h3 id="jdbc-1">JDBC<a class="headerlink" href="#jdbc-1" title="Permanent link">¶</a></h3>
-<p><a href="../sinks/jdbc/"><code>jdbc</code></a> buffers rows and writes them when it holds <code>batchSize</code> (default
-<strong>1,000</strong>): a pipeline batch larger than that is written at once.</p>
-<p>PostgreSQL 16 in a container, the 3M rows into a table with a primary key, best of 2–3:</p>
+<p><a href="../sinks/jdbc/"><code>jdbc</code></a> buffers rows, and writes them when it holds <code>batchSize</code> (default <strong>1,000</strong>).
+A pipeline batch larger than that is written at once. PostgreSQL 16 in a container, the 3M rows into
+a table with a primary key, best of 2–3:</p>
 <table>
 <thead>
 <tr>
@@ -5816,45 +6087,88 @@ its objects in its <code>format</code> (above): the format's settings apply to e
 <td>13.36 s</td>
 </tr>
 <tr>
-<td>multi-row <code>INSERT</code> (<code>bulkMode: insert</code>; every other database)</td>
+<td>Multi-row <code>INSERT</code> (<code>bulkMode: insert</code>; every other database)</td>
 <td>33.22 s</td>
 </tr>
 <tr>
-<td>multi-row <code>INSERT</code>, <code>batchSize</code> 50,000</td>
+<td>Multi-row <code>INSERT</code>, <code>batchSize</code> 50,000</td>
 <td>34.00 s</td>
 </tr>
 <tr>
 <td><code>onConflict: upsert</code></td>
 <td>66.06 s</td>
 </tr>
+<tr>
+<td><code>COPY</code>, checkpoints every 10,000 rows (against 12.76 s every 500,000)</td>
+<td>15.33 s</td>
+</tr>
 </tbody>
 </table>
-<p><code>COPY</code> loads 2.6× faster than <code>INSERT</code>, and 5× faster than an upsert: for a bulk load, append,
-and upsert only what must be. A larger <code>batchSize</code> gained nothing — every write was already
-a 5,000-row pipeline batch. Checkpoints every 10,000 rows cost a fifth (15.33 s against 12.76 s
-every 500,000).</p>
-<p><strong>Where the database is a network hop away, write larger flushes.</strong> Each flush is a
-transaction: <code>BEGIN</code>, the <code>COPY</code>, its end and <code>COMMIT</code> — four round trips and a write of the
-log to disk, whatever its size. In the container above, the database was next door and they
-cost nothing measurable. On the laptop of the <a href="#json-lines">JSON Lines</a> measurement — the
-engine native, PostgreSQL in Docker behind its port forwarding, autovacuum off and a checkpoint
-before each run — 2M rows loaded 37% faster with <code>batchSize</code> 25,000 than with 5,000 (743,000
-rows a second against 544,000; 118 MB peak against 89), and 27% faster with 100,000 (220 MB).
-A larger flush buffers more rows, and when it fails more rows are written again one by one.</p>
 <ul>
-<li>An upsert (<code>onConflict: upsert</code>), a delete (<code>opColumn</code>) or an <code>exactlyOnce</code> ledger adds work
-    to each write.</li>
-<li><code>autoMigrate</code> creates and alters the table: once, on the first batch and on new columns.</li>
-<li><strong><a href="../sinks/jdbc/#concurrent-copy-concurrency"><code>concurrency</code></a></strong> writes each <code>COPY</code> flush in
-    parts over several connections at once, for when the database process loading it is the
-    bottleneck — a table with indexes. On the laptop of the <a href="#json-lines">JSON Lines</a>
-    measurement, 2M rows into a table with a primary key and five indexes loaded at 103,000 rows
-    a second with 4 connections, twice the 50,000 of one (2 connections: 1.3×). Into the
-    table without indexes, whose one process was not busy, it was 8–17% slower.</li>
+<li><code>COPY</code> loads 2.6× faster than <code>INSERT</code>, and 5× faster than an upsert. For a bulk load, append, and
+  upsert only what must be.</li>
+<li>A larger <code>batchSize</code> gained nothing here: every write was already a 5,000-row pipeline batch.</li>
+<li>An upsert, a delete (<code>opColumn</code>) or an <code>exactlyOnce</code> ledger adds work to each write.</li>
+<li><code>autoMigrate</code> creates and alters the table: once, on the first batch, and on new columns.</li>
 </ul>
+<p><strong>Where the database is a network hop away, write larger flushes.</strong> Each flush is a transaction:
+<code>BEGIN</code>, the <code>COPY</code>, its end and <code>COMMIT</code>, four round trips and a write of the log to disk, whatever
+its size. In the container above, the database was next door, and they cost nothing measurable.</p>
+<table>
+<thead>
+<tr>
+<th>The laptop: PostgreSQL in Docker behind its port forwarding, autovacuum off, a checkpoint before each run, 2M rows</th>
+<th>Rows a second</th>
+<th>Peak memory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>batchSize</code> 5,000</td>
+<td>544,000</td>
+<td>89 MB</td>
+</tr>
+<tr>
+<td><code>batchSize</code> 25,000</td>
+<td>743,000 (+37%)</td>
+<td>118 MB</td>
+</tr>
+<tr>
+<td><code>batchSize</code> 100,000</td>
+<td>+27%</td>
+<td>220 MB</td>
+</tr>
+</tbody>
+</table>
+<p>A larger flush buffers more rows. When it fails, more rows are written again one by one.</p>
+<p><strong><a href="../sinks/jdbc/"><code>concurrency</code></a></strong> writes each <code>COPY</code> flush in parts, over several connections at
+once. Use it when the database process loading it is the bottleneck: a table with indexes.</p>
+<table>
+<thead>
+<tr>
+<th>The laptop, 2M rows into a table with a primary key and five indexes</th>
+<th>Rows a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 connection</td>
+<td>50,000</td>
+</tr>
+<tr>
+<td>2 connections</td>
+<td>1.3×</td>
+</tr>
+<tr>
+<td>4 connections</td>
+<td>103,000</td>
+</tr>
+</tbody>
+</table>
+<p>Into the same table without indexes, whose one process was not busy, it was 8–17% slower.</p>
 <h3 id="kafka-1">Kafka<a class="headerlink" href="#kafka-1" title="Permanent link">¶</a></h3>
-<p><a href="../sinks/kafka/"><code>kafka</code></a> sends each batch in one call and waits for the acknowledgements.</p>
-<p>One broker in a container, a 4-partition topic, the 3M rows as JSON:</p>
+<p><a href="../sinks/kafka/"><code>kafka</code></a> sends each batch in one call, and waits for the acknowledgements. One
+broker in a container, a 4-partition topic, the 3M rows as JSON:</p>
 <table>
 <thead>
 <tr>
@@ -5864,7 +6178,7 @@ A larger flush buffers more rows, and when it fails more rows are written again 
 </thead>
 <tbody>
 <tr>
-<td>defaults (<code>ackMode: all</code>, no compression)</td>
+<td>Defaults (<code>ackMode: all</code>, no compression)</td>
 <td>14.62 s</td>
 </tr>
 <tr>
@@ -5880,38 +6194,40 @@ A larger flush buffers more rows, and when it fails more rows are written again 
 <td>16.34 s</td>
 </tr>
 <tr>
-<td>pipeline <code>batchSize</code> 20,000</td>
-<td>15.93 s (and twice the memory)</td>
+<td>The pipeline's <code>batchSize</code> 20,000</td>
+<td>15.93 s, and twice the memory</td>
 </tr>
 </tbody>
 </table>
-<p>About 205,000 rows a second, on 1.8–2 cores. <strong>Compress</strong>: zstd made it 11% faster here, and
-sends and stores less — more so over a real network. Keep <code>idempotent</code> on (it cost about a
-tenth here) and <code>ackMode: all</code> for durability: on one broker <code>leader</code> measured the same, on a
-replicated topic <code>all</code> waits for the in-sync replicas. Larger batches only cost memory. The sink
-is CPU-bound: a pipeline scaled out (when its source divides) writes with a producer in each
-instance.</p>
+<ul>
+<li>About 205,000 rows a second, on 1.8–2 cores. The sink is CPU-bound: a pipeline scaled out, when
+  its source divides, writes with a producer in each instance.</li>
+<li><strong>Compress</strong>: zstd made it 11% faster here, and sends and stores less, more so over a real
+  network.</li>
+<li>Keep <code>idempotent</code> on: it cost about a tenth here. Keep <code>ackMode: all</code> for durability. On one
+  broker <code>leader</code> measured the same; on a replicated topic, <code>all</code> waits for the in-sync replicas.</li>
+<li>Larger batches only cost memory.</li>
+</ul>
 <p><strong>Send the topic's codec.</strong> A topic with a <code>compression.type</code> codec stores it: a broker sent
 uncompressed batches compresses each one again before storing it. The sink's
-<a href="../sinks/kafka/#compression"><code>compressionCodec: auto</code></a>, the default, sends the topic's own codec.
-On the laptop of the <a href="#json-lines">JSON Lines</a> measurement — 2M rows from CSV to a one-partition
-topic on one broker in Docker, the median of 3 runs taken in turn:</p>
+<a href="../sinks/kafka/"><code>compressionCodec: auto</code></a>, the default, sends the topic's own codec.
+On the laptop, 2M rows from CSV to a one-partition topic on one broker in Docker:</p>
 <table>
 <thead>
 <tr>
 <th>Topic's <code>compression.type</code></th>
-<th>Uncompressed batches</th>
+<th>Uncompressed batches, rows a second</th>
 <th>The topic's codec (<code>auto</code>)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>gzip</code></td>
-<td>162,813 rows/s</td>
+<td>162,813</td>
 <td>335,008 (+106%)</td>
 </tr>
 <tr>
-<td><code>zstd</code> (the enterprise benchmark's topics)</td>
+<td><code>zstd</code></td>
 <td>211,730</td>
 <td>339,041 (+60%)</td>
 </tr>
@@ -5926,22 +6242,43 @@ topic on one broker in Docker, the median of 3 runs taken in turn:</p>
 <td>358,744 (+49%)</td>
 </tr>
 <tr>
-<td><code>producer</code> (Kafka's default: stores what is sent)</td>
+<td><code>producer</code>, Kafka's default: stores what is sent</td>
 <td>216,474</td>
-<td><code>auto</code> sends none; <code>lz4</code> 419,727 (+94%), <code>zstd</code> 374,602 (+73%)</td>
+<td><code>auto</code> sends none. <code>lz4</code>: 419,727 (+94%); <code>zstd</code>: 374,602 (+73%)</td>
 </tr>
 </tbody>
 </table>
-<p>The engine spent the same CPU for each row either way; the broker's fell from 43% of a core to
-26% (<code>zstd</code> topic). On a
-<code>producer</code> topic, set <code>compressionCodec</code> (<code>lz4</code> or <code>zstd</code>) when the topic's consumers read it.</p>
-<p>JSON messages are written without a map for each row — byte for byte what <code>encoding/json</code>
-writes for it. On the laptop of the <a href="#json-lines">JSON Lines</a> measurement, 2M rows to a
-one-partition topic: from CSV, 225,000 rows a second on 5.4 CPU-seconds a million, against
-128,000 on 7.7 with a map for each row; from PostgreSQL (a <code>numeric</code> column, so decimals),
-178,000 against 145,000.</p>
+<ul>
+<li>The engine spent the same CPU for each row either way. The broker's fell from 43% of a core to
+  26%, on a <code>zstd</code> topic.</li>
+<li>On a <code>producer</code> topic, set <code>compressionCodec</code> (<code>lz4</code> or <code>zstd</code>) when the topic's consumers can
+  read it.</li>
+</ul>
+<p>JSON messages are written without a map for each row, byte for byte what <code>encoding/json</code> writes for
+it. On the laptop, 2M rows to a one-partition topic:</p>
+<table>
+<thead>
+<tr>
+<th>From</th>
+<th>Rows a second, CPU-seconds a million</th>
+<th>With a map for each row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CSV</td>
+<td>225,000, on 5.4</td>
+<td>128,000, on 7.7</td>
+</tr>
+<tr>
+<td>PostgreSQL, a <code>numeric</code> column, so decimals</td>
+<td>178,000</td>
+<td>145,000</td>
+</tr>
+</tbody>
+</table>
 <h3 id="rest-1">REST<a class="headerlink" href="#rest-1" title="Permanent link">¶</a></h3>
-<p><a href="../sinks/rest/"><code>rest</code></a> sends a request for each row (<code>perRow</code>, the default) or a JSON array for
+<p><a href="../sinks/rest/"><code>rest</code></a> sends a request for each row (<code>perRow</code>, the default), or a JSON array for
 each batch (<code>batch</code>). 100,000 rows to a local receiver, a fraction of a millisecond away:</p>
 <table>
 <thead>
@@ -5969,40 +6306,58 @@ each batch (<code>batch</code>). 100,000 rows to a local receiver, a fraction of
 </tr>
 </tbody>
 </table>
-<p><strong>Use <code>batch</code> mode when the API takes an array</strong>: 53× faster here, with 5,000× fewer requests —
-and each request over a real network is a round trip (at 20 ms, <code>perRow</code> writes 50 rows a second
-for each connection). When it takes one record at a time, raise <code>concurrency</code> (rows may then
-arrive out of order).</p>
-<p>Retries (<code>maxRetries</code>, 3) on 429 and 5xx multiply the requests; make the API idempotent (a
-<code>PUT</code>, an idempotency key) so that a retried or <a href="#rows-a-sink-refuses">isolated</a> row does no
-harm.</p>
-<h3 id="template-dlq-null">Template, DLQ, null<a class="headerlink" href="#template-dlq-null" title="Permanent link">¶</a></h3>
 <ul>
-<li><a href="../sinks/file/template/"><code>template</code></a> <strong>keeps every row in memory</strong> and renders once, when the run
-    ends: for small outputs only.</li>
-<li>A <a href="../sinks/dlq/"><code>dlq</code></a> writes through its inner sink, as fast as that sink; it is flushed at
-    every checkpoint.</li>
-<li><a href="../sinks/null/"><code>null</code></a> writes nothing: use it to measure the rest of a pipeline.</li>
+<li><strong>Use <code>batch</code> mode when the API takes an array</strong>: 53× faster here, with 5,000× fewer requests.
+  Over a real network, each request is a round trip: at 20 ms, <code>perRow</code> writes 50 rows a second for
+  each connection.</li>
+<li>When the API takes one record at a time, raise <code>concurrency</code>. The rows may then arrive out of
+  order.</li>
+<li>Retries (<code>maxRetries</code>, 3) on 429 and 5xx multiply the requests. Make the API idempotent, with a
+  <code>PUT</code> or an idempotency key, so that a retried or <a href="#rows-a-sink-refuses">isolated</a> row does no
+  harm.</li>
 </ul>
+<h3 id="template-dlq-null">Template, DLQ, null<a class="headerlink" href="#template-dlq-null" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Sink</th>
+<th>Performance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../sinks/file/template/"><code>template</code></a></td>
+<td><strong>Keeps every row in memory</strong>, and renders once, when the run ends: for small outputs only</td>
+</tr>
+<tr>
+<td><a href="../sinks/dlq/"><code>dlq</code></a></td>
+<td>Writes through its inner sink, as fast as that sink. It is flushed at every checkpoint</td>
+</tr>
+<tr>
+<td><a href="../sinks/null/"><code>null</code></a></td>
+<td>Writes nothing: use it to measure the rest of a pipeline</td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h2 id="checklist">Checklist<a class="headerlink" href="#checklist" title="Permanent link">¶</a></h2>
 <ol>
-<li>Read the run's <code>time by stage</code> and tune the largest stage.</li>
-<li>With a checkpoint, set <code>checkpoint.intervalRows</code> so that it comes every few seconds at the
-    peak rate (500,000 at 100,000 rows a second), a multiple of a Parquet sink's
-    <code>rowGroupSize</code>.</li>
-<li>Keep <code>batchSize</code> at 5,000 or less; raise <code>transformWorkers</code> only when the transforms are the
-    slowest stage.</li>
-<li>Write Parquet with snappy (zstd for the smallest files); compress JSON Lines with zstd, and
-    CSV when size matters; avoid Avro's deflate.</li>
-<li>JDBC: let PostgreSQL loads use <code>COPY</code> (plain inserts), upsert only what must be — and into
-    an indexed table, try <code>concurrency</code> 2–4; read with <code>orderKey</code> whenever a run may resume or
-    is scaled out.</li>
-<li>Kafka: leave <code>compressionCodec</code> to <code>auto</code> for a topic with a codec, set <code>lz4</code> or <code>zstd</code> for a
-    <code>producer</code> one its consumers can read; scale out rather than raise the batch size.</li>
-<li>Object stores: one PUT per object (<code>uploadPartSizeMB</code> above <code>rollMaxBytes</code>), compressed
-    text, a spool, few distinct key values.</li>
+<li>Read <strong>Where the time went</strong>, or the log's <code>time by stage</code>, and tune the largest stage.</li>
+<li>With a checkpoint, set <code>checkpoint.intervalRows</code> so that one comes every few seconds at the peak
+   rate: 500,000 at 100,000 rows a second. Make it a multiple of a Parquet sink's <code>rowGroupSize</code>.</li>
+<li>Keep <code>batchSize</code> at 5,000 or less. Raise <code>transformWorkers</code> only when the transforms are the
+   slowest stage.</li>
+<li>Write Parquet with snappy, or zstd for the smallest files. Compress JSON Lines with zstd, and CSV
+   when size matters. Avoid Avro's <code>deflate</code>.</li>
+<li>JDBC: let PostgreSQL loads use <code>COPY</code> (plain inserts), and upsert only what must be. Into an
+   indexed table, try <code>concurrency</code> 2–4. Read with <code>orderKey</code> whenever a run may resume or is scaled
+   out.</li>
+<li>Kafka: leave <code>compressionCodec</code> at <code>auto</code> for a topic with a codec. Set <code>lz4</code> or <code>zstd</code> for a
+   <code>producer</code> topic its consumers can read. Scale out rather than raise the batch size.</li>
+<li>Object stores: one PUT per object (<code>uploadPartSizeMB</code> above <code>rollMaxBytes</code>), compressed text, a
+   spool, few distinct key values.</li>
 <li>Stop bad rows before the sink: a refused batch is written again one row at a time.</li>
-<li>Size memory from a measured peak; <code>maxMemoryMB</code> does not bound the process.</li>
+<li>Size memory from a measured peak: <code>maxMemoryMB</code> does not bound the process.</li>
 </ol>
 
 
@@ -6010,6 +6365,9 @@ harm.</p>
 
 
 
+
+  
+  
 
 
 
@@ -6099,7 +6457,7 @@ harm.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -6118,7 +6476,7 @@ harm.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

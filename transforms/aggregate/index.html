@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Group rows and aggregate them over the whole run, over event-time windows, or pivoted into columns — totals, counts, distinct counts, percentiles.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Aggregate - Flogo Data Pipeline</title>
+        <title>Aggregate transform - Flogo Data Pipeline</title>
       
     
     
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Aggregate
+              Aggregate transform
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2166,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2194,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2281,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2613,20 +2680,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2708,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2948,6 +3012,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#add-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#configuration" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3081,10 +3156,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#studio" class="md-nav__link">
+  <a href="#in-the-studio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Studio
+        In the Studio
       
     </span>
   </a>
@@ -3328,22 +3403,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3361,8 +3431,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3448,12 +3518,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3471,8 +3539,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3756,7 +3824,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3890,71 +3958,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3965,27 +3978,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3996,12 +4010,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4287,6 +4301,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4314,19 +4630,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4337,12 +4651,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4362,7 +4676,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4502,7 +4816,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4530,7 +4844,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4607,465 +4921,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5108,11 +4963,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5150,17 +5031,77 @@
 
 
 <h1 id="aggregate-transform--aggregate">Aggregate transform — <code>aggregate</code><a class="headerlink" href="#aggregate-transform--aggregate" title="Permanent link">¶</a></h1>
-<p><strong>GROUP BY</strong>: one output row per group with its aggregations — totals per customer,
-distinct visitors per page, p95 latency per service. An aggregate aggregates in one of
-three ways: over the <strong>whole run</strong> (the rows are written when the input ends, and with
-<code>emitEveryMs</code> also while a streaming run goes on), over <strong>event-time windows</strong>
-(<code>window</code>: a row per group and window, written as each window closes), or <strong>pivoted</strong>
-(<code>pivot</code>: the values of a column become columns, SQL <code>PIVOT</code>). Implemented in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/transform/window"><code>transform/window/</code></a>: <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/transform/window/aggregate.go"><code>aggregate.go</code></a>
-on the window operator, which keeps its spillable state and checkpoints it, and
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/transform/window/pivot.go"><code>pivot.go</code></a>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/transforms/aggregate.webp" data-desc-position="bottom"><img alt="The Aggregate transform selected on the Studio canvas, its settings in the inspector" src="../../images/transforms/aggregate.webp"></a></p>
-<p><em>In the Studio: <strong>Aggregate</strong> under <strong>Transforms</strong> in the component palette, or from a card's output dot. Select the card to set it up in the inspector: <strong>Aggregate over</strong> picks the whole run, time windows or a pivot, and shows that mode's settings.</em></p>
+<p><strong>GROUP BY</strong>: one output row per group with its aggregations, such as totals per customer, distinct
+visitors per page or p95 latency per service. It aggregates over the <strong>whole run</strong>, over
+<strong>event-time windows</strong> (<code>window</code>), or <strong>pivoted</strong> (<code>pivot</code>: the values of a column become columns, SQL
+<code>PIVOT</code>).</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/transforms/aggregate.webp" data-desc-position="bottom"><img alt="An Aggregate stage selected on the canvas: in the inspector, Aggregate over The whole run, and the Group by columns to pick from" src="../../images/transforms/aggregate.webp"></a></p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Its setting</th>
+<th>What it writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The whole run</td>
+<td>none: the default</td>
+<td>A row per group, when the input ends. With <code>emitEveryMs</code>, also while a streaming run goes on.</td>
+</tr>
+<tr>
+<td>Time windows</td>
+<td><code>window</code></td>
+<td>A row per group and window, as each window closes.</td>
+</tr>
+<tr>
+<td>A pivot</td>
+<td><code>pivot</code></td>
+<td>A row per group, a column per value, when the input ends.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#configuration">Configuration</a></td>
+<td>Every setting, the <a href="#window"><code>window</code></a> and <a href="#pivot"><code>pivot</code></a> settings, the <a href="#aggregation-functions">functions</a></td>
+</tr>
+<tr>
+<td><a href="#behavior">Behavior</a></td>
+<td>Each mode, checkpoints, memory and scaling</td>
+</tr>
+<tr>
+<td><a href="#checkpoints-of-spilled-state">Checkpoints of spilled state</a></td>
+<td>What a checkpoint holds when groups spill to disk</td>
+</tr>
+<tr>
+<td><a href="#examples">Examples</a></td>
+<td>Totals, windows, SLOs, a pivot, two aggregates in a row, streaming deltas</td>
+</tr>
+<tr>
+<td><a href="#in-the-studio">In the Studio</a></td>
+<td>The inspector, mode by mode</td>
+</tr>
+</tbody>
+</table>
+<h2 id="add-it">Add it<a class="headerlink" href="#add-it" title="Permanent link">¶</a></h2>
+<ol>
+<li>In the palette's <strong>Transforms</strong> tab, drag <strong>Aggregate</strong> onto the link where it goes.</li>
+<li>In the inspector's <strong>Config</strong> tab, choose <strong>Aggregate over</strong>: <strong>The whole run</strong>, <strong>Time windows</strong> or
+   <strong>A pivot: values become columns</strong>.</li>
+<li>Under <strong>Group by</strong>, tick the columns that form a group.</li>
+<li>Under <strong>Aggregations</strong>, click a column in <strong>Fields</strong> to aggregate it, or click
+   <strong>＋ Add aggregation</strong>. Set each one's function, column and name.</li>
+<li>In <strong>Preview Data</strong>, click <strong>▷ Preview Sample</strong>. <em>You see a row per group.</em></li>
+</ol>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5220,7 +5161,7 @@ on the window operator, which keeps its spillable state and checkpoints it, and
 <td>object</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td><code>{ "maxResidentKeys", "spillDir", "incremental" }</code> — keep at most N groups (by window, keys) in memory (a whole number; <code>0</code>: all) and page the rest to disk under <code>spillDir</code> (default: the system temp directory). <code>maxResidentKeys</code> is a whole number, 0 or more, written as a number or as text of one (as a <code>${VAR}</code> gives it, spaces around it trimmed), <code>spillDir</code> text, and <code>incremental</code> <code>true</code> or <code>false</code> — a JSON boolean, or text of one: <code>true</code> or <code>false</code> in any case (<code>"TRUE"</code>, as a <code>${VAR}</code> gives it, spaces around it trimmed). Empty text is the setting unset (its default); anything else (<code>"yes"</code>, <code>"1"</code>) is refused as the pipeline loads. <code>incremental: true</code> makes checkpoints refer to the spilled groups instead of holding them — see <a href="#checkpoints-of-spilled-state">checkpoints of spilled state</a>: <code>spillDir</code> must then survive a restart.</td>
+<td><code>{ "maxResidentKeys", "spillDir", "incremental" }</code> — keep at most N groups (by window, keys) in memory (a whole number; <code>0</code>: all) and page the rest to disk under <code>spillDir</code> (default: the system temp directory). <code>maxResidentKeys</code> is a whole number, 0 or more, written as a number or as text of one (as a placeholder gives it, spaces around it trimmed), <code>spillDir</code> text, and <code>incremental</code> <code>true</code> or <code>false</code> — a JSON boolean, or text of one: <code>true</code> or <code>false</code> in any case (<code>"TRUE"</code>, as a placeholder gives it, spaces around it trimmed). Empty text is the setting unset (its default); anything else (<code>"yes"</code>, <code>"1"</code>) is refused as the pipeline loads. <code>incremental: true</code> makes checkpoints refer to the spilled groups instead of holding them — see <a href="#checkpoints-of-spilled-state">checkpoints of spilled state</a>: <code>spillDir</code> must then survive a restart.</td>
 </tr>
 <tr>
 <td><code>onLate</code></td>
@@ -5238,22 +5179,52 @@ on the window operator, which keeps its spillable state and checkpoints it, and
 </tr>
 </tbody>
 </table>
-<p>The output columns are the <code>groupBy</code> keys followed by the aggregations, in order — with
-a window, the window's start and end between them; with a pivot, a column per value
-(and aggregation). A date or timestamp key groups by its instant, so the zone a driver
-or a restored checkpoint gives it does not split a group.</p>
-<p>A value of the wrong kind or out of range is refused as the pipeline loads, in every mode — a size, lateness, early firing or TTL that is not a whole number of milliseconds (a number, or text of one, as a <code>${VAR}</code> gives it), an <code>onLate</code> or <code>accumulation</code> it does not know, a column name, layout or path that is not text — the error naming the setting and what it takes, and the placeholder that gave the value, if one did: <code>onLate must be drop or route, got "rout" — onLate is "${ON_LATE}" in the pipeline: the environment variable ON_LATE gives it; set it to a value onLate takes</code>.</p>
-<p>What does not go together is refused as the pipeline loads too: a <code>window</code> and a <code>pivot</code>
-(a pivot aggregates the whole run — aggregate by window first, then pivot those rows
-in an aggregate after it), <code>emitEveryMs</code> or <code>emit</code> with either (a window writes each
-window as it closes: for early results of a window still open, set
-<code>window.trigger.earlyEveryMs</code>; a pivot writes its rows when the input ends), <code>onLate</code>
-or a late-row sink without a window, and a <code>window</code> or <code>pivot</code> that is not an object of
-its own keys (a setting of the aggregate put in one is named, and where it goes:
-<code>window: "groupBy" is a setting of the aggregate: put it beside window, not in it</code>).
-Any other key is refused when the pipeline starts, with the one meant when it is clear:
-<code>unknown key "eventTime" — did you mean "window.eventTime"?</code>. A <code>name</code> (the stage's
-label, the Studio's "Stage name") is not passed to it, so it is fine.</p>
+<p>The output columns are the <code>groupBy</code> keys, then the aggregations, in order:</p>
+<ul>
+<li>with a window, the window's start and end come between them;</li>
+<li>with a pivot, there is a column per value (and aggregation).</li>
+</ul>
+<p>A date or timestamp key groups by its instant. So the zone that a driver or a restored checkpoint
+gives it does not split a group.</p>
+<p><strong>A value of the wrong kind or out of range is refused</strong> as the pipeline loads, in every mode:</p>
+<ul>
+<li>a size, lateness, early firing or TTL that is not a whole number of milliseconds: a number, or text
+  of one, as a placeholder gives it;</li>
+<li>an <code>onLate</code> or <code>accumulation</code> it does not know;</li>
+<li>a column name, layout or path that is not text.</li>
+</ul>
+<p>The error names the setting and what it takes, and the placeholder that gave the value, if one did:
+<code>onLate must be drop or route, got "rout" — onLate is "$property[ON_LATE]" in the pipeline: the app property ON_LATE gives it; set it to a value onLate takes</code>.</p>
+<p><strong>What does not go together is refused</strong> as the pipeline loads too:</p>
+<table>
+<thead>
+<tr>
+<th>Refused</th>
+<th>Why, and what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A <code>window</code> and a <code>pivot</code></td>
+<td>A pivot aggregates the whole run. Aggregate by window first, then pivot those rows in an aggregate after it.</td>
+</tr>
+<tr>
+<td><code>emitEveryMs</code> or <code>emit</code> with a <code>window</code> or a <code>pivot</code></td>
+<td>A window writes each window as it closes. For early results of a window still open, set <code>window.trigger.earlyEveryMs</code>. A pivot writes its rows when the input ends.</td>
+</tr>
+<tr>
+<td><code>onLate</code>, or a late-row sink, without a window</td>
+<td>Only a window has late rows.</td>
+</tr>
+<tr>
+<td>A <code>window</code> or <code>pivot</code> that is not an object of its own keys</td>
+<td>A setting of the aggregate put in one is named, and where it goes: <code>window: "groupBy" is a setting of the aggregate: put it beside window, not in it</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Any other key is refused when the pipeline starts, with the one meant when it is clear:
+<code>unknown key "eventTime" — did you mean "window.eventTime"?</code>. A <code>name</code> (the stage's label, the
+Studio's <strong>Stage name</strong>) is not passed to it, so it is fine.</p>
 <h3 id="window"><code>window</code><a class="headerlink" href="#window" title="Permanent link">¶</a></h3>
 <table>
 <thead>
@@ -5449,14 +5420,16 @@ label, the Studio's "Stage name") is not passed to it, so it is fine.</p>
 </tr>
 </tbody>
 </table>
-<p>Each column holds an aggregation of its value's rows: with one aggregation the columns
-are named after the values; with several, name each with <code>{value}</code> —
-<code>"as": "{value}_sales"</code> — and the columns come value by value:
-<code>region, Q1_sales, Q1_orders, Q2_sales, Q2_orders, …</code>.</p>
+<p>Each column holds an aggregation of its value's rows:</p>
+<ul>
+<li>With one aggregation, the columns are named after the values.</li>
+<li>With several, name each with <code>{value}</code>, such as <code>"as": "{value}_sales"</code>. The columns come value by
+  value: <code>region, Q1_sales, Q1_orders, Q2_sales, Q2_orders, …</code>.</li>
+</ul>
 <h3 id="aggregation-functions">Aggregation functions<a class="headerlink" href="#aggregation-functions" title="Permanent link">¶</a></h3>
-<p>Each aggregation has an <code>as</code> (its output column — with a pivot, named with <code>{value}</code>)
-and a <code>column</code> (its input; omit it for <code>count</code>). Nulls and non-numeric values are
-skipped by the numeric functions, as in SQL.</p>
+<p>Each aggregation has an <code>as</code>, its output column, named with <code>{value}</code> in a pivot. It has a <code>column</code>,
+its input: omit it for <code>count</code>. The numeric functions skip nulls and values that are not numbers, as
+in SQL.</p>
 <table>
 <thead>
 <tr>
@@ -5499,112 +5472,129 @@ skipped by the numeric functions, as in SQL.</p>
 </tr>
 </tbody>
 </table>
-<p>Percentiles are <strong>exact up to 2,000 values per group</strong> — linear interpolation between
-the closest ranks, as SQL <code>percentile_cont</code> and Excel <code>PERCENTILE.INC</code>. A larger group
-switches to a t-digest: about 125 centroids (2 KiB) plus a buffer of up to 500 values
-(8 KiB), so about 10 KiB per group and percentile. Its rank error is typically under
-0.1% and at most about 0.3% (just past 2,000 values; it shrinks as the group grows),
-least at the tails (p99, p99.9). All of them merge across session windows and
-are kept in checkpoints, so a resumed run continues the same statistics.</p>
+<p>Percentiles are <strong>exact up to 2,000 values per group</strong>: linear interpolation between the closest
+ranks, as SQL <code>percentile_cont</code> and Excel <code>PERCENTILE.INC</code>. A larger group switches to a t-digest:</p>
+<ul>
+<li>about 125 centroids (2 KiB), plus a buffer of up to 500 values (8 KiB): about 10 KiB per group and
+  percentile;</li>
+<li>a rank error typically under 0.1%, and at most about 0.3%. That is just past 2,000 values, and it
+  shrinks as the group grows. It is least at the tails: p99, p99.9.</li>
+</ul>
+<p>All of them merge across session windows and are kept in checkpoints, so a resumed run continues the
+same statistics.</p>
 <h2 id="behavior">Behavior<a class="headerlink" href="#behavior" title="Permanent link">¶</a></h2>
 <h3 id="over-the-whole-run">Over the whole run<a class="headerlink" href="#over-the-whole-run" title="Permanent link">¶</a></h3>
 <ul>
-<li>Rows are summarised, not lost: the run summary reports them as <strong>aggregated into
-    groups</strong> (the run's <code>rowsDropped</code> includes them, in a linear and a graph run alike),
-    and the counts reconcile (<code>read + added = written + dropped + aggregated +
-    failed</code>; with <code>emit: running</code> every emit re-sends the groups, and those rows are
-    counted as added).</li>
-<li>A stage after the aggregate that fails on the rows it emitted dead-letters those
-    rows (the groups), not the batch just read: that batch is already in the totals.</li>
-<li><strong><code>delta</code></strong> keeps only the groups active in the current period; once emitted their
-    state is freed. <code>running</code> keeps every group for the whole run.</li>
-<li>An emit happens with the first batch after each period (idle streams emit with the
-    next batch, and at the end).</li>
+<li>Rows are summarised, not lost. The run summary reports them as <strong>aggregated into groups</strong>. The
+  run's <code>rowsDropped</code> includes them, in a linear and a graph run alike.</li>
+<li>The counts reconcile: <code>read + added = written + dropped + aggregated + failed</code>. With
+  <code>emit: running</code>, every emit sends the groups again, and those rows are counted as added.</li>
+<li>A stage after the aggregate that fails on the rows it emitted dead-letters those rows, the groups.
+  It does not dead-letter the batch just read: that batch is already in the totals.</li>
+<li><strong><code>delta</code></strong> keeps only the groups active in the current period. Once emitted, their state is freed.
+  <code>running</code> keeps every group for the whole run.</li>
+<li>An emit happens with the first batch after each period. Idle streams emit with the next batch, and
+  at the end.</li>
 </ul>
 <h3 id="by-window">By window<a class="headerlink" href="#by-window" title="Permanent link">¶</a></h3>
 <ul>
-<li>One output row is emitted per (group, window) when the window closes (the
-    watermark passes its end), plus a final flush of still-open windows at
-    end-of-input. Unlike the stateless row transforms, it fires windows as the
-    event-time watermark advances (streaming sources); see
-    <a href="../../stream-processing/">Stream processing</a> for the design and its semantics.</li>
-<li>A row arriving after its window closed — or without its event time — is late:
-    <code>onLate</code> drops it or routes it to the late-row sink. The end-of-run log's
-    <code>window stats — … lateDropped=N</code> line counts them.</li>
-<li>With early firings (<code>window.trigger.earlyEveryMs</code>) a window still open emits its
-    partial result as the watermark advances: running results (<code>accumulating</code>) or what
-    arrived since the last firing (<code>discarding</code>).</li>
+<li>One output row is emitted per group and window when the window closes: when the watermark passes
+  its end. Still-open windows are flushed at the end of the input.</li>
+<li>It fires windows as the event-time watermark advances, on streaming sources.</li>
+<li>A row that arrives after its window closed, or without its event time, is late. <code>onLate</code> drops it,
+  or routes it to the late-row sink. The <code>window stats — … lateDropped=N</code> line of the end-of-run log
+  counts them.</li>
+<li>With early firings (<code>window.trigger.earlyEveryMs</code>), a window still open emits its partial result as
+  the watermark advances. That is the running result (<code>accumulating</code>), or what arrived since the last
+  firing (<code>discarding</code>).</li>
 </ul>
 <h3 id="pivoted">Pivoted<a class="headerlink" href="#pivoted" title="Permanent link">¶</a></h3>
 <ul>
-<li><strong>Each column aggregates only its value's rows.</strong> <code>count</code> counts them; <code>first</code> and
-    <code>last</code> see only them. A value with no rows in a group gives null (<code>count</code>: 0).</li>
-<li><strong>Rows with another value</strong> (one not listed, or null) still make their group and add
-    to no column, as with SQL conditional aggregation.</li>
-<li><strong>When it writes.</strong> A pivot writes its rows when the input ends. The run summary
-    reports the input rows as <strong>pivoted into groups</strong>, not lost, and the counts
-    reconcile.</li>
-<li><strong>Checks.</strong> A config error stops loading with a hint: a missing <code>pivot.column</code> or
-    <code>pivot.values</code>, a value listed twice, two columns with the same name, or a name
-    without <code>{value}</code> (<code>pivot: { "pivotColumn": … }</code> → <em>did you mean "column"?</em>). A
-    group, pivot or aggregated column missing from the rows stops the run.</li>
+<li><strong>Each column aggregates only its value's rows.</strong> <code>count</code> counts them, and <code>first</code> and <code>last</code> see
+  only them. A value with no rows in a group gives null (<code>count</code>: 0).</li>
+<li><strong>Rows with another value</strong>, one not listed or null, still make their group, and add to no column,
+  as with SQL conditional aggregation.</li>
+<li><strong>When it writes:</strong> a pivot writes its rows when the input ends. The run summary reports the input
+  rows as <strong>pivoted into groups</strong>, not lost, and the counts reconcile.</li>
+<li><strong>Checks:</strong> a config error stops loading with a hint. That is a missing <code>pivot.column</code> or
+  <code>pivot.values</code>, a value listed twice, two columns with the same name, or a name without <code>{value}</code>
+  (<code>pivot: { "pivotColumn": … }</code> → <em>did you mean "column"?</em>). A group, pivot or aggregated column
+  missing from the rows stops the run.</li>
 </ul>
 <h3 id="in-every-mode">In every mode<a class="headerlink" href="#in-every-mode" title="Permanent link">¶</a></h3>
+<p><strong>Exact decimals.</strong> The decimal aggregations <code>sum</code>, <code>avg</code>, <code>min</code> and <code>max</code> are computed exactly.</p>
+<p><strong>Checkpoints</strong> hold the group and window state. So a resumed streaming run continues the same totals
+and windows, with no double counting and nothing lost.</p>
 <ul>
-<li>Decimal aggregations (<code>sum</code> / <code>avg</code> / <code>min</code> / <code>max</code>) are computed <strong>exactly</strong>.</li>
-<li><strong>Checkpoints</strong> hold the group (and window) state, so a resumed streaming run
-    continues the same totals and windows (no double counting, nothing lost). Over Kafka
-    with a checkpoint backend this needs <code>source.commitMode: "checkpoint"</code>. A resumed run
-    whose aggregate changed what it groups or aggregates (or its window) stops instead of
-    restoring state that no longer fits — see
-    <a href="../../reliability/#window-state-format-upgrade--rollback">reliability</a>.</li>
-<li><strong>Memory is bounded</strong> by <code>state.maxResidentKeys</code> (spill) and per group by the
-    functions' own limits (exact <code>countDistinct</code> up to 100,000 values, exact percentiles
-    up to 2,000, then sketches). A spilled group still takes about 50 bytes and its
-    key in memory, to find it on disk: some 700 MB for ten million groups. A group that
-    cannot be written to <code>spillDir</code> (a full disk) or read back from it stops the run,
-    naming the file, rather than lose its totals: the restart resumes from the last
-    checkpoint. A checkpoint holds every group, the spilled ones read back from disk,
-    unless <code>state.incremental</code> — see <a href="#checkpoints-of-spilled-state">checkpoints of spilled state</a>.
-    For a GROUP BY over billions of rows with high-cardinality keys, land the data and
-    aggregate in the warehouse (ELT).</li>
-<li><strong>Scaling:</strong> an aggregate with <code>groupBy</code> may not run in <code>sharded</code> / <code>distributed</code>
-    scaling (positional splits would scatter a group across instances); use Kafka
-    consumer-group parallelism instead. Without <code>groupBy</code> it is allowed and each
-    instance emits its partial totals.</li>
-<li>Several stateful stages in one pipeline (e.g. an aggregate by window then one over
-    the whole run) are supported: at the end each is flushed in order, its rows passing
-    through the stages after it, and all their state is checkpointed.</li>
+<li>Over Kafka with a checkpoint backend, this needs <code>source.commitMode: "checkpoint"</code>.</li>
+<li>A checkpoint is restored only into an aggregate that reads it alike: the same window, <code>groupBy</code>,
+  aggregations, accumulation of early firings and, over the whole run, <code>emit</code>. A resumed run whose
+  aggregate changed them stops, rather than lose the rows that state holds or put it into the wrong
+  stage: <code>&lt;stage&gt; has other settings than when the checkpoint was saved, so its state no longer fits it</code>.
+  Restore the stage as it was, or delete the pipeline's checkpoint to start afresh.</li>
+<li>The event time, the lateness, late-row routing, the TTL, <code>emitEveryMs</code> and spilling may change
+  between runs.</li>
+<li>See <a href="../../reliability/">Reliability</a> for checkpoints and how a run resumes.</li>
 </ul>
+<p><strong>Memory is bounded</strong> by <code>state.maxResidentKeys</code> (spill), and per group by the functions' own limits:
+exact <code>countDistinct</code> up to 100,000 values, exact percentiles up to 2,000, then sketches.</p>
+<ul>
+<li>A spilled group still takes about 50 bytes and its key in memory, to find it on disk: some 700 MB
+  for ten million groups.</li>
+<li>A group that cannot be written to <code>spillDir</code> (a full disk) or read back from it stops the run,
+  naming the file, rather than lose its totals. The restart resumes from the last checkpoint.</li>
+<li>A checkpoint holds every group, the spilled ones read back from disk, unless <code>state.incremental</code>.
+  See <a href="#checkpoints-of-spilled-state">checkpoints of spilled state</a>.</li>
+<li>For a GROUP BY over billions of rows with high-cardinality keys, land the data and aggregate in the
+  warehouse (ELT).</li>
+</ul>
+<p><strong>Scaling.</strong> An aggregate with <code>groupBy</code> may not run with <code>sharded</code> or <code>distributed</code> scaling:
+positional splits would scatter a group across instances. Use Kafka consumer-group parallelism
+instead. Without <code>groupBy</code> it is allowed, and each instance emits its partial totals.</p>
+<p><strong>Several stateful stages</strong> in one pipeline are supported, such as an aggregate by window, then one
+over the whole run. At the end each is flushed in order, its rows passing through the stages after
+it, and all their state is checkpointed.</p>
 <h2 id="checkpoints-of-spilled-state">Checkpoints of spilled state<a class="headerlink" href="#checkpoints-of-spilled-state" title="Permanent link">¶</a></h2>
-<p>With <code>state.maxResidentKeys</code>, the groups (by window, the keys) past it are spilled to files under <code>spillDir</code>;
-each still takes about 50 bytes and its key in memory, to find it on disk. What a
+<p>With <code>state.maxResidentKeys</code>, the groups (by window, the keys) past it are spilled to files under
+<code>spillDir</code>. Each still takes about 50 bytes and its key in memory, to find it on disk. What a
 checkpoint does with them depends on <code>state.incremental</code>:</p>
+<table>
+<thead>
+<tr>
+<th><code>state.incremental</code></th>
+<th>The checkpoint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Off (the default)</td>
+<td><strong>Holds every key.</strong> It reads the spilled ones back, in file order, while the source waits, and holds them in memory as it is saved. Its time, memory and size grow with all the keys: about 100–200 bytes a key (more with <code>countDistinct</code> or percentiles), 10–20 MB for a hundred thousand keys, a GB or more for ten million. A Redis checkpoint holds at most 512 MB. The checkpoint is self-contained: any instance can resume from it.</td>
+</tr>
+<tr>
+<td>On</td>
+<td><strong>Refers to the spilled keys.</strong> It writes the keys that changed since the previous checkpoint to the spill files, syncs them, and saves only where they are. So its cost follows what changed, not every key.</td>
+</tr>
+</tbody>
+</table>
+<p>With <code>incremental</code> on:</p>
 <ul>
-<li><strong>Off (the default): the checkpoint holds every key.</strong> It reads the spilled ones
-    back, in file order, while the source waits, and holds them in memory as it is
-    saved: its time, memory and size grow with all the keys, at about 100–200 bytes a
-    key (more with <code>countDistinct</code> or percentiles) — 10–20 MB for a hundred thousand
-    keys, a GB or more for ten million. A Redis checkpoint holds at most 512 MB. The
-    checkpoint is self-contained: any instance can resume from it.</li>
-<li><strong>On: the checkpoint refers to the spilled keys.</strong> It writes the keys that changed
-    since the previous checkpoint to the spill files, syncs them and saves only where
-    they are, so its cost follows what changed, not every key. The files are kept, in
-    a directory of the pipeline's, checkpoint key's and stage's own under <code>spillDir</code>,
-    until a later checkpoint no longer needs them; they are removed when the run
-    completes. A save that reports an error may have stored the checkpoint all the
-    same (a reply that timed out), so the files of every checkpoint since the last
-    saved one stay until a save succeeds: while saves fail, the directory grows with
-    what is written. They are part of the checkpoint: <strong><code>spillDir</code> must survive a restart</strong> —
-    a persistent volume, not a container's <code>/tmp</code> — and the run must resume where they
-    are. A resume that does not find them, or finds them damaged, stops and names the
-    directory instead of resuming without those keys: delete the pipeline's
-    checkpoint to start afresh. Every record is checksummed; the files are compacted
-    as keys change, staying within about twice the state.</li>
+<li>The files are kept until a later checkpoint no longer needs them, in a directory of the pipeline's,
+  checkpoint key's and stage's own under <code>spillDir</code>. They are removed when the run completes.</li>
+<li>A save that reports an error may have stored the checkpoint all the same: a reply that timed out.
+  So the files of every checkpoint since the last saved one stay until a save succeeds. While saves
+  fail, the directory grows with what is written.</li>
+<li>The files are part of the checkpoint: <strong><code>spillDir</code> must survive a restart</strong>. Use a persistent
+  volume, not a container's <code>/tmp</code>. The run must resume where they are.</li>
+<li>A resume that does not find them, or finds them damaged, stops and names the directory, instead of
+  resuming without those keys. Delete the pipeline's checkpoint to start afresh.</li>
+<li>Every record is checksummed. The files are compacted as keys change, staying within about twice the
+  state.</li>
 </ul>
-<p>Either way a resumed run continues the same state, and <code>incremental</code> may be turned
-on or off between runs: a checkpoint of either kind restores into the other.</p>
+<p>Either way, a resumed run continues the same state. <code>incremental</code> may be turned on or off between
+runs: a checkpoint of either kind restores into the other.</p>
 <h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">¶</a></h2>
+<p>The examples show the stage's settings with its <code>type</code>. In the pipeline file, they are the <code>config</code>
+of the stage's node.</p>
 <p>Revenue per customer from a nightly orders extract:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"aggregate"</span><span class="p">,</span>
@@ -5633,8 +5623,8 @@ on or off between runs: a checkpoint of either kind restores into the other.</p>
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">  </span><span class="p">}</span>
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>Per-service, per-minute latency SLOs from request logs — p95/p99 latency, its spread
-and the number of distinct callers — the late requests kept in a file:</p>
+<p>Per-service, per-minute latency SLOs from request logs: p95 and p99 latency, its spread and the number
+of distinct callers. The late requests are kept in a file:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"aggregate"</span><span class="p">,</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"groupBy"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"service"</span><span class="p">],</span>
@@ -5662,8 +5652,8 @@ and the number of distinct callers — the late requests kept in a file:</p>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">  </span><span class="p">]</span>
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>Busiest minute per service: per-minute counts by window, then the peak per service
-over the whole run — two stage nodes, the first linked into the second:</p>
+<p>Busiest minute per service: per-minute counts by window, then the peak per service over the whole run.
+These are two stage nodes, the first linked into the second:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"aggregate"</span><span class="p">,</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"groupBy"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"service"</span><span class="p">],</span><span class="w"> </span><span class="nt">"aggregations"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"as"</span><span class="p">:</span><span class="w"> </span><span class="s2">"n"</span><span class="p">,</span><span class="w"> </span><span class="nt">"fn"</span><span class="p">:</span><span class="w"> </span><span class="s2">"count"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">],</span>
 </span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">              </span><span class="nt">"window"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tumbling"</span><span class="p">,</span><span class="w"> </span><span class="nt">"sizeMs"</span><span class="p">:</span><span class="w"> </span><span class="mi">60000</span><span class="p">,</span><span class="w"> </span><span class="nt">"eventTime"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ts"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
@@ -5677,26 +5667,44 @@ over the whole run — two stage nodes, the first linked into the second:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"aggregate"</span><span class="p">,</span><span class="w"> </span><span class="nt">"groupBy"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"country"</span><span class="p">],</span><span class="w"> </span><span class="nt">"emitEveryMs"</span><span class="p">:</span><span class="w"> </span><span class="mi">60000</span><span class="p">,</span><span class="w"> </span><span class="nt">"emit"</span><span class="p">:</span><span class="w"> </span><span class="s2">"delta"</span><span class="p">,</span>
 </span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">"aggregations"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"as"</span><span class="p">:</span><span class="w"> </span><span class="s2">"signups"</span><span class="p">,</span><span class="w"> </span><span class="nt">"fn"</span><span class="p">:</span><span class="w"> </span><span class="s2">"count"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<h2 id="studio">Studio<a class="headerlink" href="#studio" title="Permanent link">¶</a></h2>
-<p>The inspector's <strong>Aggregate over</strong> picks the mode, and shows its settings — switching
-it takes out the settings only another mode takes:</p>
-<ul>
-<li><strong>The whole run</strong>: the group columns, the aggregations, and an optional emit period.</li>
-<li><strong>Time windows</strong>: the group columns and aggregations, then the window's type and
-    size, its event-time column and format, the allowed lateness, a state TTL, early
-    firing, the names of the window-bound columns, and what a late row does — with the
-    late rows' sink when they are routed.</li>
-<li><strong>A pivot</strong>: the group columns; the pivot column and its values, comma-separated
-    (quote a value that holds a comma: <code>"Boston, MA"</code>). <strong>Values from the data</strong> fills
-    them with the distinct values found in up to 500 rows reaching the stage, even before
-    the pipeline is complete; one row per measure: function, column, and name. It lists
-    the columns the stage makes, and they flow into the stages after it.</li>
-</ul>
+<h2 id="in-the-studio">In the Studio<a class="headerlink" href="#in-the-studio" title="Permanent link">¶</a></h2>
+<!-- shot: an Aggregate stage with Aggregate over Time windows: Window type tumbling, Window size (ms), Event-time column, Allowed lateness (ms) and On late record -->
+
+<p>The inspector's <strong>Aggregate over</strong> picks the mode, and shows its settings. Switching it takes out the
+settings that only another mode takes.</p>
+<table>
+<thead>
+<tr>
+<th>Aggregate over</th>
+<th>Its settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The whole run</strong></td>
+<td>The group columns, the aggregations, and an optional emit period (<strong>Also emit every (ms)</strong>).</td>
+</tr>
+<tr>
+<td><strong>Time windows</strong></td>
+<td>The group columns and aggregations. Then the <strong>Window type</strong> and size, the <strong>Event-time column</strong> and its <strong>Time format</strong>, the <strong>Allowed lateness (ms)</strong>, a <strong>State TTL (ms)</strong>, early firing, the names of the window-bound columns, and what a late row does (<strong>On late record</strong>), with the late rows' sink when they are routed.</td>
+</tr>
+<tr>
+<td><strong>A pivot: values become columns</strong></td>
+<td>The group columns. The pivot column and its values, comma-separated: quote a value that holds a comma, <code>"Boston, MA"</code>. <strong>↻ Values from the data</strong> fills them with the distinct values found in up to 500 rows reaching the stage, even before the pipeline is complete. Then one row per measure: function, column and name.</td>
+</tr>
+</tbody>
+</table>
+<p>The stage lists the columns it makes, and they flow into the stages after it.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../explode/#columns-mode"><code>explode</code>'s columns mode</a> — columns into rows, the opposite of a pivot</li>
-<li><a href="../join/"><code>join</code></a> — compose before an aggregate by window for a windowed keyed join</li>
-<li><a href="../">Transforms index</a> · <a href="../../stream-processing/">Stream processing</a></li>
+<li><a href="../explode/#columns-mode"><code>explode</code>'s columns mode</a>: columns into rows, the opposite of a pivot</li>
+<li><a href="../join/"><code>join</code></a>: before an aggregate by window, for a windowed keyed join</li>
+<li><a href="../../reliability/">Reliability</a>: checkpoints and resuming</li>
+<li><a href="../">Transforms</a></li>
+<li>Example apps: <a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/01-order-to-cash/README.md" title="In the project's repository: you need access to open it">ENT-01 order-to-cash</a> totals
+  each order and joins the totals back to it.
+  <a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/04-bank-reconciliation/README.md" title="In the project's repository: you need access to open it">ENT-04 bank reconciliation</a> totals its
+  statements, its payments per reference and its lines by status.</li>
 </ul>
 
 
@@ -5704,6 +5712,9 @@ it takes out the settings only another mode takes:</p>
 
 
 
+
+  
+  
 
 
 
@@ -5793,7 +5804,7 @@ it takes out the settings only another mode takes:</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5812,7 +5823,7 @@ it takes out the settings only another mode takes:</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

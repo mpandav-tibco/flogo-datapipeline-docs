@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Build each row's columns in Flogo's mapper — project, rename, convert and derive them, give them types, and build nested objects and lists.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Map - Flogo Data Pipeline</title>
+        <title>Map transform - Flogo Data Pipeline</title>
       
     
     
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Map
+              Map transform
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2166,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2194,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2281,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2613,20 +2680,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2708,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2778,6 +2842,17 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#add-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add it
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#configuration" class="md-nav__link">
@@ -3289,22 +3364,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3322,8 +3392,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3409,12 +3479,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3432,8 +3500,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3717,7 +3785,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3851,71 +3919,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3926,27 +3939,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3957,12 +3971,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4248,6 +4262,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4275,19 +4591,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4298,12 +4612,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4323,7 +4637,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4463,7 +4777,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4491,7 +4805,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4568,465 +4882,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5069,11 +4924,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5111,15 +4992,96 @@
 
 
 <h1 id="map-transform--map">Map transform — <code>map</code><a class="headerlink" href="#map-transform--map" title="Permanent link">¶</a></h1>
-<p>Builds each output row from <code>fields</code> — an ordered set of <code>output-name → expression</code> pairs.
-Use it to <strong>project, rename, coerce, and derive</strong> columns, and — with <code>keep</code> and <code>types</code> — to
-give columns their types. Implemented in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/transform/mapper/transform.go"><code>transform/mapper/transform.go</code></a>; registered as
-<code>map</code>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/transforms/map.webp" data-desc-position="bottom"><img alt="The Map transform (the Mapper) selected on the Studio canvas, its settings in the inspector" src="../../images/transforms/map.webp"></a></p>
-<p><em>In the Studio: <strong>Mapper</strong> under <strong>Transforms</strong> in the component palette, or from a card's output dot. Select the card to set it up in the inspector — in a Flogo 3 app, in Flogo's mapper: its <strong>Settings</strong>, <strong>Input Settings</strong>, <strong>Input</strong> (the fields it builds) and <strong>Output</strong>.</em></p>
-<p><em>In a Flogo 3 app the Map stage opens in Flogo 3's own mapper — the row's columns as <code>$pipeline</code>, mapped
-onto <strong>Stage input</strong> — see <a href="../../flogo3/#what-a-user-does">Data pipelines in Flogo 3 apps</a>.</em></p>
+<p>Builds each output row from <code>fields</code>, an ordered set of <code>output-name → expression</code> pairs. Use it to
+project, rename, convert and derive columns, and with <code>keep</code> and <code>types</code> to give columns their types.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/transforms/map.webp" data-desc-position="bottom"><img alt="A Mapper stage selected on the canvas: Flogo's mapper in the inspector's Config tab, open on its Settings — Keep input columns, On error, Fail scope, Drop columns" src="../../images/transforms/map.webp"></a></p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#configuration">Configuration</a></td>
+<td>Every setting of the stage</td>
+</tr>
+<tr>
+<td><a href="#keep-and-types">Keep and types</a></td>
+<td>Keep the input's columns, and convert columns to a type</td>
+</tr>
+<tr>
+<td><a href="#expression-syntax">Expression syntax</a></td>
+<td>Literals, expressions and app properties</td>
+</tr>
+<tr>
+<td><a href="#output-column-types">Output column types</a></td>
+<td>How each output column gets its type</td>
+</tr>
+<tr>
+<td><a href="#nested-output-objects-and-lists">Nested output</a></td>
+<td>Objects, lists and fields mapped by conditions</td>
+</tr>
+<tr>
+<td><a href="#common-functions">Common functions</a></td>
+<td>The functions used most</td>
+</tr>
+<tr>
+<td><a href="#when-an-expression-fails">When an expression fails</a></td>
+<td>What a failure is, and what <code>onError</code> does with the row</td>
+</tr>
+<tr>
+<td><a href="#example">Example</a></td>
+<td>A whole stage</td>
+</tr>
+</tbody>
+</table>
+<h2 id="add-it">Add it<a class="headerlink" href="#add-it" title="Permanent link">¶</a></h2>
+<p>You map a Map stage's fields in <a href="../../guides/mapper/">Flogo's mapper</a>, inside the inspector.</p>
+<ol>
+<li>In the palette's <strong>Transforms</strong> tab, drag <strong>Mapper</strong> onto the link where it goes. <em>Flogo's mapper
+   opens in the inspector's <strong>Config</strong> tab. When the Studio knows the columns coming in, the stage
+   maps each one through.</em></li>
+<li>To build a new field, click <strong>＋ Add field</strong> on the <strong>Schema</strong> tab. Give the field a name and a type.</li>
+<li>
+<p>In the mapper, open <strong>Input</strong> and select the field under <strong>Stage input</strong>. Drag a column of
+   <code>$pipeline</code> onto it from <strong>Available data</strong>, or type an expression.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/flogo3-mapper.webp" data-desc-position="bottom"><img alt="Flogo's mapper at full size: Available data lists the columns of $pipeline, and the field customer maps string.toUpper($pipeline.customer)" src="../../images/studio/flogo3-mapper.webp"></a></p>
+</li>
+<li>
+<p>In <strong>Settings</strong>, set <strong>On error</strong>: what becomes of a row when a field's expression fails.</p>
+</li>
+<li>In <strong>Preview Data</strong>, click <strong>▷ Preview Sample</strong>. <em>You see the rows the stage builds.</em></li>
+</ol>
+<p><strong>⤢ Map at full size</strong> lays the mapper over the whole editor. The mapper's sections hold these
+settings:</p>
+<table>
+<thead>
+<tr>
+<th>Section of Flogo's mapper</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Settings</strong></td>
+<td><strong>Keep input columns</strong> (<code>keep</code>), <strong>On error</strong> (<code>onError</code>), <strong>Fail scope</strong> (<code>failScope</code>), <strong>Drop columns</strong> (<code>drop</code>), <strong>Column types</strong> (<code>types</code>)</td>
+</tr>
+<tr>
+<td><strong>Input Settings</strong></td>
+<td>The schema of the rows the stage builds (<code>outputSchema</code>): a JSON schema, a sample row, or one of the app's schemas</td>
+</tr>
+<tr>
+<td><strong>Input</strong></td>
+<td>The fields it builds (<code>fields</code>), each mapped from <strong>Available data</strong>: <code>$pipeline</code> (the row) and <code>$property</code> (the app's properties)</td>
+</tr>
+<tr>
+<td><strong>Output</strong></td>
+<td>Read only: the row the stage passes on</td>
+</tr>
+</tbody>
+</table>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5179,14 +5141,14 @@ onto <strong>Stage input</strong> — see <a href="../../flogo3/#what-a-user-doe
 <td>object</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>A JSON Schema describing the rows the map reads, nested objects and lists included. The Studio shows it as the source side of the mapper; the engine does not read it.</td>
+<td>A JSON Schema of the rows the map reads, nested objects and lists included. The Studio lists its columns in the mapper's <strong>Available data</strong>. The engine does not read it.</td>
 </tr>
 <tr>
 <td><code>outputSchema</code></td>
-<td>object</td>
+<td>object or string</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>A JSON Schema the output follows. The Studio builds the target side of the mapper from it — its fields, types, nested objects and lists, required fields; the engine does not read it.</td>
+<td>The rows the map builds: a JSON Schema, or a link to one of the app's schemas (<code>"schema://orders/order.json"</code>). The mapper's <strong>Input Settings</strong> set it, and its fields, types, nested objects, lists and required fields make <strong>Stage input</strong>. The engine does not read it.</td>
 </tr>
 <tr>
 <td><code>onError</code></td>
@@ -5204,19 +5166,23 @@ onto <strong>Stage input</strong> — see <a href="../../flogo3/#what-a-user-doe
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p><strong>Map is a projection</strong> — unless <code>keep</code> is set. The output row contains <strong>only</strong> the fields
-you list — to keep an input column, map it through (<code>"col": "=$col"</code>), or set <code>keep</code> to keep
-them all. The Studio pre-fills a new map with a passthrough for every upstream column so you
-start from a valid projection.</p>
-</blockquote>
+<div class="admonition note">
+<p class="admonition-title">A map is a projection, unless <code>keep</code> is set</p>
+<p>The output row holds <strong>only</strong> the fields you list. To keep an input column, map it through
+(<code>"col": "=$col"</code>), or set <code>keep</code> to keep them all. A Mapper you add maps each column coming in
+through, when the Studio knows them. Otherwise it starts with <code>keep</code> on and no field, and passes
+the rows on as they come.</p>
+</div>
 <h2 id="keep-and-types">Keep and types<a class="headerlink" href="#keep-and-types" title="Permanent link">¶</a></h2>
-<p>With <code>"keep": true</code> the output row is the input row with the fields applied: a field named
-like an input column replaces it where it is, the other fields follow the input's columns in
-field order (<code>fieldOrder</code>, else sorted), and <code>drop</code> leaves columns out. A map with <code>keep</code> and no
-<code>fields</code> passes the rows on with only <code>types</code> and <code>drop</code> applied.</p>
-<p><code>types</code> gives a column a type: each value is converted, and the output column has the type,
-its <code>format</code> and its <code>scale</code> — which a typed sink (Parquet, Avro, JDBC) writes it as.</p>
+<p>With <code>"keep": true</code> the output row is the input row with the fields applied:</p>
+<ul>
+<li>A field named like an input column replaces it, where it is.</li>
+<li>The other fields follow the input's columns, in field order: <code>fieldOrder</code>, else sorted.</li>
+<li><code>drop</code> leaves columns out.</li>
+<li>A map with <code>keep</code> and no <code>fields</code> passes the rows on with only <code>types</code> and <code>drop</code> applied.</li>
+</ul>
+<p><code>types</code> gives a column a type. Each value is converted, and the output column has the type, its
+<code>format</code> and its <code>scale</code>. A typed sink (Parquet, Avro, JDBC) writes the column as that type.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"keep"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -5244,7 +5210,7 @@ its <code>format</code> and its <code>scale</code> — which a typed sink (Parqu
 </tr>
 <tr>
 <td><code>int</code></td>
-<td>from a number, numeric text or a bool. A fraction rounds half away from zero (SQL <code>CAST</code>); text converts as the exact number it is written as (<code>"1234567890123456789.4"</code> is 1234567890123456789, <code>"1.5e3"</code> is 1500), not the float nearest it. A result outside the 64-bit range, NaN or ±Inf does not convert</td>
+<td>from a number, numeric text or a bool. A fraction rounds half away from zero (SQL <code>CAST</code>). Text converts as the exact number it is written as (<code>"1234567890123456789.4"</code> is 1234567890123456789, <code>"1.5e3"</code> is 1500), not the float nearest it. A result outside the 64-bit range, NaN or ±Inf does not convert</td>
 </tr>
 <tr>
 <td><code>float</code></td>
@@ -5260,7 +5226,7 @@ its <code>format</code> and its <code>scale</code> — which a typed sink (Parqu
 </tr>
 <tr>
 <td><code>date</code></td>
-<td>from a date, or text read with <code>format</code> (a <a href="../expression-language/#datetime--datetime">Go layout</a>), then the ISO 8601 forms — RFC 3339, the same with a space for the <code>T</code> or without a zone (read as UTC), <code>2006-01-02</code> — normalised to UTC</td>
+<td>from a date, or text read with <code>format</code> (a <a href="../expression-language/#datetime--datetime">Go layout</a>), then the ISO 8601 forms: RFC 3339, the same with a space for the <code>T</code> or without a zone (read as UTC), <code>2006-01-02</code>. Normalised to UTC</td>
 </tr>
 <tr>
 <td><code>any</code></td>
@@ -5268,63 +5234,104 @@ its <code>format</code> and its <code>scale</code> — which a typed sink (Parqu
 </tr>
 </tbody>
 </table>
-<p>A null stays null. A column of <code>types</code> the rows do not have is skipped (<code>-validate</code> and the
-Studio warn). A value that cannot convert — <code>"abc"</code> to <code>int</code>, blank text to anything but
-<code>string</code> or <code>any</code> — is a failure that <code>onError</code> handles, as an expression's: with <code>null</code> the
-value is null and counted (<code>nulled</code>, as <code>cast to int</code>; blank text is a missing value, not
-counted); <code>route</code>, <code>drop</code> and <code>fail</code> handle its row as below. In a graph, a value that cannot
-convert follows <code>onError</code> with or without an error link: <code>route</code> sends its row down the link,
-<code>fail</code> with <code>failScope: "batch"</code> the whole batch. A row's values are converted in the order of
-its columns: <code>fail</code> reports the first that does not convert, and <code>route</code> gives the reasons in
-that order.</p>
-<p>With <a href="#nested-output-objects-and-lists"><code>nested</code></a>, <code>types</code> and <code>drop</code> name whole columns as the
-rows have them — <code>customer</code>, which the fields <code>customer.name</code> and <code>customer.city</code> make:
-<code>"drop": ["customer"]</code> leaves that column out (its fields are not evaluated), and <code>types</code>
-converts it whole. A path inside a column (<code>customer.name</code>) is no column of <code>types</code>: convert
-that value in its field's expression (<code>coerce.toInt(…)</code>).</p>
+<p>How conversion behaves:</p>
+<ul>
+<li>A null stays null.</li>
+<li>A column of <code>types</code> that the rows do not have is skipped. <code>-validate</code> and the Studio warn of it.</li>
+<li>A value that cannot convert is a failure, which <code>onError</code> handles as an expression's. Examples:
+  <code>"abc"</code> to <code>int</code>, blank text to anything but <code>string</code> or <code>any</code>.</li>
+<li>With <code>onError: "null"</code> the value is null and counted (<code>nulled</code>, as <code>cast to int</code>). Blank text is a
+  missing value, not counted. <code>route</code>, <code>drop</code> and <code>fail</code> handle its row as
+  <a href="#when-an-expression-fails">below</a>.</li>
+<li>In a graph, a value that cannot convert follows <code>onError</code>, with or without an error link. <code>route</code>
+  sends its row down the link. <code>fail</code> with <code>failScope: "batch"</code> sends the whole batch.</li>
+<li>A row's values are converted in the order of its columns. <code>fail</code> reports the first that does not
+  convert, and <code>route</code> gives the reasons in that order.</li>
+</ul>
+<p>With <a href="#nested-output-objects-and-lists"><code>nested</code></a>, <code>types</code> and <code>drop</code> name whole columns, as the rows
+have them. The fields <code>customer.name</code> and <code>customer.city</code> make the column <code>customer</code>:</p>
+<ul>
+<li><code>"drop": ["customer"]</code> leaves that column out, and its fields are not evaluated.</li>
+<li><code>types</code> converts it whole.</li>
+<li>A path inside a column (<code>customer.name</code>) is no column of <code>types</code>. Convert that value in its field's
+  expression: <code>coerce.toInt(…)</code>.</li>
+</ul>
 <p>The same conversions are expression functions: <code>coerce.toDecimal(v, scale)</code> and
-<code>coerce.toDate(v, format)</code> (see the <a href="../expression-language/#coerce--coerce">expression language</a>).</p>
+<code>coerce.toDate(v, format)</code>. See the <a href="../expression-language/#coerce--coerce">expression language</a>.</p>
 <h2 id="expression-syntax">Expression syntax<a class="headerlink" href="#expression-syntax" title="Permanent link">¶</a></h2>
 <ul>
-<li><strong>Static literal:</strong> a value with no leading <code>=</code> (e.g. <code>"prod"</code> or <code>"$property[ENV]"</code>). A number or a boolean
-    (what a number or boolean <code>$property</code> bound to the whole value gives) is that literal, typed; a list or an object is refused.</li>
-<li><strong>Expression:</strong> a leading <code>=</code> marks the rest as an expression.<ul>
-<li>Field reference: <code>=$field</code> or a dotted path <code>=$.customer.name</code> — or as Flogo's mapper writes it, <code>=$pipeline.field</code>,
-    <code>=$pipeline["unit price"]</code> (<a href="../expression-language/#values-and-references">Values and references</a>).</li>
-<li>Function call: <code>=upper($name)</code>, <code>=decode($status,'NEW','1','2')</code>.</li>
-<li>Literals inside expressions: numbers (<code>=1.1</code>), quoted strings (<code>='text'</code>).</li>
-<li>Arithmetic: <code>=$qty * $price</code>, <code>=($a + $b) / 2</code>, <code>=-$delta</code> — <code>+ - * /</code>, exact with
-    decimals (<a href="../expression-language/#arithmetic">Arithmetic</a>).</li>
-<li>Flogo's operators, as Flogo's mapper writes them: <code>=$amount &gt; 100 ? 'big' : 'small'</code>,
-    <code>=$status == 'OPEN' &amp;&amp; !$blocked</code>, <code>='Item ' + $id</code>, <code>=$qty % 12</code>
-    (<a href="../expression-language/#comparison-logic-and-the-ternary">Comparison, logic and the ternary</a>).</li>
+<li><strong>Static literal:</strong> a value with no leading <code>=</code>, such as <code>"prod"</code> or <code>"$property[ENV]"</code>.<ul>
+<li>A number or a boolean is that literal, typed. That includes what a number or boolean
+  <code>$property</code> bound to the whole value gives.</li>
+<li>A list or an object is refused.</li>
 </ul>
 </li>
-<li>App-property binding: any value may embed <code>$property[NAME]</code> (see <a href="../../configuration/">Configuration</a>).
-    In an expression the property is a value, as a quoted literal: <code>=string.concat($property["PREFIX"], $id)</code>
-    keeps a comma or a quote of the property's value, which splits no argument.</li>
+<li><strong>Expression:</strong> a leading <code>=</code> marks the rest as an expression.<ul>
+<li>A field: <code>=$field</code>, or a dotted path <code>=$.customer.name</code>. Flogo's mapper writes it
+  <code>=$pipeline.field</code> or <code>=$pipeline["unit price"]</code>. See
+  <a href="../expression-language/#values-and-references">Values and references</a>.</li>
+<li>A function call: <code>=upper($name)</code>, <code>=decode($status,'NEW','1','2')</code>.</li>
+<li>Literals inside expressions: numbers (<code>=1.1</code>) and quoted strings (<code>='text'</code>).</li>
+<li>Arithmetic: <code>=$qty * $price</code>, <code>=($a + $b) / 2</code>, <code>=-$delta</code>. It has <code>+ - * /</code>, exact with
+  decimals. See <a href="../expression-language/#arithmetic">Arithmetic</a>.</li>
+<li>Flogo's operators, as Flogo's mapper writes them: <code>=$amount &gt; 100 ? 'big' : 'small'</code>,
+  <code>=$status == 'OPEN' &amp;&amp; !$blocked</code>, <code>='Item ' + $id</code>, <code>=$qty % 12</code>. See
+  <a href="../expression-language/#comparison-logic-and-the-ternary">Comparison, logic and the ternary</a>.</li>
+</ul>
+</li>
+<li><strong>An app property:</strong> any value may embed <code>$property[NAME]</code>. See
+  <a href="../../configuration/#app-properties">App properties</a>. In an expression the property is a value, as
+  a quoted literal is. So <code>=string.concat($property["PREFIX"], $id)</code> keeps a comma or a quote of the
+  property's value, which splits no argument.</li>
 </ul>
 <h2 id="output-column-types">Output column types<a class="headerlink" href="#output-column-types" title="Permanent link">¶</a></h2>
-<p>Each output column is typed by the first non-nil value the map gives it: int, float,
-decimal, bool, date or string (a column that is all nil stays <code>any</code>). When the first rows
-the map emits hold numbers of more than one kind, the column takes the type that holds them
-all: a float column for integers and floats a float holds (a default <code>0</code> among float
-amounts), an int column for whole floats with integers past 2^53 (<code>$id + 1</code> of a CSV's ids),
-and a decimal column for fractions with such integers. Arithmetic types its result by its
-operands (see <a href="../expression-language/#arithmetic">arithmetic</a>): <code>$id + 1</code> of an int column
-is an int column whatever its first id, and arithmetic with a literal of more digits than a
-float holds (<code>$x * 3.14159265358979323846</code>) a decimal column. A typed sink writes
-the column as that type — a decimal, from a decimal column mapped as it is (<code>=$price</code>) or
-from exact decimal arithmetic (<code>=multiply($price, 1.2)</code>, <code>number.*</code>), is a Parquet or Avro
-<code>DECIMAL(38,10)</code> and a <code>NUMERIC</code> column of a table <code>autoMigrate</code> creates (<code>DECIMAL(38,10)</code>
-on MySQL and SQL Server, <code>NUMBER(38,10)</code> on Oracle), not its text. Earlier versions typed a
-mapped decimal <code>any</code>, written as text: to keep text — a Kafka Avro subject registered with
-the field as a string — map it with <code>coerce.toString</code> or give it the type <code>string</code> in <code>types</code>.
-A column of <code>types</code> has its declared type, whatever its values.</p>
+<p>Each output column is typed by the first non-nil value the map gives it: int, float, decimal, bool,
+date or string. A column that is all nil stays <code>any</code>.</p>
+<p>When the first rows the map emits hold numbers of more than one kind, the column takes the type that
+holds them all:</p>
+<table>
+<thead>
+<tr>
+<th>The first rows hold</th>
+<th>The column is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integers and floats that a float holds, such as a default <code>0</code> among float amounts</td>
+<td>float</td>
+</tr>
+<tr>
+<td>Whole floats with integers past 2^53, such as <code>$id + 1</code> of a CSV's ids</td>
+<td>int</td>
+</tr>
+<tr>
+<td>Fractions with integers past 2^53</td>
+<td>decimal</td>
+</tr>
+</tbody>
+</table>
+<p>Arithmetic types its result by its operands. See <a href="../expression-language/#arithmetic">Arithmetic</a>:</p>
+<ul>
+<li><code>$id + 1</code> of an int column is an int column, whatever its first id.</li>
+<li>Arithmetic with a literal of more digits than a float holds is a decimal column:
+  <code>$x * 3.14159265358979323846</code>.</li>
+</ul>
+<p>A typed sink writes the column as its type. A decimal column comes from a decimal column mapped as it
+is (<code>=$price</code>), or from exact decimal arithmetic (<code>=multiply($price, 1.2)</code>, <code>number.*</code>). It is written
+as:</p>
+<ul>
+<li>a Parquet or Avro <code>DECIMAL(38,10)</code>;</li>
+<li>a <code>NUMERIC</code> column of a table that <code>autoMigrate</code> creates: <code>DECIMAL(38,10)</code> on MySQL and SQL Server,
+  <code>NUMBER(38,10)</code> on Oracle.</li>
+</ul>
+<p>It is not written as its text. To keep a decimal as text, map it with <code>coerce.toString</code>, or give it
+the type <code>string</code> in <code>types</code>. A Kafka Avro subject that registered the field as a string needs this.</p>
+<p>A column of <code>types</code> has its declared type, whatever its values.</p>
 <h2 id="nested-output-objects-and-lists">Nested output: objects and lists<a class="headerlink" href="#nested-output-objects-and-lists" title="Permanent link">¶</a></h2>
-<p>With <code>"nested": true</code> a key of <code>fields</code> is a <strong>path</strong>. Its first part is the output column; the
-rest builds the JSON inside it. Without the flag a dot in a name is just part of the name (the
-<code>flatten</code> mode of <a href="../parse/#flatten--object-columns">parse</a> writes such names).</p>
+<p>With <code>"nested": true</code> a key of <code>fields</code> is a <strong>path</strong>. Its first part is the output column. The rest
+builds the JSON inside it. Without the flag a dot in a name is just part of the name. The <code>flatten</code>
+mode of <a href="../parse/#flatten--object-columns">parse</a> writes such names.</p>
 <table>
 <thead>
 <tr>
@@ -5363,24 +5370,54 @@ rest builds the JSON inside it. Without the flag a dot in a name is just part of
 </tr>
 </tbody>
 </table>
-<p>A list with fields needs the list it goes over (<code>lines[]</code>); inside it <code>$item</code> is the element and
-<code>$.col</code> is still the row. Lists nest: <code>orders[].lines[].sku</code> reads <code>$item</code> of the innermost list.
-A single value (not a list) is read as a list of one, and nothing gives no list. A name cannot be
-both a value and an object, or both a list and a single value.</p>
-<p>Flogo's forms read alike: <code>$pipeline.col</code> (<code>$flow.col</code>) is the row's column, <code>$loop</code> the element
-of the innermost list. A list's loop is named by <code>@foreach(source, name, filter)</code> — else by the
-list's field — and <code>$loop[name]</code> (or <code>$loop["name"]</code>) reads the element of the list around the
-field whose loop is named so, in the lists inside it: in <code>orders[].lines[].orderId</code> =
-<code>=$loop[orders].id</code> it is the order the line is in. <code>$loop.index</code> and <code>$loop[name].index</code> are the
-element's position in its list's source, as in Flogo's mapper. A filter reads the element as
-<code>$loop</code>; an element it does not keep is left out of the list.</p>
+<p>Rules for lists:</p>
+<ul>
+<li>A list with fields needs the list it goes over (<code>lines[]</code>). Inside it, <code>$item</code> is the element and
+  <code>$.col</code> is still the row.</li>
+<li>Lists nest: <code>orders[].lines[].sku</code> reads <code>$item</code> of the innermost list.</li>
+<li>A single value, not a list, is read as a list of one. Nothing gives no list.</li>
+<li>A name cannot be both a value and an object, or both a list and a single value.</li>
+</ul>
+<p>Flogo's forms read alike:</p>
+<table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Reads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$pipeline.col</code> (or <code>$flow.col</code>)</td>
+<td>the row's column</td>
+</tr>
+<tr>
+<td><code>$loop</code></td>
+<td>the element of the innermost list</td>
+</tr>
+<tr>
+<td><code>$loop[name]</code> (or <code>$loop["name"]</code>)</td>
+<td>the element of the list around the field whose loop is named so. In <code>orders[].lines[].orderId</code> = <code>=$loop[orders].id</code> it is the order the line is in.</td>
+</tr>
+<tr>
+<td><code>$loop.index</code>, <code>$loop[name].index</code></td>
+<td>the element's position in its list's source, as in Flogo's mapper</td>
+</tr>
+</tbody>
+</table>
+<p>A list's loop is named by <code>@foreach(source, name, filter)</code>, else by the list's field. A filter reads
+the element as <code>$loop</code>. An element it does not keep is left out of the list.</p>
 <h3 id="conditions">Conditions<a class="headerlink" href="#conditions" title="Permanent link">¶</a></h3>
-<p>A field mapped by conditions — Flogo's mapper's <strong>if</strong>, <strong>else if</strong> and <strong>else</strong> — has branches
-under it instead of a value: <code>@when1</code>, <code>@when2</code>, … each the condition it holds on, taken in their
-numbers' order, and <code>@else</code> for when none holds. Under a branch <code>*</code> is the field's value, <code>*[]</code>
-the list it is, and other names the fields of the object it is. A field whose conditions all fail
-and that has no <code>@else</code> is null. Conditions go on any field, a list's fields too (they read
-<code>$loop</code>); not on the row as a whole or on a list's element itself.</p>
+<p>Flogo's mapper's <strong>if</strong>, <strong>else if</strong> and <strong>else</strong> map a field by conditions. Such a field has branches
+under it instead of a value:</p>
+<ul>
+<li><code>@when1</code>, <code>@when2</code>, … each hold the condition of a branch. They are taken in their numbers' order.</li>
+<li><code>@else</code> is for when none holds. A field whose conditions all fail and that has no <code>@else</code> is null.</li>
+<li>Under a branch, <code>*</code> is the field's value, <code>*[]</code> the list it is, and other names the fields of the
+  object it is.</li>
+<li>Conditions go on any field, a list's fields too: they read <code>$loop</code>. They do not go on the row as a
+  whole, or on a list's element itself.</li>
+</ul>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map"</span><span class="p">,</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"nested"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -5398,10 +5435,10 @@ and that has no <code>@else</code> is null. Conditions go on any field, a list's
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">  </span><span class="p">}</span>
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>In a Flogo 3 app a Map stage opens in Flogo's mapper, which writes these keys as its mapping is
-made; a field with a single condition is just as well a ternary, <code>=$amount &gt; 1000 ? "gold" : "standard"</code>.</p>
-<p>Paths read nested values too: <code>=$.items[0].sku</code>, <code>=$.customer.address.city</code>; anything missing on
-the way gives null.</p>
+<p>Flogo's mapper writes these keys as you map. A field with a single condition can also be a ternary:
+<code>=$amount &gt; 1000 ? "gold" : "standard"</code>.</p>
+<p>Paths read nested values too: <code>=$.items[0].sku</code>, <code>=$.customer.address.city</code>. Anything missing on the
+way gives null.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map"</span><span class="p">,</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"nested"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -5415,32 +5452,67 @@ the way gives null.</p>
 </span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">  </span><span class="p">}</span>
 </span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="p">}</span>
 </span></code></pre></div>
-<p><code>object.build('k', v, …)</code>, <code>object.get</code>, <code>object.merge</code>, <code>array.of</code>, <code>array.get</code>, <code>array.length</code>
-and <code>json.parse</code> / <code>json.stringify</code> build and convert values inside an expression (see the
-<a href="../expression-language/">expression language</a>). A nested column is carried as an object or list;
-a sink that needs text takes it through <code>json.stringify</code>.</p>
+<p><code>object.build('k', v, …)</code>, <code>object.get</code>, <code>object.merge</code>, <code>array.of</code>, <code>array.get</code>, <code>array.length</code>,
+<code>json.parse</code> and <code>json.stringify</code> build and convert values inside an expression. See the
+<a href="../expression-language/">expression language</a>. A nested column is carried as an object or a list. A
+sink that needs text takes it through <code>json.stringify</code>.</p>
 <h2 id="common-functions">Common functions<a class="headerlink" href="#common-functions" title="Permanent link">¶</a></h2>
-<p><code>nvl</code>, <code>coalesce</code>, <code>decode</code>, <code>iif</code>, <code>equals</code>, <code>and</code>/<code>or</code>/<code>not</code>, <code>upper</code>/<code>lower</code>,
-<code>string.concat</code>/<code>replace</code>/<code>split</code>/<code>padLeft</code>, <code>regex.replace</code>/<code>extract</code>,
-<code>coerce.toInt</code>/<code>toString</code>/<code>toBool</code>, <code>number.round</code>, <code>datetime.now</code>/<code>today</code>/<code>format</code>/<code>parse</code>,
-<code>hash.sha256</code>, <code>util.uuid</code>, … — <strong>60+ functions across the <code>string.*</code>, <code>number.*</code>,
-<code>math.*</code>, <code>datetime.*</code>, <code>coerce.*</code>, <code>hash.*</code>, <code>encoding.*</code>, and <code>util.*</code> namespaces</strong>, and
-<code>sap.*</code> for data in SAP's conventions — <code>sap.date</code>, <code>sap.time</code>, <code>sap.timestamp</code>,
-<code>sap.alphaOut</code>, <code>sap.alphaIn</code>, <code>sap.number</code> (<a href="../expression-language/#sap--sap">SAP</a>). The
-full catalogue with signatures is in the <a href="../expression-language/">Expression language reference</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Functions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nulls and choices</td>
+<td><code>nvl</code>, <code>coalesce</code>, <code>decode</code>, <code>iif</code>, <code>equals</code>, <code>and</code>, <code>or</code>, <code>not</code></td>
+</tr>
+<tr>
+<td>Text</td>
+<td><code>upper</code>, <code>lower</code>, <code>string.concat</code>, <code>string.replace</code>, <code>string.split</code>, <code>string.padLeft</code>, <code>regex.replace</code>, <code>regex.extract</code></td>
+</tr>
+<tr>
+<td>Conversions</td>
+<td><code>coerce.toInt</code>, <code>coerce.toString</code>, <code>coerce.toBool</code>, <code>number.round</code></td>
+</tr>
+<tr>
+<td>Dates</td>
+<td><code>datetime.now</code>, <code>datetime.today</code>, <code>datetime.format</code>, <code>datetime.parse</code></td>
+</tr>
+<tr>
+<td>Keys</td>
+<td><code>hash.sha256</code>, <code>util.uuid</code></td>
+</tr>
+<tr>
+<td>SAP data</td>
+<td><code>sap.date</code>, <code>sap.time</code>, <code>sap.timestamp</code>, <code>sap.alphaOut</code>, <code>sap.alphaIn</code>, <code>sap.number</code>: see <a href="../expression-language/#sap--sap">SAP</a></td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../expression-language/">Expression language</a> lists every function with its signature, in the
+<code>string.*</code>, <code>regex.*</code>, <code>number.*</code>, <code>math.*</code>, <code>coerce.*</code>, <code>datetime.*</code>, <code>sap.*</code>, <code>object.*</code>,
+<code>array.*</code>, <code>json.*</code>, <code>hash.*</code>, <code>encoding.*</code>, <code>util.*</code> and <code>logic.*</code> namespaces.</p>
 <h2 id="when-an-expression-fails">When an expression fails<a class="headerlink" href="#when-an-expression-fails" title="Permanent link">¶</a></h2>
-<p>A conversion or calculation fails when it gets all its inputs and still has no
-result: <code>number.parseFloat("abc")</code>, <code>divide(100, 0)</code> or <code>$a / 0</code>, <code>"n/a" * 2</code>, a date
-<code>datetime.parse</code> or <code>datetime.format</code> cannot read, <code>coerce.toBool("maybe")</code>, SAP text of the
-wrong form — <code>sap.date("20231340")</code>, <code>sap.number("1,234.56")</code> —, a column whose name is
-arithmetic with a function there is not — <code>$P/E(TTM)</code> — that the input does not have
-(<a href="../expression-language/#arithmetic">Arithmetic</a>). What is <strong>not</strong> a failure: a null input
-(null in, null out), a blank text cell (a missing value), an SAP initial value
-(<code>sap.date("00000000")</code> is null), <code>regex.extract</code>
-without a match, and a fallback that was taken — <code>coalesce(number.parseInt($x), 0)</code>
-or the branch <code>iif</code> did not choose.</p>
-<p><code>iif</code>, <code>decode</code>, <code>coalesce</code> and <code>nvl</code> return one of their arguments. They are
-judged by the arguments they used, whether or not the result is null:</p>
+<p>A conversion or a calculation fails when it gets all its inputs and still has no result:</p>
+<ul>
+<li><code>number.parseFloat("abc")</code>, <code>divide(100, 0)</code> or <code>$a / 0</code>, <code>"n/a" * 2</code>;</li>
+<li>a date that <code>datetime.parse</code> or <code>datetime.format</code> cannot read, <code>coerce.toBool("maybe")</code>;</li>
+<li>SAP text of the wrong form: <code>sap.date("20231340")</code>, <code>sap.number("1,234.56")</code>;</li>
+<li>a column whose name is arithmetic with a function there is not, such as <code>$P/E(TTM)</code>, that the input
+  does not have. See <a href="../expression-language/#arithmetic">Arithmetic</a>.</li>
+</ul>
+<p>These are <strong>not</strong> failures:</p>
+<ul>
+<li>a null input: null in, null out;</li>
+<li>a blank text cell: a missing value;</li>
+<li>an SAP initial value: <code>sap.date("00000000")</code> is null;</li>
+<li><code>regex.extract</code> without a match;</li>
+<li>a fallback that was taken: <code>coalesce(number.parseInt($x), 0)</code>, or the branch <code>iif</code> did not choose.</li>
+</ul>
+<p><code>iif</code>, <code>decode</code>, <code>coalesce</code> and <code>nvl</code> return one of their arguments. They are judged by the arguments
+they used, whether or not the result is null:</p>
 <table>
 <thead>
 <tr>
@@ -5463,9 +5535,9 @@ judged by the arguments they used, whether or not the result is null:</p>
 </tr>
 </tbody>
 </table>
-<p>So <code>decode($type, 'NUM', number.parseFloat($value))</code> fails only on <code>NUM</code> rows
-whose value is no number, and <code>iif(greaterThan(number.parseFloat($x), 10), 'big', 'small')</code>
-fails when <code>$x</code> is no number instead of calling it <code>small</code>.</p>
+<p>So <code>decode($type, 'NUM', number.parseFloat($value))</code> fails only on <code>NUM</code> rows whose value is no
+number. And <code>iif(greaterThan(number.parseFloat($x), 10), 'big', 'small')</code> fails when <code>$x</code> is no number,
+instead of calling it <code>small</code>.</p>
 <table>
 <thead>
 <tr>
@@ -5476,33 +5548,35 @@ fails when <code>$x</code> is no number instead of calling it <code>small</code>
 <tbody>
 <tr>
 <td><code>null</code> (default)</td>
-<td>is kept; the field is null — not what its expression made around the failure (<code>iif</code>'s other branch, <code>concat</code>'s other parts). Failures are counted per field and reported at the end of the run — a warning naming the fields and functions or operators, without the data values, and the run's result: <code>valuesNulled</code> and, per field, <code>nulled</code> (the API, the Design Assistant's run, the Studio's Run tab and History).</td>
+<td>is kept, and the field is null. It is not what its expression made around the failure (<code>iif</code>'s other branch, <code>concat</code>'s other parts). Failures are counted per field and reported at the end of the run: a warning naming the fields and the functions or operators, without the data values. The run's result has <code>valuesNulled</code> and, per field, <code>nulled</code>: in the API, the Design Assistant's run, the Studio's <strong>Run</strong> tab and <strong>History</strong>.</td>
 </tr>
 <tr>
 <td><code>route</code></td>
-<td>goes to the pipeline's <a href="../../sinks/dlq/">dead-letter queue</a> as it came in, with the reason — e.g. <code>map: amount: number.parsefloat("abc") gave no result</code> — and is counted as failed. With no dead-letter queue it is dropped (and a <a href="../changes/">change detection</a> after the map writes no deletes). If a later stage fails the whole batch, the batch's rows go to the DLQ instead — each row once. In a graph, an error link out of the map receives it.</td>
+<td>goes to the pipeline's <a href="../../sinks/dlq/">dead-letter queue</a> as it came in, with the reason, and is counted as failed. The reason reads like <code>map: amount: number.parsefloat("abc") gave no result</code>. With no dead-letter queue it is dropped, and a <a href="../changes/">change detection</a> after the map writes no deletes. If a later stage fails the whole batch, the batch's rows go to the dead-letter queue instead, each row once. In a graph, an error link out of the map receives it.</td>
 </tr>
 <tr>
 <td><code>drop</code></td>
-<td>is removed (counted as dropped; a <a href="../changes/">change detection</a> after the map writes no deletes).</td>
+<td>is removed and counted as dropped. A <a href="../changes/">change detection</a> after the map writes no deletes.</td>
 </tr>
 <tr>
 <td><code>fail</code></td>
-<td>stops the run with the reason: neither the batch holding the row nor any batch after it is passed on. With <code>"failScope": "batch"</code> it fails just the batch holding the row: the batch goes to the dead-letter queue whole (in a graph, down an error link out of the map), counted as failed, and the run goes on — <code>partial</code>. A value that cannot convert to its type says so: <code>map: column "qty" value abc cannot convert to int</code> — the first such column in the row's order.</td>
+<td>stops the run with the reason: neither the batch holding the row nor any batch after it is passed on. With <code>"failScope": "batch"</code> it fails just the batch holding the row. The batch goes to the dead-letter queue whole, or down an error link out of the map in a graph. It is counted as failed, and the run goes on: <code>partial</code>. A value that cannot convert to its type says so: <code>map: column "qty" value abc cannot convert to int</code>, the first such column in the row's order.</td>
 </tr>
 </tbody>
 </table>
-<p>In a graph, an error link out of the map takes every row whose expressions fail, whatever
-<code>onError</code> says; without one, the modes above apply — <code>route</code> to the pipeline's dead-letter
-queue, counted as the map node's failed rows. A value that cannot convert to its type (<code>types</code>)
-follows <code>onError</code> either way.</p>
-<p>In a <a href="#nested-output-objects-and-lists">nested</a> map, the field that fails is a leaf: with
-<code>null</code> it alone is null — the rest of its object, and the other elements of its list, stand
-(a date that is no date in one line leaves the row's other lines) — and it is counted by its
-path, e.g. <code>lines[].date</code>, which the reasons of <code>route</code> and <code>fail</code> name too.</p>
-<p><code>-validate</code> and the Studio warn when <code>route</code> has no dead-letter queue (in a graph, and no error link),
-and the run overlay shows the routed rows as <strong>−N failed → DLQ</strong> on the map.</p>
+<p>In a graph, an error link out of the map takes every row whose expressions fail, whatever <code>onError</code>
+says. Without one, the modes above apply: <code>route</code> sends them to the pipeline's dead-letter queue,
+counted as the map node's failed rows. A value that cannot convert to its type (<code>types</code>) follows
+<code>onError</code> either way.</p>
+<p>In a <a href="#nested-output-objects-and-lists">nested</a> map, the field that fails is a leaf. With <code>null</code>, it
+alone is null: the rest of its object, and the other elements of its list, stand. A date that is no
+date in one line leaves the row's other lines. It is counted by its path, such as <code>lines[].date</code>,
+which the reasons of <code>route</code> and <code>fail</code> name too.</p>
+<p><code>-validate</code> and the Studio warn when <code>route</code> has no dead-letter queue, or in a graph no error link
+either. After a run, the map's card shows the routed rows: <strong>−N failed → DLQ</strong>.</p>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">¶</a></h2>
+<p>The examples show the stage's settings with its <code>type</code>. In the pipeline file, they are the <code>config</code>
+of the stage's node.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"map"</span><span class="p">,</span>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -5519,8 +5593,13 @@ and the run overlay shows the routed rows as <strong>−N failed → DLQ</strong
 </span></code></pre></div>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../">Transforms index</a> · <a href="../expression-language/">Expression language reference</a> · <a href="../filter/">Filter</a> · <a href="../parse/">Parse</a></li>
-<li>Demo: <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms/01-filter-order-screening"><code>examples/transforms/01-filter-order-screening</code></a></li>
+<li><a href="../../guides/mapper/">Map data in Flogo's mapper</a>: the mapper, step by step</li>
+<li><a href="../expression-language/">Expression language</a>: every operator and function</li>
+<li><a href="../filter/">Filter</a>, <a href="../parse/">Parse</a>, <a href="../">Transforms</a></li>
+<li>Example apps: <a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/01-order-to-cash/README.md" title="In the project's repository: you need access to open it">ENT-01 order-to-cash</a> builds
+  nested orders, lists with <code>@foreach</code> and a filter, <code>$loop.index</code> and if/else if.
+  <a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/03-sap-order-fulfilment/README.md" title="In the project's repository: you need access to open it">ENT-03 SAP order fulfilment</a> converts
+  SAP data with <code>sap.*</code>.</li>
 </ul>
 
 
@@ -5528,6 +5607,9 @@ and the run overlay shows the routed rows as <strong>−N failed → DLQ</strong
 
 
 
+
+  
+  
 
 
 
@@ -5617,7 +5699,7 @@ and the run overlay shows the routed rows as <strong>−N failed → DLQ</strong
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5636,7 +5718,7 @@ and the run overlay shows the routed rows as <strong>−N failed → DLQ</strong
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

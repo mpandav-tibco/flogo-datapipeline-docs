@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Write your own source, transform, sink or connection type in Go, and use it in a Flogo app's pipelines.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -15,7 +15,7 @@
         <link rel="prev" href="../sdk/">
       
       
-        <link rel="next" href="../deployment/">
+        <link rel="next" href="../FEATURES/">
       
       
         
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#extending-the-engine--custom-sources-sinks--transforms" class="md-skip">
+        <a href="#extending-the-engine" class="md-skip">
           Skip to content
         </a>
       
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,67 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2137,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2164,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2192,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2279,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2300,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2611,22 +2676,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2704,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3124,22 +3184,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3157,8 +3212,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3244,12 +3299,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3267,8 +3320,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3552,7 +3605,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3686,308 +3739,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
-      
-        <li class="md-nav__item">
-  <a href="#the-model" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The model
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-data-contract-recordbatch" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The data contract: RecordBatch
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-three-interfaces" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The three interfaces
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="The three interfaces">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Source
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#transform" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Transform
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#sink" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sink
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#registering" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Registering
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Registering">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#an-engine-with-your-plugins-dp-build--plugin" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        An engine with your plugins: dp-build -plugin
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#a-file-format" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A file format
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#config-conventions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Config conventions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#optional-capability-interfaces-progressive-enhancement" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Optional capability interfaces (progressive enhancement)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#testing-your-plugin" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Testing your plugin
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-stage-in-a-flogo-3-app-its-descriptor" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A stage in a Flogo 3 app: its descriptor
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#connection-types" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Connection types
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#other-extension-points" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Other extension points
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#stability" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Stability
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3998,27 +3759,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -4029,12 +3791,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4320,6 +4082,547 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#how-it-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it works
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#add-a-stage-to-a-flogo-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add a stage to a Flogo app
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-data-contract-recordbatch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The data contract: RecordBatch
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-three-interfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The three interfaces
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The three interfaces">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transform" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transform
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sink
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#registering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registering
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#config-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Config conventions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optional-capability-interfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional capability interfaces
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-stage-in-a-flogo-app-its-descriptor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A stage in a Flogo app: its descriptor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#where-it-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where it runs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connection-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connection types
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Connection types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#its-descriptor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its descriptor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#in-the-studio-and-the-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In the Studio and the app
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing-your-plugin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Testing your plugin
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4347,19 +4650,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4370,12 +4671,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4395,7 +4696,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4535,7 +4836,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4563,7 +4864,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4640,465 +4941,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5141,11 +4983,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../sdk/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Extend
   </span>
 
         </a>
@@ -5164,202 +5032,235 @@
 
 
 
-<h1 id="extending-the-engine--custom-sources-sinks--transforms">Extending the engine — custom sources, sinks &amp; transforms<a class="headerlink" href="#extending-the-engine--custom-sources-sinks--transforms" title="Permanent link">¶</a></h1>
-<p>Flogo Data Pipeline is a <strong>plugin engine</strong>. Sources, sinks, and transforms are
-discovered through a registry, so you can add your own — in your <strong>own Go
-module</strong>, without editing the engine — and adding, removing, or updating one
-plugin never affects the others.</p>
-<p>The public contract lives in the
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/extension/extension.go"><code>extension</code></a> package. A runnable, out-of-tree example
-is in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/25-extension-plugin"><code>examples/advanced/25-extension-plugin/</code></a>.</p>
+<h1 id="extending-the-engine">Extending the engine<a class="headerlink" href="#extending-the-engine" title="Permanent link">¶</a></h1>
+<p>Add your own sources, transforms, sinks and connection types, in a Go module of your own. Put the
+module among your Flogo extensions: the Studio offers its stages in the palette, and <strong>Flogo: Build
+App with Pipelines…</strong> links them into the app.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#how-it-works">How it works</a></td>
+<td>The registry, and what adding, removing or updating a stage touches</td>
+</tr>
+<tr>
+<td><a href="#add-a-stage-to-a-flogo-app">Add a stage to a Flogo app</a></td>
+<td>From a Go module to the palette, in steps</td>
+</tr>
+<tr>
+<td><a href="#the-data-contract-recordbatch">The data contract: <code>RecordBatch</code></a></td>
+<td>The batch every stage reads and writes</td>
+</tr>
+<tr>
+<td><a href="#the-three-interfaces">The three interfaces</a></td>
+<td><code>Source</code>, <code>Transform</code>, <code>Sink</code></td>
+</tr>
+<tr>
+<td><a href="#registering">Registering</a></td>
+<td><code>RegisterSource</code>, <code>RegisterTransform</code>, <code>RegisterSink</code>, and the settings a stage takes</td>
+</tr>
+<tr>
+<td><a href="#config-conventions">Config conventions</a></td>
+<td>Checking the settings when the stage is built</td>
+</tr>
+<tr>
+<td><a href="#optional-capability-interfaces">Optional capability interfaces</a></td>
+<td>What a stage can add: partitions, commits, a resume</td>
+</tr>
+<tr>
+<td><a href="#a-stage-in-a-flogo-app-its-descriptor">A stage in a Flogo app: its descriptor</a></td>
+<td><code>descriptor.json</code>, the palette and the inspector</td>
+</tr>
+<tr>
+<td><a href="#where-it-runs">Where it runs</a></td>
+<td>The Studio's engine, and the app's build</td>
+</tr>
+<tr>
+<td><a href="#connection-types">Connection types</a></td>
+<td>A connection type of your own, in Flogo's connection editor</td>
+</tr>
+<tr>
+<td><a href="#testing-your-plugin">Testing your plugin</a></td>
+<td>Unit tests, with no engine</td>
+</tr>
+</tbody>
+</table>
+<p>The public contract is the engine's Go package <code>extension</code>:
+<code>github.com/mpandav-tibco/flogo-datapipeline/extension</code>.</p>
 <hr>
-<h2 id="the-model">The model<a class="headerlink" href="#the-model" title="Permanent link">¶</a></h2>
-<p>The mechanism is the standard Go registry pattern (the same one <code>database/sql</code>
-uses for drivers):</p>
+<h2 id="how-it-works">How it works<a class="headerlink" href="#how-it-works" title="Permanent link">¶</a></h2>
+<p>The engine finds its sources, sinks and transforms in a registry, the way Go's <code>database/sql</code>
+finds its drivers:</p>
 <ol>
-<li><strong>Implement</strong> one of the three interfaces (<code>Source</code>, <code>Sink</code>, <code>Transform</code>).</li>
+<li><strong>Implement</strong> one of the three interfaces: <code>Source</code>, <code>Transform</code> or <code>Sink</code>.</li>
 <li><strong>Register</strong> a named factory in your package's <code>init()</code>.</li>
-<li><strong>Activate</strong> it in the host binary with a blank import of your package.</li>
+<li><strong>Link</strong> the package: the app's build imports it where a pipeline uses its stage, and its
+   <code>init()</code> registers it.</li>
 </ol>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>your module                              engine
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>─────────────                            ──────
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>init() → extension.RegisterSource(…) ─▶  source registry ─▶ source.New("your-type", cfg)
 </span></code></pre></div>
-<p>The engine depends only on the interfaces, and each plugin lives in its own
-package, so the three concerns are fully decoupled:</p>
+<p>The engine depends only on the interfaces, and each stage lives in its own package:</p>
 <table>
 <thead>
 <tr>
 <th>Action</th>
 <th>What you do</th>
-<th>Blast radius</th>
+<th>What else it touches</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Add</strong></td>
-<td>new package + implement interface + <code>Register</code> in <code>init()</code> + one blank import</td>
-<td>none — engine and other plugins untouched</td>
+<td>A package that implements an interface, registers it in <code>init()</code>, and has a <code>descriptor.json</code></td>
+<td>Nothing: the engine and the other stages are untouched</td>
 </tr>
 <tr>
 <td><strong>Remove</strong></td>
-<td>delete the blank import</td>
-<td>pipelines naming it get a clear "unknown type" error; everything else works</td>
+<td>Take the module out of the extensions folder</td>
+<td>A pipeline that uses the stage gets a warning in <strong>Problems</strong>, and a run fails to open it: <code>unknown type</code></td>
 </tr>
 <tr>
 <td><strong>Update</strong></td>
-<td>change internals; keep satisfying the interface</td>
-<td>callers depend on the interface, not the implementation</td>
+<td>Change its internals, and keep satisfying the interface</td>
+<td>Nothing: callers depend on the interface, not on its code</td>
 </tr>
 </tbody>
 </table>
+<p>Stages are linked when the engine is built, not loaded at run time: there is no <code>.so</code> to drop in.</p>
+<hr>
+<h2 id="add-a-stage-to-a-flogo-app">Add a stage to a Flogo app<a class="headerlink" href="#add-a-stage-to-a-flogo-app" title="Permanent link">¶</a></h2>
+<div class="admonition abstract">
+<p class="admonition-title">Before you start</p>
+<ul>
+<li><strong>Go</strong>: the Studio builds its engine with your module the first time a pipeline uses its
+  stage.</li>
+<li><strong>The pipeline engine among your Flogo extensions</strong>: <strong>Flogo: Add the Pipeline Engine to Flogo
+  3 Extensions</strong> puts its module, <code>flogo-datapipeline</code>, in the folder the setting
+  <code>flogo3.extensions.local</code> names.</li>
+</ul>
+</div>
+<ol>
+<li>Make a Go module in your Flogo extensions folder, beside <code>flogo-datapipeline</code>.</li>
+<li>
+<p>Make its <code>go.mod</code> require the engine's module, replaced by the one beside it:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>module example.com/acme/upper
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>require github.com/mpandav-tibco/flogo-datapipeline v0.0.0
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>replace github.com/mpandav-tibco/flogo-datapipeline =&gt; ../flogo-datapipeline
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>replace github.com/project-flogo/messaging-contrib/kafka =&gt; ../flogo-datapipeline/forks/messaging-contrib-kafka
+</span></code></pre></div>
+</li>
+<li>
+<p>Write the stage, and register it in <code>init()</code>: see <a href="#registering">Registering</a>.</p>
+</li>
+<li>Put a <code>descriptor.json</code> beside the package's code: see
+   <a href="#a-stage-in-a-flogo-app-its-descriptor">its descriptor</a>.</li>
+<li>Open one of the app's pipelines. The stage is in the palette, under its kind and in its category.
+   Drag it onto the canvas, set it in the inspector's <strong>Config</strong> tab, and click <strong>▷ Preview Sample</strong>.</li>
+</ol>
+<!-- shot: The palette's Transforms tab with an extension's stage in its own category, and its settings drawn from its descriptor in the inspector's Config tab -->
+
+<div class="admonition success">
+<p class="admonition-title">Check it worked</p>
+<p>The first run, preview or test of a pipeline that uses the stage builds an engine with your
+module. A notification names the stage by its title, <em>Building an engine with Upper case</em>, and
+the <strong>Log</strong> tab shows the build. The next runs start at once. <strong>Flogo: Build App with
+Pipelines…</strong> links the stage into the app's executable.</p>
+</div>
 <hr>
 <h2 id="the-data-contract-recordbatch">The data contract: <code>RecordBatch</code><a class="headerlink" href="#the-data-contract-recordbatch" title="Permanent link">¶</a></h2>
-<p>Every plugin operates on batches, never single rows:</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">RecordBatch</span><span class="w"> </span><span class="kd">struct</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="nx">Columns</span><span class="w"> </span><span class="p">[]</span><span class="nx">Column</span><span class="w">         </span><span class="c1">// the shared schema</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nx">Rows</span><span class="w">    </span><span class="p">[][]</span><span class="kd">interface</span><span class="p">{}</span><span class="w">  </span><span class="c1">// Rows[i][j] = value of column j in row i</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="p">}</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Column</span><span class="w"> </span><span class="kd">struct</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="nx">Name</span><span class="w">   </span><span class="kt">string</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="nx">Type</span><span class="w">   </span><span class="nx">ColumnType</span><span class="w"> </span><span class="c1">// TypeString | TypeInt | TypeFloat | TypeBool | TypeDate | TypeDecimal | TypeAny</span>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="nx">Format</span><span class="w"> </span><span class="kt">string</span><span class="w">     </span><span class="c1">// date layout, when Type == TypeDate</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="nx">Scale</span><span class="w">  </span><span class="kt">int</span><span class="w">        </span><span class="c1">// decimal places, when Type == TypeDecimal</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
+<p>Every stage works on batches, never on single rows:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">RecordBatch</span><span class="w"> </span><span class="kd">struct</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nx">Columns</span><span class="w"> </span><span class="p">[]</span><span class="nx">Column</span><span class="w">         </span><span class="c1">// the shared schema</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nx">Rows</span><span class="w">    </span><span class="p">[][]</span><span class="kd">interface</span><span class="p">{}</span><span class="w">  </span><span class="c1">// Rows[i][j] = value of column j in row i</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">}</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Column</span><span class="w"> </span><span class="kd">struct</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nx">Name</span><span class="w">   </span><span class="kt">string</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nx">Type</span><span class="w">   </span><span class="nx">ColumnType</span><span class="w"> </span><span class="c1">// TypeString | TypeInt | TypeFloat | TypeBool | TypeDate | TypeDecimal | TypeAny</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nx">Format</span><span class="w"> </span><span class="kt">string</span><span class="w">     </span><span class="c1">// date layout, when Type == TypeDate</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="nx">Scale</span><span class="w">  </span><span class="kt">int</span><span class="w">        </span><span class="c1">// decimal places, when Type == TypeDecimal</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>Helpers on a batch: <code>Len()</code>, <code>ColIndex(name)</code>, <code>Value(row, col)</code>, <code>RowMap(i)</code>,
-<code>Clone(capacity)</code>. All are re-exported (as aliases) from <code>extension</code>.</p>
+<p>A batch's helpers: <code>Len()</code>, <code>ColIndex(name)</code>, <code>Value(row, col)</code>, <code>RowMap(i)</code>, <code>Clone(capacity)</code>.
+The package <code>extension</code> gives all of them, as aliases.</p>
 <hr>
 <h2 id="the-three-interfaces">The three interfaces<a class="headerlink" href="#the-three-interfaces" title="Permanent link">¶</a></h2>
 <h3 id="source">Source<a class="headerlink" href="#source" title="Permanent link">¶</a></h3>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Source</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nx">Schema</span><span class="p">()</span><span class="w"> </span><span class="p">[]</span><span class="nx">Column</span><span class="w">                            </span><span class="c1">// columns, called once after open</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nx">ReadBatch</span><span class="p">(</span><span class="nx">size</span><span class="w"> </span><span class="kt">int</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w">    </span><span class="c1">// next ≤size rows; (nil, io.EOF) when exhausted</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nx">Skip</span><span class="p">(</span><span class="nx">n</span><span class="w"> </span><span class="kt">int64</span><span class="p">)</span><span class="w"> </span><span class="kt">error</span><span class="w">                          </span><span class="c1">// advance without emitting (checkpoint resume)</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="nx">Close</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="p">}</span>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Source</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="nx">Schema</span><span class="p">()</span><span class="w"> </span><span class="p">[]</span><span class="nx">Column</span><span class="w">                            </span><span class="c1">// columns, called once after open</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nx">ReadBatch</span><span class="p">(</span><span class="nx">size</span><span class="w"> </span><span class="kt">int</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w">    </span><span class="c1">// next ≤size rows; (nil, io.EOF) when exhausted</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nx">Skip</span><span class="p">(</span><span class="nx">n</span><span class="w"> </span><span class="kt">int64</span><span class="p">)</span><span class="w"> </span><span class="kt">error</span><span class="w">                          </span><span class="c1">// advance without emitting (checkpoint resume)</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="nx">Close</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">}</span>
 </span></code></pre></div>
 <h3 id="transform">Transform<a class="headerlink" href="#transform" title="Permanent link">¶</a></h3>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Transform</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="nx">Name</span><span class="p">()</span><span class="w"> </span><span class="kt">string</span><span class="w">                                </span><span class="c1">// for logging</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nx">Apply</span><span class="p">(</span><span class="nx">in</span><span class="w"> </span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="c1">// reshape; return nil to drop the whole batch</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nx">Close</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">}</span>
-</span></code></pre></div>
-<p>The transform <strong>owns</strong> the returned batch; the caller owns the input. Returning
-the same batch you were given (in-place edit) is allowed and common.</p>
-<h3 id="sink">Sink<a class="headerlink" href="#sink" title="Permanent link">¶</a></h3>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Sink</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="nx">WriteBatch</span><span class="p">(</span><span class="nx">batch</span><span class="w"> </span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">)</span><span class="w"> </span><span class="kt">error</span><span class="w"> </span><span class="c1">// should be idempotent for retry safety</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nx">Flush</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span><span class="w">                        </span><span class="c1">// called at each checkpoint and at completion</span>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Transform</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="nx">Name</span><span class="p">()</span><span class="w"> </span><span class="kt">string</span><span class="w">                                </span><span class="c1">// for logging</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nx">Apply</span><span class="p">(</span><span class="nx">in</span><span class="w"> </span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="c1">// reshape; return nil to drop the whole batch</span>
 </span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="nx">Close</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span>
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="p">}</span>
 </span></code></pre></div>
+<p>The transform <strong>owns</strong> the batch it returns; the caller owns the input. Returning the batch it was
+given, edited in place, is allowed and common.</p>
+<h3 id="sink">Sink<a class="headerlink" href="#sink" title="Permanent link">¶</a></h3>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Sink</span><span class="w"> </span><span class="kd">interface</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="nx">WriteBatch</span><span class="p">(</span><span class="nx">batch</span><span class="w"> </span><span class="o">*</span><span class="nx">RecordBatch</span><span class="p">)</span><span class="w"> </span><span class="kt">error</span><span class="w"> </span><span class="c1">// should be idempotent for retry safety</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="nx">Flush</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span><span class="w">                        </span><span class="c1">// called at each checkpoint and at completion</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="nx">Close</span><span class="p">()</span><span class="w"> </span><span class="kt">error</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="p">}</span>
+</span></code></pre></div>
 <hr>
 <h2 id="registering">Registering<a class="headerlink" href="#registering" title="Permanent link">¶</a></h2>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">package</span><span class="w"> </span><span class="nx">acmeplugins</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kn">import</span><span class="w"> </span><span class="nx">ext</span><span class="w"> </span><span class="s">"github.com/mpandav-tibco/flogo-datapipeline/extension"</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSource</span><span class="p">(</span><span class="s">"acme-source"</span><span class="p">,</span><span class="w"> </span><span class="nx">newAcmeSource</span><span class="p">)</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterTransform</span><span class="p">(</span><span class="s">"acme-redact"</span><span class="p">,</span><span class="w"> </span><span class="nx">newRedact</span><span class="p">)</span>
-</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSink</span><span class="p">(</span><span class="s">"acme-sink"</span><span class="p">,</span><span class="w"> </span><span class="nx">newAcmeSink</span><span class="p">)</span>
-</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="p">}</span>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">package</span><span class="w"> </span><span class="nx">acmeplugins</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="kn">import</span><span class="w"> </span><span class="nx">ext</span><span class="w"> </span><span class="s">"github.com/mpandav-tibco/flogo-datapipeline/extension"</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSource</span><span class="p">(</span><span class="s">"acme-source"</span><span class="p">,</span><span class="w"> </span><span class="nx">newAcmeSource</span><span class="p">)</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterTransform</span><span class="p">(</span><span class="s">"acme-redact"</span><span class="p">,</span><span class="w"> </span><span class="nx">newRedact</span><span class="p">)</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSink</span><span class="p">(</span><span class="s">"acme-sink"</span><span class="p">,</span><span class="w"> </span><span class="nx">newAcmeSink</span><span class="p">)</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">}</span>
 </span></code></pre></div>
-<p><code>Register*</code> panics on a <strong>duplicate name</strong>, so a clash surfaces at process start
-rather than silently shadowing a built-in. Names are global; pick a prefix
-(e.g. <code>acme-</code>) to avoid collisions with built-ins.</p>
-<p>Then activate in the host binary (or your own <code>main</code>) with a blank import:</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">import</span><span class="w"> </span><span class="nx">_</span><span class="w"> </span><span class="s">"github.com/acme/flogo-plugins"</span><span class="w"> </span><span class="c1">// runs init(), registers the plugins</span>
-</span></code></pre></div>
-<p>Rebuild the binary and your <code>type: "acme-source"</code> is usable in any
-<code>.datapipeline</code> file. (Plugins are linked in at build time — extending means
-<em>add package + import + rebuild</em>, not runtime <code>.so</code> loading.)</p>
-<h3 id="an-engine-with-your-plugins-dp-build--plugin">An engine with your plugins: <code>dp-build -plugin</code><a class="headerlink" href="#an-engine-with-your-plugins-dp-build--plugin" title="Permanent link">¶</a></h3>
-<p>A <code>main</code> of your own module cannot import the engine's command line
-(<code>internal/enginecli</code>: Go's <code>internal</code> rule). <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/cmd/dp-build"><code>dp-build</code></a>, run in the
-engine's sources — a checkout, or the Studio's <code>media/dp-src</code> — builds the binary instead:
-it generates the <code>main</code> inside the engine's module and links each package of your module
-with a <code>descriptor.json</code> of a pipeline stage or connection beside its code (type
-<code>flogo:pipeline-source</code>, <code>-transform</code>, <code>-sink</code> or <code>-connection</code>; see
-<a href="#a-stage-in-a-flogo-3-app-its-descriptor">below</a>):</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>dp-build<span class="w"> </span>-f<span class="w"> </span>orders.datapipeline<span class="w"> </span>-plugin<span class="w"> </span>../acme-plugins<span class="w"> </span>-o<span class="w"> </span>bin/orders<span class="w">   </span><span class="c1"># the app's components, and the plugins</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>dp-build<span class="w"> </span>-all<span class="w"> </span>-plugin<span class="w"> </span>../acme-plugins<span class="w"> </span>-o<span class="w"> </span>bin/engine<span class="w">                     </span><span class="c1"># every component of the stock engine, and the plugins</span>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>dp-build<span class="w"> </span>-f<span class="w"> </span>orders.datapipeline<span class="w"> </span>-plugin<span class="w"> </span>example.com/acme/plugins/redact<span class="o">=</span>../acme-plugins<span class="w"> </span>-o<span class="w"> </span>bin/orders<span class="w">   </span><span class="c1"># that package only</span>
-</span></code></pre></div>
-<p><code>-plugin</code> (repeatable) is the module's root, where its <code>go.mod</code> is; <code>-n</code> lists what a build
-links. The build is in a temporary module mirroring the engine's sources, which it never
-changes, that requires your module and replaces it with its directory:</p>
 <ul>
-<li><strong>Sources with a vendor directory</strong> (the Studio's) build offline, your packages vendored
-    beside the engine's — when they import only the standard library, the engine's packages
-    and the modules the engine vendors. <code>dp-build</code> names any other module (and warns of one
-    you require at a newer version than the engine vendors, which the build links); <code>-online</code>
-    then builds in module mode, taking the modules from the module cache or through <code>GOPROXY</code>.</li>
-<li><strong>Sources without one</strong> (a checkout) build in module mode, as <code>-online</code> does.</li>
+<li>A pipeline names the stage by its type: <code>"type": "acme-source"</code>.</li>
+<li><code>Register*</code> panics on a <strong>duplicate name</strong>, so a clash shows as the app starts, rather than
+  shadowing a stage in silence.</li>
+<li>Names are global: give yours a prefix, such as <code>acme-</code>, to keep clear of the engine's own.</li>
 </ul>
-<h3 id="a-file-format">A file format<a class="headerlink" href="#a-file-format" title="Permanent link">¶</a></h3>
-<p>Files are read and written by one source and one sink type, <code>file</code>, whatever their
-store — a local file or directory, an object store, an SFTP server: a new kind of file
-is a <strong>format</strong> of it, not a type of its own. Register it with <code>RegisterSourceFormat</code>
-(and <code>RegisterSinkFormat</code> for a writer):</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSourceFormat</span><span class="p">(</span><span class="s">"acme-ledger"</span><span class="p">,</span><span class="w"> </span><span class="nx">ext</span><span class="p">.</span><span class="nx">SourceFormat</span><span class="p">{</span><span class="nx">New</span><span class="p">:</span><span class="w"> </span><span class="nx">newLedgerReader</span><span class="p">,</span><span class="w"> </span><span class="nx">Settings</span><span class="p">:</span><span class="w"> </span><span class="nx">ext</span><span class="p">.</span><span class="nx">SourceSettings</span><span class="p">{</span><span class="nx">Keys</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"path"</span><span class="p">,</span><span class="w"> </span><span class="s">"pageSize"</span><span class="p">}}})</span>
-</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSinkFormat</span><span class="p">(</span><span class="s">"acme-ledger"</span><span class="p">,</span><span class="w"> </span><span class="nx">ext</span><span class="p">.</span><span class="nx">SinkFormat</span><span class="p">{</span><span class="nx">New</span><span class="p">:</span><span class="w"> </span><span class="nx">newLedgerWriter</span><span class="p">})</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="p">}</span>
+<p>Register the settings each stage takes beside its factory:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSourceSettings</span><span class="p">(</span><span class="s">"acme-source"</span><span class="p">,</span><span class="w"> </span><span class="nx">ext</span><span class="p">.</span><span class="nx">SourceSettings</span><span class="p">{</span><span class="nx">Keys</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="s">"batchSize"</span><span class="p">}})</span>
 </span></code></pre></div>
-<p>A pipeline reads it as <code>{"type": "file", "format": "acme-ledger", "path": "in.ldg"}</code> —
-or from any store: <code>{"type": "file", "store": "dir", "dir": "./in", "prefix": "*.ldg",
-"format": "acme-ledger"}</code>, <code>{"type": "file", "connection": "lake", "prefix": "ledgers/",
-"format": "acme-ledger"}</code>. The reader is handed the path of each file (an object's is
-downloaded first). A source or sink type registered with <code>RegisterSource</code> or
-<code>RegisterSink</code> is a format too, its factory handed each file's path: a plugin written
-for an earlier release reads files of every store as it is.</p>
-<p>A binary of your own links the file stage beside the format — <code>source/file</code> and
-<code>sink/file</code>, and for a store's files <code>source/objstore</code> or <code>sink/objstore</code> with the
-store's client (<code>objstore/s3</code>, …) — as it links the built-in formats: a format package
-(<code>source/csv</code>, <code>sink/jsonlines</code>, …) registers a format, not a source or sink type, so
-without <code>sink/file</code> a run says <code>sink: unknown type "file"</code>.</p>
+<p><code>RegisterTransformSettings</code> and <code>RegisterSinkSettings</code> do the same for a transform and a sink. Then
+<code>-validate</code>, <strong>Problems</strong> and a run warn of any other key a pipeline gives the stage: a slip such
+as <code>"endpont"</code>, which the stage would ignore. The warning names the setting most likely meant. A
+stage that registers no settings is not checked.</p>
 <hr>
 <h2 id="config-conventions">Config conventions<a class="headerlink" href="#config-conventions" title="Permanent link">¶</a></h2>
-<p>A factory receives the plugin's options as a generic map (the JSON object under
-the stage in the pipeline file) and <strong>validates at construction</strong>, returning an
-error the engine surfaces with context:</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">newAcmeSource</span><span class="p">(</span><span class="nx">cfg</span><span class="w"> </span><span class="kt">map</span><span class="p">[</span><span class="kt">string</span><span class="p">]</span><span class="kd">interface</span><span class="p">{})</span><span class="w"> </span><span class="p">(</span><span class="nx">ext</span><span class="p">.</span><span class="nx">Source</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">    </span><span class="nx">endpoint</span><span class="p">,</span><span class="w"> </span><span class="nx">_</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">cfg</span><span class="p">[</span><span class="s">"endpoint"</span><span class="p">].(</span><span class="kt">string</span><span class="p">)</span>
-</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="nx">endpoint</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">""</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">nil</span><span class="p">,</span><span class="w"> </span><span class="nx">fmt</span><span class="p">.</span><span class="nx">Errorf</span><span class="p">(</span><span class="s">"acme-source: 'endpoint' is required"</span><span class="p">)</span>
-</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">    </span><span class="p">}</span>
-</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="w">    </span><span class="c1">// JSON numbers decode as float64 — coerce as needed.</span>
-</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">acmeSource</span><span class="p">{</span><span class="nx">endpoint</span><span class="p">:</span><span class="w"> </span><span class="nx">endpoint</span><span class="p">},</span><span class="w"> </span><span class="kc">nil</span>
-</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="p">}</span>
+<p>A factory gets the stage's settings as a generic map, the JSON object of its config in the pipeline.
+It <strong>checks them when it is built</strong>, and returns an error the engine reports with its context:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">newAcmeSource</span><span class="p">(</span><span class="nx">cfg</span><span class="w"> </span><span class="kt">map</span><span class="p">[</span><span class="kt">string</span><span class="p">]</span><span class="kd">interface</span><span class="p">{})</span><span class="w"> </span><span class="p">(</span><span class="nx">ext</span><span class="p">.</span><span class="nx">Source</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">    </span><span class="nx">endpoint</span><span class="p">,</span><span class="w"> </span><span class="nx">_</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">cfg</span><span class="p">[</span><span class="s">"endpoint"</span><span class="p">].(</span><span class="kt">string</span><span class="p">)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="nx">endpoint</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">""</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">nil</span><span class="p">,</span><span class="w"> </span><span class="nx">fmt</span><span class="p">.</span><span class="nx">Errorf</span><span class="p">(</span><span class="s">"acme-source: 'endpoint' is required"</span><span class="p">)</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="c1">// JSON numbers decode as float64 — coerce as needed.</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">acmeSource</span><span class="p">{</span><span class="nx">endpoint</span><span class="p">:</span><span class="w"> </span><span class="nx">endpoint</span><span class="p">},</span><span class="w"> </span><span class="kc">nil</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>Do all validation here so a misconfigured pipeline fails fast, before any rows
-flow.</p>
-<p>Register the settings it takes beside its factory, and <code>-validate</code>, the Studio and a
-run warn of any other key a pipeline gives it — a slip of one it takes (<code>"endpont"</code>),
-which it would otherwise ignore — naming the one most likely meant. One that registers
-none is not checked:</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterSourceSettings</span><span class="p">(</span><span class="s">"acme-source"</span><span class="p">,</span><span class="w"> </span><span class="nx">ext</span><span class="p">.</span><span class="nx">SourceSettings</span><span class="p">{</span><span class="nx">Keys</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="s">"batchSize"</span><span class="p">}})</span>
-</span></code></pre></div>
-<p>(The Studio knows the settings of the engine's own types only: it does not check a
-plugin's.)</p>
-<p>A file format (the reader of one file, which a file source listing a store —
-<code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code> — reads each file of its <code>prefix</code> with) tells
-a setting the file cannot satisfy from a file that is bad: a column, or a
-filter's column, the file does not have, or a setting that does not fit its
-schema, is <code>ext.Misconfigured(…)</code> (an <code>ext.ConfigError</code>), at open or at a read;
-bytes that are not of the format are any other error. With
-<a href="../sources/file/stores/#corrupt-files"><code>onFileError: skip</code> or <code>quarantine</code></a> the
-file source refuses a file for the second and reads on — but fails the
-read on the first, which every file would meet: otherwise it would refuse them
-all.</p>
+<p>Do every check there, so that a pipeline set wrong fails fast, before any row moves.</p>
 <hr>
-<h2 id="optional-capability-interfaces-progressive-enhancement">Optional capability interfaces (progressive enhancement)<a class="headerlink" href="#optional-capability-interfaces-progressive-enhancement" title="Permanent link">¶</a></h2>
-<p>Beyond the base contract, the engine detects <strong>opt-in</strong> interfaces by type
-assertion. Implement them only if relevant; omitting them is always safe.</p>
+<h2 id="optional-capability-interfaces">Optional capability interfaces<a class="headerlink" href="#optional-capability-interfaces" title="Permanent link">¶</a></h2>
+<p>The engine looks for more interfaces on a stage, by type assertion. Implement one only when it
+applies: leaving it out is always safe.</p>
 <table>
 <thead>
 <tr>
@@ -5372,199 +5273,270 @@ assertion. Implement them only if relevant; omitting them is always safe.</p>
 <tr>
 <td><code>PartitionableSource</code></td>
 <td>Source</td>
-<td>distributed / parallel reads (the source enumerates and opens sub-ranges)</td>
+<td>Distributed and parallel reads: the source lists its sub-ranges (<code>Partitions</code>), and opens each one (<code>OpenPartition</code>)</td>
 </tr>
 <tr>
 <td><code>Committer</code></td>
 <td>Source</td>
-<td>at-least-once ack of an external position (e.g. Kafka offsets), committed only after the checkpoint is durable</td>
+<td>At-least-once acknowledgement of a position kept outside, such as Kafka offsets. <code>Commit</code> is called only once the checkpoint is saved</td>
 </tr>
 <tr>
 <td><code>Recounter</code></td>
 <td>Source</td>
-<td>a resume from a checkpoint an earlier release wrote (no <code>rowsVersion</code>) after the same input, when the source now counts its rows otherwise: <code>Recount</code> gives the checkpoint's rows as counted now, before the engine's <code>Skip</code></td>
+<td>A resume from a checkpoint that counted its rows otherwise than the source counts them. <code>Recount</code> gives the checkpoint's position in rows as the source counts them, before the engine's <code>Skip</code>. It reads the input again from its start, without moving the source</td>
 </tr>
 <tr>
 <td><code>Rebaser</code></td>
 <td>Source</td>
-<td>a resume after rows the checkpoint counts have left the input since (an object-store prefix moves the files it refused to its quarantine once its run ends): <code>Rebase</code> gives the checkpoint's rows less those, told by the cursor the source saved (<code>CursorProvider</code>), before the engine's <code>Skip</code></td>
+<td>A resume after rows the checkpoint counts have left the input. An object-store prefix moves the files it refused to its quarantine once its run ends. <code>Rebase</code> gives the checkpoint's rows less those, told by the cursor the source saved (<code>CursorProvider</code>), before the engine's <code>Skip</code></td>
 </tr>
 <tr>
 <td><code>SinkOwner</code></td>
 <td>Transform</td>
-<td>forces the single-threaded path for transforms that own external sink(s) (e.g. a broadcast) so parallel workers don't open duplicate writers</td>
+<td>Keeps a transform that writes to sinks of its own, such as a broadcast, on one worker, so that parallel workers do not open duplicate writers</td>
 </tr>
 </tbody>
 </table>
-<p>Because these are separate interfaces, <strong>new capabilities can be added to the
-engine over time without changing the base <code>Source</code>/<code>Sink</code>/<code>Transform</code> contract
-or any existing plugin.</strong></p>
+<p><code>extension</code> gives <code>PartitionableSource</code>, <code>Committer</code> and <code>SinkOwner</code>. <code>Recounter</code> and <code>Rebaser</code> are
+in the engine's package <code>source</code>, with more: <code>LagReporter</code>, <code>IdleReporter</code>, <code>SkipCounter</code>,
+<code>ContextBinder</code>… Their Go documentation says what each one does.</p>
 <hr>
-<h2 id="testing-your-plugin">Testing your plugin<a class="headerlink" href="#testing-your-plugin" title="Permanent link">¶</a></h2>
-<p>Unit-test against the interfaces — no engine required. Drive a source → transform
-→ sink by hand and assert on the output (see
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/advanced/25-extension-plugin/plugins_test.go"><code>examples/advanced/25-extension-plugin/plugins_test.go</code></a>),
-or register through <code>extension</code> and resolve via <code>source.New</code> / <code>sink.New</code> /
-<code>transform.New</code> to prove the wiring.</p>
-<hr>
-<h2 id="a-stage-in-a-flogo-3-app-its-descriptor">A stage in a Flogo 3 app: its descriptor<a class="headerlink" href="#a-stage-in-a-flogo-3-app-its-descriptor" title="Permanent link">¶</a></h2>
-<p>A Flogo 3 app takes a stage as it takes an activity: from a Go module among the user's
-extensions (the <code>flogo3.extensions.local</code> folder) with a <code>descriptor.json</code> beside its code.
-The descriptor's <code>type</code> says which kind of stage it adds — <code>flogo:pipeline-source</code>,
-<code>flogo:pipeline-transform</code> or <code>flogo:pipeline-sink</code> —, its <code>name</code> is the stage's type as a
-pipeline names it (what the package registers), and its settings are given as an
-activity's are:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="p">{</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"acme-upper"</span><span class="p">,</span>
-</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo:pipeline-transform"</span><span class="p">,</span>
-</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
-</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Upper case"</span><span class="p">,</span>
-</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Upper-cases (or title-cases) the text of the columns it is given."</span><span class="p">,</span>
-</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">  </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">  </span><span class="nt">"settings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"columns"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"array"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Columns"</span><span class="p">,</span><span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The columns whose text is upper-cased."</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"upper"</span><span class="p">,</span><span class="w"> </span><span class="nt">"allowed"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"upper"</span><span class="p">,</span><span class="w"> </span><span class="s2">"title"</span><span class="p">],</span>
-</span><span id="__span-11-12"><a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Case"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-11-13"><a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a><span class="w">  </span><span class="p">]</span>
-</span><span id="__span-11-14"><a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a><span class="p">}</span>
+<h2 id="a-stage-in-a-flogo-app-its-descriptor">A stage in a Flogo app: its descriptor<a class="headerlink" href="#a-stage-in-a-flogo-app-its-descriptor" title="Permanent link">¶</a></h2>
+<p>A Flogo app takes a stage as it takes an activity: from a Go module among your Flogo extensions,
+with a <code>descriptor.json</code> beside its code. The descriptor says what the stage is, and how the Studio
+draws its settings:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td>The kind of stage: <code>flogo:pipeline-source</code>, <code>flogo:pipeline-transform</code> or <code>flogo:pipeline-sink</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>The stage's type, as the package registers it and a pipeline names it</td>
+</tr>
+<tr>
+<td><code>title</code>, <code>description</code></td>
+<td>Its name and description in the palette</td>
+</tr>
+<tr>
+<td><code>display.category</code></td>
+<td>Its category in the palette, shown as its badge</td>
+</tr>
+<tr>
+<td><code>settings</code></td>
+<td>Its settings, given as an activity's are: <code>name</code>, <code>type</code>, <code>required</code>, <code>value</code> (its default), <code>allowed</code>, <code>display</code> (<code>name</code>, <code>description</code>)</td>
+</tr>
+</tbody>
+</table>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">{</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"acme-upper"</span><span class="p">,</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo:pipeline-transform"</span><span class="p">,</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Upper case"</span><span class="p">,</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Upper-cases (or title-cases) the text of the columns it is given."</span><span class="p">,</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">  </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme"</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="w">  </span><span class="nt">"settings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"columns"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"array"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-9-10"><a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Columns"</span><span class="p">,</span><span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The columns whose text is upper-cased."</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-9-11"><a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"upper"</span><span class="p">,</span><span class="w"> </span><span class="nt">"allowed"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"upper"</span><span class="p">,</span><span class="w"> </span><span class="s2">"title"</span><span class="p">],</span>
+</span><span id="__span-9-12"><a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Case"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-9-13"><a id="__codelineno-9-13" name="__codelineno-9-13" href="#__codelineno-9-13"></a><span class="w">  </span><span class="p">]</span>
+</span><span id="__span-9-14"><a id="__codelineno-9-14" name="__codelineno-9-14" href="#__codelineno-9-14"></a><span class="p">}</span>
 </span></code></pre></div>
+<p>The palette offers each stage under its kind. A stage dropped on the canvas gets each setting's
+<code>value</code>. The inspector's <strong>Config</strong> tab draws each setting by its type:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Drawn as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An <code>array</code> named <code>columns</code>, or <code>…Columns</code></td>
+<td>A list of the columns that reach the stage, to pick from</td>
+</tr>
+<tr>
+<td>One with <code>allowed</code> values</td>
+<td>A choice of them</td>
+</tr>
+<tr>
+<td><code>boolean</code></td>
+<td>A switch</td>
+</tr>
+<tr>
+<td><code>integer</code>, <code>number</code></td>
+<td>A number</td>
+</tr>
+<tr>
+<td><code>array</code></td>
+<td>A list, as chips</td>
+</tr>
+<tr>
+<td><code>object</code></td>
+<td>Rows of a name and a value: a text, a number, yes or no, a list or an object. Never JSON typed in</td>
+</tr>
+<tr>
+<td><code>connection</code></td>
+<td>A picker of the connections of the types <code>allowed</code> lists, with <strong>＋ New</strong></td>
+</tr>
+<tr>
+<td>Anything else</td>
+<td>A text</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>The Studio</strong> offers each stage the folder's descriptors add in its palette, under its
-    kind, the category its badge; a new one gets each setting's <code>value</code>. Its inspector draws
-    each setting by its type: a list of columns (an <code>array</code> named <code>columns</code>, <code>…Columns</code>) picked
-    from those reaching the stage, one of its <code>allowed</code> values, a switch (<code>boolean</code>), a number
-    (<code>integer</code>, <code>number</code>), a list (<code>array</code>, as chips), an object (<code>object</code>, as rows of a name and
-    a value — text, a number, yes or no, a list or an object —, never JSON typed in), a text, a connection (type
-    <code>connection</code>: a picker of the connections of the types <code>allowed</code> lists, with <strong>＋ New</strong>); a
-    number or a text can be bound to an app property. <strong>Problems</strong> says what a config lacks by
-    the descriptor — a <code>required</code> setting without a value, a value of another type, one not
-    <code>allowed</code> —, and notes (ⓘ) of a stage set right where it runs. A stage of a type neither the
-    engine nor an extension has is a warning: the run would fail to open it. Outside a Flogo 3
-    app — a <code>.datapipeline</code> project — the Studio reads the descriptors under the folders of the
-    setting <code>flogoDataPipelineStudio.extensions</code> as well as <code>flogo3.extensions.local</code>.</li>
-<li><strong>The build</strong>: as Flogo 3 builds the app (Build Executable, Run As Executable), the engine
-    adds its pipelines to it (<code>-flogo3-app</code>, given the extensions folder as <code>-e</code>) and imports
-    the package of each extension's stage a pipeline uses — its folder's module (<code>go.mod</code>),
-    else the descriptor's <code>ref</code> — so its <code>init</code> registers it in the app. A stage of a type the
-    engine has of its own is the engine's, never an extension's. The Studio's own builds of a
-    <code>.datapipeline</code> project (Package: a binary, a Docker image, CI) link the modules of the
-    extensions it uses (<code>dp-build -plugin</code>).</li>
-<li><strong>The Studio's ▷ Run, Preview, Debug and tests</strong> run a pipeline using an extension's stage on
-    an engine built with the extensions' modules linked (<code>dp-build -all -plugin</code>, from the sources
-    the Studio carries; Go must be installed): built the first time — a few seconds, the Log tab
-    says it — and kept for as long as the modules' files are the same, so the next runs start at
-    once. A pipeline using none runs on the engine the Studio carries.</li>
+<li>A number or a text can be bound to an app property with <strong>⚡ bind</strong>.</li>
+<li><strong>Problems</strong> says what a config lacks by its descriptor: a <code>required</code> setting with no value, a
+  value of another type, a value not <code>allowed</code>. It also notes a stage set right where it runs.</li>
+<li>A stage of a type that neither the engine nor an extension has is a warning: the run would fail
+  to open it.</li>
+<li>A stage of a type the engine has of its own is always the engine's, never an extension's.</li>
 </ul>
-<p>The module depends on the engine's module for <code>extension</code>, which the Studio installs among
-the same extensions (<code>flogo-datapipeline</code>):</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>module example.com/acme/upper
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>require github.com/mpandav-tibco/flogo-datapipeline v0.0.0
-</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>replace github.com/mpandav-tibco/flogo-datapipeline =&gt; ../flogo-datapipeline
-</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>replace github.com/project-flogo/messaging-contrib/kafka =&gt; ../flogo-datapipeline/forks/messaging-contrib-kafka
-</span></code></pre></div>
+<hr>
+<h2 id="where-it-runs">Where it runs<a class="headerlink" href="#where-it-runs" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>How it gets your stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The Studio</strong>: <strong>▷ Run</strong>, <strong>⏵ Debug</strong>, <strong>Preview Data</strong>, the tests</td>
+<td>On an engine built with every stage of the engine and your modules linked, from the sources the Studio carries. It is built with Go the first time, and kept for as long as the modules' files and the Studio's sources stay the same. A pipeline using no extension runs on the engine the Studio carries</td>
+</tr>
+<tr>
+<td><strong>The app</strong>: <strong>Flogo: Build App with Pipelines…</strong>, or Flogo's own build with the build integration</td>
+<td>The build adds the app's pipelines to it, and imports the package of each extension stage and connection type a pipeline uses: its folder's module, from <code>go.mod</code>, else the descriptor's <code>ref</code>. Its <code>init()</code> registers the stage in the app</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Keep the module in your Flogo extensions folder</strong>, the one <code>flogo3.extensions.local</code> names. The
+  Studio also reads the folders of its setting <code>flogoDataPipelineStudio.extensions</code>, but the app's
+  build reads only Flogo's.</li>
+<li>In the Studio, your packages are vendored beside the engine's. They may import only the standard
+  library, the engine's packages and the modules the engine vendors. Another module stops the
+  build: <code>the plugins import packages the engine's sources do not vendor: …</code>.</li>
+<li>A module you require at a newer version than the engine vendors gets a warning, and the version
+  the engine vendors is the one linked.</li>
+<li>A <code>descriptor.json</code> in no Go module, with no <code>go.mod</code> in its folder or above it, cannot be built:
+  <code>Upper case (acme-upper): its descriptor.json is in no Go module (no go.mod in its folder or above
+  it), so no engine can be built with it.</code></li>
+<li>Without Go, the build stops as it starts: <code>Building the binary needs Go …, which is not
+  installed: install Go (https://go.dev/dl) and retry.</code></li>
+</ul>
 <hr>
 <h2 id="connection-types">Connection types<a class="headerlink" href="#connection-types" title="Permanent link">¶</a></h2>
-<p>A plugin whose stages talk to a system of their own — an API, a store — adds a <strong>connection
-type</strong> for it: a pipeline's stage then binds a connection of it (<code>"connection": "crm"</code>) rather
-than holding the address and the credentials itself. Register it beside the stages:</p>
-<div class="language-go highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterConnectionType</span><span class="p">(</span><span class="nx">ext</span><span class="p">.</span><span class="nx">ConnectionType</span><span class="p">{</span>
-</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">        </span><span class="nx">Name</span><span class="p">:</span><span class="w">  </span><span class="s">"acme-crm"</span><span class="p">,</span>
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">        </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"Acme CRM"</span><span class="p">,</span>
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">        </span><span class="nx">Fields</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="nx">ext</span><span class="p">.</span><span class="nx">ConnectionField</span><span class="p">{</span>
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"Endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nx">Required</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">},</span>
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"apiKey"</span><span class="p">,</span><span class="w"> </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"API key"</span><span class="p">,</span><span class="w"> </span><span class="nx">Secret</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nx">Required</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">},</span>
-</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nx">Default</span><span class="p">:</span><span class="w"> </span><span class="s">"fast"</span><span class="p">,</span><span class="w"> </span><span class="nx">Allowed</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"fast"</span><span class="p">,</span><span class="w"> </span><span class="s">"safe"</span><span class="p">}},</span>
-</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">        </span><span class="p">},</span>
-</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="w">        </span><span class="nx">Test</span><span class="p">:</span><span class="w"> </span><span class="kd">func</span><span class="p">(</span><span class="nx">ctx</span><span class="w"> </span><span class="nx">context</span><span class="p">.</span><span class="nx">Context</span><span class="p">,</span><span class="w"> </span><span class="nx">s</span><span class="w"> </span><span class="kt">map</span><span class="p">[</span><span class="kt">string</span><span class="p">]</span><span class="kd">interface</span><span class="p">{})</span><span class="w"> </span><span class="p">(</span><span class="kt">string</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a><span class="w">            </span><span class="nx">who</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">acme</span><span class="p">.</span><span class="nx">Ping</span><span class="p">(</span><span class="nx">ctx</span><span class="p">,</span><span class="w"> </span><span class="nx">s</span><span class="p">[</span><span class="s">"endpoint"</span><span class="p">].(</span><span class="kt">string</span><span class="p">),</span><span class="w"> </span><span class="nx">s</span><span class="p">[</span><span class="s">"apiKey"</span><span class="p">].(</span><span class="kt">string</span><span class="p">))</span>
-</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">                </span><span class="k">return</span><span class="w"> </span><span class="s">""</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span>
-</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="w">            </span><span class="p">}</span>
-</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"signed in as "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">who</span><span class="p">,</span><span class="w"> </span><span class="kc">nil</span>
-</span><span id="__span-13-16"><a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a><span class="w">        </span><span class="p">},</span>
-</span><span id="__span-13-17"><a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a><span class="w">    </span><span class="p">})</span>
-</span><span id="__span-13-18"><a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a><span class="p">}</span>
+<p>A stage that talks to a system of its own, an API or a store, can have a <strong>connection type</strong> of its
+own. A stage then binds a connection of the type, rather than holding the address and the
+credentials itself. Register the type beside the stages:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="nx">ext</span><span class="p">.</span><span class="nx">RegisterConnectionType</span><span class="p">(</span><span class="nx">ext</span><span class="p">.</span><span class="nx">ConnectionType</span><span class="p">{</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">        </span><span class="nx">Name</span><span class="p">:</span><span class="w">  </span><span class="s">"acme-crm"</span><span class="p">,</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">        </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"Acme CRM"</span><span class="p">,</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">        </span><span class="nx">Fields</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="nx">ext</span><span class="p">.</span><span class="nx">ConnectionField</span><span class="p">{</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"Endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nx">Required</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">},</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"apiKey"</span><span class="p">,</span><span class="w"> </span><span class="nx">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"API key"</span><span class="p">,</span><span class="w"> </span><span class="nx">Secret</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nx">Required</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">},</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="w">            </span><span class="p">{</span><span class="nx">Name</span><span class="p">:</span><span class="w"> </span><span class="s">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nx">Default</span><span class="p">:</span><span class="w"> </span><span class="s">"fast"</span><span class="p">,</span><span class="w"> </span><span class="nx">Allowed</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"fast"</span><span class="p">,</span><span class="w"> </span><span class="s">"safe"</span><span class="p">}},</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="w">        </span><span class="p">},</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="w">        </span><span class="nx">Test</span><span class="p">:</span><span class="w"> </span><span class="kd">func</span><span class="p">(</span><span class="nx">ctx</span><span class="w"> </span><span class="nx">context</span><span class="p">.</span><span class="nx">Context</span><span class="p">,</span><span class="w"> </span><span class="nx">s</span><span class="w"> </span><span class="kt">map</span><span class="p">[</span><span class="kt">string</span><span class="p">]</span><span class="kd">interface</span><span class="p">{})</span><span class="w"> </span><span class="p">(</span><span class="kt">string</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="w">            </span><span class="nx">who</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">acme</span><span class="p">.</span><span class="nx">Ping</span><span class="p">(</span><span class="nx">ctx</span><span class="p">,</span><span class="w"> </span><span class="nx">s</span><span class="p">[</span><span class="s">"endpoint"</span><span class="p">].(</span><span class="kt">string</span><span class="p">),</span><span class="w"> </span><span class="nx">s</span><span class="p">[</span><span class="s">"apiKey"</span><span class="p">].(</span><span class="kt">string</span><span class="p">))</span>
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="w">                </span><span class="k">return</span><span class="w"> </span><span class="s">""</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span>
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="w">            </span><span class="p">}</span>
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"signed in as "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">who</span><span class="p">,</span><span class="w"> </span><span class="kc">nil</span>
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="w">        </span><span class="p">},</span>
+</span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a><span class="w">    </span><span class="p">})</span>
+</span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>It panics on a type without a name, of one registered already or of a name the engine has
-(<code>postgres</code>, <code>kafka</code>, <code>s3</code>, <code>http</code>, <code>jdbc</code>, <code>rest</code>, <code>file</code>, …), and on a field without a
-name, given twice, or named as a stage's own setting (<code>type</code>, <code>connection</code>, …).</p>
-<p>A connection of the type is a file of the connections folder, as the engine's own are:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"crm"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"crm"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"acme-crm"</span><span class="p">,</span><span class="w"> </span><span class="nt">"family"</span><span class="p">:</span><span class="w"> </span><span class="s2">"plugin"</span><span class="p">,</span>
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">  </span><span class="nt">"fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"endpoint"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://crm.acme.example"</span><span class="p">,</span><span class="w"> </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"safe"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="w">  </span><span class="nt">"secretKeys"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"apiKey"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
-</span></code></pre></div>
-<p>A stage bound to it gets its fields as settings, as the plugin's factory reads them (a stage
-that registers its settings, <code>RegisterSourceSettings</code>, lists them among its keys).</p>
+<p><code>RegisterConnectionType</code> panics on:</p>
 <ul>
-<li><strong>Secrets</strong> are never in the file: it lists them (<code>secretKeys</code>), and a run reads each from the
-    variable named after the connection's id and the field, <code>&lt;CONN&gt;_&lt;FIELD&gt;</code> — here <code>CRM_APIKEY</code>.
-    Each other field is a <a href="../connections/#connection-properties">connection property</a>, which an
-    environment overrides (<code>CRM_ENDPOINT</code>).</li>
-<li><strong>Validation</strong>: <code>-validate</code>, the deploy copy and a run refuse a connection that lacks a
-    <code>Required</code> field without a <code>Default</code> — a secret: one its file does not list —, holds a
-    secret's value, or lists as a secret a field that is none. A secret's variable not set is a
-    warning of <code>-validate</code> (<code>the connection "crm" takes its apiKey from CRM_APIKEY, which is not
-    set</code>), and stops a run. The engine never fills a <code>Default</code> in: the plugin applies it.</li>
-<li><strong>Test</strong>: <code>-check-connection</code> (the Studio's <strong>Test connection</strong>) runs <code>Test</code> with the
-    connection's settings, its secrets read from their variables, within the check's timeout. The
-    text it returns is the result's detail; its error a failed check, the type's secrets hidden.
-    A type without <code>Test</code> cannot be tested, nor one the engine has not: an engine built without
-    the plugin says so.</li>
-<li><strong><code>-describe</code></strong> lists the type under <code>connectionTypes</code>: its fields, which are secret or
-    required, their defaults and allowed values, and whether it has a test.</li>
+<li>a type without a name, one registered already, or a name the engine has: <code>postgres</code>, <code>kafka</code>,
+  <code>s3</code>, <code>http</code>, <code>jdbc</code>, <code>rest</code>, <code>file</code>…;</li>
+<li>a field without a name, given twice, or named as a stage's own setting: <code>type</code>, <code>connection</code>…</li>
 </ul>
-<p>In a Flogo 3 app, the package that registers it carries a <code>descriptor.json</code> of type
-<code>flogo:pipeline-connection</code>, its <code>name</code> the type, its settings the fields — a secret's
-<code>display.type</code> is <code>password</code>, a setting's <code>value</code> its default:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="p">{</span>
-</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"acme-crm"</span><span class="p">,</span>
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo:pipeline-connection"</span><span class="p">,</span>
-</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
-</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme CRM"</span><span class="p">,</span>
-</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme's CRM API."</span><span class="p">,</span>
-</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="w">  </span><span class="nt">"settings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The API's base URL."</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"apiKey"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"API key"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"password"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-15-12"><a id="__codelineno-15-12" name="__codelineno-15-12" href="#__codelineno-15-12"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fast"</span><span class="p">,</span><span class="w"> </span><span class="nt">"allowed"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"fast"</span><span class="p">,</span><span class="w"> </span><span class="s2">"safe"</span><span class="p">],</span>
-</span><span id="__span-15-13"><a id="__codelineno-15-13" name="__codelineno-15-13" href="#__codelineno-15-13"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Mode"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-15-14"><a id="__codelineno-15-14" name="__codelineno-15-14" href="#__codelineno-15-14"></a><span class="w">  </span><span class="p">]</span>
-</span><span id="__span-15-15"><a id="__codelineno-15-15" name="__codelineno-15-15" href="#__codelineno-15-15"></a><span class="p">}</span>
+<p>A stage bound to a connection of the type gets its fields as settings, as the factory reads them. A
+stage that registers its settings lists the fields among its keys.</p>
+<h3 id="its-descriptor">Its descriptor<a class="headerlink" href="#its-descriptor" title="Permanent link">¶</a></h3>
+<p>The package that registers the type carries a <code>descriptor.json</code> of type
+<code>flogo:pipeline-connection</code>. Its <code>name</code> is the type, its settings the fields. A secret's
+<code>display.type</code> is <code>password</code>, and a setting's <code>value</code> its default:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="p">{</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"acme-crm"</span><span class="p">,</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo:pipeline-connection"</span><span class="p">,</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme CRM"</span><span class="p">,</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Acme's CRM API."</span><span class="p">,</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">  </span><span class="nt">"settings"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Endpoint"</span><span class="p">,</span><span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The API's base URL."</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"apiKey"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"API key"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"password"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-11-12"><a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mode"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"string"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fast"</span><span class="p">,</span><span class="w"> </span><span class="nt">"allowed"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"fast"</span><span class="p">,</span><span class="w"> </span><span class="s2">"safe"</span><span class="p">],</span>
+</span><span id="__span-11-13"><a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a><span class="w">      </span><span class="nt">"display"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Mode"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-11-14"><a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a><span class="w">  </span><span class="p">]</span>
+</span><span id="__span-11-15"><a id="__codelineno-11-15" name="__codelineno-11-15" href="#__codelineno-11-15"></a><span class="p">}</span>
 </span></code></pre></div>
-<p>A setting's <code>type</code> is <code>string</code>, <code>integer</code>, <code>number</code> or <code>boolean</code>. As the engine adds the app's
-pipelines to it (<code>-flogo3-app</code>), it imports the package of the type of each connection a stage
-binds, as it does a stage's; a descriptor of a name the engine has is none.</p>
-<p><strong>In the Studio</strong> the descriptor is the connection type's form. <strong>New Connection</strong> offers it, and
-a stage's connection setting (type <code>connection</code>) lists the connections of the types it allows. In
-a <code>.datapipeline</code> project its form is the Studio's own, its secrets kept in Secret Storage. In a
-Flogo 3 app the Studio adds a Flogo 3 connector for it (<code>connector/&lt;type&gt;</code> beside the engine's own
-connectors, made from the descriptor), so <strong>＋ New</strong> opens Flogo 3's connection editor, which
-encrypts its secrets as any connection's. <strong>Test</strong> — in either — runs the type's <code>Test</code> on an
-engine built with the plugin, as ▷ Run does.</p>
+<p>A setting's <code>type</code> is <code>string</code>, <code>integer</code>, <code>number</code> or <code>boolean</code>. A descriptor of a name the engine
+has is ignored.</p>
+<h3 id="in-the-studio-and-the-app">In the Studio and the app<a class="headerlink" href="#in-the-studio-and-the-app" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>A Flogo connector</strong>: the Studio adds one for the type, <code>connector/ext-&lt;type&gt;</code>, beside the
+  engine's own connectors among your Flogo extensions. Flogo's <strong>Add New Connection</strong> lists it, and
+  a stage's <strong>Connection → ＋ New</strong> opens Flogo's connection editor. The editor encrypts the type's
+  secrets as any connection's, or binds them to a password app property.</li>
+<li><strong>Test</strong>, in the connection editor, runs the type's <code>Test</code> on an engine built with your module.
+  The text <code>Test</code> returns is the result's detail. Its error is a failed check, with the type's
+  secrets hidden. A type without <code>Test</code> cannot be tested.</li>
+<li><strong>Validation</strong>: <code>-validate</code> and a run refuse a connection that lacks a <code>Required</code> field with no
+  <code>Default</code>: <code>endpoint is not set, and a connection of type acme-crm needs it</code>. The engine never
+  fills a <code>Default</code> in: your code applies it.</li>
+<li><strong>The app's build</strong> imports the package of the type of each connection a stage binds, as it does
+  a stage's.</li>
+<li><strong><code>-describe</code></strong> lists the type under <code>connectionTypes</code>: its fields, which are secret or required,
+  their defaults and allowed values, and whether it has a test.</li>
+</ul>
 <hr>
-<h2 id="other-extension-points">Other extension points<a class="headerlink" href="#other-extension-points" title="Permanent link">¶</a></h2>
-<p>Checkpoint stores, watermark stores, object-store providers, and metrics
-recorders follow the same <code>Register(name, factory)</code> pattern in their own packages
-(<code>checkpoint</code>, <code>watermark</code>, <code>objstore</code>, <code>metrics</code>). They are extended less often,
-so they are not aliased into <code>extension</code> — import the package directly and call
-its <code>Register</code>.</p>
-<h2 id="stability">Stability<a class="headerlink" href="#stability" title="Permanent link">¶</a></h2>
-<p>The <code>extension</code> package is the intended-stable surface for out-of-tree authors.
-It is a thin set of aliases over the engine's internal packages, so it stays in
-lock-step with them at zero cost while giving you one documented import to depend
-on. The one type to evolve carefully is the shared <code>RecordBatch</code>, since every
-plugin uses it.</p>
+<h2 id="testing-your-plugin">Testing your plugin<a class="headerlink" href="#testing-your-plugin" title="Permanent link">¶</a></h2>
+<p>Unit-test against the interfaces: no engine is needed.</p>
+<ul>
+<li>Drive a source → transform → sink by hand, and check the output.</li>
+<li>Or register through <code>extension</code>, and build each stage with <code>source.New</code>, <code>transform.New</code> or
+  <code>sink.New</code>, to prove the wiring:</li>
+</ul>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">func</span><span class="w"> </span><span class="nx">TestRegistered</span><span class="p">(</span><span class="nx">t</span><span class="w"> </span><span class="o">*</span><span class="nx">testing</span><span class="p">.</span><span class="nx">T</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="nx">tr</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">transform</span><span class="p">.</span><span class="nx">New</span><span class="p">(</span><span class="s">"acme-upper"</span><span class="p">,</span><span class="w"> </span><span class="kt">map</span><span class="p">[</span><span class="kt">string</span><span class="p">]</span><span class="kd">interface</span><span class="p">{}{</span><span class="s">"columns"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="kd">interface</span><span class="p">{}{</span><span class="s">"name"</span><span class="p">}})</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">        </span><span class="nx">t</span><span class="p">.</span><span class="nx">Fatal</span><span class="p">(</span><span class="nx">err</span><span class="p">)</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">    </span><span class="k">defer</span><span class="w"> </span><span class="nx">tr</span><span class="p">.</span><span class="nx">Close</span><span class="p">()</span>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="w">    </span><span class="c1">// … Apply a batch and check its rows.</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>The package <code>extension</code> is the contract meant to stay stable for your code. Its names are aliases
+of the engine's own types, so an <code>extension.Source</code> <em>is</em> a <code>source.Source</code>, with nothing in
+between. The type that every stage shares, and that evolves most carefully, is <code>RecordBatch</code>.</p>
 
 
 
 
 
 
+
+  
+  
 
 
 
@@ -5613,13 +5585,13 @@ plugin uses it.</p>
         
         
           
-          <a href="../deployment/" class="md-footer__link md-footer__link--next" aria-label="Next: Deployment">
+          <a href="../FEATURES/" class="md-footer__link md-footer__link--next" aria-label="Next: Feature matrix">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Deployment
+                Feature matrix
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5654,7 +5626,7 @@ plugin uses it.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5673,7 +5645,7 @@ plugin uses it.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

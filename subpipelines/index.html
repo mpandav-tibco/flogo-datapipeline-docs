@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Make a subpipeline from scratch or from stages on the canvas, run it as a stage of the app's pipelines, and share it with other Flogo apps through a library.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -12,10 +12,10 @@
         <link rel="canonical" href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/subpipelines/">
       
       
-        <link rel="prev" href="../graph/">
+        <link rel="prev" href="../guides/mapper/">
       
       
-        <link rel="next" href="../sources/">
+        <link rel="next" href="../guides/connections-and-secrets/">
       
       
         
@@ -26,7 +26,7 @@
     
     
       
-        <title>Subpipelines - Flogo Data Pipeline</title>
+        <title>Reuse work with subpipelines - Flogo Data Pipeline</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#subpipelines" class="md-skip">
+        <a href="#reuse-work-with-subpipelines" class="md-skip">
           Skip to content
         </a>
       
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Subpipelines
+              Reuse work with subpipelines
             
           </span>
         </div>
@@ -261,15 +261,17 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -304,57 +306,25 @@
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
-  
-    
   
   
     
     
-      <li class="md-tabs__item md-tabs__item--active">
+      <li class="md-tabs__item">
         <a href="../pipeline-file/" class="md-tabs__link">
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +341,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +436,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +482,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +510,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +567,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -727,458 +647,31 @@
       
   
   
+    
   
   
+  
     
     
     
     
+      
+        
+        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -1196,8 +689,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1239,6 +732,442 @@
                 
   
   
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#make-a-subpipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Make a subpipeline
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extract-stages-into-a-subpipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extract stages into a subpipeline
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#group-stages-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Group stages first
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#set-its-inputs-parameters-and-outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set its inputs, parameters and outputs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-what-comes-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See what comes in
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#use-it-in-a-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use it in a pipeline
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#run-test-and-debug-through-its-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run, test and debug through its stage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#find-rename-and-delete-subpipelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find, rename and delete subpipelines
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#share-subpipelines-with-other-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share subpipelines with other apps
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Share subpipelines with other apps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-a-librarys-subpipelines-in-another-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use a library's subpipelines in another app
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The file
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The file">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parameters
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-subpipeline-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The subpipeline stage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it runs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#stages-moved-keep-their-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stages moved keep their history
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#libraries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Libraries
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     
@@ -1248,19 +1177,20 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
             
   
   
@@ -1278,8 +1208,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1450,19 +1380,20 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
             
   
   
@@ -1480,8 +1411,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1506,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1534,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1714,26 +1555,27 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1586,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1639,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,38 +1840,33 @@
       
   
   
-    
   
   
-  
     
     
     
     
-      
-        
-        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -1984,12 +1877,487 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,7 +2405,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
+    Graph execution
   
 
     
@@ -2055,268 +2423,26 @@
                 
   
   
+  
+  
     
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+    
+    
+    
       
       
         
       
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
     
-  
-    Subpipelines
-  
-
     
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
-  
-
-    
-  </span>
-  
-  
-
-      </a>
+    <li class="md-nav__item md-nav__item--nested">
       
         
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
-      
-        <li class="md-nav__item">
-  <a href="#what-goes-in-one" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What goes in one
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-file" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The file
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#using-one" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Using one
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#how-it-runs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        How it runs
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#libraries" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Libraries
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#standalone-pipeline-files" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Standalone pipeline files
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#in-the-studio" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        In the Studio
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="In the Studio">
-      <ul class="md-nav__list">
         
-          <li class="md-nav__item">
-  <a href="#making-and-finding-them" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Making and finding them
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#its-inputs-parameters-and-outputs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Its inputs, parameters and outputs
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#what-comes-in-and-running" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What comes in, and running
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#extract-and-the-stage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Extract, and the stage
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#groups" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Groups
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#limits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Limits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#see-also" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        See also
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
-        
-          
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2334,8 +2460,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2421,12 +2547,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2444,8 +2568,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2820,22 +2944,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2853,8 +2972,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3333,22 +3452,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3366,8 +3480,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3453,12 +3567,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3476,8 +3588,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3761,7 +3873,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3895,71 +4007,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3978,19 +4035,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -4001,12 +4056,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4292,6 +4347,302 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4319,19 +4670,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4342,12 +4691,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4367,7 +4716,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4507,7 +4856,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4535,7 +4884,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4612,465 +4961,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5114,10 +5004,28 @@
     
     
       <li class="md-path__item">
-        <a href="../pipeline-file/" class="md-path__link">
+        <a href="../guides/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Guides
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../guides/triggers/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Build in a Flogo app
   </span>
 
         </a>
@@ -5136,34 +5044,27 @@
 
 
 
-<h1 id="subpipelines">Subpipelines<a class="headerlink" href="#subpipelines" title="Permanent link">¶</a></h1>
-<p>A subpipeline is a unit of pipeline work in a file of its own: named inputs, the stages its
-rows go through, named outputs. A pipeline runs it as one of its stages, as a Flogo flow
-calls a subflow. A long pipeline then reads as a few named steps, and a step several
-pipelines share is written once.</p>
-<p>In a <a href="../flogo3/">Flogo 3 app</a> a subpipeline is a file of the app's <code>pipelines/</code> folder, used
-by the app's pipelines — or a file of one of the app's <a href="#libraries">libraries</a>, shared by
-every app that has it. A standalone <code>.datapipeline</code> file uses subpipelines in
-<a href="#standalone-pipeline-files">files of their own beside it</a>.</p>
-<h2 id="what-goes-in-one">What goes in one<a class="headerlink" href="#what-goes-in-one" title="Permanent link">¶</a></h2>
-<p>A subpipeline holds the <strong>work</strong> on the rows: its transforms, the lookups they make (a
-join's reference, an API it calls) and its parameters. Everything about a <strong>run</strong> stays with
-the pipeline that uses it:</p>
+<h1 id="reuse-work-with-subpipelines">Reuse work with subpipelines<a class="headerlink" href="#reuse-work-with-subpipelines" title="Permanent link">¶</a></h1>
+<p>A subpipeline is a unit of pipeline work in a file of its own: named inputs, the stages its rows go
+through, named outputs. A pipeline runs it as one of its stages, as a Flogo flow calls a subflow. A long
+pipeline then reads as a few named steps, and a step that several pipelines share is written once.</p>
+<p>A subpipeline is a file of the app's <code>pipelines/</code> folder, used by the app's pipelines. Or it is a file of
+one of the app's <a href="#share-subpipelines-with-other-apps">libraries</a>, shared by every app that has it.</p>
 <table>
 <thead>
 <tr>
 <th>In the subpipeline</th>
-<th>In the pipeline using it</th>
+<th>In the pipeline that uses it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Inputs and outputs (ports)</td>
+<td>Its inputs and outputs</td>
 <td>Sources and sinks</td>
 </tr>
 <tr>
-<td>Transforms and their links (conditions, errors)</td>
-<td>Triggers, run parameters</td>
+<td>Transforms and their links (conditions, errors), and the lookups they make: a join's reference, an API it calls</td>
+<td>Triggers and run parameters</td>
 </tr>
 <tr>
 <td>Parameters, with defaults</td>
@@ -5171,12 +5072,309 @@ the pipeline that uses it:</p>
 </tr>
 </tbody>
 </table>
-<p>A subpipeline is not a pipeline of its own: the app does not run it, and <code>-f</code> refuses it
-("… is a subpipeline: it runs as a stage of the pipelines that use it"). Columns it does not
-touch pass through it as they came.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#make-a-subpipeline">Make a subpipeline</a> to <a href="#find-rename-and-delete-subpipelines">Find, rename and delete subpipelines</a></td>
+<td>How-to, on the canvas</td>
+</tr>
+<tr>
+<td><a href="#share-subpipelines-with-other-apps">Share subpipelines with other apps</a></td>
+<td>A Flogo library (<code>.fglib</code>), and <code>lib://…</code></td>
+</tr>
+<tr>
+<td><a href="#the-file">The file</a> to <a href="#limits">Limits</a></td>
+<td>Reference: the file, the stage, how it runs, <code>formerIds</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition abstract">
+<p class="admonition-title">Before you start</p>
+<p>A pipeline in a Flogo app. See <a href="../get-started/first-pipeline/">Your first pipeline</a>.</p>
+</div>
+<h2 id="make-a-subpipeline">Make a subpipeline<a class="headerlink" href="#make-a-subpipeline" title="Permanent link">¶</a></h2>
+<ol>
+<li>On the pipeline's canvas, under <strong>Subpipelines</strong> in the left column, click <strong>＋ New subpipeline</strong>. Or run
+   <strong>Flogo: Add New Subpipeline…</strong>: from the Command Palette, the Explorer's <strong>Flogo</strong> menu, or the app's
+   menu in <strong>Flogo3: Workspace Apps Explorer</strong>.</li>
+<li>Type its name and click <strong>Create</strong>. <em>Its file goes in the app's <code>pipelines/units/</code>, an input linked to an
+   output to start from. It opens in a tab of the canvas.</em></li>
+<li>Drag transforms between the input and the output. <em>In a subpipeline's tab, the palette offers <strong>Input</strong>
+   and <strong>Output</strong> with the transforms.</em></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-list.webp" data-desc-position="bottom"><img alt="The day close of the order hub, ENT-05: Subpipelines lists the app's seven with their inputs and outputs, and From libraries the library's Clean order events; a right-click on Attach the order totals offers Open, Find usages, Rename, Duplicate, Package as Flogo library and Delete" src="../images/studio/subpipeline-list.webp"></a></p>
+<div class="admonition success">
+<p class="admonition-title">Check it worked</p>
+<p>The subpipeline is listed under <strong>Subpipelines</strong>, with its inputs and outputs: <code>in → out</code>.</p>
+</div>
+<p>A subpipeline designed from scratch knows no columns coming in until it is used. See
+<a href="#see-what-comes-in">See what comes in</a>.</p>
+<h2 id="extract-stages-into-a-subpipeline">Extract stages into a subpipeline<a class="headerlink" href="#extract-stages-into-a-subpipeline" title="Permanent link">¶</a></h2>
+<ol>
+<li>Pick the stages on the canvas: <span class="keys"><kbd class="key-command">Cmd</kbd></span>-click or <span class="keys"><kbd class="key-control">Ctrl</kbd></span>-click each, or <span class="keys"><kbd class="key-shift">Shift</kbd></span>-click the two ends of a
+   span. <em>The bar over the canvas names them. A click on the canvas picks none.</em></li>
+<li>Right-click one of them → <strong>Extract 2 stages to subpipeline…</strong>, as many as you picked. Or click <strong>⧉ Extract
+   to subpipeline…</strong> in the bar, or in a group's <strong>Config</strong>.</li>
+<li>Type its name, which names its file. <em>The dialog shows the inputs and outputs it will make.</em> Rename them
+   if you like.</li>
+<li>Click <strong>Extract</strong>. <em>The stages move to a new file in <code>pipelines/units/</code>, and a subpipeline stage takes
+   their place.</em></li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-extract.webp" data-desc-position="bottom"><img alt="Two stages of Intake by day picked with ⌘-click, the Mapper and the Aggregate: the bar over the canvas names them and offers Extract to subpipeline and Group, and a right-click on one offers Extract 2 stages to subpipeline… and Group 2 stages…" src="../images/studio/subpipeline-extract.webp"></a></p>
+<p>The inputs and outputs it makes:</p>
+<table>
+<thead>
+<tr>
+<th>Made</th>
+<th>Named</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One input for each place rows come in</td>
+<td><code>in</code> if there is only one. Else after where they come from, such as <code>in_eu_sales</code></td>
+</tr>
+<tr>
+<td>One output for each place rows leave</td>
+<td>After the link's label. Else <code>errors</code>, <code>no_match</code> or <code>match</code>. Else <code>out</code> if there is only one. Else after the stage they leave</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The run names the moved stages under the new stage: <em>Order intake › Drop re-sent orders</em>.</li>
+<li>The stage keeps the stages' old ids, <code>formerIds</code>, so dead letters and checkpoints of earlier runs still find
+  them. See <a href="#stages-moved-keep-their-history">Stages moved keep their history</a>.</li>
+</ul>
+<h2 id="group-stages-first">Group stages first<a class="headerlink" href="#group-stages-first" title="Permanent link">¶</a></h2>
+<p>Before a part of a pipeline is worth a file of its own, group it.</p>
+<ol>
+<li>Pick its stages: <span class="keys"><kbd class="key-command">Cmd</kbd></span>-click or <span class="keys"><kbd class="key-control">Ctrl</kbd></span>-click, <span class="keys"><kbd class="key-shift">Shift</kbd></span>-click.</li>
+<li>Click <strong>▢ Group…</strong> in the bar over the canvas. Or right-click → <strong>Group 2 stages…</strong>, as many as you
+   picked.</li>
+<li>Type its name and click <strong>Group</strong>. <em>A named, coloured frame goes round the stages.</em></li>
+</ol>
+<ul>
+<li>Click the group's title to select it. Its <strong>Config</strong> has its name, description, colour and stages, <strong>⧉
+  Extract to subpipeline…</strong> and <strong>Ungroup</strong>.</li>
+<li>Drag the title to move the stages together.</li>
+<li>A stage is in one group at a time. Right-click a stage to select its group, or to take it out.</li>
+<li>The frame is kept in the file's layout, <code>ui.groups</code>, which a run does not read.</li>
+</ul>
+<h2 id="set-its-inputs-parameters-and-outputs">Set its inputs, parameters and outputs<a class="headerlink" href="#set-its-inputs-parameters-and-outputs" title="Permanent link">¶</a></h2>
+<ol>
+<li>Open the subpipeline's tab. Click <strong>⇄ Subpipeline Inputs &amp; Outputs</strong>, at the foot of the left column.</li>
+<li>
+<p>Set its interface:</p>
+<ul>
+<li>each <strong>input</strong>: its name, and the columns it needs;</li>
+<li>each <strong>parameter</strong>: its name, its type, its default and what it is for. A stage that does not set the
+  parameter gets the default;</li>
+<li>each <strong>output</strong>: its name, and the stages linked to it.</li>
+</ul>
+<p><em>The panel also lists <strong>Used by</strong>: the stages that run the subpipeline, a click away.</em></p>
+</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-tab.webp" data-desc-position="bottom"><img alt="Attach the order totals open in a tab of close-day's canvas: Used by names the stages running it, in close-day and intraday-intake; its inputs orders and totals, a join and its outputs billable and no_billable, with the last run's counts; the orders input's Config lists the columns Coming in from Clean order events, above Read the rows coming in" src="../images/studio/subpipeline-tab.webp"></a></p>
+<ul>
+<li>Renaming an input, an output or a parameter renames it in the subpipeline. It is also renamed in the links
+  and stage settings of every pipeline and subpipeline of the app that use it. <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-z">Z</kbd></span> does not undo that
+  there: to undo it, rename it back.</li>
+<li>Only the first input may be named <code>in</code>, and the first output <code>out</code>. One added after them is named
+  <code>in_2</code>, <code>out_2</code>…</li>
+<li>Deleting an input or an output takes the links that go to it, in every pipeline and subpipeline that uses
+  it. Delete it from its right-click menu, or with <span class="keys"><kbd class="key-delete">Del</kbd></span>. When links of other pipelines go, the Studio lists
+  them and asks first. <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-z">Z</kbd></span> does not bring them back: add the input or output again and link it. An
+  error link out of a stage names no output, so it stays.</li>
+<li>An input or an output from the palette lands where you drop it. A stage added after one with a single link
+  goes on that link: the first stage goes between the input and the output.</li>
+<li>A subpipeline has no triggers, no dead-letter queue and no <strong>⚙ Pipeline settings</strong>. Those belong to the
+  pipelines that use it.</li>
+<li>A condition's builder, <strong>ƒx Build…</strong>, lists the subpipeline's <strong>Parameters</strong> with the columns, each with
+  its value where the tab was opened from. A click puts one in, quoted for text. A text parameter left
+  unquoted is flagged, and <strong>Quote it</strong> fixes it.</li>
+</ul>
+<h2 id="see-what-comes-in">See what comes in<a class="headerlink" href="#see-what-comes-in" title="Permanent link">¶</a></h2>
+<p>Each <strong>Input</strong>'s <strong>Config</strong> says which columns it needs, and which come in.</p>
+<ul>
+<li><strong>Columns it needs</strong>: rows, each a name and a type, <em>any</em> when none is said. <strong>＋ Add column</strong> adds one,
+  <strong>✕</strong> removes it. The stages after the input read each column as its type. A run stops on rows that come in
+  without one of them.</li>
+<li><strong>Columns from a stage of <pipeline>…</pipeline></strong> fills them from the columns that leave a stage of that pipeline,
+  with their types.</li>
+<li><strong>Coming in</strong>: opened from a stage that runs it, the input lists the columns that come in there, with their
+  types. The stages after it offer them: the mapper's <strong>Available data</strong>, a condition's fields. Where the
+  stages before tell only part of them, it lists <strong>at least</strong> those, worked out from the pipeline, nothing
+  read.</li>
+<li><strong>⌕ Read the rows coming in</strong> samples the rows entering it: you see real values, and every column.</li>
+<li><strong>✓ Need these columns</strong> makes the columns coming in the columns the input needs.</li>
+</ul>
+<p>A subpipeline designed from scratch knows no columns coming in until it is used:</p>
+<ol>
+<li>In its Input's <strong>Config</strong>, or in the mapper's note, click <strong>＋ Use in <pipeline> after…</pipeline></strong>.</li>
+<li>Pick the stage it goes after. If that stage sends its rows on through a condition, or several links, pick
+   one of those links, or a new branch. <em>A stage that runs the subpipeline goes there, and the tab opens
+   again from that stage, with the columns and rows coming in known.</em></li>
+</ol>
+<p>Opened from the list without being used, it knows the columns only as far as its inputs say them. The
+mapper and the condition builder then say how to make them known.</p>
+<h2 id="use-it-in-a-pipeline">Use it in a pipeline<a class="headerlink" href="#use-it-in-a-pipeline" title="Permanent link">¶</a></h2>
+<ol>
+<li>Drag the subpipeline from <strong>Subpipelines</strong> onto the canvas, or onto a link.</li>
+<li>Link the pipeline's stages to its inputs, and from its outputs. <em>A stage with several inputs or outputs
+   has a named port for each, down its card's side.</em> Draw a link from an output's port to leave by it. Drop
+   a link on the card beside an input to go into that one.</li>
+<li>Select the stage. <em>Its <strong>Config</strong> shows the subpipeline it runs, with <strong>↗ Open</strong> and <strong>＋ New</strong>, what it
+   takes and gives, and its <strong>Parameters</strong>.</em></li>
+<li>Set each parameter: a value, or <code>${params.businessDate}</code> to pass a run parameter on.</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-stage.webp" data-desc-position="bottom"><img alt="The Config of the stage Enrich for the day on close-day's canvas: the subpipeline it runs, with Open and New, Takes and gives — in orders, which needs customer_id and currency, out enriched — and its parameter asOf, a date, set to ${params.businessDate}" src="../images/studio/subpipeline-stage.webp"></a></p>
+<div class="admonition success">
+<p class="admonition-title">Check it worked</p>
+<p><strong>Problems</strong> lists nothing for the stage. Click <strong>▷ Run</strong>. The subpipeline's card shows its rows in and
+out, and the <strong>Run</strong> tab names its stages under it, such as <em>Enrich for the day › …</em>.</p>
+</div>
+<ul>
+<li>Double-click the stage, or click <strong>↗ Open</strong>, to open the subpipeline in a tab, from that stage.</li>
+<li>Selecting a link to or from the stage picks the input or output it uses.</li>
+<li>A second stage of the same subpipeline is numbered: <em>Clean sales 2</em>.</li>
+<li>The columns after the stage are worked out through the subpipeline's stages. The mapper's <strong>Available
+  data</strong> after it knows them without a run. Where they are not known, <strong>⌕ Read the rows coming in</strong> shows them.</li>
+<li><strong>Problems</strong> warns, at the stage's <strong>Parameters</strong>, of a parameter with no default that the stage does not
+  set and the subpipeline's stages use. See <a href="#parameters">Parameters</a> for what such a stage gets.</li>
+</ul>
+<h2 id="run-test-and-debug-through-its-stage">Run, test and debug through its stage<a class="headerlink" href="#run-test-and-debug-through-its-stage" title="Permanent link">¶</a></h2>
+<p>A subpipeline never runs on its own. It runs as a stage of a pipeline, and you test it there.</p>
+<ul>
+<li>In a subpipeline's tab, <strong>▷ Run <pipeline></pipeline></strong> runs the pipeline the editor belongs to. <strong>⏵ Debug</strong> beside it,
+  or <span class="keys"><kbd class="key-f5">F5</kbd></span>, debugs it.</li>
+<li><span class="keys"><kbd class="key-f9">F9</kbd></span> on a stage of the subpipeline sets a breakpoint on it. It stops in the stage the tab was opened from,
+  or in every stage that runs it when the tab was opened from the list. A stop marks the card, and, on the
+  pipeline's canvas, the stage running it: <em>Paused inside</em>. A breakpoint on the subpipeline stage itself
+  stops where rows go in or come out.</li>
+<li>A stage's <strong>Test</strong>, a condition's <strong>▷ Test</strong> and <strong>Preview rows here</strong> read rows as the pipeline runs them.
+  The rows go through the stage the tab was opened from. Opened from the list, they ask you to open it from a stage.</li>
+<li>The panel under a subpipeline's tab has the pipeline's <strong>Run</strong>, <strong>History</strong> and <strong>Dead letters</strong> tabs.
+  <strong>Run</strong> shows this subpipeline's share of the last run, each stage's counts as they ran in the stage the tab
+  was opened from. <strong>History</strong> and <strong>Dead letters</strong> are the pipeline's, to read here: <strong>Open in <pipeline>
+  ↗</pipeline></strong> acts on them in the pipeline's tab.</li>
+</ul>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-run.webp" data-desc-position="bottom"><img alt="The library's Clean order events, read only, opened from its stage after a run of close-day: 24 events in, 2 re-sent ones dropped, 18 valid and 4 failing the header check, 18 out; the Run tab below shows close-day's last run and this subpipeline's stages in it" src="../images/studio/subpipeline-run.webp"></a></p>
+<ul>
+<li>After a run, a tab opened from the stage that ran shows each stage's counts on its cards and links. They
+  dim once the subpipeline, one it uses, or the pipeline changes in a way that affects the run, until the
+  next run. Layout and description edits don't count.</li>
+<li>Stages inside subpipelines are named at every level in the run's panels: <em>Regional checks › Clean EU sales
+  › Check the sale</em>. So are those of a run from before an extract.</li>
+<li>A stage inside a subpipeline may route the rows it rejects with nowhere to send them. That is when no error
+  link leaves it or the stage running it, and the pipeline has no dead-letter queue. <strong>Problems</strong> warns of it. The
+  stage's card says where its rejected rows go: down its error link, or the pipeline's.</li>
+</ul>
+<h2 id="find-rename-and-delete-subpipelines">Find, rename and delete subpipelines<a class="headerlink" href="#find-rename-and-delete-subpipelines" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Subpipelines</strong>, in the left column, lists the app's subpipelines, each with its inputs and outputs.
+  <strong>From libraries</strong> lists those of the app's libraries, read only.</li>
+<li>Click one to open it in a tab beside the pipeline's, as Flogo opens subflows. Several can be open at once.
+  In its own tab, a subpipeline is greyed in the list, <em>(this one)</em>: it can't run itself.</li>
+<li>In a subpipeline's tab, the left column is <strong>Used by</strong>: the stages that run it, each <em>its pipeline › its
+  name</em>. A click shows one. Folded, the column says how many.</li>
+<li>
+<p>Right-click a subpipeline in the list, or click its <strong>⋯</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Open</strong></td>
+<td>Opens it in a tab</td>
+</tr>
+<tr>
+<td><strong>Find usages</strong></td>
+<td>Lists the stages that run it, in the app's pipelines and subpipelines. Pick one to show it</td>
+</tr>
+<tr>
+<td><strong>Rename…</strong></td>
+<td>Renames it and its file. Every stage that runs it follows, and one named after it is renamed too. Renaming it by its title, in its own tab, does the same</td>
+</tr>
+<tr>
+<td><strong>Duplicate…</strong></td>
+<td>Makes a copy, in a file of its own</td>
+</tr>
+<tr>
+<td><strong>Package as Flogo library (.fglib)…</strong></td>
+<td>See <a href="#share-subpipelines-with-other-apps">Share subpipelines with other apps</a></td>
+</tr>
+<tr>
+<td><strong>Delete…</strong></td>
+<td>Says which stages use it first. The file goes to the trash</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>A library's subpipeline can only be opened and found.</p>
+</li>
+<li>Edits in a subpipeline's tab are saved to its file as you make them. <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-z">Z</kbd></span> undoes them in that tab.
+  <strong>Problems</strong> checks the file: its stages and links, and that it has an input and an output.</li>
+<li>When the file is changed in another editor, the tab reads it again. An edit made in the tab before that is
+  not saved over the change: you are told to make it again.</li>
+</ul>
+<h2 id="share-subpipelines-with-other-apps">Share subpipelines with other apps<a class="headerlink" href="#share-subpipelines-with-other-apps" title="Permanent link">¶</a></h2>
+<p>A Flogo app shares subpipelines with other apps through a <strong>library</strong>: the <code>.fglib</code> archive Flogo links apps
+by.</p>
+<ol>
+<li>Run <strong>Flogo: Package Subpipelines as Flogo Library (.fglib)…</strong>: from the app's menu in <strong>Flogo3: Workspace
+   Apps Explorer</strong>, the Explorer's <strong>Flogo</strong> menu, or a subpipeline's <strong>⋯</strong> in the <strong>Subpipelines</strong> list.</li>
+<li>Pick the subpipelines. <em>Those they run come too, with the connections and schemas their stages link.</em></li>
+<li>Type the library's <strong>name</strong>: the apps that have it run its subpipelines as <code>lib://&lt;name&gt;/pipelines/…</code>.</li>
+<li>Type its <strong>version</strong>, <code>1.0.0</code> by default, and a <strong>description</strong>. They are the library's own, not the app's.</li>
+<li>If its stages read app properties, choose:<ul>
+<li><strong>Declare them, without values</strong>: the app that has the library sets them;</li>
+<li><strong>Declare them, with this app's default values</strong>: the default profile's values become the library's
+  defaults. A password's value, or a <code>SECRET:…</code> value, is never packed.</li>
+</ul>
+</li>
+<li>Save the archive, <code>&lt;name&gt;-&lt;version&gt;.fglib</code>: beside the app the first time, then where you saved it last.
+   Or save it into the <code>dependencies/</code> folder of an app that uses it, but not into the app's own.</li>
+</ol>
+<p><em>A message says what it packaged: the subpipelines, connections and schemas, and which properties travel
+without a value.</em> <strong>Reveal in Explorer</strong> shows the file.</p>
+<!-- shot: The message after Package Subpipelines as Flogo Library: "Packaged order-hub-standards 1.0.0: 1 subpipeline, 1 connection…", with Reveal in Explorer -->
+
+<ul>
+<li>Flogo's own <strong>Package as Flogo Library (.fglib)</strong> packages an app's flows, connections and schemas, not its
+  pipelines. For a library of both, package the flows first. Then add the subpipelines to that archive: pick
+  it as the file to save, then <strong>Add to it</strong>.</li>
+<li>An archive that exists already can be added to, keeping what it holds, or replaced.</li>
+</ul>
+<h3 id="use-a-librarys-subpipelines-in-another-app">Use a library's subpipelines in another app<a class="headerlink" href="#use-a-librarys-subpipelines-in-another-app" title="Permanent link">¶</a></h3>
+<ol>
+<li>Put the <code>.fglib</code> in the other app's <code>dependencies/</code> folder, as <code>&lt;name&gt;-&lt;version&gt;.fglib</code>, or in its
+   <code>flogolibs/</code> folder.</li>
+<li>Open a pipeline of that app. <em>Under <strong>Subpipelines</strong>, <strong>From libraries</strong> lists the library's
+   subpipelines.</em></li>
+<li>Drag one onto the canvas. <em>The stage runs <code>lib://&lt;library&gt;/pipelines/&lt;path&gt;</code>.</em></li>
+</ol>
+<!-- shot: The Subpipelines list of an app with a library: From libraries lists "Clean order events 🔒", dragged onto the canvas as a stage reading lib://order-hub-standards/pipelines/clean-order-events.fgpipeline -->
+
+<ul>
+<li>A library's subpipeline opens read only: <em>🔒 Read only — a library's</em>. Change it in its own app, package it
+  again, and replace the archive.</li>
+<li>Its stages' connections and schemas are the library's. See
+  <a href="../guides/connections-and-secrets/#use-a-connection-from-a-library">Use a connection from a library</a>.</li>
+</ul>
 <h2 id="the-file">The file<a class="headerlink" href="#the-file" title="Permanent link">¶</a></h2>
-<p>A subpipeline is a pipeline file whose <code>data.kind</code> is <code>subpipeline</code>, with a graph of
-<code>input</code>, <code>transform</code> and <code>output</code> nodes:</p>
+<p>A subpipeline is a pipeline file whose <code>data.kind</code> is <code>subpipeline</code>, with a graph of <code>input</code>, <code>transform</code>
+and <code>output</code> nodes:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"flogo:pipeline"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"imports"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
@@ -5204,32 +5402,52 @@ touch pass through it as they came.</p>
 </span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="p">}</span>
 </span></code></pre></div>
 <ul>
-<li><strong>Inputs</strong> (<code>kind: input</code>) and <strong>outputs</strong> (<code>kind: output</code>) are named by their ids. A
-    subpipeline has at least one of each.</li>
-<li>An input may list the <strong>columns it needs</strong> (<code>config.columns</code>: names, or <code>{ "name", "type" }</code>
-    objects). A run stops, naming them, when rows come in without one of them: the pipeline gave
-    the subpipeline rows it was not made for. Map or rename them before the stage.</li>
-<li><strong>Parameters</strong> are declared as a pipeline's run parameters are (<code>name</code>, <code>type</code>, <code>default</code>,
-    and optionally a <code>description</code>), and used in any setting as <code>${params.NAME}</code>. A setting that
-    is only the reference takes the value as it is (a number stays a number). One that holds it
-    among other text takes its text. In a condition (a filter's, a validate rule's, a route's),
-    the value goes in as text, so quote a text parameter — <code>currency = '${params.currency}'</code> —
-    and leave a number's bare — <code>qty &gt;= ${params.min}</code>.</li>
-<li>In the SQL of a JDBC source the subpipeline's stages read — a join's or a lookup's <code>right</code>,
-    its <code>where</code> or <code>query</code> — <code>:NAME</code> binds the subpipeline's parameter, typed as it declares
-    it, never as text in the SQL: <code>… WHERE valid_on = CAST(:asOf AS date)</code>. A stage giving it a
-    value binds that value; one giving it <code>${params.X}</code> binds the run's parameter <code>X</code>: one the
-    pipeline declares or — the subpipeline's parameter typed and of another name — one the source
-    then declares itself. Text around a run parameter (<code>'day ${params.X}'</code>) is refused there:
-    give the parameter whole.</li>
-<li>Node ids are not blank and hold no <code>/</code> or <code>:</code>.</li>
-<li>It has no <code>source</code>, <code>sink</code>, <code>transforms</code> or run settings. A run refuses a subpipeline that
-    has any, naming them.</li>
+<li><strong>Inputs</strong> (<code>kind: input</code>) and <strong>outputs</strong> (<code>kind: output</code>) are named by their ids. A subpipeline has at
+  least one of each.</li>
+<li>An input may list the <strong>columns it needs</strong>, <code>config.columns</code>: names, or <code>{ "name", "type" }</code> objects. A run
+  stops, naming them, when rows come in without one of them: the pipeline gave the subpipeline rows it was
+  not made for. Map or rename them before the stage.</li>
+<li>Node ids are not blank, and hold no <code>/</code> or <code>:</code>.</li>
+<li>It has no <code>source</code>, <code>sink</code>, <code>transforms</code> or run settings. A run refuses a subpipeline that has any, naming
+  them.</li>
+<li>A subpipeline is not a pipeline of its own: the app does not run it, and the engine's <code>-f</code> refuses it:
+  <em>… is a subpipeline: it runs as a stage of the pipelines that use it</em>.</li>
+<li>Columns it does not touch pass through it as they came.</li>
 </ul>
-<h2 id="using-one">Using one<a class="headerlink" href="#using-one" title="Permanent link">¶</a></h2>
-<p>A pipeline uses a subpipeline as a stage of type <code>subpipeline</code>. The stage names the file —
-by its path in the app's <code>pipelines/</code> folder (<code>res://pipeline:…</code>), a library's by
-<code>lib://&lt;library&gt;/pipelines/…</code>, a standalone file's by its path — and may set its parameters:</p>
+<h3 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">¶</a></h3>
+<p>Parameters are declared as a pipeline's run parameters are: <code>name</code>, <code>type</code>, <code>default</code>, and optionally a
+<code>description</code>. Any setting uses one as <code>${params.NAME}</code>:</p>
+<ul>
+<li>A setting that is only the reference takes the value as it is: a number stays a number.</li>
+<li>One that holds it among other text takes its text.</li>
+<li>In a condition, of a filter, a validate rule or a route, the value goes in as text. Quote a text
+  parameter, <code>currency = '${params.currency}'</code>, and leave a number's bare, <code>qty &gt;= ${params.min}</code>.</li>
+<li><code>:NAME</code> binds the subpipeline's parameter in the SQL of a JDBC source its stages read: a join's or a
+  lookup's <code>right</code>, its <code>where</code> or <code>query</code>. It is typed as the parameter declares it, never pasted into the
+  SQL as text: <code>… WHERE valid_on = CAST(:asOf AS date)</code>.</li>
+<li>A stage that gives the parameter a value binds that value. One that gives it <code>${params.X}</code> binds the run's
+  parameter <code>X</code>. That is one the pipeline declares, or one the source then declares itself, when the
+  subpipeline's parameter is typed and of another name. Text around a run parameter, <code>'day ${params.X}'</code>, is refused there:
+  give the parameter whole.</li>
+</ul>
+<p>A parameter the stage does not set takes its default. With neither, the subpipeline's stages get no value
+of it:</p>
+<ul>
+<li>They keep <code>${params.NAME}</code> as written. A run's parameters don't fill it there, only in the key of an object
+  a stage writes, so a condition compares with that text.</li>
+<li><code>:NAME</code> in their SQL is bound only by a run parameter of that name that the pipeline declares, in its
+  <a href="../pipeline-file/"><code>parameters</code></a>.</li>
+<li>Setting the parameter to <code>${params.X}</code> is no way around it. The stages get the text <code>${params.X}</code>, which a
+  run fills in only in an object's key, and binds only in SQL.</li>
+</ul>
+<p><strong>Problems</strong> says each of these on the stage, at its <strong>Parameters</strong>, for the subpipelines the subpipeline
+runs too. A parameter used only as <code>:NAME</code> in their SQL is a warning while the pipeline declares no run
+parameter of that name. Its fix declares one, and keeps the other run parameters as written. A library's
+subpipeline is read only: its warnings say it is changed in the library's own app.</p>
+<h2 id="the-subpipeline-stage">The subpipeline stage<a class="headerlink" href="#the-subpipeline-stage" title="Permanent link">¶</a></h2>
+<p>A pipeline uses a subpipeline as a stage of type <code>subpipeline</code>. The stage names the file, by its path in the
+app's <code>pipelines/</code> folder, <code>res://pipeline:…</code>, or a library's, <code>lib://&lt;library&gt;/pipelines/…</code>. It may set its
+parameters:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"intake"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"subpipeline"</span><span class="p">,</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Order intake"</span><span class="p">,</span>
@@ -5237,338 +5455,129 @@ by its path in the app's <code>pipelines/</code> folder (<code>res://pipeline:�
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="nt">"parameters"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"minAmount"</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span><span class="w"> </span><span class="p">}</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>The pipeline's links pick the input or output they go to or come from by its name:
-<code>["source", "intake:in"]</code>, <code>["intake:out", "sink"]</code>, <code>["intake:too_small", "rejects"]</code>. Run on
-orders of 10, 80, 80 (re-sent), 50 and 49.5, the sink gets 80 and 50, and <code>rejects</code> gets 10
-and 49.5. A link without a port, or
-with the generic <code>in</code> / <code>out</code> when the subpipeline has no port of that name, takes the first
-input or output — so only the first input (output) may be named <code>in</code> (<code>out</code>): another named so
-would take those links. A port the subpipeline doesn't have is an error that lists the ones it has.</p>
-<p>An <strong>error</strong> link from the stage takes what any of its stages without an error link of its
-own would send to the dead-letter queue: the rows it rejects set to route them (a validate's
-violations, a map's failures with <code>onError: route</code>, an inner join's unmatched rows with
-<code>onNoMatch: route</code>), and a batch it fails on. A stage set to drop or keep the rows it
-rejects, or to stop the run on them, keeps doing so: a dedupe's duplicates are dropped, not
-sent down the link.</p>
-<p>A parameter the stage doesn't set takes its default. With neither, the subpipeline's stages
-get no value of it. They keep <code>${params.NAME}</code> as written: a run's parameters don't fill it
-there (only in the key of an object a stage writes), so a condition compares with that text.
-<code>:NAME</code> in their SQL is bound only by a run parameter of that name that the pipeline declares
-(its <a href="../pipeline-file/#parameters-optional"><code>parameters</code></a>). Setting the parameter to a run
-parameter's reference, <code>${params.X}</code>, is no way around it: the stages get the text
-<code>${params.X}</code>, which a run fills in an object's key and binds in SQL alone. Problems says each
-of these on the stage, at its <strong>Parameters</strong> — for the subpipelines the subpipeline runs too.</p>
-<p>Subpipelines can use subpipelines, up to 8 deep. One that uses itself, directly or through
-others, is refused and the cycle is named.</p>
+<p>The pipeline's links pick the input or output they go to, or come from, by its name: <code>["source",
+"intake:in"]</code>, <code>["intake:out", "sink"]</code>, <code>["intake:too_small", "rejects"]</code>. Run on orders of 10, 80, 80
+(re-sent), 50 and 49.5, the sink gets 80 and 50, and <code>rejects</code> gets 10 and 49.5.</p>
+<ul>
+<li>A link that names no port takes the first input or output. So does a link that names the generic <code>in</code> or
+  <code>out</code>, when the subpipeline has no port of that name. So only the first input may be named <code>in</code>, and the
+  first output <code>out</code>: another named so would take those links.</li>
+<li>A port the subpipeline does not have is an error that lists the ones it has.</li>
+<li>Subpipelines can use subpipelines, up to 8 deep. One that uses itself, directly or through others, is
+  refused, and the cycle is named.</li>
+</ul>
+<p>An <strong>error</strong> link from the stage takes what any of its stages without an error link of its own would send
+to the dead-letter queue:</p>
+<ul>
+<li>the rows those stages are set to route: a validate's violations, a map's failures with <code>onError: route</code>,
+  an inner join's unmatched rows with <code>onNoMatch: route</code>;</li>
+<li>a batch a stage fails on.</li>
+</ul>
+<p>A stage set to drop the rows it rejects, to keep them or to stop the run keeps doing so. A dedupe's
+duplicates are dropped, not sent down the link.</p>
 <h2 id="how-it-runs">How it runs<a class="headerlink" href="#how-it-runs" title="Permanent link">¶</a></h2>
-<p>The engine inlines subpipelines as it reads a pipeline: for <code>-f</code> runs, <code>-validate</code>,
-<code>-variables</code>, the MCP tools and the app Flogo 3 builds alike. Each subpipeline stage is
-replaced by the subpipeline's stages, their ids qualified by the stage's (<code>intake/drop_resent</code>).
-Each input and output becomes a <strong>port</strong>, a node that passes its rows on (<code>intake/in</code>) and
-checks the columns its input needs. The run is then the pipeline's own, as if it had been
-written with those stages. It streams through them with no cost of its own, since unbranched
-stages run as one. A pipeline running a subpipeline stage therefore runs as a
-<a href="../graph/#which-graph-runs">graph</a>, down its links, even when they are a plain chain: the
-Studio keeps its graph, says so on the canvas, and checks it as the engine runs it. A
-validate stage with expectations among them stays the subpipeline's: the pipeline's
-<a href="../data-contracts/#auto-appended-quality-gate">contract</a> is still checked by its own gate,
-which such a stage of the pipeline's own would stand for. A stage a run does not execute —
-no link touches it, none from a source reaches it, or it feeds only the right side of a join
-that does not run, by the rules a run follows (<a href="../graph/#which-graph-runs">Which graph
-runs</a>) — is left out: kept as it is, its subpipeline not read, so
-what reading it would refuse (no <code>pipelineRef</code>, no such file, a parameter or a port the
-subpipeline has not) refuses nothing. <code>-validate</code>, the run's log and the Studio warn of it,
-as of any stage a run leaves out. What rows reach is worked out through the subpipelines,
-as they run inlined — the Studio does so too for those it knows (the app's, a standalone
-pipeline's files), else it sees each stage as one node: a stage of a subpipeline that no
-row reaches (fed by an input no link brings rows to, or only the right side of a join) does
-not run, and the outputs only rows reach are checked. They warn of a stage whose rows reach
-outputs no link leaves — its rows go nowhere, unless a stage of its subpipeline writes them
-to sinks of its own, as a broadcast does — and, of one some link leaves, of each output no
-link takes that rows reach: the rows the subpipeline gives there go nowhere (<code>the rows
-leaving graph node "t0" by its output "rest" go nowhere</code>). A broadcast or tee inside a
-subpipeline writes rows: a run whose only sinks are its is no run writing nothing. One whose
-rows stop inside a subpipeline stage — it does not take them through to the output linked
-on, or they come in only at the input feeding a join's reference side — and reach no sink
-is refused, saying the stage (<code>… write none of it — the rows stop inside graph node "t0"</code>).
-What they say of a stage inside a subpipeline names it inside the stage running it, by its
-name — <code>"Big ones" inside graph node "t0"</code> —, never by the id it is inlined by.</p>
-<p>The qualified ids are what the run reports: its counts, the dead-letter queue's <code>stage</code>, a
-replay's entry point, traces, checkpoints. The Studio folds them onto the subpipeline's card,
-and the run panel names them <em>Order intake › Drop re-sent orders</em>.</p>
-<p>Stages moved into a subpipeline keep their history. A subpipeline stage may say the ids its
-subpipeline's stages had in the pipeline before (<code>config.formerIds</code>: each former id mapped to
-the stage's id in the subpipeline — <strong>Extract to subpipeline</strong> writes them):</p>
+<p>The engine inlines subpipelines as it reads a pipeline: for runs, <code>-validate</code>, <code>-variables</code>, the MCP tools
+and the app Flogo builds alike.</p>
+<ul>
+<li>Each subpipeline stage is replaced by the subpipeline's stages, their ids qualified by the stage's:
+  <code>intake/drop_resent</code>.</li>
+<li>Each input and output becomes a <strong>port</strong>: a node that passes its rows on, <code>intake/in</code>, and checks the
+  columns its input needs.</li>
+<li>The run is then the pipeline's own, as if it had been written with those stages. Rows stream through them
+  at no cost of their own: unbranched stages run as one.</li>
+<li>A pipeline that runs a subpipeline stage therefore runs as a <a href="../graph/">graph</a>, down its links, even when
+  they are a plain chain. The Studio keeps its graph, says so on the canvas, and checks it as the engine runs
+  it.</li>
+<li>A validate stage with expectations inside a subpipeline stays the subpipeline's. The pipeline's
+  <a href="../data-contracts/">contract</a> is still checked by its own gate.</li>
+</ul>
+<p>A run leaves out the stages it does not execute. That is a stage no link touches or no source reaches, or
+one that only feeds the right side of a join that does not run. Such a stage is kept as it is, and its
+subpipeline is not read. What reading it would refuse, such as no <code>pipelineRef</code>, no such file, or a parameter or a port the subpipeline has
+not, refuses nothing. <code>-validate</code>, the run's log and the Studio warn of it, as of any stage a run leaves out.</p>
+<p>What rows reach is worked out through the subpipelines, as they run inlined. The Studio does so for those it
+knows, else it sees each stage as one node:</p>
+<ul>
+<li>A stage of a subpipeline that no row reaches does not run. No row reaches a stage fed by an input that no
+  link brings rows to, or only the right side of a join. Only the outputs that rows reach are checked.</li>
+<li>They warn of a stage whose rows reach outputs that no link leaves. Its rows go nowhere, unless a stage of
+  its subpipeline writes them to sinks of its own, as a broadcast does.</li>
+<li>Of a stage some link leaves, they warn of each output no link takes that rows reach: <em>the rows leaving
+  graph node "t0" by its output "rest" go nowhere</em>.</li>
+<li>A broadcast or tee inside a subpipeline writes rows: a run whose only sinks are its own is not a run that
+  writes nothing.</li>
+<li>A run whose rows stop inside a subpipeline stage, and reach no sink, is refused, naming the stage: <em>… write
+  none of it — the rows stop inside graph node "t0"</em>. The rows stop there when it does not take them
+  through to the output that is linked on. They also stop when they come in only at the input that feeds a
+  join's reference side.</li>
+</ul>
+<p>A message about a stage inside a subpipeline names it by its name, inside the stage that runs it: <em>"Big
+ones" inside graph node "t0"</em>. It never names it by the id it is inlined by.</p>
+<p>The qualified ids are what the run reports: its counts, the dead-letter queue's <code>stage</code>, a replay's entry
+point, traces and checkpoints. The Studio folds them onto the subpipeline's card, and the run panel names
+them <em>Order intake › Drop re-sent orders</em>.</p>
+<h2 id="stages-moved-keep-their-history">Stages moved keep their history<a class="headerlink" href="#stages-moved-keep-their-history" title="Permanent link">¶</a></h2>
+<p>A subpipeline stage may say the ids its subpipeline's stages had in the pipeline before: <code>config.formerIds</code>,
+each former id mapped to the stage's id in the subpipeline. <strong>Extract to subpipeline</strong> writes them:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"intake"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"subpipeline"</span><span class="p">,</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"pipelineRef"</span><span class="p">:</span><span class="w"> </span><span class="s2">"res://pipeline:units/order-intake.fgpipeline"</span><span class="p">,</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">              </span><span class="nt">"formerIds"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"drop_resent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"drop_resent"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>The pipeline then knows, as it is read, that <code>drop_resent</code> is <code>intake/drop_resent</code> now
-(<code>stageAliases</code>, which the engine writes and reads): a dead letter of an earlier run naming
-<code>drop_resent</code> replays into <code>intake/drop_resent</code>, and a checkpoint saved before the extract
-resumes there.</p>
-<p>A subpipeline stage that an extract made can be extracted in turn, into another subpipeline.
-The ids its stages had in the pipeline go with it to the new stage, each under its id —
-<code>"drop_resent": "intake/drop_resent"</code> in the <code>formerIds</code> of a stage <code>hub</code> running the new
-subpipeline, which has the stage <code>intake</code>. <code>drop_resent</code> is then <code>hub/intake/drop_resent</code>, and
-a dead letter of a run from before either extract finds it as one from between them
-(<code>intake/drop_resent</code>) does.</p>
+<p>The pipeline then knows, as it is read, that <code>drop_resent</code> is <code>intake/drop_resent</code> now. The engine writes and
+reads this as <code>stageAliases</code>. A dead letter of an earlier run that names <code>drop_resent</code> replays into
+<code>intake/drop_resent</code>, and a checkpoint saved before the extract resumes there.</p>
+<p>A subpipeline stage that an extract made can be extracted in turn, into another subpipeline. The ids its
+stages had in the pipeline go with it to the new stage, each under its id. In the <code>formerIds</code> of a stage
+<code>hub</code> running the new subpipeline, which holds the stage <code>intake</code>, that is <code>"drop_resent":
+"intake/drop_resent"</code>. <code>drop_resent</code> is then <code>hub/intake/drop_resent</code>. A dead letter of a run from before
+either extract finds it, as one from between them, <code>intake/drop_resent</code>, does.</p>
 <h2 id="libraries">Libraries<a class="headerlink" href="#libraries" title="Permanent link">¶</a></h2>
-<p>A Flogo 3 app shares subpipelines with other apps through a <strong>library</strong>: the archive
-(<code>.fglib</code>) Flogo 3 links apps by, kept in the app's <code>dependencies/</code>
-(<code>&lt;name&gt;-&lt;version&gt;.fglib</code>) or <code>flogolibs/</code>. An app having it runs its subpipelines as
+<p>A library is the archive, <code>.fglib</code>, that Flogo links apps by. An app keeps it in its <code>dependencies/</code> folder,
+as <code>&lt;name&gt;-&lt;version&gt;.fglib</code>, or in its <code>flogolibs/</code> folder. An app that has it runs its subpipelines as
 <code>lib://&lt;library&gt;/pipelines/&lt;path&gt;</code>:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"clean"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"subpipeline"</span><span class="p">,</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Clean order events"</span><span class="p">,</span>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">              </span><span class="nt">"pipelineRef"</span><span class="p">:</span><span class="w"> </span><span class="s2">"lib://order-hub-standards/pipelines/clean-order-events.fgpipeline"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 <ul>
-<li>A library's subpipeline names the subpipelines it uses as it did in its own app
-    (<code>res://pipeline:…</code>): they are the library's. Its stages' connections and schemas are the
-    library's too (<code>conn://X</code> reads the library's <code>connections/X</code>).</li>
-<li>Flogo 3's <strong>Package as Flogo Library (.fglib)</strong> packages an app's flows, connections and
-    schemas, not its pipelines. The Studio's <strong>Flogo: Package Subpipelines as Flogo Library
-    (.fglib)…</strong> (the Flogo 3 explorer's menu, an app's context menu, a subpipeline's ⋯ in the
-    Subpipelines list) adds the subpipelines picked — with those they use and the connections
-    and schemas their stages link — to a new archive, or to one Flogo 3 wrote, listing them in
-    its <code>app.fgmd</code> (<code>pipelines</code>). For a library of both, package the flows first, then add the
-    subpipelines to it.<ul>
-<li>It asks for the library's <strong>name</strong> (its <code>lib://&lt;name&gt;/…</code>), <strong>version</strong> and a
-    <strong>description</strong>: the library's own, not the app's.</li>
-<li>Of the app's properties it packs only those its files refer to (<code>$property[…]</code>), declared
-    without a value, for the app that has the library to set. Asked to, it keeps the values
-    of the app's default profile as the library's defaults, but never a password's or a
-    <code>SECRET:…</code> value. An encrypted value is of no use on another machine, and a working
-    key is worse.</li>
-<li>Once it is done, it says what it packaged: the subpipelines, connections and schemas, and
-    which properties travel without a value.</li>
+<li>A library's subpipeline names the subpipelines it uses as it did in its own app, <code>res://pipeline:…</code>: they
+  are the library's.</li>
+<li>Its stages' connections and schemas are the library's too: <code>conn://X</code> reads the library's
+  <code>connections/X</code>.</li>
+<li><strong>Flogo: Package Subpipelines as Flogo Library (.fglib)…</strong> lists the subpipelines it adds in the archive's
+  <code>app.fgmd</code>, under <code>pipelines</code>.</li>
+<li>Of the app's properties, it packs only those its files refer to, <code>$property[…]</code>. It declares them without a
+  value, for the app that has the library to set. Asked to, it keeps the default profile's values as the
+  library's defaults. It never packs a password's or a <code>SECRET:…</code> value: an encrypted value is of no use on
+  another machine.</li>
+<li>In the app that has it, a library's subpipeline is read only.</li>
 </ul>
-</li>
-<li>In the app having it, a library's subpipeline is read only: change it in its own app and
-    export it again.</li>
-</ul>
-<h2 id="standalone-pipeline-files">Standalone pipeline files<a class="headerlink" href="#standalone-pipeline-files" title="Permanent link">¶</a></h2>
-<p>A standalone pipeline file (<code>.datapipeline</code>) uses subpipelines in files of their own: a
-<code>.datapipeline</code> whose pipeline is a subpipeline (<code>data.kind</code> <code>subpipeline</code>), anywhere under
-the file's folder. Its stage names it by its path from the folder of the file holding the
-stage, or an absolute path: <code>"pipelineRef": "units/order-intake.datapipeline"</code>. A subpipeline
-file names those it uses from its own folder. <code>-f</code> of the file runs it with them, as does a
-deploy copy (<code>-deploy-copy</code>), which inlines them; <code>-f</code> of a subpipeline file is refused.</p>
-<h2 id="in-the-studio">In the Studio<a class="headerlink" href="#in-the-studio" title="Permanent link">¶</a></h2>
-<h3 id="making-and-finding-them">Making and finding them<a class="headerlink" href="#making-and-finding-them" title="Permanent link">¶</a></h3>
-<ul>
-<li><strong>Subpipelines</strong> in the left column lists the app's subpipelines, each by its whole name (on
-    two lines if it needs them), with their inputs and outputs, and <strong>From libraries</strong> those of the
-    app's libraries (read only). For a standalone file
-    it lists the subpipeline files under its folder. Click one to open it, drag one onto the
-    canvas (or onto a link) to use it, or <strong>＋ New subpipeline</strong> to design one from scratch: you
-    name it, and its file starts as an input linked to an output. <strong>Flogo: Add New Subpipeline…</strong> in
-    the Command Palette, the Explorer and the Flogo 3 explorer does the same. In a subpipeline's
-    own tab the list shows it greyed, <em>(this one)</em>: a subpipeline can't run itself.</li>
-<li><strong>Used by</strong>: a subpipeline has no triggers — the stages running it start it. In its own tab
-    (and its own file's editor) the left column, where a pipeline's lists its triggers, is <strong>Used
-    by</strong>: those stages, each <em>its pipeline › its name</em> (one with no name of its own by its
-    card's: <em>Subpipeline</em>, <em>Subpipeline 2</em>), shown with a click; folded, the column says how
-    many.</li>
-<li>
-<p><strong>Right-click</strong> a subpipeline in the list, or its <strong>⋯</strong>, for <strong>Open</strong>, <strong>Find usages</strong> (the
-    stages that run it, in the app's pipelines and subpipelines: pick one to show it), <strong>Rename…</strong>
-    (its name and its file; every stage running it follows, and one named after it is renamed
-    too — as renaming it by the title in its own tab does), <strong>Duplicate…</strong>, <strong>Package as Flogo library (.fglib)…</strong> and <strong>Delete…</strong> (it says which
-    stages use it first; the file goes to the trash). A library's subpipeline can only be opened
-    and found.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-list.webp" data-desc-position="bottom"><img alt="The day close of the order hub (ENT-05): Subpipelines in the left column lists the app's seven, each with its inputs and outputs (orders → totals), and From libraries the library's Clean order events; a right-click on Attach the order totals offers Open, Find usages, Rename, Duplicate, Package as Flogo library and Delete" src="../images/studio/subpipeline-list.webp"></a></p>
-</li>
-<li>
-<p>A subpipeline <strong>opens in a tab of the canvas</strong> beside the pipeline's
-    (<em>◈ order-to-cash | ⧉ Order intake and pricing</em>), as Flogo opens subflows. Double-click a
-    subpipeline stage, or use <strong>↗ Open</strong> in its Config. Several can be open at once, and a
-    subpipeline used inside another opens in a tab of its own. Edits in a tab are saved to the
-    subpipeline's file as you make them, ⌘Z undoes them in that tab, and Problems checks the
-    file — its stages and links, and what a subpipeline needs (an input and an output at
-    least), not that nothing runs or is written: a subpipeline never runs on its own, its
-    inputs and outputs linked by the pipeline using it. When the file is changed in another
-    editor, the tab reads it again; an edit made in the tab before it did is not saved over
-    that change, and you are told to make it again.</p>
-</li>
-</ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-tab.webp" data-desc-position="bottom"><img alt="Attach the order totals open in a tab of close-day's canvas, beside close-day.fgpipeline: Used by in the left column names the stages running it, in close-day and intraday-intake; its inputs orders and totals, a join and its outputs billable and no_billable, with the last run's counts; the orders input's Config lists at least 5 columns Coming in from Clean order events — order_id, customer_id, currency, channel and ordered_at, of type any — worked out from the pipeline, nothing read, above Read the rows coming in" src="../images/studio/subpipeline-tab.webp"></a></p>
-<h3 id="its-inputs-parameters-and-outputs">Its inputs, parameters and outputs<a class="headerlink" href="#its-inputs-parameters-and-outputs" title="Permanent link">¶</a></h3>
-<ul>
-<li>
-<p><strong>Subpipeline Inputs &amp; Outputs</strong>, at the foot of the left column in a subpipeline's tab,
-    is its interface in one place:</p>
-<ul>
-<li>each <strong>input</strong>, its name and the columns it needs (see <em>What comes in</em>, below);</li>
-<li>each <strong>parameter</strong>, its name, type, default (what a stage that doesn't set it gets) and
-    what it is for;</li>
-<li>each <strong>output</strong>, its name and the stages linked to it;</li>
-<li><strong>Used by</strong>: the stages that run it, a click away.</li>
-</ul>
-<p>Renaming an input, an output or a parameter there — or an input's or output's <strong>Name</strong> in
-its own Config — renames it in the subpipeline, and in the links and stage settings of every
-pipeline and subpipeline of the app using it. ⌘Z doesn't undo that in them: to undo it,
-rename it back. Only the first input and output may be named <code>in</code> and <code>out</code>, and one added
-after them is named <code>in_2</code>, <code>out_2</code>…</p>
-</li>
-<li>
-<p><strong>Deleting an input or an output</strong> (its right-click menu, or Delete) takes the links that go to it
-    with it, in every pipeline and subpipeline using it — those naming it and, where it is the
-    first, those naming none or the generic <code>in</code> / <code>out</code>: none goes on to the next one, which would
-    take the rows meant for it. When links of other pipelines go, it lists them and asks first;
-    ⌘Z doesn't bring them back: to undo it, add the input or output again and link it. An error
-    link out of a stage names no output: it stays.</p>
-</li>
-<li>In a subpipeline's tab the palette offers <strong>Input</strong> and <strong>Output</strong> with the transforms: an
-    input or output lands where you drop it. A stage added after one with a single link goes on
-    that link, so the first stage goes between the input and the output. There are no triggers,
-    no dead-letter queue and no Pipeline settings: those belong to the pipelines that use it.</li>
-<li><strong>A condition's builder</strong> (ƒx Build…) in a subpipeline lists its <strong>Parameters</strong> with the
-    columns, each with the value it has where the tab was opened from; a click puts one in, quoted
-    for text. It says when a text parameter is not quoted, and <strong>Quote it</strong> fixes it.</li>
-</ul>
-<h3 id="what-comes-in-and-running">What comes in, and running<a class="headerlink" href="#what-comes-in-and-running" title="Permanent link">¶</a></h3>
-<ul>
-<li><strong>Columns it needs</strong>: each Input's Config lists them as rows, each with a name and a type
-    (<em>any</em> when none is said). <strong>＋ Add column</strong> adds one, and <strong>✕</strong> removes it. The stages after
-    the input read each column as its type. A run stops on rows coming in without one of them.
-    <strong>Columns from a stage of <pipeline>…</pipeline></strong> fills them from the columns leaving a stage of the
-    pipeline whose editor the tab is in, each with its type. No name is typed by hand.</li>
-<li><strong>Coming in</strong>: opened from a stage, each Input's Config lists the columns coming into the
-    stage at that input — those of the link to it —, with their types, and the stages after it
-    offer them (the mapper's Available data, a condition's fields). Where the stages before it
-    tell them only in part — a file source declaring no columns, then a subpipeline whose input
-    needs some —, it lists <strong>at least</strong> those: worked out from the pipeline (a subpipeline's, the
-    columns its input needs, through its stages), nothing read. <strong>⌕ Read the rows coming
-    in</strong> samples the rows entering it, so you see real values while you design — and every column.
-    <strong>✓ Need these columns</strong> makes the columns coming in, all known, the columns the input needs.</li>
-<li><strong>Designed from scratch</strong>, a subpipeline knows no columns coming in until it is used:
-    <strong>＋ Use in <pipeline> after…</pipeline></strong> in its Input's Config, and in the mapper's note, puts a stage
-    running it in the pipeline after a stage you pick. If that stage already sends its rows
-    somewhere through a condition, or through several links, you say where the new stage goes:
-    on one of those links, or as a new branch. Then the tab opens again from that stage, with
-    the columns and rows coming in known. Opened from the list without being used, the columns
-    are known only as far as its inputs say them, and the mapper and the condition builder say
-    how to make them known.</li>
-<li><strong>Run and test through the stage</strong>: in a subpipeline's tab, <strong>▷ Run <pipeline></pipeline></strong> runs the
-    pipeline the editor is of, and <strong>⏵ Debug</strong> beside it (or F5) debugs it. <strong>F9</strong> on a stage of the subpipeline sets a
-    breakpoint on it as the pipeline runs it — in the stage the tab was opened from (opened from
-    the list: in every stage running it) —, a stop there marking its card and, on the pipeline's
-    canvas, the stage running it (<em>Paused inside</em>); one on the subpipeline stage stops where rows
-    go in, or come out. A stage's <strong>Test</strong>, a condition's ▷ Test and <strong>Preview rows here</strong> read rows as
-    the pipeline runs them through the stage the tab was opened from; opened from the list,
-    they say to open it from a stage.</li>
-<li><strong>The run's panels</strong>: in a subpipeline's tab of a pipeline's editor, the panel under the
-    canvas has the pipeline's <strong>Run</strong>, <strong>History</strong> and <strong>Dead letters</strong> tabs too.<ul>
-<li>Run shows this subpipeline's share of the last run: each of its stages' counts, as they
-    ran in the stage the tab was opened from, named as its canvas names them. A click on a
-    stage shows it.</li>
-<li>History and Dead letters show the pipeline's, to read here. <strong>Open in <pipeline> ↗</pipeline></strong>
-    acts on them in the pipeline's tab.</li>
-<li><strong>Preview rows here</strong> shows every row read and every column, in a wide table.</li>
-</ul>
-</li>
-<li>
-<p><strong>Counts</strong>: after a run, a tab opened from the stage that ran shows each stage's counts on
-    its cards and links. They dim once the subpipeline, one it uses, or the pipeline is changed
-    in a way that affects the run (layout and description edits don't count), until the next
-    run — the pipeline's own counts too, when a subpipeline it uses changes. Stages inside
-    subpipelines are named at every level in the run's panels (<em>Regional checks › Clean EU
-    sales › Check the sale</em>), and so are those of a run from before an Extract.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-run.webp" data-desc-position="bottom"><img alt="The library's Clean order events, read only, open from its stage after a run of close-day: 24 events in, 2 re-sent ones dropped, 18 valid and 4 failing the header check, 18 out; the Run tab under it shows close-day's last run, partial, and this subpipeline's stages in it, each with its rows in, out, failed and dropped" src="../images/studio/subpipeline-run.webp"></a></p>
-</li>
-<li>
-<p><strong>Rejects with nowhere to go</strong>: a stage inside a subpipeline that routes rows it rejects,
-    with no error link out of it, none out of the stage running it and no dead-letter queue in
-    the pipeline, is a warning on that stage in the pipeline's Problems, named as a run names it.
-    Its card in the subpipeline says where they go: down its error link, or the pipeline's.</p>
-</li>
-</ul>
-<h3 id="extract-and-the-stage">Extract, and the stage<a class="headerlink" href="#extract-and-the-stage" title="Permanent link">¶</a></h3>
-<ul>
-<li>
-<p><strong>Extract to subpipeline</strong>: pick stages on the canvas (⌘/Ctrl-click, or Shift-click the two
-    ends of a span; the bar over the canvas names them, and a click on the canvas picks none),
-    then right-click › <strong>Extract 2 stages to subpipeline…</strong> (as many as you picked), or
-    <strong>⧉ Extract to subpipeline…</strong> in the bar or a group's Config. The dialog asks for its name,
-    which names its file, and shows the inputs and outputs it will make — one for each place
-    rows come in, <code>in</code> if there is only one, else named after where they come from
-    (<em>in_eu_sales</em>), one for each place they leave, named after the link's label, else
-    <em>errors</em> / <em>no_match</em> / <em>match</em>, else <code>out</code> if there is only one, else after the stage they
-    leave — each a field you can rename before it extracts. The stages move to a
-    new file and a subpipeline stage takes their place, a node of the graph's own (<em>xtf-…</em>) in a
-    pipeline drawn on the canvas. Their ids become qualified; the stage keeps their old ids
-    (<code>formerIds</code>) — and, for a subpipeline stage among them that an earlier extract made, the
-    old ids of its stages —, so dead letters and checkpoints of earlier runs find them.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-extract.webp" data-desc-position="bottom"><img alt="Two stages of Intake by day picked with ⌘-click, the Mapper and the Aggregate, each outlined: the bar over the canvas names them and offers Extract to subpipeline and Group, and a right-click on one offers Extract 2 stages to subpipeline… and Group 2 stages…" src="../images/studio/subpipeline-extract.webp"></a></p>
-</li>
-<li>
-<p>A subpipeline stage's Config picks the subpipeline it runs, shows its inputs (and the columns
-    they need) and outputs, and sets its parameters. Selecting a link to or from the stage
-    picks the input or output it uses. A second stage of the same subpipeline is numbered
-    (<em>Clean sales 2</em>).</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/subpipeline-stage.webp" data-desc-position="bottom"><img alt="The Config of the stage Enrich for the day on close-day's canvas: the subpipeline it runs, with Open and New, what it does, Takes and gives — in orders, which needs customer_id and currency, out enriched — and its parameter asOf, a date, set to ${params.businessDate}" src="../images/studio/subpipeline-stage.webp"></a></p>
-</li>
-<li>
-<p>A parameter of no default that the stage doesn't set, and that the subpipeline's stages use,
-    is a warning in Problems, at the stage's <strong>Parameters</strong>: its <code>${params.NAME}</code> is kept as
-    written. So is one the stage sets to <code>${params.X}</code>, where that text is kept. Used only as
-    <code>:NAME</code> in their SQL — or in the SQL of a subpipeline they run that leaves it unset — it's a
-    warning while the pipeline declares no run parameter of that name, and its fix declares one,
-    keeping the other run parameters as written. A library's subpipeline is read only: its
-    warnings say it is changed in the library's own app.</p>
-</li>
-<li>On the canvas, a subpipeline stage of several inputs or outputs has a port for each, named,
-    down its card's side, as a join has its left and right: each link meets the port it uses.
-    Draw a link from an output's port to leave by it; let a link go on the stretch of the card
-    by an input to go into that one. A stage of one output names it.</li>
-<li>The columns after a subpipeline stage are worked out through its subpipeline's stages, as
-    through a pipeline's: the mapper's Available data after it, and <strong>Coming in</strong> at the inputs
-    of the subpipelines after it, know them without a run — from the columns coming in, or past
-    a stage of it that makes its own (a map's fields, an aggregate's). Where they are not known
-    (a source declaring no columns, and no such stage), <strong>⌕ Read the rows coming in</strong> shows them.</li>
-<li><strong>A library's</strong> subpipeline opens read only (<em>🔒 Read only — a library's</em>); <strong>Package
-    Subpipelines as Flogo Library (.fglib)…</strong> makes a library of the app's: saved beside the
-    app (the next time, where it was saved last), or into the <code>dependencies/</code> of an app that
-    uses it — not the app's own.</li>
-</ul>
-<h2 id="groups">Groups<a class="headerlink" href="#groups" title="Permanent link">¶</a></h2>
-<p>Before a part of a pipeline is worth a file of its own, <strong>group</strong> it: pick its stages
-(⌘/Ctrl-click, Shift-click) and <strong>▢ Group…</strong> in the bar over the canvas, or right-click ›
-<strong>Group 2 stages…</strong> (as many as you picked). A group is a named, coloured frame round its
-stages on the canvas, kept in the file's layout (<code>ui.groups</code>), which a run does not read.
-Click its title to select it — its name, description, colour and stages in Config,
-<strong>⧉ Extract to subpipeline…</strong> to make it one, <strong>Ungroup</strong> —; drag the title to move its
-stages together. A stage is in one group at a time; right-click a stage to select its group
-or take it out.</p>
+<p>See <a href="#share-subpipelines-with-other-apps">Share subpipelines with other apps</a>.</p>
 <h2 id="limits">Limits<a class="headerlink" href="#limits" title="Permanent link">¶</a></h2>
 <ul>
-<li>A group is a frame on the canvas: it does not fold its stages into one card. To see a part
-    of a pipeline as one stage, extract it to a subpipeline.</li>
-<li>A library's subpipelines are changed in the library's own app and exported again; the
-    apps having it take the new archive as they take any library.</li>
-<li>A standalone file names its subpipelines by their files' paths: moving a file in the
-    Explorer breaks the stages naming it (Problems and <code>-validate</code> name the file not found);
-    <strong>Rename…</strong> in the Subpipelines list keeps them.</li>
-<li>Renaming an input, an output or a parameter, or a subpipeline, rewrites the app's pipelines
-    that use it, open or not; a library's copies in other apps are not: export the library again.
-    ⌘Z doesn't undo a rename in the pipelines it rewrote: rename it back.</li>
-<li>Deleting an input or an output takes its links in the app's pipelines with it. An app using
-    the subpipeline from a library keeps its own: once it takes the library again, those that went
-    to a deleted first input or output — naming none, or the generic <code>in</code> / <code>out</code> — take the next
-    one. Check them then.</li>
-<li>A dead letter or checkpoint of a run from before an input or output was renamed names the
-    old port: replay those before renaming.</li>
+<li>A group is a frame on the canvas: it does not fold its stages into one card. To see a part of a pipeline as
+  one stage, extract it to a subpipeline.</li>
+<li>A library's subpipelines are changed in the library's own app, and packaged again. The apps that have it
+  take the new archive as they take any library.</li>
+<li>Renaming an input, an output, a parameter or a subpipeline rewrites the app's pipelines that use it, open
+  or not. A library's copies in other apps are not rewritten: package the library again. <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-z">Z</kbd></span> does not
+  undo a rename in the pipelines it rewrote: rename it back.</li>
+<li>Deleting an input or an output takes its links in the app's pipelines with it. An app that uses the
+  subpipeline from a library keeps its own. Once it takes the library again, the links that went to a
+  deleted first input or output take the next one. Those are the links that name no port, or the generic
+  <code>in</code> or <code>out</code>. Check them then.</li>
+<li>A dead letter or a checkpoint of a run from before an input or an output was renamed names the old port.
+  Replay those before you rename.</li>
 </ul>
-<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
+<h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../graph/">Graph (DAG) execution</a>: nodes, links and ports</li>
-<li><a href="../pipeline-file/">Pipeline file</a>: the pipeline's <code>graph</code>, <code>parameters</code> and settings</li>
-<li><a href="../flogo3/">Data pipelines in Flogo 3 apps</a>: the app a subpipeline belongs to, its libraries</li>
-<li><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise">Examples ENT-05 and ENT-06</a>: an order hub's day close in subpipelines
-    (one from a library, nested, shared by two pipelines), and invoice matching with one
-    subpipeline run twice and another of three inputs</li>
-<li><a href="../studio/">Studio (VS Code)</a>: the canvas</li>
+<li><a href="../graph/">Graph execution</a>: nodes, links and ports</li>
+<li><a href="../pipeline-file/">The pipeline file</a>: the pipeline's <code>graph</code>, <code>parameters</code> and settings</li>
+<li><a href="../guides/mapper/">Map data in Flogo's mapper</a></li>
+<li><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/05-order-hub-subpipelines/README.md" title="In the project's repository: you need access to open it">ENT-05</a>: an order hub's day close in
+  subpipelines, one from a library, nested and shared by two pipelines</li>
+<li><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/examples/enterprise/06-invoice-matching/README.md" title="In the project's repository: you need access to open it">ENT-06</a>: invoice matching, with one subpipeline run
+  twice and another of three inputs</li>
 </ul>
 
 
@@ -5576,6 +5585,9 @@ or take it out.</p>
 
 
 
+
+  
+  
 
 
 
@@ -5607,7 +5619,7 @@ or take it out.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../graph/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Graph (DAG) execution">
+          <a href="../guides/mapper/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Map data in Flogo's mapper">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -5617,20 +5629,20 @@ or take it out.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Graph (DAG) execution
+                Map data in Flogo's mapper
               </div>
             </div>
           </a>
         
         
           
-          <a href="../sources/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview">
+          <a href="../guides/connections-and-secrets/" class="md-footer__link md-footer__link--next" aria-label="Next: Connections, properties &amp; secrets">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Overview
+                Connections, properties &amp; secrets
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5665,7 +5677,7 @@ or take it out.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5684,7 +5696,7 @@ or take it out.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

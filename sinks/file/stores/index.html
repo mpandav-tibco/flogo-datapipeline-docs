@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="How the file sink writes objects to a folder, Amazon S3, Google Cloud Storage, Azure Data Lake or an SFTP server, with key macros, partitions, rolls and a durable spool.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2166,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2194,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2281,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2611,22 +2678,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2706,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3126,20 +3188,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3157,8 +3216,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3244,12 +3303,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3267,8 +3324,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3493,6 +3550,17 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#set-it-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set it up
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#common-configuration" class="md-nav__link">
@@ -3811,7 +3879,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3945,71 +4013,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -4020,27 +4033,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -4051,12 +4065,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4342,6 +4356,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4369,19 +4685,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4392,12 +4706,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4417,7 +4731,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4557,7 +4871,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4585,7 +4899,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4662,465 +4976,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5163,11 +5018,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5205,17 +5086,74 @@
 
 
 <h1 id="stores-of-the-file-sink--dir-s3-gcs-adls-sftp">Stores of the file sink — <code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code><a class="headerlink" href="#stores-of-the-file-sink--dir-s3-gcs-adls-sftp" title="Permanent link">¶</a></h1>
-<p>Writes batches to cloud storage (Amazon S3 and S3-compatible stores, Google Cloud Storage,
-Azure ADLS Gen2, SFTP servers). Its <code>format</code> encodes each object; a <strong>key template</strong> decides
-object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Implemented in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/sink/objstore/sink.go"><code>sink/objstore/sink.go</code></a> over the
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/objstore"><code>objstore/</code></a> provider abstraction; the file sink's stores <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>
-(each the type of the <a href="../../../connections/">connection</a> the stage binds) and <code>dir</code> (a local directory).</p>
-<ul>
-<li><strong>Writes:</strong> objects encoded by its <code>format</code> — <code>csv</code>, <code>tsv</code>, <code>jsonlines</code>, <code>parquet</code> or <code>avro</code></li>
-<li><strong>Single / partitioned / rolling</strong> — selected by the key template + roll keys (below)</li>
-</ul>
-<p><em>In the Studio: <strong>File</strong> under <strong>Sinks</strong>; dropped on the canvas, it asks where the files go — <strong>Local folder</strong> for <code>dir</code>, a storage or SFTP connection of the workspace for the others.</em></p>
+<p>How the <a href="../">file sink</a> writes objects to a store: a local folder (<code>dir</code>), Amazon S3 or an
+S3-compatible store, Google Cloud Storage, Azure Data Lake Storage Gen2, or an SFTP server. A <strong>key
+template</strong> names each object, and decides its partitions and its rolls. The sink's <code>format</code> encodes
+each object: <code>csv</code>, <code>tsv</code>, <code>jsonlines</code>, <code>parquet</code> or <code>avro</code>.</p>
+<!-- shot: The File sink's Key template in the inspector: its tokens as pills, what the key resolves to under it, and the ƒx Build… builder open -->
+
+<h2 id="set-it-up">Set it up<a class="headerlink" href="#set-it-up" title="Permanent link">¶</a></h2>
+<ol>
+<li>Add a <strong>File</strong> sink (see <a href="../#add-it">File sink</a>), and pick the app's storage or SFTP
+   connection when it asks where the files go. For a local folder, pick <strong>Local folder</strong>.</li>
+<li>In the inspector's <strong>Config</strong> tab, set the <strong>Key template</strong>: <code>orders/{YYYY}/{MM}/{DD}/part-{uuid}.parquet</code>.
+   <strong>ƒx Build…</strong> builds it from the date, the run, its parameters and the rows' fields, and shows
+   what it resolves to.</li>
+<li>For a source that never ends, roll the objects: under <strong>＋ More options</strong>, add <strong>Roll at bytes</strong>
+   or <strong>Roll after seconds</strong>. A rolled object is uploaded at every checkpoint.</li>
+<li>Click <strong>▷ Run</strong>. Then <strong>▤ See what was written</strong> in the inspector reads back the objects the key
+   names.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#common-configuration">Common configuration</a></td>
+<td>The connection, the key, the format, rolls, uploads, the spool</td>
+</tr>
+<tr>
+<td><a href="#s3-keys">S3</a>, <a href="#gcs-keys">GCS</a>, <a href="#adls-keys">ADLS</a>, <a href="#sftp-keys">SFTP</a> keys</td>
+<td>What each store's connection gives</td>
+</tr>
+<tr>
+<td><a href="#key-template-macros">Key template macros</a></td>
+<td>Dates, uuids, the run's id and parameters</td>
+</tr>
+<tr>
+<td><a href="#single-vs-partitioned-vs-rolling">Single vs partitioned vs rolling</a></td>
+<td>One object, one for each value, or rolled objects</td>
+</tr>
+<tr>
+<td><a href="#a-run-of-no-row">A run of no row</a></td>
+<td>What a run that writes nothing leaves</td>
+</tr>
+<tr>
+<td><a href="#durability-with-checkpoints-rolling">Durability with checkpoints</a></td>
+<td>When rows are in the store</td>
+</tr>
+<tr>
+<td><a href="#uploaded-while-written">Uploaded while written</a> · <a href="#temporary-files">Temporary files</a> · <a href="#stalled-uploads">Stalled uploads</a></td>
+<td>How an object travels</td>
+</tr>
+<tr>
+<td><a href="#durable-spool-rolling">Durable spool</a></td>
+<td>Ride out a store outage on local disk</td>
+</tr>
+<tr>
+<td><a href="#compressed-objects">Compressed objects</a></td>
+<td>gzip and zstd objects</td>
+</tr>
+<tr>
+<td><a href="#signing-in-s3">Signing in (S3)</a> · <a href="#signing-in-adls">Signing in (ADLS)</a></td>
+<td>Every way to sign in</td>
+</tr>
+</tbody>
+</table>
 <h2 id="common-configuration">Common configuration<a class="headerlink" href="#common-configuration" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5233,49 +5171,49 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅ (not <code>dir</code>)</td>
-<td>The <a href="../../../connections/">connection</a> to write through, by name: an S3, GCS, ADLS or SFTP one — its type is the sink's <code>store</code>, which it may then leave out. It gives the store's settings below — where it is and how it signs in (<a href="../../../connections/#what-each-connection-gives-a-stage">What each connection gives a stage</a>).</td>
+<td>The app's <a href="../../../connections/#bind-on-a-stage">connection</a> to write through, by its file: <code>conn://lake.fgconn</code>. An S3, GCS, ADLS or SFTP one: its type is the sink's <code>store</code>, which the sink may then leave out. It gives the store's settings below: where it is and how it signs in.</td>
 </tr>
 <tr>
 <td><code>key</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>Destination object-key template (macros below).</td>
+<td>The object-key template: <a href="#key-template-macros">macros</a> below.</td>
 </tr>
 <tr>
 <td><code>format</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>The file sink's format, each object written in it. Its settings (e.g. <code>compression</code>) are handed to the writer of each object — those only: none of the sink's own nor of its store (where it is, how it signs in, its credentials least) reaches them, so neither its errors nor its logs.</td>
+<td>The file sink's format, each object written in it. Its settings, such as <code>compression</code>, are handed to the writer of each object, and those only. None of the sink's own or its store's (where it is, how it signs in, its credentials least) reaches them, so neither its errors nor its logs.</td>
 </tr>
 <tr>
 <td><code>compression</code> / <code>rowGroupSize</code> / <code>recordName</code> / <code>delimiter</code> / <code>writeHeader</code></td>
 <td>string / int / string / string / bool</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>Settings of the format, handed to the writer of each object, with the defaults of its page: parquet <code>compression</code>, <code>rowGroupSize</code>; avro <code>compression</code>, <code>recordName</code>; csv/tsv <code>delimiter</code>, <code>writeHeader</code>; csv/tsv/jsonlines <code>compression</code> — <code>gzip</code> or <code>zstd</code> compress each object whole (see <a href="#compressed-objects">Compressed objects</a>).</td>
+<td>The format's settings, handed to the writer of each object, with the defaults of its page: Parquet <code>compression</code>, <code>rowGroupSize</code>; Avro <code>compression</code>, <code>recordName</code>; CSV and TSV <code>delimiter</code>, <code>writeHeader</code>; CSV, TSV and JSON Lines <code>compression</code>. <code>gzip</code> or <code>zstd</code> compress each object whole: see <a href="#compressed-objects">Compressed objects</a>.</td>
 </tr>
 <tr>
 <td><code>rollMaxBytes</code></td>
 <td>int</td>
 <td><code>0</code></td>
 <td style="text-align: center;">—</td>
-<td>Roll (close + upload) the object at this size. <code>0</code> = no size roll. A Parquet object's size is told without ending its row group in progress — its rows at the bytes per row written so far — so its row groups keep <code>rowGroupSize</code> rows (but an object's last, which the roll ends, and the run's first batch, written to learn its size: once a run for each partition key, whatever the checkpoints). A compressed CSV or JSON Lines object's size is the bytes compressed so far: up to a compression block of its rows (about 64 KiB for gzip, 128 KiB for zstd) is still in the compressor, so it rolls up to that block's compressed size later.</td>
+<td>Roll (close and upload) the object at this size. <code>0</code>: no size roll. A Parquet object's size is told without ending its row group in progress, from the bytes per row written so far. So its row groups keep <code>rowGroupSize</code> rows, but for an object's last, which the roll ends, and the run's first batch, written to learn its size: once a run for each partition key. A compressed CSV or JSON Lines object's size is the bytes compressed so far. Up to a compression block of its rows (about 64 KiB for gzip, 128 KiB for zstd) is still in the compressor, so it rolls up to that block's compressed size later.</td>
 </tr>
 <tr>
 <td><code>rollMaxSeconds</code></td>
 <td>int</td>
 <td><code>0</code></td>
 <td style="text-align: center;">—</td>
-<td>Roll the object at this age (seconds). <code>0</code> = no time roll.</td>
+<td>Roll the object at this age, in seconds. <code>0</code>: no time roll.</td>
 </tr>
 <tr>
 <td><code>uploadPartSizeMB</code></td>
 <td>int</td>
 <td><code>5</code></td>
 <td style="text-align: center;">—</td>
-<td>S3: an object is uploaded from its temp file in parts of about this many MiB, read from the file as they are sent (none held in memory), as even as can be (at least 5, the least S3 allows; an object of one part is a single PUT). Over a slow or uneven link smaller parts send faster — the slowest connection holds back only a part: 207 MiB went in parts of 5 MiB at 8.6 MiB/s, of 14 MiB at 7.4 — and larger parts take fewer requests.</td>
+<td>S3: an object is uploaded from its temporary file in parts of about this many MiB, read from the file as they are sent, none held in memory. The parts are as even as can be, at least 5 MiB, the least S3 allows. An object of one part is a single PUT. Over a slow or uneven link smaller parts send faster, as the slowest connection holds back only a part: 207 MiB went at 8.6 MiB/s in parts of 5 MiB, at 7.4 in parts of 14. Larger parts take fewer requests.</td>
 </tr>
 <tr>
 <td><code>uploadConcurrency</code></td>
@@ -5289,42 +5227,42 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>bool</td>
 <td><code>true</code></td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks: a <code>&lt;key&gt;.manifest.json</code> sidecar for each rolled object (record count, bytes, open and close times), for auditing; a <a href="../../../sources/file/stores/">file source listing the store</a> skips them. <code>false</code> = none: one PUT for an object instead of two — half the requests of small objects.</td>
+<td>Rolling sinks: a <code>&lt;key&gt;.manifest.json</code> sidecar for each rolled object (record count, bytes, open and close times), for auditing. A <a href="../../../sources/file/stores/">file source listing the store</a> skips them. <code>false</code>: none, so one PUT for an object instead of two: half the requests of small objects.</td>
 </tr>
 <tr>
 <td><code>backgroundUploads</code></td>
 <td>int</td>
 <td><code>4</code></td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks without a spool: objects uploaded in the background at once — a rolled object is closed, uploaded and its manifest written while the next ones are written, instead of the write waiting for its upload (a partitioned sink's keys share them; the <a href="#durable-spool-rolling">spool</a> uploads 4 at once too). A flush (a checkpoint) and <code>Close</code> still wait for every upload. Over a slow link more uploads at once send faster — to S3 from a laptop, 100 objects of 2 MiB took 88 s instead of 315, four of 64 MiB 30 s instead of 50. Each holds its temp file until uploaded (so up to this many objects of <code>rollMaxBytes</code> on local disk), and objects may land out of their <code>{seq}</code> order. <code>0</code> = upload each object as it rolls, before the write returns.</td>
+<td>Rolling sinks without a spool: objects uploaded in the background at once. A rolled object is closed and uploaded, with its manifest, while the next ones are written. The keys of a partitioned sink share them, and the <a href="#durable-spool-rolling">spool</a> uploads 4 at once too. A flush (a checkpoint) and the close still wait for every upload. Over a slow link, more uploads at once send faster: to S3 from a laptop, 100 objects of 2 MiB took 88 s instead of 315, and four of 64 MiB 30 s instead of 50. Each holds its temporary file until uploaded, so up to this many objects of <code>rollMaxBytes</code> are on local disk. Objects may land out of their <code>{seq}</code> order. <code>0</code>: upload each object as it rolls, before the write returns.</td>
 </tr>
 <tr>
 <td><code>spoolDir</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>Rolling sinks only: durable local spool directory (see <a href="#durable-spool-rolling">Durable spool</a>). Empty or <code>none</code> = no spool: upload synchronously at each flush (use <code>none</code> when the value comes from a property, because resolvers treat an empty value as unset).</td>
+<td>Rolling sinks only: a durable local spool directory (see <a href="#durable-spool-rolling">Durable spool</a>). Empty or <code>none</code>: no spool, so each flush uploads before it returns. Write <code>none</code> when the value comes from a property: an empty value counts as unset.</td>
 </tr>
 <tr>
 <td><code>spoolMaxBytes</code></td>
 <td>int</td>
 <td><code>5368709120</code></td>
 <td style="text-align: center;">—</td>
-<td>Spool capacity (bytes of sealed, not-yet-uploaded objects). When full, flushes fail (back-pressure) until uploads catch up.</td>
+<td>Spool capacity: bytes of sealed objects not uploaded yet. When it is full, flushes fail (back-pressure) until uploads catch up.</td>
 </tr>
 <tr>
 <td><code>spoolMinFreePercent</code></td>
 <td>int</td>
 <td><code>20</code></td>
 <td style="text-align: center;">—</td>
-<td>While uploads are failing (a backlog builds up), stop growing the spool when the filesystem has less free space than this percentage. Checked once per checkpoint. While uploads succeed, a low disk alone does not stop checkpoints, because sealed objects leave the disk within seconds. Flushes then fail (back-pressure) instead of driving the node into DiskPressure, where kubelet evicts pods (default thresholds: 10% nodefs, 15% imagefs). <code>0</code> disables the check. Linux/macOS.</td>
+<td>While uploads fail and a backlog builds up, stop growing the spool when the filesystem has less free space than this percentage. Checked once per checkpoint. While uploads succeed, a low disk alone does not stop checkpoints: sealed objects leave the disk within seconds. Flushes then fail (back-pressure) instead of driving the node into DiskPressure, where kubelet evicts pods (default thresholds: 10% nodefs, 15% imagefs). <code>0</code> turns the check off. Linux and macOS.</td>
 </tr>
 <tr>
 <td><code>spoolCloseWaitSeconds</code></td>
 <td>int</td>
 <td><code>10</code></td>
 <td style="text-align: center;">—</td>
-<td>On sink close, how long to wait for the spool to finish uploading. Whatever remains stays on disk and is uploaded by the next process.</td>
+<td>When the sink closes, how long to wait for the spool to finish uploading. What remains stays on disk, and the next process uploads it.</td>
 </tr>
 </tbody>
 </table>
@@ -5352,14 +5290,14 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td><code>us-east-1</code></td>
 <td style="text-align: center;">given by the connection</td>
-<td>AWS region. With <code>auth</code> set (a connection always sets it), empty is the environment's (<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>.</td>
+<td>AWS region. With <code>auth</code> set, which a connection always sets, empty is the environment's (<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>.</td>
 </tr>
 <tr>
 <td><code>endpoint</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Custom endpoint (MinIO, Ceph, StorageGRID, ECS, LocalStack — on premises too).</td>
+<td>Custom endpoint: MinIO, Ceph, StorageGRID, ECS, LocalStack, on premises too.</td>
 </tr>
 <tr>
 <td><code>forcePathStyle</code></td>
@@ -5373,7 +5311,7 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>A PEM file of the CA (or CAs) that signed an on-premises store's certificate, trusted besides the system's CAs; read again when it changes.</td>
+<td>A PEM file of the CAs that signed an on-premises store's certificate, trusted besides the system's CAs. Read again when it changes.</td>
 </tr>
 <tr>
 <td><code>tlsCertFile</code> / <code>tlsKeyFile</code></td>
@@ -5387,35 +5325,35 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">given by the connection</td>
-<td>The store's certificate is not checked — a test store only.</td>
+<td>The store's certificate is not checked: a test store only.</td>
 </tr>
 <tr>
 <td><code>checksums</code></td>
 <td>string</td>
 <td><code>when_required</code></td>
 <td style="text-align: center;">given by the connection</td>
-<td><code>when_required</code>: a checksum only where an operation needs one, which every S3-compatible store takes; <code>when_supported</code>: a CRC checksum on every upload and download that takes one (AWS S3, and the stores that support them).</td>
+<td><code>when_required</code>: a checksum only where an operation needs one, which every S3-compatible store takes. <code>when_supported</code>: a CRC checksum on every upload and download that takes one: AWS S3, and the stores that support them.</td>
 </tr>
 <tr>
 <td><code>auth</code></td>
 <td>string</td>
 <td>inferred</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How the store signs in: <code>default</code>, <code>keys</code>, <code>assumeRole</code>, <code>webIdentity</code>, <code>profile</code> or <code>anonymous</code> — see <a href="#signing-in-s3">Signing in</a>.</td>
+<td>How the store signs in: <code>default</code>, <code>keys</code>, <code>assumeRole</code>, <code>webIdentity</code>, <code>profile</code> or <code>anonymous</code>. See <a href="#signing-in-s3">Signing in</a>.</td>
 </tr>
 <tr>
 <td><code>accessKeyIdEnv</code> / <code>secretAccessKeyEnv</code> / <code>sessionTokenEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var names</strong> holding credentials.</td>
+<td>The names of the environment variables that hold the credentials.</td>
 </tr>
 <tr>
 <td><code>accessKeyId</code> / <code>secretAccessKey</code> / <code>sessionToken</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The credentials inline — a connection gives them this way, as <code>${ENV}</code> placeholders in a deploy copy.</td>
+<td>The credentials themselves. The connection gives them so: encrypted in the connection, or from a password app property.</td>
 </tr>
 <tr>
 <td><code>roleArn</code></td>
@@ -5443,14 +5381,14 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>number</td>
 <td>900</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How long the role's credentials last, 900–43200 seconds; they are renewed before they expire.</td>
+<td>How long the role's credentials last, 900–43200 seconds. They are renewed before they expire.</td>
 </tr>
 <tr>
 <td><code>webIdentityTokenFile</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The file holding the OIDC token the role trusts (<code>webIdentity</code>).</td>
+<td>The file that holds the OIDC token the role trusts (<code>webIdentity</code>).</td>
 </tr>
 <tr>
 <td><code>profile</code></td>
@@ -5492,14 +5430,14 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding the path to the service-account JSON. Naming <code>GOOGLE_APPLICATION_CREDENTIALS</code> itself (the Studio's default) leaves its file to Application Default Credentials, which take any kind they know. Without it (or <code>credentialsJson</code>), Application Default Credentials (Workload Identity, <code>gcloud auth</code>, any kind of credentials in <code>GOOGLE_APPLICATION_CREDENTIALS</code>).</td>
+<td>The name of the environment variable that holds the path to the service-account JSON. Naming <code>GOOGLE_APPLICATION_CREDENTIALS</code> itself leaves its file to Application Default Credentials, which take any kind they know. Without it or <code>credentialsJson</code>: Application Default Credentials (Workload Identity, <code>gcloud auth</code>, any kind of credentials in <code>GOOGLE_APPLICATION_CREDENTIALS</code>).</td>
 </tr>
 <tr>
 <td><code>credentialsJson</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service-account JSON inline — a connection gives it this way. Either option takes a service-account key only: other kinds of credentials (an external account's, a user's) are refused — they are Application Default Credentials' (in <code>GOOGLE_APPLICATION_CREDENTIALS</code>, named in <code>credentialsFileEnv</code> or not).</td>
+<td>The service-account JSON itself: the connection gives it so. Either setting takes a service-account key only. Other kinds of credentials, an external account's or a user's, are refused: they are Application Default Credentials' (in <code>GOOGLE_APPLICATION_CREDENTIALS</code>, named in <code>credentialsFileEnv</code> or not).</td>
 </tr>
 <tr>
 <td><code>endpoint</code></td>
@@ -5510,6 +5448,7 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 </tr>
 </tbody>
 </table>
+<p>GCS reads the variable first, then the JSON itself, then the cloud's default credentials.</p>
 <h3 id="adls-keys">ADLS keys<a class="headerlink" href="#adls-keys" title="Permanent link">¶</a></h3>
 <table>
 <thead>
@@ -5541,42 +5480,42 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>inferred</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How it signs in (<a href="#signing-in-adls">Signing in (ADLS)</a>): <code>default</code> (the Azure default credentials: workload identity, a managed identity, the environment, the Azure CLI), <code>workloadIdentity</code>, <code>managedIdentity</code>, <code>clientSecret</code>, <code>clientCertificate</code>, <code>sas</code>, <code>accountKey</code>, <code>cli</code> or <code>anonymous</code>. Unset: as the settings say — a SAS token or account key, else the default credentials.</td>
+<td>How it signs in (<a href="#signing-in-adls">Signing in (ADLS)</a>): <code>default</code> (the Azure default credentials: workload identity, a managed identity, the environment, the Azure CLI), <code>workloadIdentity</code>, <code>managedIdentity</code>, <code>clientSecret</code>, <code>clientCertificate</code>, <code>sas</code>, <code>accountKey</code>, <code>cli</code> or <code>anonymous</code>. Unset: as the settings say, a SAS token or an account key, else the default credentials.</td>
 </tr>
 <tr>
 <td><code>sasTokenEnv</code> / <code>accountKeyEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var names</strong> holding the SAS token / account key.</td>
+<td>The names of the environment variables that hold the SAS token and the account key.</td>
 </tr>
 <tr>
 <td><code>sasToken</code> / <code>accountKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The SAS token or account key inline — a connection gives them this way (a SAS token without a <code>sig=</code> signature is used as an account key).</td>
+<td>The SAS token or the account key itself: the connection gives them so. A SAS token without a <code>sig=</code> signature is used as an account key.</td>
 </tr>
 <tr>
 <td><code>tenantId</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's Microsoft Entra tenant; <code>workloadIdentity</code>: empty takes <code>AZURE_TENANT_ID</code>.</td>
+<td>The service principal's Microsoft Entra tenant. <code>workloadIdentity</code>: empty takes <code>AZURE_TENANT_ID</code>.</td>
 </tr>
 <tr>
 <td><code>clientId</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's application ID; <code>managedIdentity</code>: a user-assigned identity's client ID (empty: the system-assigned one); <code>workloadIdentity</code>: empty takes <code>AZURE_CLIENT_ID</code>.</td>
+<td>The service principal's application ID. <code>managedIdentity</code>: a user-assigned identity's client ID, empty for the system-assigned one. <code>workloadIdentity</code>: empty takes <code>AZURE_CLIENT_ID</code>.</td>
 </tr>
 <tr>
 <td><code>clientSecret</code> / <code>clientSecretEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The service principal's client secret, inline (usually <code>${ENV}</code>) or the <strong>env var name</strong> holding it.</td>
+<td>The service principal's client secret itself, or the name of the environment variable that holds it.</td>
 </tr>
 <tr>
 <td><code>clientCertificatePath</code></td>
@@ -5590,7 +5529,7 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The certificate's password, inline or the <strong>env var name</strong> holding it.</td>
+<td>The certificate's password itself, or the name of the environment variable that holds it.</td>
 </tr>
 <tr>
 <td><code>federatedTokenFile</code></td>
@@ -5609,8 +5548,7 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 </tbody>
 </table>
 <h3 id="sftp-keys">SFTP keys<a class="headerlink" href="#sftp-keys" title="Permanent link">¶</a></h3>
-<p>An SFTP server is read and written like a bucket: object keys are paths under
-<code>basePath</code>. Implemented in <a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/objstore/sftp/store.go"><code>objstore/sftp</code></a>.</p>
+<p>An SFTP server is read and written like a bucket: object keys are paths under <code>basePath</code>.</p>
 <table>
 <thead>
 <tr>
@@ -5648,49 +5586,49 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding the password (or the password inline, for Studio/dev).</td>
+<td>The name of the environment variable that holds the password, or the password itself.</td>
 </tr>
 <tr>
 <td><code>privateKeyEnv</code> / <code>privateKeyPath</code> / <code>privateKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>PEM private key from an env var, a file, or inline. A key whose line breaks were lost (pasted on one line, or <code>\n</code> in an env var) is accepted.</td>
+<td>The PEM private key: from an environment variable, from a file, or itself. A key whose line breaks were lost is accepted: pasted on one line, or with <code>\n</code> in a variable.</td>
 </tr>
 <tr>
 <td><code>passphraseEnv</code> / <code>passphrase</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The passphrase of an encrypted private key: an env var name, or inline.</td>
+<td>The passphrase of an encrypted private key: an environment variable's name, or itself.</td>
 </tr>
 <tr>
 <td><code>basePath</code></td>
 <td>string</td>
 <td>login dir</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Remote directory keys are relative to, e.g. <code>/outbound</code> (<code>/</code> is the server's root; a symlinked directory is followed).</td>
+<td>The remote directory keys are relative to, e.g. <code>/outbound</code>. <code>/</code> is the server's root. A symlinked directory is followed.</td>
 </tr>
 <tr>
 <td><code>hostKey</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Expected host key fingerprint(s), <code>SHA256:…</code>, comma-separated (<code>ssh-keyscan host \| ssh-keygen -lf -</code>). Any one of the server's keys is enough: when the key negotiated first is another type, the handshake is retried with the remaining key types.</td>
+<td>Expected host key fingerprints, <code>SHA256:…</code>, comma-separated (<code>ssh-keyscan host \| ssh-keygen -lf -</code>). Any one of the server's keys is enough: when the key negotiated first is of another type, the handshake is tried again with the other key types.</td>
 </tr>
 <tr>
 <td><code>knownHostsPath</code></td>
 <td>string</td>
 <td><code>~/.ssh/known_hosts</code></td>
 <td style="text-align: center;">one check</td>
-<td><code>known_hosts</code> file to verify the server against.</td>
+<td>The <code>known_hosts</code> file to verify the server against.</td>
 </tr>
 <tr>
 <td><code>insecureIgnoreHostKey</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Skip host verification — testing only.</td>
+<td>Skip host verification: testing only.</td>
 </tr>
 <tr>
 <td><code>timeoutMs</code></td>
@@ -5701,25 +5639,27 @@ object naming, <strong>partitioning</strong>, and <strong>rolling</strong>. Impl
 </tr>
 </tbody>
 </table>
-<p>The server's identity is always verified: set <code>hostKey</code> or <code>knownHostsPath</code> (or
-have the host in <code>~/.ssh/known_hosts</code>); an unknown or changed key is refused, naming the
-key the server presented (<code>host key SHA256:… (ssh-ed25519) is not in ~/.ssh/known_hosts</code>),
-which a connection's Test offers to pin (<a href="../../../connections/#sftp-the-servers-key">SFTP: the server's key</a>). A
-dropped connection is re-established once per call. The connection is probed with an SSH
-keepalive every 15 seconds and closed when the server answers none for 30 (fixed
-durations) — a server that hung, or a connection a NAT or a firewall dropped: the requests
-waiting on it fail as on a lost connection, a transient error. <code>timeoutMs</code> bounds the
-connection, the SSH handshake and the start of the SFTP session. Files are written to a
-hidden temporary name and renamed into place when complete, so a reader never sees a
-partial file and listings skip in-progress uploads.</p>
+<ul>
+<li><strong>The server's identity is always verified.</strong> Set <code>hostKey</code> or <code>knownHostsPath</code>, or have the host
+  in <code>~/.ssh/known_hosts</code>. An unknown or changed key is refused, naming the key the server
+  presented: <code>host key SHA256:… (ssh-ed25519) is not in ~/.ssh/known_hosts</code>. To pin it, put that
+  fingerprint in the connection's <strong>Host key fingerprint</strong>, in Flogo's connection editor.</li>
+<li><strong>A dropped connection</strong> is set up again once for each call.</li>
+<li><strong>A hung server.</strong> The connection is probed with an SSH keepalive every 15 seconds, and closed
+  when the server answers none for 30. Both durations are fixed. That catches a server that hung,
+  or a connection a NAT or a firewall dropped. The requests waiting on it fail as on a lost
+  connection: a transient error.</li>
+<li><code>timeoutMs</code> bounds the connection, the SSH handshake and the start of the SFTP session.</li>
+<li><strong>No partial file.</strong> Files are written to a hidden temporary name, and renamed into place when
+  complete. So a reader never sees a partial file, and listings skip uploads in progress.</li>
+</ul>
 <blockquote>
-<p>Inline credential keys (<code>accessKeyId</code>, <code>secretAccessKey</code>, <code>credentialsJson</code>, <code>sasToken</code>,
-<code>accountKey</code>, <code>clientSecret</code>) also exist for Studio/dev, but production should use the
-<code>*Env</code> forms or an identity — the cloud's default chain, IRSA, workload identity, a
-managed identity. See <a href="../../../security/">Security</a>.</p>
+<p>Prefer an identity where the app runs: the cloud's default credentials, IRSA, workload identity,
+a managed identity. There is no key to keep. Otherwise the connection holds the credentials,
+encrypted or in a password app property. See <a href="../../../security/">Security</a>.</p>
 </blockquote>
 <h2 id="key-template-macros">Key template macros<a class="headerlink" href="#key-template-macros" title="Permanent link">¶</a></h2>
-<p>Expanded once at sink creation (UTC):</p>
+<p>Expanded once, when the sink is created (UTC):</p>
 <table>
 <thead>
 <tr>
@@ -5761,12 +5701,15 @@ managed identity. See <a href="../../../security/">Security</a>.</p>
 </tr>
 </tbody>
 </table>
-<p>Studio <code>${date}</code>, <code>${year}</code>, <code>${month}</code>, <code>${day}</code>, <code>${ts}</code>, <code>${uuid}</code>, <code>${runId}</code> are also
-accepted; <code>${runId}</code> is the same random id as <code>{uuid}</code>, not the run's id (and <code>{runId}</code>,
-without the <code>$</code>, is a record-field placeholder). <code>{seq}</code> is the roll counter
-(auto-inserted before the extension if absent when rolling).</p>
-<p>The run's own macros name its object by what the run was given — an SAP IDoc's number, the
-table it asks for:</p>
+<ul>
+<li><code>${date}</code>, <code>${year}</code>, <code>${month}</code>, <code>${day}</code>, <code>${ts}</code>, <code>${uuid}</code> and <code>${runId}</code> are taken too.
+  <code>${runId}</code> is the same random id as <code>{uuid}</code>, not the run's id. <code>{runId}</code>, without the <code>$</code>, is a
+  record-field placeholder.</li>
+<li><code>{seq}</code> is the roll counter. When the sink rolls and the key has none, it goes before the
+  extension.</li>
+</ul>
+<p>The run's own macros name its object by what the run was given: an SAP IDoc's number, the table it
+asks for.</p>
 <table>
 <thead>
 <tr>
@@ -5777,231 +5720,304 @@ table it asks for:</p>
 <tbody>
 <tr>
 <td><code>${run.id}</code></td>
-<td>the run's id: the <code>runId</code> the <a href="../../../rest-api/#a-runs-id">REST API</a> or a trigger gave it, else the id the engine drew</td>
+<td>The run's id: the <code>runId</code> the <a href="../../../rest-api/">REST API</a> or a trigger gave it, else the id the engine drew</td>
 </tr>
 <tr>
 <td><code>${params.NAME}</code></td>
-<td>the run's parameter <code>NAME</code> — the REST API's <code>params</code>, a trigger's — as text (a number as JSON writes it); <code>NAME</code> is letters, digits and <code>_</code></td>
+<td>The run parameter <code>NAME</code>, as text, a number as JSON writes it: a pipeline input a handler maps, or the REST API's <code>params</code>. <code>NAME</code> is letters, digits and <code>_</code>.</td>
 </tr>
 </tbody>
 </table>
-<p><code>sap/TCURR/{YYYY}{MM}{DD}/${run.id}.parquet</code>, run with <code>{"runId":
-"idoc-0000000000004711"}</code>, writes <code>sap/TCURR/20261124/idoc-0000000000004711.parquet</code>.
-Each value is made safe as a record field's is (<code>/</code>, <code>\</code>, <code>..</code> → <code>_</code>): a value cannot add a
-folder to the key, nor leave it. A run whose key names a parameter it was not given, or given
-empty or null (a jdbc source binds NULL, not the default), fails as its sink opens, writing
-nothing — its object would be named by none of the run's values —, and <code>${run.}</code> but <code>${run.id}</code>, or a <code>${params.}</code> of no parameter's name, is
-refused when the pipeline loads. The names hold a dot, which no environment variable's
-<code>${NAME}</code> has: they are never read from the environment.</p>
-<p>A key named by the run's id makes a retried run idempotent: asked for again under the same
-<code>runId</code> — a caller that lost the answer to its request, an orchestrator retrying a failed
-run — it writes the same object again, replacing the first attempt's, instead of a second
-object beside it (with <code>{uuid}</code> or <code>{ts}</code> each attempt writes one of its own).</p>
-<p>In the Studio a key's tokens show as pills, with what the key resolves to under it, and
-<strong>ƒx Build…</strong> builds one from these macros, the run's parameters, the rows' fields and app
-properties — checking it as the engine reads it (the cases in
-<code>sink/objstore/testdata/key_template_vectors.json</code> hold both to it) and listing the objects
-it already names in the store.</p>
-<h2 id="single-vs-partitioned-vs-rolling">Single vs partitioned vs rolling<a class="headerlink" href="#single-vs-partitioned-vs-rolling" title="Permanent link">¶</a></h2>
+<p><code>sap/TCURR/{YYYY}{MM}{DD}/${run.id}.parquet</code>, run with <code>{"runId": "idoc-0000000000004711"}</code>, writes
+<code>sap/TCURR/20261124/idoc-0000000000004711.parquet</code>.</p>
 <ul>
-<li><strong>Single object</strong> — key has only date/uuid macros: <code>data/{YYYY}/{MM}/{DD}/part.parquet</code>.
-    It is sent to the store while it is written, and published when the sink closes
-    (<a href="#uploaded-while-written">Uploaded while written</a>).</li>
-<li><strong>Partitioned</strong> — key contains a <strong>record-field placeholder</strong> (any column name, e.g.
-    <code>{namespace}</code>): a child object is written per distinct value. Empty values → <code>_unknown</code>;
-    values are sanitized (<code>/</code>, <code>\</code>, <code>..</code> → <code>_</code>). A date field names its partition as a date
-    (<code>2024-01-31</code>), a timestamp in RFC 3339 (<code>2024-01-31T09:30:00Z</code>).</li>
-<li><strong>Rolling</strong> — <code>rollMaxBytes &gt; 0</code> or <code>rollMaxSeconds &gt; 0</code>: objects close and upload when
-    they hit the size or age limit; a <code>{seq}</code> counter increments per roll (when the key has no
-    <code>{uuid}</code>, <code>{seq}</code> also carries a per-sink token — a UUID's 32 hex digits, drawn again for
-    each partition at every checkpoint — so restarts and recreated partitions never
-    overwrite earlier objects, e.g. <code>part-6f1c…e2a4-0000.ndjson</code>). Each rolled object
-    gets a <code>&lt;key&gt;.manifest.json</code> sidecar (<code>record_count</code>, <code>bytes</code>, <code>opened_at</code>, <code>closed_at</code>),
-    unless <code>manifest</code> is <code>false</code>. Without a spool, a rolling sink uploads all its objects and
-    manifests with one store — one client — (a partitioned sink, all its keys'), not a store
-    for each; with one, its upload workers have one each.</li>
+<li>Each value is made safe as a record field's is: <code>/</code>, <code>\</code> and <code>..</code> become <code>_</code>. So a value cannot
+  add a folder to the key, nor leave it.</li>
+<li>A run whose key names a parameter it was not given, or given empty or null, fails as its sink
+  opens, and writes nothing: its object would be named by none of the run's values. A JDBC source
+  binds NULL, not the default.</li>
+<li><code>${run.}</code> but <code>${run.id}</code>, or a <code>${params.}</code> of no parameter's name, is refused when the pipeline
+  loads.</li>
+<li>The names hold a dot, which no environment variable's <code>${NAME}</code> has: they are never read from the
+  environment.</li>
+</ul>
+<p>A key named by the run's id makes a retried run idempotent. Asked for again under the same <code>runId</code>,
+it writes the same object again, replacing the first attempt's instead of adding a second. That
+happens when a caller lost the answer to its request, or an orchestrator retries a failed run.
+With <code>{uuid}</code> or <code>{ts}</code>, each attempt writes an object of its own.</p>
+<p>In the Studio, a key's tokens show as pills, with what the key resolves to under it. <strong>ƒx Build…</strong>
+builds one from these macros, the run's parameters, the rows' fields and app properties. It checks
+the key as the engine reads it, and lists the objects it already names in the store, writing
+nothing. A key bound to an app property takes the property's value, one for each of the app's
+profiles: <strong>ƒx Build…</strong> edits the default profile's.</p>
+<h2 id="single-vs-partitioned-vs-rolling">Single vs partitioned vs rolling<a class="headerlink" href="#single-vs-partitioned-vs-rolling" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Its key</th>
+<th>What it writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Single object</strong></td>
+<td>Date and uuid macros only: <code>data/{YYYY}/{MM}/{DD}/part.parquet</code></td>
+<td>One object, sent to the store while it is written, and published when the sink closes (<a href="#uploaded-while-written">Uploaded while written</a>)</td>
+</tr>
+<tr>
+<td><strong>Partitioned</strong></td>
+<td>A <strong>record-field placeholder</strong>, any column name: <code>{namespace}</code></td>
+<td>A child object for each distinct value. An empty value is <code>_unknown</code>. Values are made safe: <code>/</code>, <code>\</code> and <code>..</code> become <code>_</code>. A date field names its partition as a date (<code>2024-01-31</code>), a timestamp in RFC 3339 (<code>2024-01-31T09:30:00Z</code>).</td>
+</tr>
+<tr>
+<td><strong>Rolling</strong></td>
+<td>Any, with <code>rollMaxBytes &gt; 0</code> or <code>rollMaxSeconds &gt; 0</code></td>
+<td>Objects that close and upload when they reach the size or the age, a <code>{seq}</code> counter going up with each roll</td>
+</tr>
+</tbody>
+</table>
+<p>A rolling sink's objects:</p>
+<ul>
+<li><strong>Never overwrite earlier ones.</strong> When the key has no <code>{uuid}</code>, <code>{seq}</code> also carries a token of
+  the sink's: a UUID's 32 hex digits, drawn again for each partition at every checkpoint. So
+  restarts and recreated partitions never overwrite earlier objects: <code>part-6f1c…e2a4-0000.ndjson</code>.</li>
+<li><strong>Have a manifest.</strong> Each rolled object gets a <code>&lt;key&gt;.manifest.json</code> sidecar (<code>record_count</code>,
+  <code>bytes</code>, <code>opened_at</code>, <code>closed_at</code>), unless <code>manifest</code> is <code>false</code>.</li>
+<li><strong>Share one client.</strong> Without a spool, a rolling sink uploads all its objects and manifests with
+  one store, one client: a partitioned sink, all its keys'. With a spool, its upload workers have
+  one each.</li>
 </ul>
 <h3 id="a-run-of-no-row">A run of no row<a class="headerlink" href="#a-run-of-no-row" title="Permanent link">¶</a></h3>
-<p>An object is made once a row is written to it. A run, a
-<a href="../../../rest-api/#replaying-rows-from-a-stage">replay</a> or a roll period that writes none —
-no row came, or the format refused each one, which the engine dead-letters (a replay of a
-row the sink refuses again) — makes no object when the object is named for this run or by
-its rows, in every format and store, and deletes none:</p>
+<p>An object is made once a row is written to it. A run, a <a href="../../../rest-api/">replay</a> or a roll period
+that writes none makes no object when the object is named for this run or by its rows. That is so
+in every format and store, and it deletes none. Either no row came, or the format refused each one,
+which the engine dead-letters: a replay of a row the sink refuses again. It holds for:</p>
 <ul>
-<li><strong>a key with a per-run macro</strong> — <code>{uuid}</code>, <code>${uuid}</code>, <code>${runId}</code>, <code>{ts}</code>, <code>${ts}</code>, <code>{ss}</code>,
-    <code>${run.id}</code> or a <code>${params.NAME}</code>, those that differ from one run to the next: no earlier
-    object is at a key of the run's own — a run asked for again under its id, or with the same
-    parameters, that reads no row leaves the object an earlier attempt wrote there;</li>
-<li><strong>a rolled object</strong>: a checkpoint, a roll or the close with no row since the last roll
-    rolls nothing — no object, no manifest, nothing sealed in the spool;</li>
-<li><strong>a <code>{column}</code> partition's object</strong>: a partition whose every row was refused is left as
-    one the run has no row for is — the object an earlier run wrote at its key stays.</li>
+<li><strong>a key with a per-run macro</strong>: <code>{uuid}</code>, <code>${uuid}</code>, <code>${runId}</code>, <code>{ts}</code>, <code>${ts}</code>, <code>{ss}</code>,
+  <code>${run.id}</code> or a <code>${params.NAME}</code>, those that differ from one run to the next. No earlier object
+  is at a key of the run's own. A run asked for again under its id, or with the same parameters,
+  that reads no row leaves the object an earlier attempt wrote there;</li>
+<li><strong>a rolled object</strong>: a checkpoint, a roll or the close with no row since the last roll rolls
+  nothing. No object, no manifest, nothing sealed in the spool;</li>
+<li><strong>a <code>{column}</code> partition's object</strong>: a partition whose every row was refused is left as one the
+  run has no row for is. The object an earlier run wrote at its key stays.</li>
 </ul>
-<p>Any other key names the same object every run, as a local file's <code>path</code> does, and the
-object is the whole output of the last run that completed: a run that completes with no row
-replaces it with its format's output of no row — an empty JSON Lines or CSV object (an
-empty stream, compressed), a template's report of none — which a job reading the key after
-each run finds; Parquet and Avro have none (the file needs a row's columns), so the object
-an earlier run left at the key is deleted, rather than let it pass for this run's, as a
-local file sink removes its file: the sink needs permission to delete there, and a delete
-refused fails the run. A run that never began (its plan failed to compile, a stage failed
-to open) leaves the key as it was.</p>
+<p>Any other key names the same object every run, as a local file's <code>path</code> does. The object is the
+whole output of the last run that completed:</p>
+<ul>
+<li>A run that completes with no row replaces it with its format's output of no row: an empty JSON
+  Lines or CSV object (an empty stream, compressed), a template's report of none. A job reading the
+  key after each run finds it.</li>
+<li>Parquet and Avro have none, as the file needs a row's columns. So the object an earlier run left
+  at the key is deleted, rather than let it pass for this run's, as a local file sink removes its
+  file. The sink needs permission to delete there, and a delete refused fails the run.</li>
+<li>A run that never began leaves the key as it was: its plan failed to compile, or a stage failed to
+  open.</li>
+</ul>
 <h3 id="durability-with-checkpoints-rolling">Durability with checkpoints (rolling)<a class="headerlink" href="#durability-with-checkpoints-rolling" title="Permanent link">¶</a></h3>
-<p>A rolling sink's <code>Flush</code> — which the engine calls at every checkpoint — uploads the open
-object(s) with their manifests. A checkpoint is therefore only taken once every row before
-it is <strong>in the object store</strong>, never just in the local temp file: a crashed or OOM-killed
-collector replays from the last checkpoint (duplicates possible, no loss). Consequences:</p>
+<p>A rolling sink's flush, which the engine calls at every checkpoint, uploads the open objects with
+their manifests. So a checkpoint is only taken once every row before it is <strong>in the object store</strong>,
+never just in the local temporary file. A collector that crashed or ran out of memory replays from
+the last checkpoint: duplicates are possible, no loss.</p>
 <ul>
-<li>The checkpoint interval is the delivery latency and the object cadence per partition
-    (<code>rollMaxBytes</code>/<code>rollMaxSeconds</code> still cap objects between checkpoints).</li>
-<li>An upload that fails is kept (temp file intact) and retried at the next flush; the
-    flush — and so the checkpoint — fails until it succeeds. Rows are never dead-lettered
-    because of an upload failure.</li>
-<li>Objects rolled between checkpoints upload in the background (<code>backgroundUploads</code>) while
-    the rows after them are written; the flush waits for those uploads too.</li>
-<li>Partitioned children are released after each flush, so per-key state (e.g. one per pod)
-    does not accumulate as keys churn.</li>
+<li>The checkpoint interval is the delivery latency, and the cadence of objects in each partition.
+  <code>rollMaxBytes</code> and <code>rollMaxSeconds</code> still cap objects between checkpoints.</li>
+<li>An upload that fails is kept, its temporary file intact, and tried again at the next flush. The
+  flush, and so the checkpoint, fails until it succeeds. Rows are never dead-lettered because of an
+  upload failure.</li>
+<li>Objects rolled between checkpoints upload in the background (<code>backgroundUploads</code>) while the rows
+  after them are written. The flush waits for those uploads too.</li>
+<li>Partitioned children are released after each flush. So the state of each key (one for each pod,
+  say) does not pile up as keys change.</li>
 </ul>
-<p>A non-rolling single object is published only at <code>Close</code>, when the run ends — sent while
-it is written, but no object a checkpoint could count until then —; with checkpointing
-enabled, use a rolling sink so checkpoints cover uploaded data. A run that does not complete
-— it fails, is cancelled, or is drained by a shutdown to be reprocessed — publishes
-nothing: the key keeps the object an earlier run wrote, rather than get part of
-the rows as if they were the whole output. So do the keys of a partitioned sink that does
-not roll, and a graph's sink nodes and a stage's own sinks (a broadcast's) of the kind. A
-run that completes with no row makes no object, or replaces the one at a key it names every
-run: see <a href="#a-run-of-no-row">A run of no row</a>. Under a
-source that never ends — a streaming Kafka source, pod logs, a watched prefix — nothing
-reaches the store while the run lives unless the sink rolls: <code>-validate</code> and the Studio
-warn about it. Such a source is acknowledged — its offsets committed, a watched prefix's
-files deleted or moved — only once the object is published: the run saves no checkpoint
-until it ends.</p>
+<p>A single object that does not roll is published only at the close, when the run ends. It is sent
+while it is written, but there is no object a checkpoint could count until then. With
+checkpointing on, use a rolling sink, so that checkpoints cover uploaded data.</p>
+<ul>
+<li><strong>A run that does not complete publishes nothing</strong>: it fails, is cancelled, or is drained by a
+  shutdown to be reprocessed. The key keeps the object an earlier run wrote, rather than get part
+  of the rows as if they were the whole output. So do the keys of a partitioned sink that does not
+  roll, a graph's sink nodes, and a stage's own sinks of the kind (a broadcast's).</li>
+<li><strong>A run that completes with no row</strong> makes no object, or replaces the one at a key it names
+  every run: see <a href="#a-run-of-no-row">A run of no row</a>.</li>
+<li><strong>Under a source that never ends</strong>, nothing reaches the store while the run lives unless the sink
+  rolls: a streaming Kafka source, pod logs, a watched prefix. <code>-validate</code> and the Studio warn about
+  it. Such a source is acknowledged only once the object is published: its offsets committed, a
+  watched prefix's files deleted or moved. The run saves no checkpoint until it ends.</li>
+</ul>
 <h3 id="uploaded-while-written">Uploaded while written<a class="headerlink" href="#uploaded-while-written" title="Permanent link">¶</a></h3>
-<p>A single object — not rolled, not a <code>{column}</code> partition's — goes to the store while it
-is written: the bytes its format writes to the temporary file are sent as they come — S3's
-multipart upload, GCS's and ADLS's resumable ones, a temporary file on the SFTP server or
-in the <code>dir</code> —, so that when the sink closes only the last of them are left to send, not
-the whole object after the run's last row. Across a network the upload no longer follows
-the read: SAP HANA's 10 million orders in one zstd Parquet object (215 MB), from an engine
-beside SAP HANA in Frankfurt to an S3 bucket in Oregon, took 25.9 s instead of 31.8 — 1.5 s
-after the run's stages instead of 6.6 —, and 344 MB of Snappy Parquet 23.5 s instead of
-34–40. The object holds the same bytes as one uploaded whole. A Parquet object is written a
-row group (<code>rowGroupSize</code> rows) at a time, a compressed one a block at a time: it goes as
-those are. On a line whose upload competes with its download — an office's or a home's,
-the engine away from both SAP HANA and the bucket — the upload slows the read: from a
-laptop the same object took 94 s at the median instead of 102, its runs 82–114 s. Run the
-engine beside one end.</p>
-<p>The object is still published only when the sink closes — the upload completed, the
-temporary file renamed into place —, so it is all or nothing as before: a run that does
-not complete, or has nothing to publish (<a href="#a-run-of-no-row">A run of no row</a>), abandons
-the upload, and the key keeps what it held. An upload that fails — a connection reset, a
-store that <a href="#stalled-uploads">stalled</a> while the run went on — is abandoned, and the close
-uploads the file whole, logging why; one the store stalls as the sink closes fails the
-close, as an upload of the whole file would wait as long again. A store a plugin adds is
-sent its objects at the close, unless it says that each of its writers can be abandoned
-(<code>objstore.WritesAbortable</code>).</p>
-<p>On S3 a single object goes in parts of 5 MiB, <code>uploadConcurrency</code> + 1 of them in memory
-at most (30 MiB by default; the engine's peak was 55–82 MB higher in the runs measured) —
-<code>uploadPartSizeMB</code> sizes the parts of an upload from a file —, up to 48.8 GiB (10,000
-parts): a larger object is uploaded from its file when the sink closes. An upload
-abandoned is aborted at once, a part under way or not. One a killed process leaves — or
-one abandoned while S3 does not answer — is never completed, and S3 keeps its parts,
-billed, until it is aborted: give the bucket a lifecycle rule that aborts incomplete multipart uploads
-(<code>AbortIncompleteMultipartUpload</code>) after a day or more — longer than a run lasts, or the
-close uploads the file again. GCS and ADLS discard an upload never completed themselves,
-after a week; SFTP and <code>dir</code> keep the temporary file (<code>.&lt;name&gt;.dp-tmp-…</code>, which listings
-skip).</p>
+<p>A single object, not rolled and not a <code>{column}</code> partition's, goes to the store while it is
+written. The bytes its format writes to the temporary file are sent as they come: S3's multipart
+upload, GCS's and ADLS's resumable ones, a temporary file on the SFTP server or in the <code>dir</code>. So
+when the sink closes, only the last of them are left to send, not the whole object. The object
+holds the same bytes as one uploaded whole. A Parquet object is written one row group
+(<code>rowGroupSize</code> rows) at a time, a compressed one a block at a time: it goes as those are.</p>
+<p>Across a network, the upload no longer follows the read. SAP HANA's 10 million orders, from an
+engine beside SAP HANA in Frankfurt to an S3 bucket in Oregon:</p>
+<table>
+<thead>
+<tr>
+<th>One object</th>
+<th>Uploaded whole after the run</th>
+<th>Uploaded while written</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zstd Parquet, 215 MB</td>
+<td>31.8 s, 6.6 s after the run's stages</td>
+<td>25.9 s, 1.5 s after the run's stages</td>
+</tr>
+<tr>
+<td>Snappy Parquet, 344 MB</td>
+<td>34–40 s</td>
+<td>23.5 s</td>
+</tr>
+</tbody>
+</table>
+<p>On a line whose upload competes with its download, an office's or a home's, the upload slows the
+read. From a laptop, away from both SAP HANA and the bucket, the same object took 94 s at the median
+instead of 102, its runs 82–114 s. Run the engine beside one end.</p>
+<p>The object is still published only when the sink closes: the upload completed, the temporary file
+renamed into place. So it is all or nothing.</p>
+<ul>
+<li>A run that does not complete, or has nothing to publish (<a href="#a-run-of-no-row">A run of no row</a>),
+  abandons the upload. The key keeps what it held.</li>
+<li>An upload that fails is abandoned, and the close uploads the file whole, logging why: a
+  connection reset, a store that <a href="#stalled-uploads">stalled</a> while the run went on.</li>
+<li>A store that stalls as the sink closes fails the close: an upload of the whole file would wait as
+  long again.</li>
+<li>A store a plugin adds is sent its objects at the close, unless it says that each of its writers
+  can be abandoned (<code>objstore.WritesAbortable</code>).</li>
+</ul>
+<p>On S3, a single object goes in parts of 5 MiB, with <code>uploadConcurrency</code> + 1 of them in memory at
+most. That is 30 MiB by default: the engine's peak was 55–82 MB higher in the runs measured.
+<code>uploadPartSizeMB</code> sizes the parts of an upload from a file. An object goes so up to 48.8 GiB
+(10,000 parts): a larger one is uploaded from its file when the sink closes.</p>
+<p>An upload abandoned is aborted at once, a part under way or not. One a killed process leaves, or one
+abandoned while S3 does not answer, is never completed, and S3 keeps its parts, billed, until it is
+aborted.</p>
+<ul>
+<li><strong>S3:</strong> give the bucket a lifecycle rule that aborts incomplete multipart uploads
+  (<code>AbortIncompleteMultipartUpload</code>) after a day or more. Make it longer than a run lasts, or the
+  close uploads the file again.</li>
+<li><strong>GCS and ADLS</strong> discard an upload never completed themselves, after a week.</li>
+<li><strong>SFTP and <code>dir</code></strong> keep the temporary file (<code>.&lt;name&gt;.dp-tmp-…</code>), which listings skip.</li>
+</ul>
 <h3 id="temporary-files">Temporary files<a class="headerlink" href="#temporary-files" title="Permanent link">¶</a></h3>
-<p>Without a spool, an object is written to a temporary file until it is uploaded, in a
-directory of the process's own under the system's temporary directory (<code>$TMPDIR</code>):
-<code>flogo-datapipeline-pid&lt;pid&gt;-&lt;random&gt;</code>, locked by the process while it runs. A file goes
-once its object is uploaded, or discarded with a failed run. Those a crash or a kill leaves
-behind are removed, with their directory, by the next process that writes or reads an
-object, in the background — once no process holds the directory's lock, and a minute after
-it last changed; the directory of a running process is never touched. A <a href="../../../sources/file/stores/">file source
-listing a store</a> downloads objects it cannot stream to the same directory.</p>
+<p>Without a spool, an object is written to a temporary file until it is uploaded. The file is in a
+directory of the process's own, under the system's temporary directory (<code>$TMPDIR</code>):
+<code>flogo-datapipeline-pid&lt;pid&gt;-&lt;random&gt;</code>, locked by the process while it runs.</p>
+<ul>
+<li>A file goes once its object is uploaded, or is discarded with a failed run.</li>
+<li>The files a crash or a kill leaves behind are removed, with their directory, by the next process
+  that writes or reads an object. That happens in the background, once no process holds the
+  directory's lock, and a minute after it last changed. The directory of a running process is
+  never touched.</li>
+<li>A <a href="../../../sources/file/stores/">file source listing a store</a> downloads the objects it cannot
+  stream to the same directory.</li>
+</ul>
 <h3 id="stalled-uploads">Stalled uploads<a class="headerlink" href="#stalled-uploads" title="Permanent link">¶</a></h3>
-<p>An upload to GCS, ADLS or SFTP — of an object or its manifest — that moves no data for
-<strong>5 minutes</strong> is abandoned with a transient error: the store stopped answering. The
-checkpoint's flush fails and the run stops, as in an outage (a <a href="../../../pipeline-file/#restart-optional">restart
-policy</a> with <code>retryOn: transient</code> runs it again); with
-a spool, the object stays in it and is retried. The 5 minutes are fixed, long enough for a
-slow link: GCS and ADLS writers read on only once a chunk (8 MB) or a few blocks (16 MB)
-are sent. A single object's upload while it is written — to any store, S3 too — is
-abandoned the same way (<a href="#uploaded-while-written">Uploaded while written</a>).</p>
+<p>An upload to GCS, ADLS or SFTP, of an object or its manifest, that moves no data for <strong>5 minutes</strong>
+is abandoned with a transient error: the store stopped answering.</p>
+<ul>
+<li>The checkpoint's flush fails, and the run stops, as in an outage. A
+  <a href="../../../pipeline-file/#restart-optional">restart policy</a> with <code>retryOn: transient</code> runs it again.</li>
+<li>With a spool, the object stays in it and is tried again.</li>
+<li>The 5 minutes are fixed, long enough for a slow link: GCS and ADLS writers read on only once a
+  chunk (8 MB) or a few blocks (16 MB) are sent.</li>
+<li>A single object's upload while it is written, to any store, S3 too, is abandoned the same way
+  (<a href="#uploaded-while-written">Uploaded while written</a>).</li>
+</ul>
 <h3 id="durable-spool-rolling">Durable spool (rolling)<a class="headerlink" href="#durable-spool-rolling" title="Permanent link">¶</a></h3>
-<p>Without a spool, an object-store outage stops checkpoints, which back-pressures the source.
-For a node-local log collector that is not enough: kubelet keeps deleting rotated files and
-removed pods' logs, so a long outage would still lose data at the source. With <code>spoolDir</code>
-set, <code>Flush</code> makes data durable <strong>on local disk</strong> instead of remotely:</p>
+<p>Without a spool, an outage of the object store stops checkpoints, which back-pressures the source.
+For a log collector on a node, that is not enough: kubelet keeps deleting rotated files and removed
+pods' logs, so a long outage would still lose data at the source. With <code>spoolDir</code> set, a flush
+makes data durable <strong>on local disk</strong> instead:</p>
 <ol>
-<li>The rolling object is written directly into <code>spoolDir</code> (<code>*.part</code>).</li>
-<li>At a flush or roll it is fsynced, renamed to <code>*.data</code>, and an atomic <code>*.meta</code> sidecar
-    (key, manifest, destination) is written. Then the flush returns, so the checkpoint and
-    source positions advance. If writing the <code>*.meta</code> fails (a full disk), the flush fails
-    and the next one finishes sealing the object.</li>
-<li>Background workers (4 per spool directory) upload sealed objects plus their
-    manifests. Failed uploads are retried with backoff (1 s → 30 s) for as long as needed,
-    each object at its own times: one the store keeps refusing holds up no other. One it
-    refuses in a way another attempt does not change (a permission denied, a bucket that
-    does not exist) is logged as an error and tried again every 5 minutes at most; any other
-    failure, a connection lost during the upload among them, every 30 seconds at most.
-    An object is deleted from the spool only after its upload has succeeded.</li>
-<li>On start, sealed objects left by a previous process are uploaded. <code>*.part</code> files are
-    discarded because their rows are past the last checkpoint and will be replayed, and so are
-    <code>*.data</code> files without their <code>*.meta</code> (a seal that did not finish, or an object uploaded).</li>
+<li>The rolling object is written straight into <code>spoolDir</code> (<code>*.part</code>).</li>
+<li>At a flush or a roll, it is synced to disk and renamed to <code>*.data</code>, and an atomic <code>*.meta</code>
+   sidecar (key, manifest, destination) is written. Then the flush returns, so the checkpoint and
+   the source's positions move on. If writing the <code>*.meta</code> fails (a full disk), the flush fails,
+   and the next one finishes sealing the object.</li>
+<li>Background workers, 4 for each spool directory, upload the sealed objects and their manifests.
+   A failed upload is tried again with a backoff (1 s → 30 s) for as long as needed, each object at
+   its own times: one the store keeps refusing holds up no other.<ul>
+<li>A refusal another attempt does not change (a permission denied, a bucket that does not exist)
+  is logged as an error, and tried again every 5 minutes at most.</li>
+<li>Any other failure, a connection lost during the upload among them, is tried again every 30
+  seconds at most.</li>
+<li>An object is deleted from the spool only after its upload has succeeded.</li>
+</ul>
+</li>
+<li>On start, the sealed objects a previous process left are uploaded. <code>*.part</code> files are discarded:
+   their rows are past the last checkpoint and will be replayed. So are <code>*.data</code> files without their
+   <code>*.meta</code>: a seal that did not finish, or an object uploaded.</li>
 </ol>
-<p>A spool directory holds <strong>one destination's</strong> objects — the provider and its endpoint,
-bucket or container (an SFTP server's host, port, user and base path) — because its workers
-upload them all with one store. Sinks writing to the same destination may share one (a
-graph's sink nodes writing to one bucket, under other keys); a sink writing elsewhere is refused a
-directory in use, when the pipeline starts: give each destination its own <code>spoolDir</code> (the
-Studio's default is named after the pipeline and the stage). A dead-letter queue opens its
-sink at its first failed row, but holds its spool directory from the start of the run — its
-uploader starts then, uploading what a previous process left — so it is refused at the start
-too, and no other sink can take the directory from it. Objects a previous process
-sealed for another destination are left in the spool, with an error in the log, until a
-sink writing there opens it.</p>
-<p>A spool directory is also <strong>one process's</strong>: its uploader holds the directory's <code>.lock</code>
-file while the process uses it, as another process's start would take a seal under way
-for one that never finished and remove it. A second process opening it — two replicas on
-one node with the same <code>hostPath</code>, a rolling update that starts the new pod before the
-old one has stopped — is refused when its pipeline starts: <code>spool directory … is in use by
-another process (pid … on … since …)</code>. Give each process its own <code>spoolDir</code>, or let a
-<a href="../../../pipeline-file/#restart-optional">restart policy</a> retry: the error is transient, and the directory is free
-once the other process ends.</p>
-<p>When <code>spoolMaxBytes</code> is reached, or the disk falls below <code>spoolMinFreePercent</code> free, flushes fail, so checkpoints stop and the pipeline
-back-pressures exactly as it does without a spool. (A checkpoint is checked before it seals
-its objects: what it seals itself can take the spool past <code>spoolMaxBytes</code>.) Between
-checkpoints, an object that reaches <code>rollMaxBytes</code> or <code>rollMaxSeconds</code> is sealed only if the
-spool takes it within those limits; otherwise it stays open, growing past them, until the
-next checkpoint. When a run fails, the objects a sink sealed since its last successful flush
-that are not uploaded yet are discarded — its restart replays their rows — so runs failing
-through an outage do not fill the spool with copies of the same rows. Those a flush sealed
-are kept even when the checkpoint then fails elsewhere (another sink's flush, the
-checkpoint's save): they are uploaded, and the restart replays their rows too — extra
-copies, which at-least-once delivery allows. Size the spool for
-<code>ingest rate × longest outage to ride out</code>. Use a node path that survives pod restarts
-(a <code>hostPath</code>), and give the dead-letter sink its own spool directory unless it writes to
-the same destination.</p>
-<p>S3 requests are counted too — by operation and outcome, with their bytes and seconds
-(<a href="../../../observability/#object-store-requests">object-store requests</a>).</p>
-<p>Gauges (label <code>spool</code>): <code>flogo_objstore_spool_bytes</code>, <code>flogo_objstore_spool_objects</code>,
+<p><strong>One destination for each spool directory.</strong> A spool directory holds one destination's objects:
+the provider and its endpoint, bucket or container (an SFTP server's host, port, user and base
+path). Its workers upload them all with one store.</p>
+<ul>
+<li>Sinks writing to the same destination may share one: a graph's sink nodes writing to one bucket,
+  under other keys.</li>
+<li>A sink writing elsewhere is refused a directory in use, when the pipeline starts. Give each
+  destination its own <code>spoolDir</code>. The Studio's default is named after the pipeline and the stage.</li>
+<li>A dead-letter queue opens its sink at its first failed row, but holds its spool directory from
+  the start of the run. Its uploader starts then, uploading what a previous process left. So it is
+  refused at the start too, and no other sink can take the directory from it.</li>
+<li>Objects a previous process sealed for another destination stay in the spool, with an error in the
+  log, until a sink writing there opens it.</li>
+</ul>
+<p><strong>One process for each spool directory.</strong> Its uploader holds the directory's <code>.lock</code> file while the
+process uses it: another process's start would take a seal under way for one that never finished,
+and remove it. A second process opening it is refused when its pipeline starts:
+<code>spool directory … is in use by another process (pid … on … since …)</code>. That happens with two
+replicas on one node with the same <code>hostPath</code>, or a rolling update that starts the new pod before
+the old one has stopped. Give each process its own <code>spoolDir</code>, or let a
+<a href="../../../pipeline-file/#restart-optional">restart policy</a> retry: the error is transient, and the
+directory is free once the other process ends.</p>
+<p><strong>When the spool is full.</strong> When <code>spoolMaxBytes</code> is reached, or the disk falls below
+<code>spoolMinFreePercent</code> free, flushes fail. So checkpoints stop, and the pipeline back-pressures
+exactly as it does without a spool.</p>
+<ul>
+<li>A checkpoint is checked before it seals its objects: what it seals itself can take the spool past
+  <code>spoolMaxBytes</code>.</li>
+<li>Between checkpoints, an object that reaches <code>rollMaxBytes</code> or <code>rollMaxSeconds</code> is sealed only if
+  the spool takes it within those limits. Otherwise it stays open, growing past them, until the
+  next checkpoint.</li>
+<li>When a run fails, the objects a sink sealed since its last successful flush, not uploaded yet,
+  are discarded: its restart replays their rows. So runs failing through an outage do not fill the
+  spool with copies of the same rows.</li>
+<li>Those a flush sealed are kept, even when the checkpoint then fails elsewhere: another sink's
+  flush, the checkpoint's save. They are uploaded, and the restart replays their rows too: extra
+  copies, which at-least-once delivery allows.</li>
+</ul>
+<p><strong>Size and place it.</strong> In the Studio, adding a spool setting to a sink that does not roll turns
+rolling on, every 60 s. Size the spool for <code>ingest rate × longest outage to ride out</code>. Use a node path
+that survives pod restarts (a <code>hostPath</code>). Give the dead-letter sink its own spool directory, unless
+it writes to the same destination.</p>
+<p><strong>Watch it.</strong> S3 requests are counted, by operation and outcome, with their bytes and seconds (see
+<a href="../../../observability/">Observability</a>). The spool has gauges, labelled <code>spool</code>:
+<code>flogo_objstore_spool_bytes</code>, <code>flogo_objstore_spool_objects</code>,
 <code>flogo_objstore_spool_upload_failures</code>, <code>flogo_objstore_spool_uploaded_objects</code>. Alert on
-<code>spool_bytes</code> approaching <code>spoolMaxBytes</code>.</p>
+<code>spool_bytes</code> nearing <code>spoolMaxBytes</code>.</p>
 <blockquote>
-<p>The spool lives on the node. Losing the node's disk loses what has not been uploaded yet.
-Without a spool, the same data would be lost anyway, because it would still be only in the
-pod logs on that node.</p>
+<p>The spool lives on the node: losing the node's disk loses what is not uploaded yet. Without a
+spool, the same data would be lost anyway, as it would still be only in the pod logs on that node.</p>
 </blockquote>
 <h2 id="compressed-objects">Compressed objects<a class="headerlink" href="#compressed-objects" title="Permanent link">¶</a></h2>
-<p>With <code>compression</code>, a CSV, TSV or JSON Lines object is compressed whole: <code>gzip</code>, or <code>zstd</code>
-(smaller and much faster to read; not every tool reads it). Name the key to match — a
-rolling sink puts <code>{seq}</code> before both extensions (<code>part-6f1c…e2a4-0001.jsonl.gz</code>) — and the
-<a href="../../../sources/file/stores/">file source listing the store</a> reads it whatever its name, by its first
-bytes. An object is one gzip member or zstd frame (one more at each checkpoint flush, and
-gzip's empty end member), which gzip and zstd readers (Athena, Spark, <code>zcat</code>) read as one
-stream; its manifest's <code>bytes</code> are its compressed size.</p>
+<p>With <code>compression</code>, a CSV, TSV or JSON Lines object is compressed whole: <code>gzip</code>, or <code>zstd</code> (smaller
+and much faster to read, but not every tool reads it).</p>
+<ul>
+<li>Name the key to match. A rolling sink puts <code>{seq}</code> before both extensions:
+  <code>part-6f1c…e2a4-0001.jsonl.gz</code>.</li>
+<li>The <a href="../../../sources/file/stores/">file source listing the store</a> reads it whatever its name, by
+  its first bytes.</li>
+<li>An object is one gzip member or zstd frame, one more at each checkpoint flush, and gzip's empty
+  end member. gzip and zstd readers (Athena, Spark, <code>zcat</code>) read them as one stream.</li>
+<li>Its manifest's <code>bytes</code> are its compressed size.</li>
+</ul>
 <p>1M orders as JSON Lines to S3 from a laptop (<code>us-west-2</code>), rolling at 2 MiB:</p>
 <table>
 <thead>
@@ -6037,15 +6053,12 @@ stream; its manifest's <code>bytes</code> are its compressed size.</p>
 </tr>
 </tbody>
 </table>
-<p>Reading them back takes a sixth of the GETs and bytes for the same CPU (zstd's 5% less).
-CSV of IDs and amounts compresses about 3×. An open file's encoder holds about 1 MB (gzip)
-or 4 MB (zstd), reused by the next file: a partitioned sink holds one for each key it has
-open.</p>
+<p>Reading them back takes a sixth of the GETs and bytes, for the same CPU (zstd's 5% less). CSV of IDs
+and amounts compresses about 3×. An open file's encoder holds about 1 MB (gzip) or 4 MB (zstd),
+reused by the next file: a partitioned sink holds one for each key it has open.</p>
 <h2 id="signing-in-s3">Signing in (S3)<a class="headerlink" href="#signing-in-s3" title="Permanent link">¶</a></h2>
-<p>An S3 connection says how a stage bound to it signs in — <strong>Sign in with</strong>
-(<a href="../../../connections/#amazon-s3-signing-in">Amazon S3: signing in</a>) — and gives it the
-settings below; a stage that sets them itself (one written before connections) is read
-the same way.</p>
+<p>An S3 connection's <strong>Sign in with</strong> says how a stage bound to it signs in, and gives it the settings
+below. A stage that sets them itself is read the same way.</p>
 <table>
 <thead>
 <tr>
@@ -6056,15 +6069,15 @@ the same way.</p>
 <tbody>
 <tr>
 <td><code>default</code></td>
-<td>The AWS default credentials where the pipeline runs: <strong>IAM roles for service accounts</strong> (IRSA: <code>AWS_ROLE_ARN</code> and <code>AWS_WEB_IDENTITY_TOKEN_FILE</code>, which EKS sets on a pod whose service account a role trusts), <strong>EKS Pod Identity</strong> and ECS task roles, the EC2 instance profile, the environment (<code>AWS_ACCESS_KEY_ID</code>…) or <code>~/.aws</code>. No keys to keep.</td>
+<td>The AWS default credentials where the app runs: <strong>IAM roles for service accounts</strong> (IRSA: <code>AWS_ROLE_ARN</code> and <code>AWS_WEB_IDENTITY_TOKEN_FILE</code>, which EKS sets on a pod whose service account a role trusts), <strong>EKS Pod Identity</strong> and ECS task roles, the EC2 instance profile, the environment (<code>AWS_ACCESS_KEY_ID</code>…) or <code>~/.aws</code>. No keys to keep.</td>
 </tr>
 <tr>
 <td><code>keys</code></td>
-<td><code>accessKeyId</code> and <code>secretAccessKey</code> (and <code>sessionToken</code>) inline, or the variables <code>accessKeyIdEnv</code> and <code>secretAccessKeyEnv</code> (and <code>sessionTokenEnv</code>) name.</td>
+<td><code>accessKeyId</code> and <code>secretAccessKey</code> (and <code>sessionToken</code>) themselves, or the variables <code>accessKeyIdEnv</code> and <code>secretAccessKeyEnv</code> (and <code>sessionTokenEnv</code>) name.</td>
 </tr>
 <tr>
 <td><code>assumeRole</code></td>
-<td><code>roleArn</code>, assumed with STS — signed in with the keys when they are set (temporary keys with their <code>sessionToken</code>, or <code>sessionTokenEnv</code>), else with the default credentials: a pod's IRSA role assuming a role in another account. <code>externalId</code>, <code>roleSessionName</code> and <code>roleDurationSeconds</code> as the role needs.</td>
+<td><code>roleArn</code>, assumed with STS. It signs in with the keys when they are set (temporary keys with their <code>sessionToken</code>, or <code>sessionTokenEnv</code>), else with the default credentials: a pod's IRSA role assuming a role in another account. <code>externalId</code>, <code>roleSessionName</code> and <code>roleDurationSeconds</code> as the role needs.</td>
 </tr>
 <tr>
 <td><code>webIdentity</code></td>
@@ -6080,42 +6093,55 @@ the same way.</p>
 </tr>
 </tbody>
 </table>
-<p>Without <code>auth</code> the store reads, in this order: <code>anonymous: true</code>, a <code>profile</code>, a
-<code>webIdentityTokenFile</code>, a <code>roleArn</code> to assume, the key variables (<code>accessKeyIdEnv</code> <strong>and</strong>
-<code>secretAccessKeyEnv</code> set: if <strong>neither</strong> variable is set in the environment — the key
-Secret not mounted where a role signs in — the inline keys are used, else the default
-credentials; if only one is, the store fails to open), the inline keys; else the default
-credentials. An explicit <code>auth</code> decides alone: <code>default</code> ignores the stage's keys, and
-<code>keys</code> without any (the variables unset, none inline) is an error.</p>
-<p>The Studio's <strong>Problems</strong> checks an S3 stage as the engine will: an <code>auth</code> it does not
-know, what the chosen way (or, without <code>auth</code>, the one its settings imply) needs — a key ID
-with its secret, a role, a token file, a profile — and a role session duration that is not
-whole seconds from 900 to 43200 are errors. It warns about settings the engine would not
-use: half a pair (a key ID without its secret), keys beside an <code>auth</code> that signs in without
-them, and a session token without the keys it goes with (<code>sessionTokenEnv</code> with the key
-variables, <code>sessionToken</code> with the inline keys). With the default credentials, key
-variables naming <code>AWS_ACCESS_KEY_ID</code>, <code>AWS_SECRET_ACCESS_KEY</code> or <code>AWS_SESSION_TOKEN</code> are
-redundant: those credentials read them anyway.</p>
-<p>A stage bound to a connection is checked as the run has it, the connection's settings over
-its own. The sign-in settings the Studio hides while it is bound, still in the file from
-before (binding clears them; a hand-edited file may keep them), are a warning that says
-which the engine still reads — a pair of key variables before a connection's keys, say —
-and which it ignores; choosing <strong>— none —</strong> and the connection again clears them. Beside a
-connection saved before <strong>Sign in with</strong>, which leaves the way to the stage, the settings
-it shows are checked as an unbound stage's, the connection's keys named as its: with
-<code>anonymous</code> on, they are not used.</p>
-<p>The region is the stage's; empty, <code>us-east-1</code> — or, with <code>auth</code> set, the environment's
-(<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>. A process signs in once per way of signing in — a role is
-assumed once and its credentials renewed before they expire, not per object written — and
-logs how (<code>s3 store: signing in with the role arn:aws:iam::…, assumed with …</code>). A
-<a href="../../../connections/#create-edit-test">connection test</a> of an AWS store names the identity it
-signed in as (<code>signed in as arn:aws:sts::123456789012:assumed-role/…</code>). To run the pods
-with an IAM role, see <a href="../../../deployment/#iam-roles-irsa-and-eks-pod-identity">Deployment › IAM roles</a>.</p>
-<p>GCS reads the env-var keys first, then the inline ones, then the cloud's default credentials.</p>
+<p><strong>Without <code>auth</code></strong>, the store reads, in this order:</p>
+<ol>
+<li><code>anonymous: true</code>;</li>
+<li>a <code>profile</code>;</li>
+<li>a <code>webIdentityTokenFile</code>;</li>
+<li>a <code>roleArn</code> to assume;</li>
+<li>the key variables, <code>accessKeyIdEnv</code> <strong>and</strong> <code>secretAccessKeyEnv</code> set. If <strong>neither</strong> variable is
+   set in the environment (the key Secret is not mounted where a role signs in), the inline keys
+   are used, else the default credentials. If only one is set, the store fails to open;</li>
+<li>the inline keys;</li>
+<li>else the default credentials.</li>
+</ol>
+<p><strong>An explicit <code>auth</code> decides alone.</strong> <code>default</code> ignores the stage's keys. <code>keys</code> without any keys
+(the variables unset, none inline) is an error.</p>
+<p><strong>The Studio's Problems</strong> checks an S3 stage as the engine will:</p>
+<ul>
+<li>Errors:<ul>
+<li>an <code>auth</code> it does not know;</li>
+<li>what the chosen way needs, missing: a key ID with its secret, a role, a token file, a
+  profile. Without <code>auth</code>, the way its settings imply;</li>
+<li>a role session duration that is not whole seconds from 900 to 43200.</li>
+</ul>
+</li>
+<li>Warnings, for settings the engine would not use:<ul>
+<li>half a pair: a key ID without its secret;</li>
+<li>keys beside an <code>auth</code> that signs in without them;</li>
+<li>a session token without the keys it goes with: <code>sessionTokenEnv</code> with the key variables,
+  <code>sessionToken</code> with the inline keys;</li>
+<li>with the default credentials, key variables naming <code>AWS_ACCESS_KEY_ID</code>,
+  <code>AWS_SECRET_ACCESS_KEY</code> or <code>AWS_SESSION_TOKEN</code>, which those credentials read anyway.</li>
+</ul>
+</li>
+<li>A stage bound to a connection is checked as the run has it, the connection's settings over its
+  own. Sign-in settings the Studio hides while the stage is bound, but still in the file (binding
+  clears them; a hand-edited file may keep them), are a warning. It says which the engine still
+  reads, a pair of key variables before a connection's keys, say, and which it ignores. Choosing
+  <strong>— none —</strong>, then the connection again, clears them.</li>
+</ul>
+<p><strong>The region</strong> is the stage's. Empty, it is <code>us-east-1</code>, or, with <code>auth</code> set, the environment's
+(<code>AWS_REGION</code>, which EKS sets) or the profile's, else <code>us-east-1</code>.</p>
+<p><strong>A process signs in once</strong> for each way of signing in: a role is assumed once, and its credentials
+renewed before they expire, not for each object written. It logs how:
+<code>s3 store: signing in with the role arn:aws:iam::…, assumed with …</code>. The <strong>⇄ Test</strong> under a stage's
+connection in the inspector names the identity it signed in as:
+<code>signed in as arn:aws:sts::123456789012:assumed-role/…</code>. To run the pods with an IAM role, see
+<a href="../../../deployment/">Deployment</a>.</p>
 <h2 id="signing-in-adls">Signing in (ADLS)<a class="headerlink" href="#signing-in-adls" title="Permanent link">¶</a></h2>
-<p>An ADLS connection says how a stage bound to it signs in
-(<a href="../../../connections/#azure-data-lake-signing-in">Azure Data Lake: signing in</a>) and gives it
-the settings below; a stage that sets them itself is read the same way.</p>
+<p>An ADLS connection says how a stage bound to it signs in, and gives it the settings below. A stage
+that sets them itself is read the same way.</p>
 <table>
 <thead>
 <tr>
@@ -6126,11 +6152,11 @@ the settings below; a stage that sets them itself is read the same way.</p>
 <tbody>
 <tr>
 <td><code>default</code></td>
-<td>The Azure default credentials where the pipeline runs: the environment (<code>AZURE_CLIENT_ID</code> with <code>AZURE_CLIENT_SECRET</code> or a certificate), workload identity, a managed identity, then the Azure CLI. On AKS or an Azure VM, no secret to keep or rotate; on a laptop, your <code>az login</code>.</td>
+<td>The Azure default credentials where the app runs: the environment (<code>AZURE_CLIENT_ID</code> with <code>AZURE_CLIENT_SECRET</code> or a certificate), workload identity, a managed identity, then the Azure CLI. On AKS or an Azure VM, no secret to keep or rotate. On a laptop, your <code>az login</code>.</td>
 </tr>
 <tr>
 <td><code>workloadIdentity</code></td>
-<td>AKS workload identity: the pod's federated service-account token, exchanged for a Microsoft Entra token of the identity the account is federated with (<code>AZURE_CLIENT_ID</code>, <code>AZURE_TENANT_ID</code>, <code>AZURE_FEDERATED_TOKEN_FILE</code>, which AKS sets; <code>clientId</code>, <code>tenantId</code>, <code>federatedTokenFile</code> override them).</td>
+<td>AKS workload identity: the pod's federated service-account token, exchanged for a Microsoft Entra token of the identity the account is federated with. AKS sets <code>AZURE_CLIENT_ID</code>, <code>AZURE_TENANT_ID</code> and <code>AZURE_FEDERATED_TOKEN_FILE</code>; <code>clientId</code>, <code>tenantId</code> and <code>federatedTokenFile</code> override them.</td>
 </tr>
 <tr>
 <td><code>managedIdentity</code></td>
@@ -6142,11 +6168,11 @@ the settings below; a stage that sets them itself is read the same way.</p>
 </tr>
 <tr>
 <td><code>clientCertificate</code></td>
-<td>A service principal with a certificate: <code>tenantId</code>, <code>clientId</code> and <code>clientCertificatePath</code> (a PEM or <code>.pfx</code> file with the certificate and its RSA key; <code>clientCertificatePassword</code> / <code>clientCertificatePasswordEnv</code> when it has one).</td>
+<td>A service principal with a certificate: <code>tenantId</code>, <code>clientId</code> and <code>clientCertificatePath</code>, a PEM or <code>.pfx</code> file with the certificate and its RSA key. <code>clientCertificatePassword</code> or <code>clientCertificatePasswordEnv</code> when it has one.</td>
 </tr>
 <tr>
 <td><code>sas</code></td>
-<td>A SAS token: <code>sasToken</code> or <code>sasTokenEnv</code> (a value without a <code>sig=</code> signature is used as an account key, as it always was).</td>
+<td>A SAS token: <code>sasToken</code> or <code>sasTokenEnv</code>. A value without a <code>sig=</code> signature is used as an account key.</td>
 </tr>
 <tr>
 <td><code>accountKey</code></td>
@@ -6162,26 +6188,28 @@ the settings below; a stage that sets them itself is read the same way.</p>
 </tr>
 </tbody>
 </table>
-<p>A Microsoft Entra identity needs a data role on the container or the account: <strong>Storage
-Blob Data Reader</strong> to read, <strong>Storage Blob Data Contributor</strong> to write. With <code>auth</code> set (a
-connection always sets it), each credential given inline wins over its <code>…Env</code>, and
-only the chosen way's are read. Without <code>auth</code> the way is inferred — <code>anonymous: true</code>, a SAS
-token, an account key, a client certificate, a client secret, a federated token file, in that
-order — and a SAS token or account key is read as it always was: the variable first, an unset
-one an error. Nothing to sign in with is the default credentials (it was an error before).</p>
-<p>A process signs in once per way of signing in — the credential caches its token and renews
-it before it expires — and logs how (<code>adls store: signing in with workload identity …</code>). A
-<a href="../../../connections/#create-edit-test">connection test</a> of an ADLS store names who it signed in
-as (<code>signed in as application 0e1f… (tenant 72f9…)</code>, <code>signed in as the managed identity
-pipeline-mi</code>). For a sovereign cloud, set <code>AZURE_AUTHORITY_HOST</code> and <code>serviceURL</code>. To run the
-pods with workload identity, see
-<a href="../../../deployment/#azure-workload-identity-aks">Deployment › Azure workload identity</a>.</p>
+<ul>
+<li><strong>A data role.</strong> A Microsoft Entra identity needs a data role on the container or the account:
+  <strong>Storage Blob Data Reader</strong> to read, <strong>Storage Blob Data Contributor</strong> to write.</li>
+<li><strong>With <code>auth</code> set</strong>, which a connection always sets, each credential given itself wins over its
+  <code>…Env</code>, and only the chosen way's are read.</li>
+<li><strong>Without <code>auth</code></strong>, the way is inferred, in this order: <code>anonymous: true</code>, a SAS token, an account
+  key, a client certificate, a client secret, a federated token file. A SAS token or an account key
+  is read from its variable first: an unset variable is an error. With nothing to sign in with, the
+  default credentials are used.</li>
+<li><strong>A process signs in once</strong> for each way of signing in: the credential caches its token, and
+  renews it before it expires. It logs how: <code>adls store: signing in with workload identity …</code>. The
+  <strong>⇄ Test</strong> under a stage's connection names who it signed in as:
+  <code>signed in as application 0e1f… (tenant 72f9…)</code>, <code>signed in as the managed identity pipeline-mi</code>.</li>
+<li><strong>A sovereign cloud:</strong> set <code>AZURE_AUTHORITY_HOST</code>, and <code>serviceURL</code>.</li>
+</ul>
+<p>To run the pods with workload identity, see <a href="../../../deployment/">Deployment</a>.</p>
 <h2 id="example--partitioned-rolling-ndjson-to-minio">Example — partitioned, rolling NDJSON to MinIO<a class="headerlink" href="#example--partitioned-rolling-ndjson-to-minio" title="Permanent link">¶</a></h2>
-<p>The S3 connection <code>logs-lake</code> names the bucket, MinIO's endpoint (path-style addressing)
-and its keys:</p>
+<p>The S3 connection <code>logs-lake</code> names the bucket, MinIO's endpoint (path-style addressing) and its
+keys:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"logs-lake"</span><span class="p">,</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://logs-lake.fgconn"</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{namespace}/{pod}/{YYYY}/{MM}/{DD}/{node}-{HH}{mm}-{uuid}.ndjson"</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="nt">"rollMaxBytes"</span><span class="p">:</span><span class="w"> </span><span class="mi">134217728</span><span class="p">,</span>
@@ -6190,8 +6218,10 @@ and its keys:</p>
 </span></code></pre></div>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../../">Sinks index</a> · <a href="../">The file sink</a> · <a href="../../../sources/file/stores/">The file source's stores</a> · <a href="../../../security/">Security</a> · <a href="../../../scaling/">Scaling</a></li>
-<li>Demo: <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/09-k8s-log-shipping"><code>examples/use-cases/09-k8s-log-shipping</code></a></li>
+<li><a href="../../">Sinks</a> · <a href="../">File sink</a> · <a href="../../../sources/file/stores/">The file source's stores</a></li>
+<li><a href="../../../sources/podlog/">Kubernetes pod logs</a>, a source that never ends: roll its objects, and
+  spool them</li>
+<li><a href="../../../security/">Security</a> · <a href="../../../scaling/">Scaling &amp; coordination</a> · <a href="../../../guides/files/">Files &amp; object stores</a></li>
 </ul>
 
 
@@ -6199,6 +6229,9 @@ and its keys:</p>
 
 
 
+
+  
+  
 
 
 
@@ -6288,7 +6321,7 @@ and its keys:</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -6307,7 +6340,7 @@ and its keys:</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="How a pipeline's graph runs along its links, its nodes and edges, branches by condition, copies to several sinks and merges, and what a graph checkpoints and counts.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -15,7 +15,7 @@
         <link rel="prev" href="../pipeline-file/">
       
       
-        <link rel="next" href="../subpipelines/">
+        <link rel="next" href="../sources/">
       
       
         
@@ -26,7 +26,7 @@
     
     
       
-        <title>Graph (DAG) execution - Flogo Data Pipeline</title>
+        <title>Graph execution - Flogo Data Pipeline</title>
       
     
     
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Graph (DAG) execution
+              Graph execution
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2046,7 +2148,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
+    Graph execution
   
 
     
@@ -2064,7 +2166,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
+    Graph execution
   
 
     
@@ -2092,6 +2194,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#how-a-graph-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How a graph runs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#which-graph-runs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2099,6 +2212,45 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Which graph runs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#only-what-rows-reach-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Only what rows reach runs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-said-and-what-is-refused" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is said, and what is refused
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-every-graph-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What every graph does
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2133,6 +2285,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Edges">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-condition-that-cannot-be-worked-out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A condition that cannot be worked out
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -2183,6 +2352,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Every transform is supported">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#counts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Counts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#checkpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checkpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rejected-rows-and-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rejected rows and errors
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2222,34 +2430,6 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
     
     
     
@@ -2257,22 +2437,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2290,8 +2465,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2377,12 +2552,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2400,8 +2573,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2776,22 +2949,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2809,8 +2977,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3289,22 +3457,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3322,8 +3485,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3409,12 +3572,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3432,8 +3593,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3717,7 +3878,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3851,71 +4012,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3926,27 +4032,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3957,12 +4064,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4248,6 +4355,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4275,19 +4684,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4298,12 +4705,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4323,7 +4730,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4463,7 +4870,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4491,7 +4898,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4568,465 +4975,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5069,11 +5017,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5093,161 +5067,257 @@
 
 
 <h1 id="graph-dag-execution">Graph (DAG) execution<a class="headerlink" href="#graph-dag-execution" title="Permanent link">¶</a></h1>
-<p>A <code>.datapipeline</code> gives the pipeline as a <strong>graph</strong> — a directed acyclic graph of
-nodes (its sources, stages and sinks, each with its <code>config</code>) and edges — see
-<a href="../pipeline-file/">the pipeline file</a>. Often it is a single chain,
-<code>source → t0 → … → sink</code> (plus an optional DLQ); when you need more than one
-source, more than one sink, or <strong>conditional routing</strong> between stages, its edges
-say so. The engine runs every pipeline node-per-node on its streaming executor
-(<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/action/pipeline/graphexec"><code>action/pipeline/graphexec</code></a>) — bounded channels
-between the nodes — so the whole DAG streams concurrently with backpressure, with
-one set of checkpoint, DLQ, memory-budget, parallelism and scaling semantics.</p>
-<p>Sources and sinks run in goroutines of their own, so reading and writing overlap
-the transforms. An unbranched run of stages — each linked to the next by a plain
-link, the only one out of it and into the next — runs in one goroutine, its rows
-handed from stage to stage by a call, as a linear pipeline's fused chain runs: a
-straight graph costs what the same linear pipeline costs. Each stage still counts,
-fails, checkpoints and flushes on its own. With <code>performance.transformWorkers</code> above
-1, every stage that keeps no state across batches, writes to no sink of its own,
-takes no second input and sends no rows down an <code>error</code> link runs on that many
-workers, an unbranched run of them as one segment (a worker takes a batch through
-all of it); their output keeps the order the rows came in. The others — a window,
-aggregate, dedupe, union, a validate stage with expectations or a <code>schema</code>, a broadcast or
-a stage with a sink of its own, a join's port, a stage with an error link — run on one
-worker; the run's log names both.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/graph.webp" data-desc-position="bottom"><img alt="A pipeline that routes its rows by condition in the Studio: the rows each link's condition matches go their own way, to a sink of their own, the rest on the no-match link — one link's condition in the inspector" src="../images/studio/graph.webp"></a></p>
-<p><em>In the Studio, select a stage → <strong>⑂ Branch</strong> to send the rows matching a condition down a lane of their own; click a link to edit its condition. Or draw the links yourself: drop stages anywhere on the canvas and drag from a stage's output dot to the next. The Studio saves the pipeline as its graph: each stage a node with its config, linked as drawn.</em></p>
-<h2 id="which-graph-runs">Which graph runs<a class="headerlink" href="#which-graph-runs" title="Permanent link">¶</a></h2>
-<p>Every pipeline runs as a graph, node per node, and it runs along its links. A pipeline
-whose links are exactly its chain — one plain link from <code>source</code> to its first stage,
-from each stage to the next and from the last to <code>sink</code>, each out of the main output
-(the source's <code>rows</code>, a stage's <code>out</code>) into the main input (<code>in</code>; a join's <code>left</code>) —
-runs that chain written out as a graph: <code>source</code>, <code>t0</code>…<code>t&lt;n&gt;</code>, <code>sink</code>, the stages in the
-order the links chain them. Its own <code>graph</code> block runs, down its links, when they are
-anything else:</p>
+<p>A pipeline is a <strong>graph</strong>: a directed acyclic graph of nodes and the edges, or links, between them.
+The nodes are its sources, stages and sinks, each with its <code>config</code>
+(<a href="../pipeline-file/">The pipeline file</a>). Often it is a single chain, <code>source → t0 → … → sink</code>, with
+an optional DLQ. Its edges say when you need more than one source, more than one sink, or
+<strong>conditional routing</strong> between stages.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#how-a-graph-runs">How a graph runs</a></td>
+<td>Streaming node by node, workers</td>
+</tr>
+<tr>
+<td><a href="#which-graph-runs">Which graph runs</a></td>
+<td>A pipeline runs along its links: what runs, what is refused</td>
+</tr>
+<tr>
+<td><a href="#the-graph-field">The <code>graph</code> field</a></td>
+<td><a href="#nodes">Nodes</a> and <a href="#edges">edges</a>, labels, conditions that fail</td>
+</tr>
+<tr>
+<td><a href="#several-links-into-one-node-fan-in">Several links into one node</a></td>
+<td>Merging rows (fan-in)</td>
+</tr>
+<tr>
+<td><a href="#branching-rows-by-condition">Branching rows by condition</a></td>
+<td>Conditions, first match, no match</td>
+</tr>
+<tr>
+<td><a href="#copying-every-row-to-several-sinks">Copying every row to several sinks</a></td>
+<td>Fan-out, and the broadcast stage</td>
+</tr>
+<tr>
+<td><a href="#every-transform-is-supported">Every transform is supported</a></td>
+<td>Incremental loads, quality gates, counts, checkpoints, errors in a graph</td>
+</tr>
+<tr>
+<td><a href="#common-shapes">Common shapes</a></td>
+<td>Patterns, and the enterprise examples that use them</td>
+</tr>
+</tbody>
+</table>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/graph.webp" data-desc-position="bottom"><img alt="A pipeline that routes its rows by condition in the Studio: the rows each link's condition matches go their own way, to a sink of their own, the rest on the no-match link. One link's condition is in the inspector" src="../images/studio/graph.webp"></a></p>
+<p><em>In the Studio, select a stage, then <strong>⑂ Branch</strong> to send the rows matching a condition down a lane
+of their own. Click a link to edit its condition. Or draw the links yourself: drop stages anywhere
+on the canvas, and drag from a stage's output dot to the next. The Studio saves the pipeline as its
+graph: each stage a node with its config, linked as drawn.</em></p>
+<h2 id="how-a-graph-runs">How a graph runs<a class="headerlink" href="#how-a-graph-runs" title="Permanent link">¶</a></h2>
+<p>The engine runs every pipeline node by node, on a streaming executor. Bounded channels link the
+nodes, so the whole graph streams at once, with back-pressure. Checkpoints, the DLQ, the memory
+budget, parallelism and scaling work the same way for every graph.</p>
 <ul>
-<li>a <strong>typed edge</strong> (<code>expression</code>, <code>otherwise</code>, or <code>error</code>),</li>
-<li>any node with <strong>fan-out or fan-in ≥ 2</strong> (multiple sinks, multiple sources, or
-    copies of every row to several sinks),</li>
-<li>a link to or from a node with a <code>config</code> of its own — a graph of its own sources,
-    stages and sinks, a lane from a second source, a stage inserted on a link — which the
-    linear chain has no place for,</li>
-<li>a link out of or into another port (a validate's <code>pass</code>, a join's <code>right</code>),</li>
-<li>a stage running a <a href="../subpipelines/">subpipeline</a>, whose stages are inlined as nodes of
-    the graph — on a plain chain too: the Studio keeps its graph and saves its links as
-    drawn, or</li>
+<li>Sources and sinks run in goroutines of their own, so reading and writing overlap the transforms.</li>
+<li>An unbranched run of stages runs in one goroutine: each stage linked to the next by a plain link,
+  the only one out of it and into the next. Its rows are handed from stage to stage by a call, so a
+  straight graph costs what a chain costs. Each stage still counts, fails, checkpoints and flushes
+  on its own.</li>
+<li>With <code>performance.transformWorkers</code> above 1, some stages run on that many workers. An unbranched
+  run of them is one segment: a worker takes a batch through all of it. Their output keeps the
+  order the rows came in. The run's log names both kinds:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Runs on <code>transformWorkers</code> workers</th>
+<th>Runs on one worker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A stage that keeps no state across batches, writes to no sink of its own, takes no second input and sends no rows down an <code>error</code> link</td>
+<td>A window, an aggregate, a dedupe, a union, a validate stage with expectations or a <code>schema</code>, a broadcast or a stage with a sink of its own, a join's port, a stage with an error link</td>
+</tr>
+</tbody>
+</table>
+<h2 id="which-graph-runs">Which graph runs<a class="headerlink" href="#which-graph-runs" title="Permanent link">¶</a></h2>
+<p>Every pipeline runs as a graph, node by node, along its links.</p>
+<ul>
+<li><strong>A plain chain.</strong> The links are exactly the chain: one plain link from <code>source</code> to its first
+  stage, from each stage to the next, and from the last to <code>sink</code>. Each leaves the main output
+  (the source's <code>rows</code>, a stage's <code>out</code>) and enters the main input (<code>in</code>; a join's <code>left</code>). The
+  pipeline runs that chain: <code>source</code>, <code>t0</code>…<code>t&lt;n&gt;</code>, <code>sink</code>, the stages in the order the links chain
+  them.</li>
+<li><strong>Its own graph.</strong> Any other links run as they are drawn. The run logs
+  <code>executing DAG — 7 nodes, 6 edges</code>. That is a graph with:<ul>
+<li>a <strong>typed edge</strong>: <code>expression</code>, <code>otherwise</code> or <code>error</code>;</li>
+<li>a node with <strong>two or more links out or in</strong>: several sinks, several sources, copies of every
+  row to several sinks;</li>
+<li>a link to or from a node with a <code>config</code> of its own: a graph of its own sources, stages and
+  sinks, a lane from a second source, a stage inserted on a link;</li>
+<li>a link out of or into another port: a validate's <code>pass</code>, a join's <code>right</code>;</li>
+<li>a stage running a <a href="../subpipelines/">subpipeline</a>, whose stages are inlined as nodes of the
+  graph. That holds on a plain chain too;</li>
 <li>a link missing: a stage no link touches, a link taken out, no link at all.</li>
 </ul>
-<p>No link is repaired or added: a run goes down the links as they are, and only what rows
-reach runs. A node no link touches does not run — a stage of the chain too, beside a
-chain complete without it —, and neither does a node no link from a source reaches,
-through other nodes or not: a stage after a link taken out, a lane of stages and a sink
-linked to each other but to no source. A join is reached through its main input alone:
-rows coming in on its right port (its reference side, <code>"right": "graph"</code>) run nothing,
-and the lane bringing them — its stages, its source — runs only when the join does. Such a node, of any kind — a stage, a source or
-sink of its own, the pipeline's <code>source</code> or <code>sink</code> —, is no part of the run: the run
-does not build, read, open, flush or count it, so a sink's file is left as it is (not
-emptied), and its checkpoint, lineage, shape and preview leave it out too. Nor is the
-pipeline refused over it: loading, <code>-validate</code> and a run's start check what a run
-executes — a stage's settings and conditions, the conditions of the links between the
-nodes it runs, the connection it binds and its secrets, a sort over an input that never
-ends, a stage a scaled run cannot share out, a mask in mode <code>el</code> —, a deploy copy asks
-for none of its secrets, and a dead-lettered row is not replayed into it. The condition
-of a link out of such a node, or into one, that does not parse is a warning, said at the
-stage the link leaves, as the Studio says it: it stops no run until rows reach it. <code>-validate</code>, the run's log and the Studio say so of each node that
-does not run — not linked, or no link from a source reaching it — and of a stage whose
-rows go nowhere, no link leaving it that takes the rows it passes on (an error link takes
-only those it fails; a broadcast's rows go to its own sinks): the run drops them there —
-the Studio holds a run back for them (an error in Problems), which the engine runs,
-warning. A graph none of whose links leaves a source runs nothing: its run is refused
-(<code>no link leaves a source, so nothing runs</code>), an error of <code>-validate</code> and the Studio's
-Problems. Nor does one run none of whose links from a source reaches a sink — no sink, the
-pipeline's or of its own, among what runs, nor a stage writing its rows to sinks of its own
-(a broadcast's, a tee's): it would read its input and write none of it, an incremental
-source's mark, a stream's offsets and the files read moved on all the same. Its run is
-refused too (<code>no link from a source reaches a sink, so a run would read its input and write
-none of it</code>), an error of <code>-validate</code> and the Studio's; a sink an error link reaches counts,
-its rows written, and so does a broadcast or tee with sinks of its own inside a
-<a href="../subpipelines/#how-it-runs">subpipeline</a> a stage runs. Rows stopping inside a subpipeline
-stage are said to, by the stage (<code>— the rows stop inside graph node "t0"</code>): the canvas shows
-the stage, not its subpipeline. So is a run whose high-water mark (<code>incremental.mode</code> <code>hwm</code>)
-is read through a source of a lane that does not run (<code>incremental.source</code>: it feeds only a
-join that does not), the mark never moving — another mode reads no mark, and the source it
-names refuses nothing —, or through a source no link leads from, or taken after a node no
-link from a source reaches (<code>incremental.observeAfter</code>), the mark never saved. Each is refused as the
-run starts, before anything is opened: such a pipeline still loads, so that one being built
-— its sink not linked yet — is previewed, its stages sampled, tested and traced (a row's
-trace ends at the stage no link leaves, the rows it keeps going nowhere).</p>
-<p>A definition built in code (with the Go API, not a file) whose graph has a node that
-names nothing — no <code>config</code> of its own, and not <code>source</code>, a stage's id or <code>sink</code> — runs
-as the pipeline's chain, every stage of it, its links not followed: the engine cannot
-build that node. A pipeline file cannot have one, as every node of a file gives its
-config. All of this is decided by <code>runGraph()</code> and <code>graphExecutable()</code> in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/action/pipeline/graph_run.go"><code>action/pipeline/graph_run.go</code></a>; when the pipeline's
-own graph runs you will see a log line like:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>executing DAG — 7 nodes, 6 edges
-</span></code></pre></div>
-<p><strong>Compatibility.</strong> Earlier engines ran a graph whose links were no more than a chain as
-the pipeline's chain, whatever its links said: a stage no link touched still ran, in the
-order the stages were listed; a link taken out was put back; and saving wrote the
-chain's links back. A linked part no source reached ran too, its sinks opened — a file
-sink emptied — though no row reached them. Now a pipeline runs along its links: link a
-stage into the pipeline for it to run. <code>-validate</code> and the Studio warn of each node this
-leaves out (<a href="../reference/versions/#a-pipeline-runs-along-its-links">Versions &amp; compatibility</a>).</p>
-<p>Either way the run does the same: replay rows into a node and trace a row from one
-(<a href="../rest-api/#replaying-rows-from-a-stage">REST API</a> — a trace follows a row down one
-path, a stage's error links aside: a row a stage rejects down one ends there), dead-letter a failed batch as the node that failed it was given it, and, in mode
-<code>el</code> or <code>elt</code>, write the rows as read: every transform node passes them on, the links
-still routing them, and what fed a join's reference port is not read. In mode <code>etl</code> the
-engine
-adds the stages it adds around a linear chain: with <code>schemaDrift.policy</code>, a schema drift
-stage right after the <code>source</code> node (every link out of the source leaves from it), and
-with <code>contract.expectations</code>, the <a href="../data-contracts/#auto-appended-quality-gate">contract's quality gate</a>
-right before the <code>sink</code> node (every link into the sink, an <code>error</code> link too, enters it) —
-unless a node is a validate stage with expectations. Both are validate stages; they show
-in the run's per-node counts, and in its time by stage, as <code>schemadrift</code> and <code>contract</code>,
-and rows they dead-letter record no stage, as in a linear run. A graph without a <code>source</code>
-node, or without a <code>sink</code> node, has no drift stage or no gate: <code>-validate</code>, the run's log
-and the Studio say what to do — add a validate stage with a <code>schema</code> after the sources, or
-one with the expectations before the sinks, they should check.</p>
-<p>What a graph does not do as its linear chain would, <code>-validate</code>, the run's log and the
-Studio warn about:</p>
+</li>
+</ul>
+<p>In the Studio, the canvas's toolbar shows <strong>⑂ Runs link by link</strong> when that changes what runs.
+Hover it to see what.</p>
+<h3 id="only-what-rows-reach-runs">Only what rows reach runs<a class="headerlink" href="#only-what-rows-reach-runs" title="Permanent link">¶</a></h3>
+<p>No link is repaired or added: a run goes down the links as they are.</p>
 <ul>
-<li><strong>incremental load</strong> reads from its mark through one source: <code>incremental.source</code>, else
-    the <code>source</code> node, else the graph's only source, else its only one that can read from a
-    mark (<a href="../reliability/#which-source-reads-from-the-mark">Which source reads from the mark</a>);
-    with several that could and none named, every run reads every row.</li>
-<li><strong>reconciliation</strong> compares the counts of the <code>source</code> and <code>sink</code> nodes: a graph
-    without them skips it.</li>
-<li><strong><code>scaling.mode</code> <code>sharded</code> / <code>distributed</code></strong> shares out the rows of the pipeline's
-    <code>source</code> node: a graph without one runs whole on each instance — every instance reads
-    every row — and a lane from a source of the graph's own is written once per instance (a
-    join's reference side is read whole, as it should be). A <code>kafka</code> source of the graph's
-    own is the exception: its consumer group shares the topic's partitions out among the
-    instances, so none reads every row, and nothing is said of it.</li>
+<li>A node no link touches does not run: a stage of the chain too, beside a chain complete without
+  it.</li>
+<li>Nor does a node no link from a source reaches, through other nodes or not. That is a stage after
+  a link taken out, or a lane of stages and a sink linked to each other but to no source.</li>
+<li>A join is reached through its main input alone. Rows coming in on its <code>right</code> port, its reference
+  side (<code>"right": "graph"</code>), run nothing. The lane bringing them, its stages and its source, runs
+  only when the join does.</li>
+</ul>
+<p>Such a node, of any kind, is no part of the run: a stage, a source or sink of its own, the
+pipeline's <code>source</code> or <code>sink</code>.</p>
+<ul>
+<li>The run does not build, read, open, flush or count it. A sink's file is left as it is, not
+  emptied. Its checkpoint, lineage, shape and preview leave it out too.</li>
+<li>The pipeline is not refused over it. Loading, <code>-validate</code> and a run's start check only what a run
+  executes:<ul>
+<li>a stage's settings and conditions, and the conditions of the links between the nodes it runs;</li>
+<li>the connection it binds, and its secrets;</li>
+<li>a sort over an input that never ends, a stage a scaled run cannot share out, a mask in mode
+  <code>el</code>.</li>
+</ul>
+</li>
+<li>A dead-lettered row is not replayed into it.</li>
+<li>The condition of a link out of such a node, or into one, that does not parse is a warning. It is
+  said at the stage the link leaves, as the Studio says it, and stops no run until rows reach it.</li>
+</ul>
+<h3 id="what-is-said-and-what-is-refused">What is said, and what is refused<a class="headerlink" href="#what-is-said-and-what-is-refused" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th><code>-validate</code>, the run's log and the Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A node that does not run: not linked, or no link from a source reaching it</td>
+<td>Say so of each</td>
+</tr>
+<tr>
+<td>A stage whose rows go nowhere: no link leaving it takes the rows it passes on. An error link takes only those it fails; a broadcast's rows go to its own sinks</td>
+<td>The run drops them there. The Studio holds a run back for them, an error in <strong>Problems</strong>. The engine runs it, warning</td>
+</tr>
+<tr>
+<td>No link leaves a source</td>
+<td>The run is refused: <code>no link leaves a source, so nothing runs</code>. An error of <code>-validate</code> and <strong>Problems</strong></td>
+</tr>
+<tr>
+<td>No link from a source reaches a sink: no sink among what runs, the pipeline's or of its own, nor a stage writing its rows to sinks of its own (a broadcast's, a tee's)</td>
+<td>The run is refused: <code>no link from a source reaches a sink, so a run would read its input and write none of it</code>. It would read its input and write none of it, with an incremental source's mark, a stream's offsets and the files read moved on all the same. An error of <code>-validate</code> and the Studio</td>
+</tr>
+<tr>
+<td>A high-water mark (<code>incremental.mode</code> <code>hwm</code>) read through a source of a lane that does not run (<code>incremental.source</code> feeding only a join that does not)</td>
+<td>The run is refused: the mark would never move. Another mode reads no mark, and the source it names refuses nothing</td>
+</tr>
+<tr>
+<td>A mark read through a source no link leads from, or taken after a node no link from a source reaches (<code>incremental.observeAfter</code>)</td>
+<td>The run is refused: the mark would never be saved</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>A sink an error link reaches counts: its rows are written. So does a broadcast or tee with sinks
+  of its own inside a <a href="../subpipelines/">subpipeline</a> a stage runs.</li>
+<li>Rows stopping inside a subpipeline stage are said to by the stage, since the canvas shows the
+  stage, not its subpipeline: <code>— the rows stop inside graph node "t0"</code>.</li>
+<li>Each refusal comes as the run starts, before anything is opened. Such a pipeline still loads, so
+  that one being built, its sink not linked yet, is previewed, and its stages sampled, tested and
+  traced. A row's trace ends at the stage no link leaves: the rows it keeps go nowhere.</li>
+</ul>
+<h3 id="what-every-graph-does">What every graph does<a class="headerlink" href="#what-every-graph-does" title="Permanent link">¶</a></h3>
+<p>Whether it runs as a plain chain or down its own links, a run:</p>
+<ul>
+<li>replays rows into a node, and traces a row from one (<a href="../rest-api/">REST API</a>). A trace follows a
+  row down one path, a stage's error links aside: a row a stage rejects down one ends there;</li>
+<li>dead-letters a failed batch as the node that failed it was given it;</li>
+<li>in mode <code>el</code> or <code>elt</code>, writes the rows as read. Every transform node passes them on, the links
+  still routing them, and what fed a join's reference port is not read.</li>
+</ul>
+<p>In mode <code>etl</code>, the engine adds two stages, both validate stages, unless a node is already a
+validate stage with expectations:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Stage added</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>schemaDrift.policy</code></td>
+<td>A schema drift check, <code>schemadrift</code></td>
+<td>Right after the <code>source</code> node: every link out of the source leaves from it</td>
+</tr>
+<tr>
+<td><code>contract.expectations</code></td>
+<td>The <a href="../data-contracts/#auto-appended-quality-gate">contract's quality gate</a>, <code>contract</code></td>
+<td>Right before the <code>sink</code> node: every link into the sink, an <code>error</code> link too, enters it</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>They show in the run's counts by node, and in its time by stage, as <code>schemadrift</code> and <code>contract</code>.
+  Rows they dead-letter record no stage.</li>
+<li>A graph without a <code>source</code> node has no drift stage, and one without a <code>sink</code> node has no gate.
+  <code>-validate</code>, the run's log and the Studio say what to do: add a validate stage with a <code>schema</code>
+  after the sources, or one with the expectations before the sinks.</li>
+</ul>
+<p>What a graph does otherwise than a chain, <code>-validate</code>, the run's log and the Studio warn about:</p>
+<ul>
+<li><strong>An incremental load</strong> reads from its mark through one source: <code>incremental.source</code>, else the
+  <code>source</code> node, else the graph's only source, else its only one that can read from a mark
+  (<a href="../reliability/#which-source-reads-from-the-mark">Which source reads from the mark</a>). With
+  several that could and none named, every run reads every row.</li>
+<li><strong>Reconciliation</strong> compares the counts of the <code>source</code> and <code>sink</code> nodes: a graph without them
+  skips it.</li>
+<li><strong><code>scaling.mode</code> <code>sharded</code> or <code>distributed</code></strong> shares out the rows of the pipeline's <code>source</code> node.
+  A graph without one runs whole on each instance: every instance reads every row. A lane from a
+  source of the graph's own is written once for each instance. A join's reference side is read
+  whole, as it should be. A <code>kafka</code> source of the graph's own is the exception. Its consumer group
+  shares the topic's partitions out among the instances: none reads every row, and nothing is said
+  of it (<a href="../scaling/#graph-pipelines">Scaling</a>).</li>
 </ul>
 <h2 id="the-graph-field">The <code>graph</code> field<a class="headerlink" href="#the-graph-field" title="Permanent link">¶</a></h2>
-<p><code>graph</code> is the pipeline: its nodes, each with its settings, and the edges linking them
-(see <a href="../pipeline-file/">the pipeline file</a>). It is validated when the pipeline loads
-(unique node ids, edges reference declared nodes, acyclic).</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">"graph"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"nodes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"out"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"rows"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./data/orders.csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"hasHeader"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"filter"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">],</span><span class="w"> </span><span class="nt">"out"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"out"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"expr"</span><span class="p">:</span><span class="w"> </span><span class="s2">"status != 'CANCELLED'"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/all.parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"compression"</span><span class="p">:</span><span class="w"> </span><span class="s2">"snappy"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-audit"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">      </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/audit.parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"compression"</span><span class="p">:</span><span class="w"> </span><span class="s2">"snappy"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">  </span><span class="p">],</span>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">  </span><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="p">[</span><span class="s2">"source:rows"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0:in"</span><span class="p">],</span>
-</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">    </span><span class="p">[</span><span class="s2">"t0:out"</span><span class="p">,</span><span class="w"> </span><span class="s2">"sink:in"</span><span class="p">],</span>
-</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0:out"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-audit:in"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unit_price &gt; 90000"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">  </span><span class="p">]</span>
-</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="p">}</span>
+<p><code>graph</code> is the pipeline: its nodes, each with its settings, and the edges linking them. It is
+validated when the pipeline loads: unique node ids, edges that name declared nodes, no cycle.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">"graph"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"nodes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"out"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"rows"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./data/orders.csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"hasHeader"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"filter"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">],</span><span class="w"> </span><span class="nt">"out"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"out"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"expr"</span><span class="p">:</span><span class="w"> </span><span class="s2">"status != 'CANCELLED'"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/all.parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"compression"</span><span class="p">:</span><span class="w"> </span><span class="s2">"snappy"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-audit"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">      </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">      </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/audit.parquet"</span><span class="p">,</span><span class="w"> </span><span class="nt">"compression"</span><span class="p">:</span><span class="w"> </span><span class="s2">"snappy"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="p">],</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">  </span><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="p">[</span><span class="s2">"source:rows"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0:in"</span><span class="p">],</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="p">[</span><span class="s2">"t0:out"</span><span class="p">,</span><span class="w"> </span><span class="s2">"sink:in"</span><span class="p">],</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0:out"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-audit:in"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unit_price &gt; 90000"</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">  </span><span class="p">]</span>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="p">}</span>
 </span></code></pre></div>
 <h3 id="nodes">Nodes<a class="headerlink" href="#nodes" title="Permanent link">¶</a></h3>
 <table>
@@ -5260,29 +5330,29 @@ Studio warn about:</p>
 <tbody>
 <tr>
 <td><code>id</code></td>
-<td>Unique node id. The pipeline's own nodes are <code>source</code> (its source), <code>t&lt;n&gt;</code> (its stages — the id is the stage's own label, see <a href="../pipeline-file/">the pipeline file</a>) and <code>sink</code> (its sink): what incremental loads, scaling, schema drift, the contract's gate and the run's report key off. Any other id is a node of the graph's own — a second source, a stage on a lane, a branch's sink.</td>
+<td>A unique node id. The pipeline's own nodes are <code>source</code> (its source), <code>t&lt;n&gt;</code> (its stages: the id is the stage's own label, see <a href="../pipeline-file/">The pipeline file</a>) and <code>sink</code> (its sink). Incremental loads, scaling, schema drift, the contract's gate and the run's report key off these. Any other id is a node of the graph's own: a second source, a stage on a lane, a branch's sink</td>
 </tr>
 <tr>
 <td><code>kind</code></td>
-<td><code>source</code> | <code>transform</code> | <code>sink</code>.</td>
+<td><code>source</code>, <code>transform</code> or <code>sink</code></td>
 </tr>
 <tr>
 <td><code>type</code></td>
-<td>The registered component type (e.g. <code>file</code>, <code>filter</code>, <code>jdbc</code>).</td>
+<td>The registered component type: <code>file</code>, <code>filter</code>, <code>jdbc</code>…</td>
 </tr>
 <tr>
 <td><code>ports</code></td>
-<td>Declared <code>in</code> / <code>out</code> port names; edge endpoints are written <code>node:port</code> (the <code>:port</code> suffix is optional and defaults to the node's default port).</td>
+<td>The declared <code>in</code> and <code>out</code> port names. Edge ends are written <code>node:port</code>. The <code>:port</code> suffix is optional, and defaults to the node's default port</td>
 </tr>
 <tr>
 <td><code>config</code></td>
-<td>The node's settings (<code>{}</code> for none) — every node has one, the pipeline's own and the graph's own alike.</td>
+<td>The node's settings, <code>{}</code> for none. Every node has one, the pipeline's own and the graph's own alike</td>
 </tr>
 </tbody>
 </table>
 <h3 id="edges">Edges<a class="headerlink" href="#edges" title="Permanent link">¶</a></h3>
-<p>An edge is either the <strong>array short form</strong> <code>["from:port", "to:port"]</code> (a success
-edge) or an <strong>object</strong> with an explicit <code>type</code>:</p>
+<p>An edge is either the <strong>array short form</strong> <code>["from:port", "to:port"]</code>, a success edge, or an
+<strong>object</strong> with an explicit <code>type</code>:</p>
 <table>
 <thead>
 <tr>
@@ -5293,245 +5363,350 @@ edge) or an <strong>object</strong> with an explicit <code>type</code>:</p>
 </thead>
 <tbody>
 <tr>
-<td><code>success</code> (also <code>""</code> / <code>default</code>, or the array form)</td>
-<td><strong>every</strong> successfully-processed row</td>
-<td>the main continuation; multiple success edges from one port copy every row to each — a <strong>fan-out</strong> (see <a href="#copying-every-row-to-several-sinks">Copying every row to several sinks</a>).</td>
+<td><code>success</code> (also <code>""</code>, <code>default</code>, or the array form)</td>
+<td><strong>Every</strong> row processed successfully</td>
+<td>The main continuation. Several success edges from one port copy every row to each: a <strong>fan-out</strong> (<a href="#copying-every-row-to-several-sinks">Copying every row to several sinks</a>)</td>
 </tr>
 <tr>
 <td><code>expression</code></td>
-<td>rows for which <code>value</code> evaluates <strong>true</strong></td>
-<td>additive — a matching row still takes any <code>success</code> edge too. Uses the <a href="../transforms/expression-language/">filter expression language</a> (note: equality is a single <code>=</code>). A row the condition cannot be worked out for (a division by zero, text in arithmetic) takes none of the node's links — not <code>otherwise</code>: it fails at the node, down its <code>error</code> edge, else to the <code>dlq</code> with the link and why (a transform node's row as its output: no <code>replayFrom</code>), or counted as failed and dropped with no <code>dlq</code>.</td>
+<td>The rows for which <code>value</code> is <strong>true</strong></td>
+<td>Additive: a matching row still takes any <code>success</code> edge too. Uses the <a href="../transforms/conditions/">condition language</a>: equality is a single <code>=</code>. A row the condition cannot be worked out for fails at the node (<a href="#a-condition-that-cannot-be-worked-out">below</a>)</td>
 </tr>
 <tr>
 <td><code>otherwise</code></td>
-<td>rows that matched <strong>none</strong> of the node's <code>expression</code> edges</td>
-<td>the default branch of a conditional split.</td>
+<td>The rows that matched <strong>none</strong> of the node's <code>expression</code> edges</td>
+<td>The default branch of a conditional split</td>
 </tr>
 <tr>
 <td><code>error</code></td>
-<td>rows/batches that <strong>failed</strong> at the node (or a splitter's rejects, e.g. <code>validate</code>)</td>
-<td>the graph-native error/DLQ branch. A link out of a validate's <code>reject</code> port must be one: any other carries the rows that pass, and is refused.</td>
+<td>The rows or batches that <strong>failed</strong> at the node, or a splitter's rejects (<code>validate</code>)</td>
+<td>The graph's error branch. A link out of a validate's <code>reject</code> port must be one: any other carries the rows that pass, and is refused</td>
 </tr>
 </tbody>
 </table>
-<p>An object edge may also carry a <strong><code>label</code></strong> — a name for the link, as a Flogo branch has
-one. The Studio shows it on the link instead of its condition (or <em>no match</em>, <em>error</em>), so a
-long condition does not take the canvas; the validation names the branch by it. It is never
-evaluated: <code>value</code> is what routes. (The Studio labels Condition, No match and Error links; a
-pipeline whose links make one plain chain is written as its <code>transforms</code>, which keep no
-link and so no label.)</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t2:out"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-east:in"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"region = 'EAST' AND amount &gt; 1000 AND status IN ('SHIPPED', 'DELIVERED')"</span><span class="p">,</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Big east orders"</span><span class="w"> </span><span class="p">}</span>
+<p><strong>A label.</strong> An object edge may carry a <strong><code>label</code></strong>: a name for the link, as a Flogo branch has one.
+The Studio shows it on the link instead of its condition (or <em>no match</em>, <em>error</em>), so a long
+condition does not take the canvas. The validation names the branch by it. It is never evaluated:
+<code>value</code> is what routes. The Studio labels Condition, No match and Error links.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t2:out"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsink-east:in"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"region = 'EAST' AND amount &gt; 1000 AND status IN ('SHIPPED', 'DELIVERED')"</span><span class="p">,</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Big east orders"</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>An <code>expression</code> edge may also say what becomes of a row its condition cannot be worked out
-for (a division by zero, text in arithmetic):</p>
+<h4 id="a-condition-that-cannot-be-worked-out">A condition that cannot be worked out<a class="headerlink" href="#a-condition-that-cannot-be-worked-out" title="Permanent link">¶</a></h4>
+<p>A row the condition cannot be worked out for (a division by zero, text in arithmetic) takes none of
+the node's links, not <code>otherwise</code> either. An <code>expression</code> edge says what becomes of it:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Value</th>
+<th>The row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>onError</code></td>
+<td><code>fail</code> (default)</td>
+<td>Fails at the node: down its <code>error</code> edge, else to the <code>dlq</code> with the link and why, else counted as failed and dropped. A transform node's row goes as its output, with no <code>replayFrom</code></td>
+</tr>
+<tr>
+<td><code>onError</code></td>
+<td><code>route</code></td>
+<td>Is routed as the rows a stage rejects are: down the node's <code>error</code> edge, else to the <code>dlq</code>, else dropped and counted dropped. The run is not <code>partial</code> for it, and its log says how many, with an example</td>
+</tr>
+<tr>
+<td><code>reason</code></td>
+<td>Text</td>
+<td>What the run calls the condition, in why such a row is there: <code>"&lt;reason&gt; could not be worked out: &lt;error&gt;"</code> in the DLQ's <code>errorMessage</code> and the run's reasons. The default is <code>the condition of the link from "t2" to "xsink-east" (…) could not be worked out: …</code></td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong><code>onError</code></strong> — <code>fail</code> (the default): the row fails at the node, as the table above says.
-    <code>route</code>: the row is routed as the rows a stage rejects are — down the node's <code>error</code> edge,
-    else to the <code>dlq</code>, else, with no dead-letter queue, dropped and counted dropped (the run
-    is not <code>partial</code> for it; the run log says how many, with an example). Either way it takes
-    none of the node's links, so it is lost to every stage after the node: a
-    <a href="../transforms/changes/">change detection</a> there writes no deletes. A row a filter node's links route is the filter's input, so its
-    envelope's <code>replayFrom</code> is the filter: a replay of it enters there.</li>
-<li><strong><code>reason</code></strong> — what the run calls the condition in why such a row is there:
-    <code>"&lt;reason&gt; could not be worked out: &lt;error&gt;"</code> in the dead-letter queue's <code>errorMessage</code>
-    and the run's reasons, instead of <code>the condition of the link from "t2" to "xsink-east"
-    (…) could not be worked out: …</code>.</li>
+<li>Either way, the row is lost to every stage after the node: a
+  <a href="../transforms/changes/">change detection</a> there writes no deletes.</li>
+<li>A row a filter node's links route is the filter's input, so its envelope's <code>replayFrom</code> is the
+  filter: a replay of it enters there.</li>
+<li>First-match routes are such links, each saying what it routes by:
+  <code>"reason": "route \"big\" (amount / qty &gt; 100)", "onError": "route"</code>.</li>
 </ul>
-<p>First-match routes are such links, each saying what it routes by:
-<code>"reason": "route \"big\" (amount / qty &gt; 100)", "onError": "route"</code>.</p>
 <h3 id="several-links-into-one-node-fan-in">Several links into one node (fan-in)<a class="headerlink" href="#several-links-into-one-node-fan-in" title="Permanent link">¶</a></h3>
-<p>A node that several links reach takes the rows of all of them: they <strong>merge</strong> there
-(<code>UNION ALL</code>, in the order they arrive). A <a href="../transforms/union/">union</a> stage says so
-on the canvas, but a link into any stage or sink merges the same way. A join's
-<code>right</code> port is the exception: what comes in there is its reference side.</p>
-<p>Each row keeps the columns its own link gives it, so a column that only some links
-have is missing from the other links' rows:</p>
+<p>A node that several links reach takes the rows of all of them: they <strong>merge</strong> there, <code>UNION ALL</code>, in
+the order they arrive. A <a href="../transforms/union/">union</a> stage says so on the canvas, but a link into
+any stage or sink merges the same way. A join's <code>right</code> port is the exception: what comes in there
+is its reference side.</p>
+<p>Each row keeps the columns its own link gives it. So a column that only some links have is missing
+from the other links' rows:</p>
 <ul>
 <li>most stages read such a column as missing (null);</li>
 <li>a <a href="../transforms/mask/">mask</a> rule naming it stops the run, unless the rule is <code>optional</code>;</li>
 <li>a file sink takes its columns from the first rows it writes.</li>
 </ul>
-<p>Give the links the same columns before they merge, with a <a href="../transforms/map/">Mapper</a>
-on each, when that matters. The Studio lists, where links merge, the columns some of
+<p>When that matters, give the links the same columns before they merge, with a
+<a href="../transforms/map/">Map</a> stage on each. Where links merge, the Studio lists the columns some of
 them lack, and its Mask settings warn about a rule on one.</p>
 <h2 id="branching-rows-by-condition">Branching rows by condition<a class="headerlink" href="#branching-rows-by-condition" title="Permanent link">¶</a></h2>
-<p>A link with a <code>value</code> takes the rows its condition is true for (the
-<a href="../transforms/conditions/">condition language</a>), and an <code>otherwise</code> link the rows that took
-none of the node's conditions; each leads to a node of its own — a sink, or the stages of a
-lane. This is how a graph routes rows: in the Studio, select a stage → <strong>⑂ Branch</strong>.</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"nodes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="err">…</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/high.jsonl"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/eu.csv"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">],</span>
-</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">  </span><span class="p">[</span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">],</span>
-</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span>
-</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">    </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"(amount &gt; 1000) IS TRUE"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span>
-</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">    </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"(amount &gt; 1000) IS NOT TRUE AND (region = 'EU') IS TRUE"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"otherwise"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">]</span>
+<p>A link with a <code>value</code> takes the rows its condition is true for (<a href="../transforms/conditions/">condition
+language</a>). An <code>otherwise</code> link takes the rows that took none of the
+node's conditions. Each leads to a node of its own: a sink, or the stages of a lane. This is how a
+graph routes rows. In the Studio, select a stage, then <strong>⑂ Branch</strong>.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">"nodes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="err">…</span><span class="p">,</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/high.jsonl"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"ports"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"in"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"in"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"csv"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./out/eu.csv"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="p">],</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">  </span><span class="p">[</span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">],</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"high"</span><span class="p">,</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"(amount &gt; 1000) IS TRUE"</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expression"</span><span class="p">,</span><span class="w"> </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"eu"</span><span class="p">,</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">    </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"(amount &gt; 1000) IS NOT TRUE AND (region = 'EU') IS TRUE"</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"otherwise"</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">]</span>
 </span></code></pre></div>
+<p><strong>Links are additive.</strong> A row takes every link whose condition is true for it. Each link after the
+first is a copy (<code>rowsCopied</code>).</p>
+<p><strong>First match only.</strong> To send a row down the <strong>first</strong> matching branch only, as
+<code>if … else if …</code> does, start each branch's condition with the conditions before it, as
+<code>IS NOT TRUE</code>:</p>
 <ul>
-<li><strong>Links are additive.</strong> A row takes every link whose condition is true for it, and each
-    link after the first is a copy (<code>rowsCopied</code>). To send a row down the <strong>first</strong> matching
-    branch only, as a chain of <code>if … else if …</code> does, give each branch the conditions before it
-    as <code>IS NOT TRUE</code>, first: branch k is <code>(c_1) IS NOT TRUE AND … AND (c_k-1) IS NOT TRUE AND
-    (c_k) IS TRUE</code>. <code>IS NOT TRUE</code> holds for a null where <code>NOT</code> is unknown, so a row with no
-    <code>amount</code> above still goes to <code>eu</code> when its region is <code>EU</code>; and <code>AND</code> stops at its first
-    false part, so a branch's own condition is not worked out for a row an earlier branch took.
-    Label each such link (<code>label</code>): the Studio shows the label rather than the long condition.
-    The conditions of a node's links are worked out together, a part several of them share —
-    the same words, the conditions an <code>AND</code> begins with — once a row: such a chain of branches
-    costs a row its conditions up to the branch that takes it, not those of every link.</li>
-<li><strong>The rows matching no branch</strong> take the <code>otherwise</code> link — to the pipeline's sink above,
-    a sink of their own, or the stages after the branching. With no <code>otherwise</code> (nor plain)
-    link they leave the pipeline there, counted as dropped.</li>
-<li><strong>A condition that cannot be worked out</strong> for a row (a division by zero, text in
-    arithmetic) fails the row at the node: it takes none of the node's links — not the
-    others, not <code>otherwise</code> — and goes down the node's <code>error</code> link, or to the
-    <a href="../sinks/dlq/">dead-letter queue</a> with the link and why, or, with no dead-letter queue, is
-    counted as failed — or, with <code>"onError": "route"</code> on the link, is routed: dropped, counted
-    dropped, when there is neither (see <a href="#edges">Edges</a>). A part of the condition that does not
-    decide it is no failure: <code>(region = 'EU') IS TRUE AND (amount / qty &gt; 100) IS TRUE</code> is
-    false for a US row whatever its quantity. Conditions that only compare columns and values
-    never fail.</li>
-<li><strong>The branches' sinks are the pipeline's sinks</strong> for <a href="../delivery-guarantees/">delivery</a>:
-    flushed at every checkpoint before it is saved, resumed from it (a file sink continues
-    where the checkpoint left it), closed before the run's final checkpoint. A row a sink
-    refuses goes to the dead-letter queue with the sink and why (a replay of it enters at that
-    sink), as the pipeline's sink's do; the run's <code>graphStats</code> give each sink node's rows.</li>
+<li>branch <em>k</em> is <code>(c_1) IS NOT TRUE AND … AND (c_k-1) IS NOT TRUE AND (c_k) IS TRUE</code>;</li>
+<li><code>IS NOT TRUE</code> holds for a null, where <code>NOT</code> is unknown. So a row with no <code>amount</code> above still goes
+  to <code>eu</code> when its region is <code>EU</code>;</li>
+<li><code>AND</code> stops at its first false part, so a branch's own condition is not worked out for a row an
+  earlier branch took;</li>
+<li>label each such link (<code>label</code>): the Studio shows the label rather than the long condition;</li>
+<li>the conditions of a node's links are worked out together. A part several of them share (the same
+  words, the conditions an <code>AND</code> begins with) is worked out once a row. So such a chain of branches
+  costs a row its conditions up to the branch that takes it, not those of every link.</li>
+</ul>
+<p><strong>The rows matching no branch</strong> take the <code>otherwise</code> link: to the pipeline's sink above, a sink of
+their own, or the stages after the branching. With no <code>otherwise</code> (nor plain) link, they leave the
+pipeline there, counted as dropped.</p>
+<p><strong>A condition that cannot be worked out</strong> for a row fails the row at the node: it takes none of the
+node's links, not the others, not <code>otherwise</code>. It goes down the node's <code>error</code> link, or to the
+<a href="../sinks/dlq/">dead-letter queue</a> with the link and why. With no dead-letter queue, it is counted as
+failed. With <code>"onError": "route"</code> on the link, it is routed instead: dropped, and counted dropped,
+when there is neither (<a href="#edges">Edges</a>).</p>
+<ul>
+<li>A part of the condition that does not decide it is no failure:
+  <code>(region = 'EU') IS TRUE AND (amount / qty &gt; 100) IS TRUE</code> is false for a US row, whatever its
+  quantity.</li>
+<li>Conditions that only compare columns and values never fail.</li>
+</ul>
+<p><strong>The branches' sinks are the pipeline's sinks</strong> for <a href="../delivery-guarantees/">delivery</a>.</p>
+<ul>
+<li>They are flushed at every checkpoint before it is saved, resumed from it, and closed before the
+  run's final checkpoint. A file sink goes on where the checkpoint left it.</li>
+<li>A row a sink refuses goes to the dead-letter queue with the sink and why, as the pipeline's sink's
+  rows do. A replay of it enters at that sink.</li>
+<li>The run's <code>graphStats</code> give each sink node's rows.</li>
 </ul>
 <h2 id="copying-every-row-to-several-sinks">Copying every row to several sinks<a class="headerlink" href="#copying-every-row-to-several-sinks" title="Permanent link">¶</a></h2>
-<p>Several plain links out of one node copy each row to each: the node's rows go on down one
-link, and a copy down every other — to an archive, a notification topic, a second
-warehouse, from one read of the source.</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="p">[</span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">],</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">],</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"archive"</span><span class="p">],</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"notify"</span><span class="p">]</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="p">]</span>
+<p>Several plain links out of one node copy each row to each. The node's rows go on down one link, and
+a copy goes down every other: to an archive, a notification topic, a second warehouse, from one read
+of the source.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"edges"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="p">[</span><span class="s2">"source"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">],</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">],</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"archive"</span><span class="p">],</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="p">[</span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="s2">"notify"</span><span class="p">]</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">]</span>
 </span></code></pre></div>
-<p>Every row is written to <code>sink</code>, <code>archive</code> and <code>notify</code>; the run counts it once read and
-three times written, two of them copies (<code>rowsCopied</code>), so <code>processed + copied = written +
-dropped + failed</code>. Each sink node writes on its own: one whose destination refuses a row
-dead-letters that row (the others took it), one whose destination is unavailable stops the
-run, which a restart resumes from the last checkpoint — every sink continuing its output
-from there. A link of a type of its own (a condition, <code>otherwise</code>) copies only the rows it
-takes.</p>
-<p>A <a href="../transforms/broadcast/"><code>broadcast</code></a> stage copies every row to sinks of its own too,
-but one after another: it writes a batch to its sinks in the order they are listed and
-passes it on only once each has taken it, and a sink that fails fails the stage. Links
-write side by side, each sink node at its own pace. Broadcast remains available in pipeline
-files for ordered writes — an API call first, the snapshot recording what was sent after
-it (<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/08-reverse-etl-crm-sync">UC-08</a>). Studio offers it as
-<strong>Sequential sinks</strong>, for that purpose rather than ordinary fan-out. Graph links
-do not provide ordered writes or a transaction across sinks; do not replace an ordered
-write with parallel links where order matters.</p>
-<h2 id="every-transform-is-supported">Every transform is supported<a class="headerlink" href="#every-transform-is-supported" title="Permanent link">¶</a></h2>
-<p>A DAG runs <strong>all</strong> transform types with the same guarantees as a linear
-pipeline (<code>unsupportedGraphTransforms</code> is empty):</p>
 <ul>
-<li><strong>Incremental load</strong> — the runner injects the prior watermark into the pipeline's
-    <code>source</code> node, keeps the latest value of the incremental column that node reads — or
-    that the node <a href="../reliability/#observing-after-a-stage"><code>incremental.observeAfter</code></a> names
-    passes on — and, after a run that read to its end, persists it to the watermark store
-    (incremental load works identically to a linear pipeline).</li>
-<li><strong><code>validate</code> with expectations</strong> — the gate report is surfaced in the run's
-    <code>Metadata["dqReport"]</code> (with several such nodes, the first's; <code>Metadata["dqReports"]</code>
-    has each one's), and every such node judges the run. With an <code>error</code> edge, rows failing
-    its checks (<code>onExpectationFail: route</code>) and batches failing its gate
-    (<code>onExpectationFail: fail</code>) go down that edge.</li>
-<li><strong><code>join</code> / <code>union</code></strong> — these self-load their bounded secondary side, so they run
-    as ordinary operators. (To merge <em>streaming, unbounded</em> sources, link them into a
-    union or any other stage: <a href="#several-links-into-one-node-fan-in">fan-in</a>. A union's
-    <code>with</code> is for bounded datasets.)</li>
-<li><strong><code>aggregate</code></strong> by window — still-open windows are flushed at end-of-input — in a
-    scaled run, once, after the instance's last partition, as in a linear pipeline.</li>
+<li>Every row is written to <code>sink</code>, <code>archive</code> and <code>notify</code>. The run counts it read once and written
+  three times, two of them copies (<code>rowsCopied</code>): <code>processed + copied = written + dropped + failed</code>.</li>
+<li>Each sink node writes on its own. One whose destination refuses a row dead-letters that row: the
+  others took it.</li>
+<li>One whose destination is unavailable stops the run. A restart resumes from the last checkpoint,
+  every sink going on with its output from there.</li>
+<li>A link of a type of its own (a condition, <code>otherwise</code>) copies only the rows it takes.</li>
 </ul>
-<p>The run's row counts (<code>processed</code> / <code>written</code>) use the same accounting as the
-linear pipelines — a stateful node's rows count as dropped as it takes them
-in and its flush gives back those it writes, so the rows a window, aggregate or
-pivot summarises, a dedupe supersedes or a top N leaves out stay dropped, a run
-stopped before the flush has counted what its nodes held, and the state a
-resumed run restored is not counted again — and per-node counters are surfaced
-for the Studio run overlay.
-A row a node sends down more than one link (a fan-out, a row matching several
-<code>expression</code> edges, several error edges) is counted once per link where it
-ends up: the links after the first are copies, the run's <code>rowsCopied</code>, so
-<code>processed + copied = written + dropped + failed</code>. A sink node's rows are written,
-its <code>graphStats</code> entry the rows it took. A node's broadcast sinks are written, as in a
-linear pipeline (its <code>graphStats[].sinks</code>).
-<strong>Checkpoint/resume</strong> is drain-barrier based and snapshots every stateful node
-(keyed by node id), so windowed graphs resume with their open windows. The
-position counts the rows of one source — in a graph that also reads sources of
-its own, the pipeline's <code>source</code>: barriers come from it alone and checkpoint
-mid-run, and a resume continues it and reads the others from their start; a
-graph of its own sources only is never resumed (see
-<a href="../reliability/#graph-pipelines">Reliability › Graph pipelines</a>).
-Transform rejects ride the <strong><code>error</code> edges</strong> above — a node's rejected rows count once
-among its failed rows however many error edges take a copy. A node that routes the rows
-it rejects (<code>validate</code>, <code>map</code>, <code>join</code>, <code>parse</code>… in <code>route</code> mode) and has
-no error edge sends them to the pipeline's <code>dlq</code>, as a linear stage does, counted as the
-node's failed rows; with no <code>dlq</code> either they are dropped (a <code>parse</code> keeps them, flagged),
-and the Studio warns. A batch a node fails on goes down its error edge; a node without one
-treats it as a linear stage does: the batch's rows go to the <code>dlq</code> with the node (<code>stage</code>)
-and the error, or, with no <code>dlq</code>, are dropped — either way counted as failed (and as the
-node's errored rows) — and the run goes on. They are the rows the node was given: after a
-<code>mask</code> node, masked. A stage failing a row in its <code>fail</code> mode, or misconfigured for the
-rows (a <code>mask</code> naming a column they lack), still stops the run, as does a <code>dlq</code> that
-cannot take the batch (no checkpoint then passes rows that went nowhere).
-Sink write failures are isolated row-by-row into the configured <code>dlq</code> exactly as in a
-linear pipeline (previously a sink error aborted a graph run); a sink node's counts are
-the rows it wrote and, as errored, the rows it failed to write.</p>
+<p><strong>A <a href="../transforms/broadcast/"><code>broadcast</code></a> stage</strong> copies every row to sinks of its own too, but one
+after another. It writes a batch to its sinks in the order they are listed, and passes it on only
+once each has taken it. A sink that fails fails the stage.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Links</th>
+<th><code>broadcast</code> (<strong>Sequential sinks</strong> in the palette)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Writes</td>
+<td>Side by side, each sink node at its own pace</td>
+<td>One sink after another, in their order</td>
+</tr>
+<tr>
+<td>A sink that fails</td>
+<td>Dead-letters the row, or stops the run when unavailable</td>
+<td>Fails the stage</td>
+</tr>
+<tr>
+<td>Use for</td>
+<td>Ordinary fan-out</td>
+<td>Ordered writes: an API call first, then the snapshot recording what was sent</td>
+</tr>
+</tbody>
+</table>
+<p>Graph links give no ordered writes, and no transaction across sinks. Where order matters, do not
+replace an ordered write with parallel links.</p>
+<h2 id="every-transform-is-supported">Every transform is supported<a class="headerlink" href="#every-transform-is-supported" title="Permanent link">¶</a></h2>
+<p>A graph runs <strong>all</strong> transform types, with the same guarantees as a chain:</p>
+<table>
+<thead>
+<tr>
+<th>Transform</th>
+<th>In a graph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incremental load</td>
+<td>The engine gives the prior mark to the pipeline's <code>source</code> node. It keeps the latest value of the incremental column that node reads, or that the node <a href="../reliability/#observing-after-a-stage"><code>incremental.observeAfter</code></a> names passes on. After a run that read to its end, it saves it to the watermark store</td>
+</tr>
+<tr>
+<td><code>validate</code> with expectations</td>
+<td>The gate's report is in the run's <code>metadata.dqReport</code>: with several such nodes, the first's. <code>metadata.dqReports</code> has each one's. Every such node judges the run. With an <code>error</code> edge, rows failing its checks (<code>onExpectationFail: route</code>) and batches failing its gate (<code>onExpectationFail: fail</code>) go down that edge</td>
+</tr>
+<tr>
+<td><code>join</code>, <code>union</code></td>
+<td>Load their bounded second side themselves, so they run as ordinary nodes. To merge <em>streaming, unbounded</em> sources, link them into a union or any other stage (<a href="#several-links-into-one-node-fan-in">fan-in</a>). A union's <code>with</code> is for bounded datasets</td>
+</tr>
+<tr>
+<td><code>aggregate</code> by window</td>
+<td>Windows still open are flushed at the end of the input. In a scaled run, once, after the instance's last partition, as in a chain</td>
+</tr>
+</tbody>
+</table>
+<h3 id="counts">Counts<a class="headerlink" href="#counts" title="Permanent link">¶</a></h3>
+<p>The run's row counts (<code>processed</code>, <code>written</code>) follow the same rules as a chain's.</p>
+<ul>
+<li>A stateful node's rows count as dropped as it takes them in, and its flush gives back those it
+  writes. So the rows a window, aggregate or pivot summarises, a dedupe supersedes or a top N leaves
+  out stay dropped.</li>
+<li>A run stopped before the flush has counted what its nodes held. The state a resumed run restored
+  is not counted again.</li>
+<li>A row a node sends down more than one link is counted once for each link where it ends up: a
+  fan-out, a row matching several <code>expression</code> edges, several error edges. The links after the
+  first are copies, the run's <code>rowsCopied</code>: <code>processed + copied = written + dropped + failed</code>.</li>
+<li>A sink node's rows are written, and its <code>graphStats</code> entry has the rows it took. A node's
+  broadcast sinks are written, as in a chain (its <code>graphStats[].sinks</code>).</li>
+<li>The counts of each node feed the Studio's run counts on the canvas.</li>
+</ul>
+<h3 id="checkpoints">Checkpoints<a class="headerlink" href="#checkpoints" title="Permanent link">¶</a></h3>
+<p>Checkpoints are based on drain barriers, and snapshot every stateful node by node id. So a graph
+with windows resumes with its open windows.</p>
+<ul>
+<li>The position counts the rows of one source. In a graph that also reads sources of its own, it is
+  the pipeline's <code>source</code>: barriers come from it alone, and checkpoint mid-run.</li>
+<li>A resume continues that source, and reads the others from their start.</li>
+<li>A graph of its own sources only is never resumed
+  (<a href="../reliability/#graph-pipelines">Graph pipelines</a>).</li>
+</ul>
+<h3 id="rejected-rows-and-errors">Rejected rows and errors<a class="headerlink" href="#rejected-rows-and-errors" title="Permanent link">¶</a></h3>
+<ul>
+<li>Transform rejects ride the <strong><code>error</code> edges</strong>. A node's rejected rows count once among its failed
+  rows, however many error edges take a copy.</li>
+<li>A node that routes the rows it rejects (<code>validate</code>, <code>map</code>, <code>join</code>, <code>parse</code>… in <code>route</code> mode) with
+  no error edge sends them to the pipeline's <code>dlq</code>, as a stage of a chain does. They count as the
+  node's failed rows. With no <code>dlq</code> either, they are dropped (a <code>parse</code> keeps them, flagged), and the
+  Studio warns.</li>
+<li>A batch a node fails on goes down its error edge. A node without one treats it as a stage of a
+  chain does. The batch's rows go to the <code>dlq</code> with the node (<code>stage</code>) and the error or, with no
+  <code>dlq</code>, are dropped. Either way they count as failed, and as the node's errored rows, and the run
+  goes on. They are the rows the node was given: after a <code>mask</code> node, masked.</li>
+<li>These still stop the run: a stage failing a row in its <code>fail</code> mode, a stage misconfigured for the
+  rows (a <code>mask</code> naming a column they lack), a <code>dlq</code> that cannot take the batch. No checkpoint then
+  passes rows that went nowhere.</li>
+<li>A sink's write failures are isolated row by row into the <code>dlq</code>, as in a chain. A sink node's
+  counts are the rows it wrote and, as errored, the rows it failed to write.</li>
+</ul>
 <h2 id="common-shapes">Common shapes<a class="headerlink" href="#common-shapes" title="Permanent link">¶</a></h2>
 <table>
 <thead>
 <tr>
 <th>Pattern</th>
 <th>Topology</th>
+<th>Example</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Conditional routing / regional fan-out</strong></td>
-<td><code>source → filter →</code> several <code>expression</code> edges (one per key) <code>+ otherwise</code> → N sinks — <a href="#branching-rows-by-condition">first match only</a> when the conditions overlap</td>
+<td><strong>Conditional routing</strong></td>
+<td><code>source → filter →</code> several <code>expression</code> edges (one per key) and an <code>otherwise</code> → N sinks. <a href="#branching-rows-by-condition">First match only</a> when the conditions overlap</td>
+<td>ENT-01, ENT-03</td>
 </tr>
 <tr>
-<td><strong>Valid / reject split (DLQ)</strong></td>
-<td><code>source → validate →</code> <code>success</code>/<code>expression</code> to the lake <code>+ error</code> edge → a quarantine sink</td>
+<td><strong>Valid and reject split</strong></td>
+<td><code>source → validate →</code> <code>success</code> or <code>expression</code> to the lake, and an <code>error</code> edge → a quarantine sink</td>
+<td>ENT-02, ENT-06</td>
 </tr>
 <tr>
-<td><strong>Copies + audit</strong></td>
-<td>several <code>success</code> edges (<a href="#copying-every-row-to-several-sinks">every row to each</a>) <code>+</code> an <code>expression</code> edge (a selective subset) from the same port</td>
+<td><strong>Copies and audit</strong></td>
+<td>Several <code>success</code> edges (<a href="#copying-every-row-to-several-sinks">every row to each</a>) and an <code>expression</code> edge (a selective subset) from the same port</td>
+<td>ENT-01, ENT-02, ENT-04 (copies)</td>
 </tr>
 <tr>
-<td><strong>Multi-source consolidation</strong></td>
-<td>several <code>source</code> nodes <strong>fan in</strong> to one transform chain, then fan out to many sinks</td>
+<td><strong>Several sources consolidated</strong></td>
+<td>Several sources <strong>fan in</strong> to one chain of stages, then fan out to many sinks</td>
+<td>ENT-04, ENT-06</td>
+</tr>
+<tr>
+<td><strong>Stages reused as a subpipeline</strong></td>
+<td>A stage runs a subpipeline, its stages inlined as nodes of the graph</td>
+<td>ENT-05, ENT-06</td>
 </tr>
 </tbody>
 </table>
-<p>Worked examples of graphs live under <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms"><code>examples/transforms</code></a> —
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms/13-join-orders-customers">TRF-13 join</a>,
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms/20-branches-priority-routing">TRF-20 priority routing</a> (branches, first match),
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms/21-broadcast-fanout-copies">TRF-21 broadcast</a>,
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/transforms/24-graph-conditional-edges">TRF-24 conditional edges</a> — and a whole one in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/10-customer-360-graph">UC-10 customer 360</a>.</p>
+<p>The enterprise examples are Flogo apps in the repository's
+<a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise" title="In the project's repository: you need access to open it"><code>examples/enterprise</code></a> folder:</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Its pipeline's graph</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/01-order-to-cash" title="In the project's repository: you need access to open it">ENT-01 order to cash</a></td>
+<td>One source, copies, routes with labels (<code>needs approval</code>, <code>shipped abroad</code>) and <code>otherwise</code>, five sinks</td>
+</tr>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/02-customer-master" title="In the project's repository: you need access to open it">ENT-02 customer master</a></td>
+<td>Two sources joined, copies to two lanes, an <code>error</code> edge and a condition, <code>changes</code> and <code>mask</code></td>
+</tr>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/03-sap-order-fulfilment" title="In the project's repository: you need access to open it">ENT-03 SAP order fulfilment</a></td>
+<td>Two sources joined, routes by condition and <code>otherwise</code></td>
+</tr>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/04-bank-reconciliation" title="In the project's repository: you need access to open it">ENT-04 bank reconciliation</a></td>
+<td>Three sources, joins, copies, two lanes merged into one sink, routes by condition</td>
+</tr>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/05-order-hub-subpipelines" title="In the project's repository: you need access to open it">ENT-05 order hub</a></td>
+<td>Stages packaged as subpipelines</td>
+</tr>
+<tr>
+<td><a class="repo-link" href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/enterprise/06-invoice-matching" title="In the project's repository: you need access to open it">ENT-06 invoice matching</a></td>
+<td>Four sources into a subpipeline stage, two checks merged, <code>error</code> edges</td>
+</tr>
+</tbody>
+</table>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../pipeline-file/">Pipeline file</a> — the full <code>.datapipeline</code> schema</li>
-<li><a href="../subpipelines/">Subpipelines</a> — a stage made of stages, in a file of its own, inlined into
-    the graph as it is read (Flogo 3 apps)</li>
-<li><a href="../ARCHITECTURE/">Architecture</a> — the execution model and registries</li>
-<li><a href="../transforms/broadcast/"><code>broadcast</code> / <code>tee</code></a> — copies every row to several sinks of its
-    own, one after another</li>
-<li><a href="../data-quality/">Data quality</a> — <code>validate</code> and error routing</li>
+<li><a href="../pipeline-file/">The pipeline file</a>: the whole <code>.fgpipeline</code> file</li>
+<li><a href="../subpipelines/">Subpipelines</a>: a stage made of stages, in a file of its own, inlined into the
+  graph as it is read</li>
+<li><a href="../transforms/broadcast/"><code>broadcast</code> / <code>tee</code></a>: copies every row to several sinks of its own, one
+  after another</li>
+<li><a href="../data-quality/">Data quality</a>: <code>validate</code> and error routing</li>
+<li><a href="../studio/design/">Design on the canvas</a>: draw the graph in the Studio</li>
 </ul>
 
 
@@ -5539,6 +5714,9 @@ the rows it wrote and, as errored, the rows it failed to write.</p>
 
 
 
+
+  
+  
 
 
 
@@ -5587,13 +5765,13 @@ the rows it wrote and, as errored, the rows it failed to write.</p>
         
         
           
-          <a href="../subpipelines/" class="md-footer__link md-footer__link--next" aria-label="Next: Subpipelines">
+          <a href="../sources/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Subpipelines
+                Overview
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5628,7 +5806,7 @@ the rows it wrote and, as errored, the rows it failed to write.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5647,7 +5825,7 @@ the rows it wrote and, as errored, the rows it failed to write.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

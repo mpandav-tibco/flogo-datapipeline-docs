@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Insert, upsert, skip or delete rows in a PostgreSQL, MySQL, SQL Server or Oracle table, exactly once if you need it.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Database (JDBC) - Flogo Data Pipeline</title>
+        <title>Database (JDBC) sink - Flogo Data Pipeline</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#jdbc-sink--jdbc" class="md-skip">
+        <a href="#database-jdbc-sink--jdbc" class="md-skip">
           Skip to content
         </a>
       
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Database (JDBC)
+              Database (JDBC) sink
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2092,22 +2166,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2194,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2281,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2611,22 +2678,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2644,8 +2706,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3126,20 +3188,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3157,8 +3216,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3244,12 +3303,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3267,8 +3324,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3523,6 +3580,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#add-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#configuration" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3678,7 +3746,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3812,71 +3880,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3887,27 +3900,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3918,12 +3932,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4209,6 +4223,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4236,19 +4552,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4259,12 +4573,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4284,7 +4598,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4424,7 +4738,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4452,7 +4766,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4529,465 +4843,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5030,11 +4885,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5071,12 +4952,58 @@
 
 
 
-<h1 id="jdbc-sink--jdbc">JDBC sink — <code>jdbc</code><a class="headerlink" href="#jdbc-sink--jdbc" title="Permanent link">¶</a></h1>
-<p>Bulk-inserts or upserts rows into a relational table (PostgreSQL, MySQL, SQL Server, Oracle), with
-optional automatic table creation and column migration. Implemented in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/sink/jdbc/sink.go"><code>sink/jdbc/sink.go</code></a>; registered as <code>jdbc</code>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/sinks/jdbc.webp" data-desc-position="bottom"><img alt="The Database (JDBC) sink selected on the Studio canvas, its settings in the inspector" src="../../images/sinks/jdbc.webp"></a></p>
-<p><em>In the Studio: <strong>Database (JDBC)</strong> under <strong>Sinks</strong> in the component palette, or from the last card's output dot. Select the card to set it up in the inspector.</em></p>
+<h1 id="database-jdbc-sink--jdbc">Database (JDBC) sink — <code>jdbc</code><a class="headerlink" href="#database-jdbc-sink--jdbc" title="Permanent link">¶</a></h1>
+<p>Writes rows into a table of PostgreSQL, MySQL, SQL Server or Oracle. It inserts them, upserts or
+skips them on a key, or deletes them, and it can create the table and add new columns.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/sinks/jdbc.webp" data-desc-position="bottom"><img alt="The Database (JDBC) sink selected on the canvas: its connection, table, batch size, on conflict and auto-migrate settings in the inspector" src="../../images/sinks/jdbc.webp"></a></p>
+<h2 id="add-it">Add it<a class="headerlink" href="#add-it" title="Permanent link">¶</a></h2>
+<!-- shot: The quick pick "Connection for the Database (JDBC) stage" just after the sink is added: the app's database connections and New connection… -->
+
+<ol>
+<li>Click the output dot of the last stage's card, and pick <strong>Database (JDBC)</strong> under <strong>Sink</strong>. Or
+   drag it from the palette's <strong>Sinks</strong> tab onto the canvas, and drag a link to it.</li>
+<li>Pick the database's connection when the sink asks for one. <strong>New connection…</strong> makes one in
+   Flogo's connection editor.</li>
+<li>In the inspector's <strong>Config</strong> tab, set <strong>Table</strong>. To update the rows that are there, set
+   <strong>On conflict</strong> to <code>upsert</code> and <strong>Conflict key</strong> to the key columns.</li>
+<li>In the panel's <strong>Preview Data</strong> tab, click <strong>▷ Preview Sample</strong>. Its last hop,
+   <strong>Pipeline output</strong>, shows the rows the sink gets. A preview writes nothing.</li>
+<li>Click <strong>▷ Run</strong>. Then <strong>▤ See what was written</strong> in the inspector shows the table's rows.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#configuration">Configuration</a></td>
+<td>Every setting, its default</td>
+</tr>
+<tr>
+<td><a href="#exactly-once-delivery-exactlyonce">Exactly-once delivery</a></td>
+<td>The ledger that stops a resumed run writing rows twice</td>
+</tr>
+<tr>
+<td><a href="#delete-capable-mode-opcolumn">Delete-capable mode</a></td>
+<td>Deletes by an operation column</td>
+</tr>
+<tr>
+<td><a href="#concurrent-copy-concurrency">Concurrent <code>COPY</code></a></td>
+<td>A PostgreSQL load over several connections</td>
+</tr>
+<tr>
+<td><a href="#behavior">Behavior</a></td>
+<td>Upserts, schema evolution, retries, a database that fails</td>
+</tr>
+<tr>
+<td><a href="#example">Example</a></td>
+<td>A sink node's settings</td>
+</tr>
+</tbody>
+</table>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5094,35 +5021,35 @@ optional automatic table creation and column migration. Implemented in
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>The <a href="../../connections/">connection</a> to write through, by name: a PostgreSQL, MySQL, SQL Server or Oracle one. It gives the <code>driver</code>, <code>dsn</code> and <code>password</code> below.</td>
+<td>The app's <a href="../../connections/#bind-on-a-stage">connection</a> to write through, by its file: <code>conn://warehouse.fgconn</code>. A PostgreSQL, MySQL, SQL Server or Oracle one. It gives the <code>driver</code>, <code>dsn</code> and <code>password</code> below.</td>
 </tr>
 <tr>
 <td><code>driver</code></td>
 <td>string</td>
 <td><code>postgres</code></td>
 <td style="text-align: center;">given by the connection</td>
-<td><code>postgres</code>, <code>mysql</code>, <code>sqlserver</code> (or <code>mssql</code>), <code>oracle</code>.</td>
+<td><code>postgres</code>, <code>mysql</code>, <code>sqlserver</code> (or <code>mssql</code>), <code>oracle</code>. <code>hana</code> is refused: SAP HANA is read only, through the <a href="../../sources/jdbc/">JDBC source</a>.</td>
 </tr>
 <tr>
 <td><code>dsn</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Connection string. A PostgreSQL DSN without <code>connect_timeout</code> gets <code>connect_timeout=30</code>, and the first ping waits at most 35 s — less when the run ends first (its time limit, a stop): a database that never answers fails the run's start instead of holding it (<code>0</code> in the DSN waits for ever).</td>
+<td>Connection string. A PostgreSQL DSN without <code>connect_timeout</code> gets <code>connect_timeout=30</code>. The first ping then waits 35 s at most, less when the run ends first: a database that never answers fails the run's start instead of holding it. <code>0</code> in the DSN waits for ever.</td>
 </tr>
 <tr>
 <td><code>password</code> / <code>passwordEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The password apart from the DSN — itself (usually <code>${ENV}</code>) or the name of the variable holding it. The engine puts it into the DSN escaped as the driver reads it, so any character works. A connection gives it this way.</td>
+<td>The password apart from the DSN: the password itself, or the name of the environment variable that holds it. The engine puts it into the DSN, escaped as the driver reads it, so any character works. The connection gives it: encrypted in the connection, or from a password app property.</td>
 </tr>
 <tr>
 <td><code>table</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>Target table: <code>orders</code>, or qualified by its schema (<code>dw.orders</code>, SQL Server <code>dbo.Orders</code>, a MySQL database's <code>shop.orders</code>) — each part is quoted on its own, so the table is in that schema. Quote a part whose name holds a dot: <code>"odd.name"</code>.</td>
+<td>Target table: <code>orders</code>, or qualified by its schema (<code>dw.orders</code>, SQL Server <code>dbo.Orders</code>, a MySQL database's <code>shop.orders</code>). Each part is quoted on its own, so the table is in that schema. Quote a part whose name holds a dot: <code>"odd.name"</code>.</td>
 </tr>
 <tr>
 <td><code>batchSize</code></td>
@@ -5136,56 +5063,56 @@ optional automatic table creation and column migration. Implemented in
 <td>string</td>
 <td><code>insert</code></td>
 <td style="text-align: center;">—</td>
-<td><code>insert</code>, <code>upsert</code>, or <code>ignore</code>. Any other value is a plain insert (<code>-validate</code> warns).</td>
+<td><code>insert</code>, <code>upsert</code>, or <code>ignore</code>. Any other value is a plain insert: <code>-validate</code> warns.</td>
 </tr>
 <tr>
 <td><code>conflictKey</code></td>
 <td><code>[]string</code></td>
 <td>—</td>
 <td style="text-align: center;">upsert, <code>opColumn</code></td>
-<td>Key columns (a list — text such as <code>"id"</code> is ignored): <code>upsert</code> updates the row with the same key, <code>ignore</code> skips it, <code>opColumn</code> deletes by it. Without one, <code>upsert</code> and <code>ignore</code> are plain inserts on Postgres (upsert), SQL Server and Oracle, and a table <code>autoMigrate</code> creates has no key to conflict on; Postgres and MySQL <code>ignore</code> still skip rows that hit the table's own unique keys. <code>-validate</code> and the Studio warn about each of these.</td>
+<td>Key columns, as a list: text such as <code>"id"</code> is ignored. <code>upsert</code> updates the row with the same key, <code>ignore</code> skips it, <code>opColumn</code> deletes by it. Without one, <code>upsert</code> and <code>ignore</code> are plain inserts on PostgreSQL (upsert), SQL Server and Oracle, and a table <code>autoMigrate</code> creates has no key to conflict on. PostgreSQL and MySQL <code>ignore</code> still skip rows that hit the table's own unique keys. <code>-validate</code> and the Studio warn about each of these.</td>
 </tr>
 <tr>
 <td><code>autoMigrate</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td><code>CREATE TABLE IF NOT EXISTS</code> on first batch and <code>ALTER TABLE … ADD COLUMN</code> for new columns. String columns are created as unbounded text (<code>TEXT</code>, <code>LONGTEXT</code> on MySQL, <code>NVARCHAR(MAX)</code> on SQL Server, <code>CLOB</code> on Oracle). When <code>conflictKey</code> is set, the created table also declares it as the <code>PRIMARY KEY</code> (required for Postgres's upsert; harmless elsewhere); a string key column holds up to 255 characters on MySQL, SQL Server and Oracle, which cannot key on unbounded text.</td>
+<td><code>CREATE TABLE IF NOT EXISTS</code> on the first batch, and <code>ALTER TABLE … ADD COLUMN</code> for new columns. String columns are created as unbounded text: <code>TEXT</code>, <code>LONGTEXT</code> on MySQL, <code>NVARCHAR(MAX)</code> on SQL Server, <code>CLOB</code> on Oracle. With a <code>conflictKey</code>, the table created declares it as its <code>PRIMARY KEY</code>: PostgreSQL's upsert needs one. A string key column then holds up to 255 characters on MySQL, SQL Server and Oracle, which cannot key on unbounded text. A sink added in the Studio starts with it on.</td>
 </tr>
 <tr>
 <td><code>opColumn</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td>Turns on delete-capable mode (see below). Requires a non-empty <code>conflictKey</code>.</td>
+<td>Turns on <a href="#delete-capable-mode-opcolumn">delete-capable mode</a>. Requires a non-empty <code>conflictKey</code>.</td>
 </tr>
 <tr>
 <td><code>deleteValues</code></td>
 <td><code>[]string</code></td>
 <td><code>["d", "delete"]</code></td>
 <td style="text-align: center;">—</td>
-<td><code>opColumn</code> values (case-insensitive) that mean "delete this row" instead of upsert.</td>
+<td><code>opColumn</code> values, in any case, that mean "delete this row" instead of upsert.</td>
 </tr>
 <tr>
 <td><code>bulkMode</code></td>
 <td>string</td>
 <td><code>auto</code></td>
 <td style="text-align: center;">—</td>
-<td><code>auto</code> loads plain inserts (<code>driver: postgres</code>, <code>onConflict: insert</code>, no <code>opColumn</code>) with the PostgreSQL <code>COPY</code> protocol, typically several times faster than multi-row <code>INSERT</code>; every other combination uses multi-row <code>INSERT</code>. <code>insert</code> always uses multi-row <code>INSERT</code> (e.g. behind proxies or Postgres-compatible engines without <code>COPY FROM STDIN</code>). Either way a <code>bytea</code> column, or a column of a domain over <code>bytea</code>, gets the bytes of its value.</td>
+<td><code>auto</code> loads plain inserts (<code>driver: postgres</code>, <code>onConflict: insert</code>, no <code>opColumn</code>) with PostgreSQL's <code>COPY</code> protocol, typically several times faster than a multi-row <code>INSERT</code>. Every other combination uses multi-row <code>INSERT</code>. <code>insert</code> always uses multi-row <code>INSERT</code>: behind a proxy, or on a PostgreSQL-compatible engine without <code>COPY FROM STDIN</code>. Either way a <code>bytea</code> column, or one of a domain over <code>bytea</code>, gets the bytes of its value.</td>
 </tr>
 <tr>
 <td><code>concurrency</code></td>
 <td>int</td>
 <td><code>1</code></td>
 <td style="text-align: center;">—</td>
-<td><code>COPY</code> loads: write each flush of 1,000 rows or more in parts over up to this many connections at once (1–16), so that the database loads them on as many cores — see <a href="#concurrent-copy-concurrency">Concurrent <code>COPY</code></a>. Not with <code>exactlyOnce</code>; any other write uses one connection.</td>
+<td><code>COPY</code> loads: write each flush of 1,000 rows or more in parts, over up to this many connections at once (1–16). The database then loads them on as many cores. See <a href="#concurrent-copy-concurrency">Concurrent <code>COPY</code></a>. Not with <code>exactlyOnce</code>. Any other write uses one connection.</td>
 </tr>
 <tr>
 <td><code>exactlyOnce</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Exactly-once delivery when a run resumes from a checkpoint, for any <code>onConflict</code> (see below).</td>
+<td>Exactly-once delivery when a run resumes from a checkpoint, for any <code>onConflict</code>. See <a href="#exactly-once-delivery-exactlyonce">Exactly-once delivery</a>.</td>
 </tr>
 <tr>
 <td><code>ledgerTable</code></td>
@@ -5199,107 +5126,95 @@ optional automatic table creation and column migration. Implemented in
 <td>string</td>
 <td>the <code>table</code></td>
 <td style="text-align: center;">—</td>
-<td>With <code>exactlyOnce</code>: the sink's row in the ledger. Give each pipeline that writes the same table its own key — and each sink node of a graph that does: sinks of one run counting in one row are written at least once on a resume (<code>-validate</code>, the run log and the Studio say so).</td>
+<td>With <code>exactlyOnce</code>: the sink's row in the ledger. Give each pipeline that writes the same table its own key, and each sink node of a graph that does. Sinks of one run counting in one row are written at least once on a resume: <code>-validate</code>, the run log and the Studio say so.</td>
 </tr>
 <tr>
 <td><code>statementTimeoutMs</code></td>
 <td>int</td>
 <td><code>300000</code></td>
 <td style="text-align: center;">—</td>
-<td>The longest the sink waits for the database: a statement, or a flush from its first statement to its commit. Past it the write fails with a timeout error, a transient failure a <a href="../../reliability/">restart policy</a> can retry: a database that stops answering — its connection open, nothing coming back — fails the run instead of holding it. On PostgreSQL the database is asked to end the statement first, so that it does not go on running (and commit) after the failure: one that has stopped answering is given up on a second later. <code>0</code>: no limit. A write in flight when the run ends — a stop, a run timeout — gets 5 s to finish, then is stopped too, on PostgreSQL also one waiting on a database that has stopped answering: the pipeline's sink's, a graph's sink nodes', a stage's own (a broadcast's sink, an error sink) and a dead-letter queue's. One in flight when shutdown cancels the run (it had not drained within ¾ of <code>PIPELINE_SHUTDOWN_TIMEOUT</code>) is stopped at once: the cancelled run saves no final checkpoint, so its restart writes those rows again whether the write finished or not.</td>
+<td>The longest the sink waits for the database: a statement, or a flush from its first statement to its commit. Past it the write fails with a timeout error, a transient failure a <a href="../../pipeline-file/#restart-optional">restart policy</a> can retry. So a database that stops answering fails the run instead of holding it. On PostgreSQL the database is asked to end the statement first, so that it does not commit after the failure, and given up on a second later. <code>0</code>: no limit. When the run ends (a stop, a run timeout), a write in flight in any of its sinks gets 5 s, then is stopped: the pipeline's sink, a graph's sink nodes, a stage's own sinks, the dead-letter queue. When shutdown cancels the run, which had not drained within ¾ of <code>PIPELINE_SHUTDOWN_TIMEOUT</code>, the write is stopped at once. The run saves no final checkpoint, so its restart writes those rows again.</td>
 </tr>
 <tr>
 <td><code>lockTimeoutMs</code></td>
 <td>int</td>
 <td><code>0</code></td>
 <td style="text-align: center;">—</td>
-<td>PostgreSQL: the longest a statement waits for a lock — another transaction's rows, a table's <code>ALTER</code> — before it fails (<code>lock_timeout</code>, set on each connection the sink opens), and its flush is written again as one a deadlock rolled back is (see Behavior). <code>0</code>: none; <code>statementTimeoutMs</code> bounds the wait too. A session setting: behind a proxy that pools transactions (PgBouncer) set <code>lock_timeout</code> on the database role instead.</td>
+<td>PostgreSQL: the longest a statement waits for a lock, such as another transaction's rows or a table's <code>ALTER</code>, before it fails. It sets <code>lock_timeout</code> on each connection the sink opens. The flush is then written again, as one a deadlock rolled back is (see <a href="#behavior">Behavior</a>). <code>0</code>: none, and <code>statementTimeoutMs</code> bounds the wait too. Behind a proxy that pools transactions (PgBouncer), set <code>lock_timeout</code> on the database role instead.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="exactly-once-delivery-exactlyonce">Exactly-once delivery (<code>exactlyOnce</code>)<a class="headerlink" href="#exactly-once-delivery-exactlyonce" title="Permanent link">¶</a></h2>
-<p>With a checkpoint, a resumed run replays the rows after the checkpoint, and a
-plain <code>insert</code> writes the ones a flush had already committed again. With
-<code>exactlyOnce: true</code> every flush also adds its row count to a <strong>ledger</strong> row in
-the same transaction, so the ledger always matches what is in the table. The
-checkpoint records that count, and the resumed run skips the replayed rows the
-ledger says are already committed — no duplicates, no conflict key needed:</p>
+<p>A resumed run replays the rows after its checkpoint. A plain <code>insert</code> then writes again the rows a
+flush had already committed. With <code>exactlyOnce: true</code>, each flush also adds its row count to a
+<strong>ledger</strong> row, in the same transaction. So the ledger always matches what is in the table.</p>
+<p>The checkpoint records that count, and the resumed run skips the replayed rows the ledger says are
+committed. No duplicates, and no conflict key is needed:</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sink"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jdbc"</span><span class="p">,</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"warehouse"</span><span class="p">,</span><span class="w"> </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"exactlyOnce"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://warehouse.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"exactlyOnce"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>The ledger is a small table (<code>ledger_key</code>, <code>rows_committed</code>, <code>failures</code>) the
-sink creates on first use; the connection needs <code>CREATE TABLE</code> the first time
-and <code>INSERT</code>/<code>UPDATE</code> on it afterwards (or create it up front). A starting run
-reads its ledger row under a row lock (<code>SELECT … FOR UPDATE</code>; <code>UPDLOCK</code> on SQL
-Server): a run killed after sending its last flush's <code>COMMIT</code> still commits
-that flush, possibly after the restart, and the lock makes the restarted run
-wait for it (a warning names the ledger if the wait passes 5 seconds) instead of
-counting without it. Verified by SIGKILL-ing the engine mid-run and restarting
-it against PostgreSQL (<code>COPY</code> path), SQL Server and Oracle, and with a flush
-committed after the restarted run opened the sink (PostgreSQL, SQL Server,
-Oracle and MySQL).</p>
-<p>Limits — the sink falls back to <strong>at least once</strong> (replayed rows are inserted
-again, nothing is lost) and logs a warning when:</p>
 <ul>
-<li>a flush failed after the checkpoint and the run went on — a row the table
-    refused: the engine re-writes the rows one at a time, and the sink can no
-    longer tell by count which replayed rows are in the table. A failure the run
-    stops on — the database unavailable, a dropped connection, a deadlock the
-    sink could not get past by writing the flush again — writes nothing after
-    it, and the resumed run skips exactly;</li>
-<li>the run is scaled (<code>scaling.mode</code> sharded or distributed);</li>
-<li>the checkpoint was written by an engine without the ledger;</li>
-<li>the replay may come in another order: a <strong>streaming source</strong> that resumes
-    from its committed offsets (Kafka — partitions interleave differently each
-    run), a <strong>dead-letter queue</strong> (the stages and sinks that write dead letters
-    run side by side), or in a <strong>graph</strong> pipeline rows that reach the sink from
-    two sources or along branches that meet again (they interleave differently
-    each run). Use <code>onConflict: upsert</code> / <code>ignore</code> on a key for once-only results
-    there.</li>
+<li><strong>The ledger</strong> is a small table (<code>ledger_key</code>, <code>rows_committed</code>, <code>failures</code>) that the sink creates
+  on first use. The connection needs <code>CREATE TABLE</code> the first time, then <code>INSERT</code> and <code>UPDATE</code> on
+  it. Or create it up front.</li>
+<li><strong>A run killed after its last <code>COMMIT</code></strong> still commits that flush, maybe after the restart. A
+  starting run reads its ledger row under a row lock (<code>SELECT … FOR UPDATE</code>, <code>UPDLOCK</code> on SQL
+  Server). So the restarted run waits for that commit instead of counting without it. A warning
+  names the ledger if the wait passes 5 seconds.</li>
+<li><strong>A lost answer.</strong> A flush whose <code>COMMIT</code> the database made, but whose answer was lost, stops the
+  run as a lost connection does. Its rows are in the table and counted in the ledger, so the
+  resumed run skips them with the rest.</li>
+<li><strong>After a failed flush</strong>, the sink reads its count back from the ledger row. When it cannot, it
+  does so at its next commit or the next checkpoint. That checkpoint fails rather than record a
+  count the sink does not know. So a resume from a later checkpoint skips exactly the rows
+  committed after it too.</li>
+<li><strong>A run interrupted before its first checkpoint</strong> is covered: the engine saves the ledger
+  position when the run starts.</li>
 </ul>
-<p>Skipping by count relies on the replay repeating the original row order, which
-a pipeline over a rewindable source (files, object storage, a database query
-with a stable order, a paged REST API) does along one path: a linear pipeline,
-or a graph's sink one source feeds through a chain of nodes (see
-<a href="../../delivery-guarantees/#sources">delivery guarantees</a> and
-<a href="../../reliability/#graph-pipelines">graph pipelines</a>). A run interrupted
-before its first checkpoint is covered too: the engine saves the ledger
-position when the run starts.</p>
-<p>A flush whose <code>COMMIT</code> the database made but whose answer was lost (the
-connection dropped meanwhile) stops the run, as a lost connection does: its rows
-are in the table and counted in the ledger row, so the resumed run skips them
-with the rest. The sink reads its count back from the ledger row after any
-failed flush — when it cannot, with its next commit or at the next checkpoint,
-which fails rather than record a count it does not know — so a resume from a
-later checkpoint skips exactly the rows committed after it too.</p>
+<p>Skipping by count needs the replay to repeat the original row order. A pipeline over a rewindable
+source does so along one path: files, object storage, a database query with a stable order, a
+paged REST API. That path is a linear pipeline, or a graph's sink that one source feeds through a
+chain of nodes. See <a href="../../delivery-guarantees/">Delivery guarantees</a> and
+<a href="../../reliability/">Reliability</a>.</p>
+<p>The sink falls back to <strong>at least once</strong>, and logs a warning, when:</p>
+<ul>
+<li>a flush failed after the checkpoint and the run went on. A row the table refused makes the
+  engine write the rows one at a time, and the sink can no longer tell by count which replayed rows
+  are in the table. A failure the run stops on writes nothing after it, so the resumed run skips
+  exactly: the database unavailable, a dropped connection, a deadlock the sink could not get past;</li>
+<li>the run is scaled: <code>scaling.mode</code> sharded or distributed;</li>
+<li>the replay may come in another order:<ul>
+<li>a <strong>streaming source</strong> that resumes from its committed offsets. In Kafka, partitions
+  interleave differently each run;</li>
+<li>a <strong>dead-letter queue</strong>: the stages and sinks that write dead letters run side by side;</li>
+<li>in a <strong>graph</strong>, rows that reach the sink from two sources, or along branches that meet again.</li>
+</ul>
+</li>
+</ul>
+<p>In those cases, use <code>onConflict: upsert</code> or <code>ignore</code> on a key for once-only results.</p>
 <h2 id="delete-capable-mode-opcolumn">Delete-capable mode (<code>opColumn</code>)<a class="headerlink" href="#delete-capable-mode-opcolumn" title="Permanent link">¶</a></h2>
-<p>Set <code>opColumn</code> to a metadata column present in every batch — but <strong>not</strong> itself a
-target-table column — whose value classifies each row. Rows whose <code>opColumn</code> value
-matches one of <code>deleteValues</code> are <code>DELETE</code>d by <code>conflictKey</code> instead of written; every
-other row is inserted/upserted as usual. A batch that mixes upserts and deletes
-commits both in <strong>one transaction</strong>, so a partial failure rolls back atomically. A key
-deleted and created again before a flush holds the created row in every <code>onConflict</code>
-mode: with <code>ignore</code> or <code>insert</code> the delete is written first, then the create. When
-a flush fails on a row the table refuses, every row it held is written again, in the
-order the rows came — a key deleted then created again stays created — and the
-refused row is <a href="../../performance/#rows-a-sink-refuses">isolated</a>, as in the plain mode.</p>
-<p>This turns a periodic full/incremental refresh into a true mirror of the source table
-— rows removed upstream are removed here too — <strong>without requiring a full CDC
-pipeline</strong>. Pair it with the <a href="../../sources/kafka/">kafka source</a>'s Debezium-envelope
-deserializer to consume real CDC change streams, or with any source that emits an
-op/status column of its own.</p>
-<p><strong>Observability:</strong> delete-capable mode reports how many rows were actually deleted
-(via <code>sql.Result.RowsAffected()</code>, not just how many delete rows were buffered — a
-delete targeting a key that no longer exists doesn't inflate the count) through
-<code>Output.RowsDeleted</code> (also logged as <code>deleted=N</code> in the pipeline-run log line and
-<code>pipeline.run.finished</code> audit events), and as a custom OpenLineage output-dataset
-facet (<code>datapipeline_cdcStats</code>, key <code>rowsDeleted</code>) when <a href="../../observability/#lineage-openlineage">lineage</a> is
-enabled. This distinguishes a CDC run's inserts from its deletes — without it, a run
-of "900 updates + 100 deletes" and one of "1000 plain inserts" both show as
-<code>rowsWritten=1000</code>, indistinguishable from each other.</p>
+<p>Set <code>opColumn</code> to a metadata column that every batch has, but that is <strong>not</strong> a column of the
+target table. Its value classifies each row:</p>
+<ul>
+<li>a row whose <code>opColumn</code> value is one of <code>deleteValues</code> is <code>DELETE</code>d by <code>conflictKey</code>;</li>
+<li>every other row is inserted or upserted as usual.</li>
+</ul>
+<p>A batch that mixes upserts and deletes commits both in <strong>one transaction</strong>, so a partial failure
+rolls back as a whole. A key deleted and created again before a flush holds the created row, in
+every <code>onConflict</code> mode: with <code>ignore</code> or <code>insert</code>, the delete is written first, then the create.
+When a flush fails on a row the table refuses, every row it held is written again, in the order the
+rows came. A key deleted then created again stays created, and the refused row is
+<a href="../../performance/">isolated</a>, as in the plain mode.</p>
+<p>A periodic full or incremental refresh then mirrors the source table: rows removed upstream are
+removed here too. For change streams, pair it with the <a href="../../sources/kafka/">Kafka source</a>'s
+Debezium-envelope deserializer, or with any source that emits an operation column of its own.</p>
+<p>The rows actually deleted are counted: a delete of a key that no longer exists counts none. The
+count is in the run output's <code>rowsDeleted</code>, <code>deleted=N</code> in the run's log line and the
+<code>pipeline.run.finished</code> audit event. With <a href="../../observability/">lineage</a> on, it is also the
+<code>rowsDeleted</code> of a custom OpenLineage output-dataset facet, <code>datapipeline_cdcStats</code>.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jdbc"</span><span class="p">,</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"warehouse"</span><span class="p">,</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://warehouse.fgconn"</span><span class="p">,</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"customers"</span><span class="p">,</span>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"onConflict"</span><span class="p">:</span><span class="w"> </span><span class="s2">"upsert"</span><span class="p">,</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="nt">"conflictKey"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"customer_id"</span><span class="p">],</span>
@@ -5308,83 +5223,113 @@ of "900 updates + 100 deletes" and one of "1000 plain inserts" both show as
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="concurrent-copy-concurrency">Concurrent <code>COPY</code> (<code>concurrency</code>)<a class="headerlink" href="#concurrent-copy-concurrency" title="Permanent link">¶</a></h2>
-<p>One <code>COPY</code> is loaded by one database process, on one core, so a single connection's load goes
-no faster than that core — even with the database's other cores idle. <code>concurrency</code> (1–16)
-splits each <code>COPY</code> flush of 1,000 rows or more into parts of at least 500 rows, written over up
-to that many connections at once, each in a transaction of its own:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jdbc"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"warehouse"</span><span class="p">,</span><span class="w"> </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"concurrency"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">}</span>
+<p>One <code>COPY</code> is loaded by one database process, on one core, even with the database's other cores
+idle. <code>concurrency</code> (1–16) splits each <code>COPY</code> flush of 1,000 rows or more into parts of at least
+500 rows. The parts are written over up to that many connections at once, each in a transaction of
+its own:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jdbc"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://warehouse.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"concurrency"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p><strong>Use it when the database process is the bottleneck</strong> — a table with indexes and constraints
-to maintain for each row. 2M rows into a table with a primary key and five indexes
-(PostgreSQL 16 in a container, 10 cores) loaded at 103,000 rows a second with <code>concurrency: 4</code>,
-twice the 50,000 of one connection. Into the same table without indexes, whose one process
-was not busy (64% of a core), it was 8–17% slower: the database worked more for the same
-rows. Measure with your table before setting it.</p>
+<p><strong>Use it when the database process is the bottleneck</strong>: a table with indexes and constraints to
+maintain for each row. Measure with your table before setting it:</p>
+<table>
+<thead>
+<tr>
+<th>2M rows into PostgreSQL 16, in a container, 10 cores</th>
+<th>One connection</th>
+<th><code>concurrency: 4</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A table with a primary key and five indexes</td>
+<td>50,000 rows/s</td>
+<td>103,000 rows/s</td>
+</tr>
+<tr>
+<td>The same table without indexes (its process 64% busy)</td>
+<td>—</td>
+<td>8–17% slower</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>All or nothing.</strong> The parts commit together once every part is in, with deferred
-    constraints checked first (<code>SET CONSTRAINTS ALL IMMEDIATE</code>). A part that fails rolls them all
-    back, and the flush is written again with one <code>COPY</code>: it fails as it does without
-    <code>concurrency</code>, with the same error, and the engine
-    <a href="../../performance/#rows-a-sink-refuses">isolates the rows the table refuses</a> as before.</li>
-<li><strong>Rows that need each other</strong> — a foreign key to a row of the same flush, a trigger that
-    updates a shared row — cannot see another part's rows before they commit. When one <code>COPY</code>
-    writes a flush the parts could not, the sink logs a warning and writes over one connection
-    for the rest of the run — unless the parts failed for a reason that passes (a connection
-    lost or reset, a timeout): the next flush is written in parts again. A part waiting on another's lock gives up after 2 s (<code>lock_timeout</code>):
-    the same key in two parts is a duplicate, and the flush then fails as one <code>COPY</code> does.</li>
-<li><strong>A commit that fails while another part's succeeds</strong> (the database or a connection lost
-    meanwhile) stops the run: rows already committed are not isolated or written again by it,
-    and a run <a href="../../delivery-guarantees/#how-a-run-resumes">resumed from a checkpoint</a> writes
-    the flush again — at least once. Parts that finish first wait for the others idle in their
-    transaction: an <code>idle_in_transaction_session_timeout</code> shorter than that wait would end them.</li>
-<li>The rows of a flush land in the table in another order; the pool holds up to
-    <code>max(4, concurrency)</code> connections.</li>
-<li>Not with <code>exactlyOnce</code>, whose ledger is committed in one transaction with the rows. Other
-    writes (<code>INSERT</code>, upserts, deletes) use one connection.</li>
+<li><strong>All or nothing.</strong> The parts commit together once every part is in, deferred constraints
+  checked first (<code>SET CONSTRAINTS ALL IMMEDIATE</code>). A part that fails rolls them all back, and the
+  flush is written again with one <code>COPY</code>. It then fails as it would without <code>concurrency</code>, with
+  the same error, and the engine <a href="../../performance/">isolates the rows the table refuses</a>.</li>
+<li><strong>Rows that need each other</strong> cannot see another part's rows before they commit: a foreign key
+  to a row of the same flush, a trigger that updates a shared row. When one <code>COPY</code> writes a flush
+  the parts could not, the sink logs a warning and writes over one connection for the rest of the
+  run. Parts that failed for a reason that passes (a connection lost or reset, a timeout) are
+  tried again in parts at the next flush.</li>
+<li><strong>A lock between parts.</strong> A part waiting on another's lock gives up after 2 s (<code>lock_timeout</code>).
+  The same key in two parts is a duplicate, and the flush then fails as one <code>COPY</code> does.</li>
+<li><strong>A commit that fails while another part's succeeds</strong> stops the run: the database or a
+  connection was lost meanwhile. Rows already committed are not isolated or written again by it.
+  A run <a href="../../delivery-guarantees/">resumed from a checkpoint</a> writes the flush again: at least
+  once.</li>
+<li><strong>Idle parts.</strong> Parts that finish first wait for the others, idle in their transaction. An
+  <code>idle_in_transaction_session_timeout</code> shorter than that wait would end them.</li>
+<li>The rows of a flush land in the table in another order. The pool holds up to
+  <code>max(4, concurrency)</code> connections.</li>
+<li>Not with <code>exactlyOnce</code>, whose ledger is committed in one transaction with the rows. Other writes
+  (<code>INSERT</code>, upserts, deletes) use one connection.</li>
 </ul>
 <h2 id="behavior">Behavior<a class="headerlink" href="#behavior" title="Permanent link">¶</a></h2>
 <ul>
-<li><strong>Upsert</strong> is dialect-aware: Postgres <code>ON CONFLICT (key) DO UPDATE</code>; MySQL
-    <code>ON DUPLICATE KEY UPDATE</code> (only non-key columns updated). <code>ignore</code> maps to
-    <code>ON CONFLICT DO NOTHING</code> / <code>INSERT IGNORE</code>. A flush writes only the last row of each key
-    (Postgres refuses an upsert that touches a row twice): the table ends as a row-by-row
-    apply leaves it, and a row a later row of its key replaces in the same flush is counted
-    as written without being sent — one the table would have refused (a <code>CHECK</code>, a
-    <code>NOT NULL</code>) is not dead-lettered. Writing every row of a key in turn would cost one
-    statement per repeat of a key that changes often in a flush.</li>
-<li><strong>Schema evolution:</strong> with <code>autoMigrate</code>, new columns are added on the fly; without it,
-    extra columns are trimmed (safe when an upstream <a href="../../transforms/validate/#schema">validate</a>
-    <code>schema</code> policy <code>project</code> fills dropped columns with nil).</li>
-<li>A row's values go into the table's columns by name: a batch whose columns come in
-    another order — in a graph, a sink two sources feed; a <a href="../dlq/">DLQ</a> table, which
-    every stage writes its rejects to — or that lacks one (null) lands in the right columns.</li>
-<li>Rows are copied into the sink immediately, so the caller can recycle the batch. Pool:
-    <code>MaxOpenConns=4</code>, <code>MaxIdleConns=2</code> (with <code>concurrency</code> above that, as many as it).</li>
-<li><strong>A flush that loses to another transaction</strong> — a deadlock (<code>40P01</code>), a serialization
-    failure (<code>40001</code>), a lock not granted within <code>lockTimeoutMs</code> (<code>55P03</code>); MySQL 1213 and 1205,
-    SQL Server 1205 and 1222, Oracle <code>ORA-00060</code>, <code>ORA-08177</code>, <code>ORA-00054</code> and <code>ORA-30006</code> — was rolled back by the database: the sink writes it again, up to
-    3 times, after a short wait (about 0.1, 0.2 and 0.4 s), within <code>statementTimeoutMs</code>. Nothing
-    is written twice, and with <code>exactlyOnce</code> the ledger counts the rows once. A flush that
-    loses every time stops the run (<code>the sink's write lost to another transaction …</code>), for a
-    restart policy to retry.</li>
-<li><strong>A failure of the database is not a row's.</strong> A write that fails because the database is
-    unavailable or takes no writes — a primary a failover demoted to a read-only standby
-    (<code>25006</code>, or <code>0A000</code> on <code>BEGIN</code>), a MySQL server with <code>read_only</code> (1290, 1792, 1836), a
-    read-only SQL Server database or an availability group secondary (3906, 976, 978, 983), an
-    Oracle database open read-only, starting up, shutting down or failing over, or a lost
-    connection to it (<code>ORA-16000</code>, <code>ORA-01033</code>, <code>ORA-01034</code>, <code>ORA-03113</code>, <code>ORA-03114</code>, …) —
-    stops the run with a transient error, for a <a href="../../pipeline-file/#restart-optional"><code>restart</code></a>
-    policy to retry; <code>COPY</code> stays on. One whose login or privilege the database refuses
-    (SQLSTATE class <code>28</code>, <code>42501</code>; MySQL 1044, 1045, 1142, 1143, 1227; SQL Server 229, 230,
-    18456; Oracle <code>ORA-01017</code>, <code>ORA-01031</code>, <code>ORA-01045</code>, <code>ORA-28000</code>, <code>ORA-28001</code>) fails the
-    run. Either way no row is dead-lettered: written one by one, every row would fail the same
-    way. A row a row-level security policy refuses (<code>42501</code> too; Oracle's <code>ORA-28115</code>) is that
-    row's, and is <a href="../../performance/#rows-a-sink-refuses">isolated</a> as a constraint's is.</li>
+<li><strong>Upsert</strong> is dialect-aware: PostgreSQL <code>ON CONFLICT (key) DO UPDATE</code>, MySQL
+  <code>ON DUPLICATE KEY UPDATE</code> (only the columns not in the key are updated). <code>ignore</code> maps to
+  <code>ON CONFLICT DO NOTHING</code> or <code>INSERT IGNORE</code>.</li>
+<li><strong>A key twice in a flush.</strong> A flush writes only the last row of each key: PostgreSQL refuses an
+  upsert that touches a row twice. The table ends as a row-by-row apply leaves it. A row a later
+  row of its key replaces in the same flush is counted as written without being sent. So one the
+  table would have refused (a <code>CHECK</code>, a <code>NOT NULL</code>) is not dead-lettered.</li>
+<li><strong>Schema evolution:</strong> with <code>autoMigrate</code>, new columns are added on the fly. Without it, extra
+  columns are trimmed. That is safe when an upstream <a href="../../transforms/validate/">validate</a> stage's
+  <code>schema</code> policy <code>project</code> fills dropped columns with nil.</li>
+<li><strong>Columns by name.</strong> A row's values go into the table's columns by name. So a batch whose columns
+  come in another order lands in the right columns, and a column it lacks is null. That happens
+  in a graph, with a sink two sources feed, and in a <a href="../dlq/">DLQ</a> table that every stage writes
+  its rejects to.</li>
+<li><strong>Rows are copied</strong> into the sink at once, so the batch can be reused. The pool holds
+  <code>MaxOpenConns=4</code> and <code>MaxIdleConns=2</code> connections, more with <code>concurrency</code> above that.</li>
 </ul>
+<p>When the database refuses a write, the run goes on or stops by what failed:</p>
+<table>
+<thead>
+<tr>
+<th>What fails</th>
+<th>Codes</th>
+<th>What the sink does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A flush loses to another transaction: a deadlock, a serialization failure, a lock not granted within <code>lockTimeoutMs</code></td>
+<td><code>40P01</code>, <code>40001</code>, <code>55P03</code>; MySQL 1213, 1205; SQL Server 1205, 1222; Oracle <code>ORA-00060</code>, <code>ORA-08177</code>, <code>ORA-00054</code>, <code>ORA-30006</code></td>
+<td>The database rolled the flush back. The sink writes it again, up to 3 times, after about 0.1, 0.2 and 0.4 s, within <code>statementTimeoutMs</code>. Nothing is written twice, and with <code>exactlyOnce</code> the ledger counts the rows once. A flush that loses every time stops the run (<code>the sink's write lost to another transaction …</code>), for a restart policy to retry.</td>
+</tr>
+<tr>
+<td>The database is unavailable or takes no writes: a primary a failover demoted to a read-only standby, a read-only server or database, an availability group secondary, a database starting up, shutting down or failing over, a lost connection</td>
+<td><code>25006</code>, or <code>0A000</code> on <code>BEGIN</code>; MySQL <code>read_only</code> 1290, 1792, 1836; SQL Server 3906, 976, 978, 983; Oracle <code>ORA-16000</code>, <code>ORA-01033</code>, <code>ORA-01034</code>, <code>ORA-03113</code>, <code>ORA-03114</code>, …</td>
+<td>The run stops with a transient error, for a <a href="../../pipeline-file/#restart-optional"><code>restart</code></a> policy to retry. The sink keeps using <code>COPY</code>. No row is dead-lettered: written one by one, every row would fail the same way.</td>
+</tr>
+<tr>
+<td>The database refuses the login or a privilege</td>
+<td>SQLSTATE class <code>28</code>, <code>42501</code>; MySQL 1044, 1045, 1142, 1143, 1227; SQL Server 229, 230, 18456; Oracle <code>ORA-01017</code>, <code>ORA-01031</code>, <code>ORA-01045</code>, <code>ORA-28000</code>, <code>ORA-28001</code></td>
+<td>The run fails. No row is dead-lettered.</td>
+</tr>
+<tr>
+<td>A row-level security policy refuses a row</td>
+<td><code>42501</code>; Oracle <code>ORA-28115</code></td>
+<td>That row is <a href="../../performance/">isolated</a> and dead-lettered, as a row a constraint refuses is.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">¶</a></h2>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jdbc"</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"warehouse"</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://warehouse.fgconn"</span><span class="p">,</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">"table"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span>
 </span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"batchSize"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000</span><span class="p">,</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">"onConflict"</span><span class="p">:</span><span class="w"> </span><span class="s2">"upsert"</span><span class="p">,</span>
@@ -5394,8 +5339,10 @@ rows. Measure with your table before setting it.</p>
 </span></code></pre></div>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../">Sinks index</a> · <a href="../../sources/jdbc/">JDBC source</a> · <a href="../../transforms/validate/#schema">Schema drift</a></li>
-<li>Demo: <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/sources/10-kafka-orders-json"><code>examples/sources/10-kafka-orders-json</code></a> (Kafka → JDBC upsert sink)</li>
+<li><a href="../">Sinks</a> · <a href="../../sources/jdbc/">JDBC source</a> · <a href="../../guides/databases/">Databases</a></li>
+<li><a href="../../transforms/validate/">Validate</a>: schema drift before the sink</li>
+<li>The enterprise examples ENT-01 to ENT-06 upsert into PostgreSQL tables: see
+  <a href="../../get-started/examples/">Explore the examples</a>.</li>
 </ul>
 
 
@@ -5403,6 +5350,9 @@ rows. Measure with your table before setting it.</p>
 
 
 
+
+  
+  
 
 
 
@@ -5492,7 +5442,7 @@ rows. Measure with your table before setting it.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5511,7 +5461,7 @@ rows. Measure with your table before setting it.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Check each row with rules, the whole run with expectations and a quality gate, and each batch's columns for drift; keep failed rows in a dead-letter queue, then inspect, fix and replay them.">
+        <meta name="description" content="Profile the data, check each row and the whole run with a Validate stage, publish a data contract, catch schema drift, and keep the rows that fail.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -261,15 +261,17 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,25 +303,10 @@
   
   
   
-    
-  
   
     
     
-      <li class="md-tabs__item md-tabs__item--active">
-        <a href="../" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +318,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +341,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +436,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +482,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +510,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +567,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -727,436 +647,6 @@
       
   
   
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
     
   
   
@@ -1178,10 +668,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -1199,8 +689,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1261,12 +751,185 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
             
   
   
@@ -1284,8 +947,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1468,10 +1131,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" checked="">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
             
   
   
@@ -1489,8 +1152,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1597,10 +1260,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#keep-failed-rows-dead-letter-queue" class="md-nav__link">
+  <a href="#profile-the-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Keep failed rows: dead-letter queue
+        Profile the data
       
     </span>
   </a>
@@ -1608,10 +1271,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-each-row-rules" class="md-nav__link">
+  <a href="#keep-the-rows-that-fail" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check each row: rules
+        Keep the rows that fail
       
     </span>
   </a>
@@ -1619,10 +1282,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-the-whole-run-expectations-and-a-quality-gate" class="md-nav__link">
+  <a href="#check-each-row-with-rules" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check the whole run: expectations and a quality gate
+        Check each row with rules
       
     </span>
   </a>
@@ -1630,10 +1293,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-the-columns-schema-drift" class="md-nav__link">
+  <a href="#judge-the-whole-run-with-expectations" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check the columns: schema drift
+        Judge the whole run with expectations
       
     </span>
   </a>
@@ -1641,10 +1304,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#publish-a-promise-data-contracts" class="md-nav__link">
+  <a href="#publish-a-data-contract" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Publish a promise: data contracts
+        Publish a data contract
       
     </span>
   </a>
@@ -1652,10 +1315,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#inspect-fix-and-replay-failed-rows" class="md-nav__link">
+  <a href="#catch-schema-drift" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inspect, fix and replay failed rows
+        Catch schema drift
       
     </span>
   </a>
@@ -1663,10 +1326,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-it-worked" class="md-nav__link">
+  <a href="#fix-and-replay-failed-rows" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check it worked
+        Fix and replay failed rows
       
     </span>
   </a>
@@ -1685,10 +1348,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#learn-more" class="md-nav__link">
+  <a href="#next-steps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Learn more
+        Next steps
       
     </span>
   </a>
@@ -1732,71 +1395,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1825,34 +1423,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1884,19 +1454,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1907,16 +1475,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1932,7 +1528,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -2121,19 +1745,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -2144,12 +1766,487 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2197,35 +2294,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2259,12 +2328,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2282,8 +2349,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2369,12 +2436,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2392,8 +2457,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2775,12 +2840,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2798,8 +2861,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3285,12 +3348,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3308,8 +3369,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3395,12 +3456,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3418,8 +3477,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3703,7 +3762,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3837,71 +3896,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3920,19 +3924,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3943,12 +3945,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4234,6 +4236,302 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4261,19 +4559,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4284,12 +4580,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4309,7 +4605,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4449,7 +4745,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4477,7 +4773,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4534,465 +4830,6 @@
     
   
     Get help
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
   
 
     
@@ -5097,208 +4934,319 @@
 
 
 <h1 id="data-quality--failed-rows">Data quality &amp; failed rows<a class="headerlink" href="#data-quality--failed-rows" title="Permanent link">¶</a></h1>
-<p>Bad data is caught where it enters, kept with the reason, and fixed — never silently passed on or
-lost. Two pieces do it:</p>
-<ul>
-<li>a <strong>validate</strong> stage checks the data — each row, the whole run, the columns of each batch;</li>
-<li>a <strong>dead-letter queue</strong> keeps every row that fails anywhere in the pipeline, with why.</li>
-</ul>
-<hr>
-<h2 id="keep-failed-rows-dead-letter-queue">Keep failed rows: dead-letter queue<a class="headerlink" href="#keep-failed-rows-dead-letter-queue" title="Permanent link">¶</a></h2>
-<p>Without a dead-letter queue (DLQ), a row that fails — it breaks a rule, an expression cannot be
-computed and its stage routes the row, the database refuses it — is <strong>counted and lost</strong>. Add one first.</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="studio" name="__tabbed_1" type="radio"><input id="pipeline-file" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="studio">Studio</label><label for="pipeline-file">Pipeline file</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
-<ul>
-<li>Right-click the sink → <strong>Add DLQ</strong>; or</li>
-<li>the canvas's <strong>Error handling</strong> tab → <strong>＋ Add a dead-letter queue</strong> — beside the main sink, in the
-  same system (a <code>dlq_&lt;pipeline&gt;</code> table, a <code>dlq/&lt;pipeline&gt;/</code> prefix, a <code>&lt;pipeline&gt;-dlq</code> topic),
-  else a local JSON Lines file; or</li>
-<li>after a run with failures, <strong>add a DLQ</strong> on the Run tab.</li>
-</ul>
-<p>A stage that starts sending rows there — a validate set to route its rejects — gets one by itself;
-<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-z">Z</kbd></span> takes it back.</p>
-</div>
-<div class="tabbed-block">
-<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">"dlq"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file"</span><span class="p">,</span><span class="w"> </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"jsonlines"</span><span class="p">,</span><span class="w"> </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"./dlq/orders.jsonl"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span></code></pre></div>
-<p>Any sink type can be the destination: a table (<code>jdbc</code>), a topic (<code>kafka</code>), a bucket prefix.</p>
-</div>
-</div>
-</div>
-<p>Each dead letter carries an <strong>envelope</strong>: the run, the <strong>stage</strong> that failed it, the <strong>reason</strong>, the
-row as it was (<code>originalRow</code>) and where a replay re-enters (<code>replayFrom</code>). On the canvas, a dashed
-amber mark under each stage says what it sends to the queue — <em>rejects</em>, <em>errors</em>, <em>no match</em>,
-<em>duplicates</em>, <em>failed writes</em>. See <a href="../../sinks/dlq/">Dead-letter queue</a>.</p>
-<h2 id="check-each-row-rules">Check each row: rules<a class="headerlink" href="#check-each-row-rules" title="Permanent link">¶</a></h2>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t0"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"validate"</span><span class="p">,</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">"rules"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"field"</span><span class="p">:</span><span class="w"> </span><span class="s2">"email"</span><span class="p">,</span><span class="w">  </span><span class="nt">"notNull"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"pattern"</span><span class="p">:</span><span class="w"> </span><span class="s2">"^[^@]+@[^@]+$"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"field"</span><span class="p">:</span><span class="w"> </span><span class="s2">"amount"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"number"</span><span class="p">,</span><span class="w"> </span><span class="nt">"min"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"valid period"</span><span class="p">,</span><span class="w"> </span><span class="nt">"expr"</span><span class="p">:</span><span class="w"> </span><span class="s2">"end_date &gt;= start_date"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="p">],</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="nt">"onViolation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route"</span>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span></code></pre></div>
+<p>Catch bad data where it enters. Keep each row that fails, with its reason, so that you can fix it and
+replay it. Pick the check for what you want to know:</p>
 <table>
 <thead>
 <tr>
-<th>Rule</th>
+<th>To</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>See what the data looks like before you write rules</td>
+<td><strong>▥ Profile</strong> in <strong>Preview Data</strong></td>
+</tr>
+<tr>
+<td>Check each row: a value present, a range, a pattern</td>
+<td>A <strong>Validate</strong> stage's rules</td>
+</tr>
+<tr>
+<td>Judge the whole run, with a quality gate</td>
+<td>A <strong>Validate</strong> stage's expectations</td>
+</tr>
+<tr>
+<td>Promise a dataset's columns, quality and timing</td>
+<td>A data contract, in <strong>⚙ Pipeline settings</strong></td>
+</tr>
+<tr>
+<td>Catch a change of the source's columns</td>
+<td>Schema drift</td>
+</tr>
+<tr>
+<td>Keep the rows that fail, with why</td>
+<td>A dead-letter queue</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition abstract">
+<p class="admonition-title">Before you start</p>
+<ul>
+<li>A pipeline open on the canvas, with a source and a sink.</li>
+</ul>
+</div>
+<h2 id="profile-the-data">Profile the data<a class="headerlink" href="#profile-the-data" title="Permanent link">¶</a></h2>
+<ol>
+<li>Open <strong>Preview Data</strong> and click <strong>▷ Preview Sample</strong>.</li>
+<li>Click the hop chip of the stage you want to look at, such as <em>Source output</em>.</li>
+<li>Click <strong>▥ Profile</strong>. Each column shows its type, its empty values, its distinct values, and its range
+   or distribution, over the sample.</li>
+<li>Click a bar of a profile to show only the rows it counts.</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/data-profile.webp" data-desc-position="bottom"><img alt="Preview Data with ▥ Profile on: the hop chips, and under each column its type, empties, distinct values and distribution" src="../../images/studio/data-profile.webp"></a></p>
+<p>Use what you see to choose your checks: a column that is often empty, values out of range, an unexpected
+value in a code column.</p>
+<h2 id="keep-the-rows-that-fail">Keep the rows that fail<a class="headerlink" href="#keep-the-rows-that-fail" title="Permanent link">¶</a></h2>
+<p>Without a dead-letter queue, a row that fails is counted and lost. Add one first:</p>
+<ul>
+<li>right-click the sink → <strong>Add DLQ (route write failures)…</strong>;</li>
+<li>or open the canvas's <strong>Error handling</strong> tab → <strong>＋ Add a dead-letter queue</strong>;</li>
+<li>or, after a run with failures, click <em>add a DLQ to capture them</em> in the <strong>Run</strong> tab.</li>
+</ul>
+<p>Each failed row is kept in the <a href="../../sinks/dlq/">dead-letter queue</a> with an <a href="../../sinks/dlq/#error-envelope">error envelope</a>.
+It holds the run, the stage that failed it, the reason, the row as it was, and where a replay starts. On the
+canvas, a dashed link runs into the queue from each stage that sends rows there.</p>
+<h2 id="check-each-row-with-rules">Check each row with rules<a class="headerlink" href="#check-each-row-with-rules" title="Permanent link">¶</a></h2>
+<ol>
+<li>Add a <strong>Validate</strong> stage after the source, or before the sink.</li>
+<li>Click <strong>＋ Field rule</strong> to check one field. A rule checks that a value is present, its type, a range,
+   a length, a pattern, a set of values or a date range.</li>
+<li>Click <strong>＋ Condition rule</strong> for a check across fields, such as <code>end_date &gt;= start_date</code>.</li>
+<li>
+<p>Choose <strong>On violation</strong>: what a row that breaks a rule does.</p>
+<table>
+<thead>
+<tr>
+<th>On violation</th>
+<th>The row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>route</code> (default)</td>
+<td>Goes to the dead-letter queue, or the stage's own sink, with the rules it broke</td>
+</tr>
+<tr>
+<td><code>drop</code></td>
+<td>Is discarded</td>
+</tr>
+<tr>
+<td><code>fail</code></td>
+<td>Stops the run</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Open the <strong>Test</strong> tab and click <strong>▷ Run this stage</strong>: each row comes back kept or rejected, with the rule.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/stage-test.webp" data-desc-position="bottom"><img alt="A Validate stage's Test tab: the sample rows kept and rejected, each with the rule that decided it" src="../../images/studio/stage-test.webp"></a></p>
+</li>
+</ol>
+<p>A rule set to warn never rejects a row: the run's report counts the rows that break it. After a run, the
+<strong>Run</strong> tab lists each rule with its rejects over the whole run, and an example.</p>
+<h2 id="judge-the-whole-run-with-expectations">Judge the whole run with expectations<a class="headerlink" href="#judge-the-whole-run-with-expectations" title="Permanent link">¶</a></h2>
+<p>Expectations look at a column over each batch and over the whole run, and give a quality score. The
+<strong>Quality threshold</strong> is the gate.</p>
+<ol>
+<li>In the <strong>Validate</strong> stage, under <strong>Expectations</strong>, click <strong>＋ Add expectation</strong>.</li>
+<li>
+<p>Choose its type and its column:</p>
+<table>
+<thead>
+<tr>
+<th>Expectation</th>
 <th>Checks</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>notNull</code></td>
-<td>A value is present</td>
+<td><code>expectColumnNotNull</code></td>
+<td>Every value of the column is present</td>
 </tr>
 <tr>
-<td><code>type</code></td>
-<td><code>string</code>, <code>integer</code>, <code>number</code>, <code>boolean</code> or <code>date</code></td>
+<td><code>expectColumnUnique</code></td>
+<td>No value repeats</td>
 </tr>
 <tr>
-<td><code>min</code> / <code>max</code>, <code>minLength</code> / <code>maxLength</code></td>
-<td>Bounds</td>
+<td><code>expectColumnValuesBetween</code></td>
+<td>Each value is within a range</td>
 </tr>
 <tr>
-<td><code>pattern</code></td>
-<td>A regular expression (RE2)</td>
+<td><code>expectColumnValuesInSet</code></td>
+<td>Each value is one of a set</td>
 </tr>
 <tr>
-<td><code>in</code></td>
-<td>An allowed set</td>
+<td><code>expectColumnValuesInReferenceDataset</code></td>
+<td>Each value is in a reference dataset, such as a table of keys</td>
 </tr>
 <tr>
-<td><code>minDate</code> / <code>maxDate</code></td>
-<td>Date bounds, absolute or relative (<code>today-1y</code>)</td>
+<td><code>expectColumnMeanBetween</code></td>
+<td>The mean is within a range</td>
 </tr>
 <tr>
-<td><code>expr</code></td>
-<td>A condition across fields</td>
+<td><code>expectColumnStddevBelow</code></td>
+<td>The spread is below a limit</td>
+</tr>
+<tr>
+<td><code>expectTableRowCountBetween</code></td>
+<td>The run's row count is within a range</td>
 </tr>
 </tbody>
 </table>
-<p><code>onViolation</code> says what a broken rule does: <strong><code>route</code></strong> (the default) sends the row to the DLQ with
-the rules it broke; <strong><code>fail</code></strong> stops the run; <strong><code>drop</code></strong> discards the row. A rule with
-<code>"severity": "warn"</code> only counts. After a run, the Run tab lists each rule's rejects over the whole
-run, with an example.</p>
-<h2 id="check-the-whole-run-expectations-and-a-quality-gate">Check the whole run: expectations and a quality gate<a class="headerlink" href="#check-the-whole-run-expectations-and-a-quality-gate" title="Permanent link">¶</a></h2>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t1"</span><span class="p">,</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transform"</span><span class="p">,</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"validate"</span><span class="p">,</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"config"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"expectations"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expectColumnNotNull"</span><span class="p">,</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"id"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expectColumnUnique"</span><span class="p">,</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"id"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expectColumnValuesBetween"</span><span class="p">,</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"score"</span><span class="p">,</span><span class="w"> </span><span class="nt">"min"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nt">"max"</span><span class="p">:</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"expectTableRowCountBetween"</span><span class="p">,</span><span class="w"> </span><span class="nt">"min"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000</span><span class="p">,</span><span class="w"> </span><span class="nt">"max"</span><span class="p">:</span><span class="w"> </span><span class="mi">50000</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="p">],</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nt">"onExpectationFail"</span><span class="p">:</span><span class="w"> </span><span class="s2">"route"</span><span class="p">,</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="nt">"qualityThreshold"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.95</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
-</span></code></pre></div>
-<p>Expectations give each batch and the whole run a <strong>quality score</strong>. <code>qualityThreshold</code> is the
-<strong>gate</strong>: the run's report says whether it passed (<code>passedGate</code>), and with
-<code>"onExpectationFail": "fail"</code> a run below it <strong>fails</strong>. With <code>route</code>, the rows failing a row-level
-check — a null, a duplicate, a value out of range — go to the DLQ. Other expectations check a
-column's set of values, its mean, its spread, or its values against a reference dataset (a foreign
-key). The report is in the run's result and can be written to a table (<code>reportSinkType</code>). See
-<a href="../../transforms/validate/#expectations-batch-and-run">Expectations</a>.</p>
-<h2 id="check-the-columns-schema-drift">Check the columns: schema drift<a class="headerlink" href="#check-the-columns-schema-drift" title="Permanent link">¶</a></h2>
-<p>A partner adds a column, renames one, sends text where a number was:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"schemaDrift"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"policy"</span><span class="p">:</span><span class="w"> </span><span class="s2">"additive"</span><span class="p">,</span><span class="w"> </span><span class="nt">"onDrift"</span><span class="p">:</span><span class="w"> </span><span class="s2">"log"</span><span class="w"> </span><span class="p">}</span>
-</span></code></pre></div>
+</li>
+<li>
+<p>Set the <strong>Quality threshold</strong>: the score from 0 to 1 that each batch and the run must reach. Default
+   <code>0.95</code>.</p>
+</li>
+<li>
+<p>Choose <strong>On expectation fail</strong>:</p>
 <table>
 <thead>
 <tr>
-<th><code>policy</code></th>
-<th>When a batch's columns differ from the first batch's</th>
+<th>On expectation fail</th>
+<th>Does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>project</code> (default)</td>
-<td>Keep only the first batch's columns</td>
+<td><code>route</code> (default)</td>
+<td>Rows that fail a check go to the dead-letter queue. The others go on</td>
 </tr>
 <tr>
-<td><code>additive</code></td>
-<td>Add the new columns</td>
-</tr>
-<tr>
-<td><code>strict</code></td>
-<td>Stop the run</td>
+<td><code>warn</code></td>
+<td>Every row goes on. The report counts the failures</td>
 </tr>
 <tr>
 <td><code>drop</code></td>
-<td>Skip the batch</td>
+<td>A batch that scores under the threshold is discarded whole</td>
+</tr>
+<tr>
+<td><code>fail</code></td>
+<td>Such a batch fails, and so does the run when the whole run scores under it</td>
 </tr>
 </tbody>
 </table>
-<h2 id="publish-a-promise-data-contracts">Publish a promise: data contracts<a class="headerlink" href="#publish-a-promise-data-contracts" title="Permanent link">¶</a></h2>
-<p>A <strong>data contract</strong> puts a dataset's schema, quality rules and SLA (duration, row counts) in one
-artifact, checked when you design the pipeline and when it runs — with a gate that fails a run that
-breaks it. See <a href="../../data-contracts/">Data contracts</a> and <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/18-data-contract-gate">ADV-18</a>.</p>
-<hr>
-<h2 id="inspect-fix-and-replay-failed-rows">Inspect, fix and replay failed rows<a class="headerlink" href="#inspect-fix-and-replay-failed-rows" title="Permanent link">¶</a></h2>
-<p>The panel's <strong>Dead letters</strong> tab reads the queue back — a file, a table or objects — and groups the
-rows by reason, filtered by run, stage or text.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/dead-letters.webp" data-desc-position="bottom"><img alt="The panel's Dead letters tab: the rejected rows grouped by reason, with when, where and why" src="../../images/studio/dead-letters.webp"></a></p>
-<ol>
-<li><strong>Find the cause.</strong> Group by reason; <strong>⤳</strong> follows a row from the stage it failed at.</li>
-<li><strong>Fix it</strong> — the data (edit the rows), or the pipeline (a rule too strict, a type wrong).</li>
-<li><strong>Test at \&lt;stage&gt;</strong>: the ticked rows go to the stage's <strong>Test</strong> tab — it says how many still fail.</li>
-<li><strong>▷ Replay</strong> — the rows run through the pipeline again <strong>from the stage they failed at</strong>, as an
-   ordinary run marked <em>replay</em> in History. Rows a sink refused: <strong>Fix at Sink</strong>, edit them, then
-   <strong>▷ Replay N as edited</strong>.</li>
+</li>
 </ol>
-<p>The queue keeps its copy, and <strong>↻ replayed</strong> marks each dead letter a replay ran, with what came of it.
-Rows that fail again are dead-lettered again.</p>
+<p>The run's result says whether the run passed the gate. <strong>Write a quality report</strong> also writes a row per
+batch, with its score and each expectation's result, to a database table. See
+<a href="../../transforms/validate/#expectations">Expectations</a>.</p>
+<h2 id="publish-a-data-contract">Publish a data contract<a class="headerlink" href="#publish-a-data-contract" title="Permanent link">¶</a></h2>
+<p>A data contract puts a dataset's columns, its quality gate and its timing in one place. The Studio
+checks it as you design, and the engine as the pipeline runs.</p>
+<ol>
+<li>
+<p>Click <strong>⚙ Pipeline settings</strong> under the pipeline's name, then open <strong>Data Contract</strong>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/settings-contract.webp" data-desc-position="bottom"><img alt="The Data Contract area of the pipeline's settings: on violation, quality threshold, maximum duration and schema" src="../../images/studio/settings-contract.webp"></a></p>
+</li>
+<li>
+<p>Under <strong>Schema</strong>, list the columns the pipeline promises, with their types. <strong>⤓ The N columns
+   reaching the sink</strong> fills it in from what the pipeline writes now.</p>
+</li>
+<li>Add the expectations, and set the <strong>Quality threshold</strong> and <strong>On violation</strong>.</li>
+<li>Set <strong>Max duration (ms)</strong>: a run that takes longer ends <code>partial</code>, with its data untouched.</li>
+<li>For a database source and sink, turn on <strong>Reconcile row counts</strong>. Give a <strong>Source count query</strong> and a
+   <strong>Sink count query</strong>. After the run, their counts are compared, and <strong>On mismatch</strong> warns or marks the
+   run <code>partial</code>.</li>
+</ol>
+<p>The engine checks the contract's expectations in a quality gate before the sink, in <code>etl</code> mode. If
+<strong>Problems</strong> says <em>The contract's expectations are not checked in this pipeline</em>, use its fix: <strong>Check them
+in a Validate stage before each sink (moves them there)</strong>. A pipeline whose Validate stage has expectations
+of its own gets no contract gate.</p>
+<div class="admonition success">
+<p class="admonition-title">Check it worked</p>
+<p>When the source declares its columns, <strong>Problems</strong> flags a column of the contract's <strong>Schema</strong> that the
+source lacks, or that has another type. After a run, the rows that fail the expectations go where <strong>On
+violation</strong> says.</p>
+</div>
+<p>See <a href="../../data-contracts/">Data contracts</a>.</p>
+<h2 id="catch-schema-drift">Catch schema drift<a class="headerlink" href="#catch-schema-drift" title="Permanent link">¶</a></h2>
+<p>A partner adds a column, renames one, or sends text where a number was. A schema drift check compares the
+columns of each batch with those of the first batch.</p>
+<ol>
+<li>
+<p>In a <strong>Validate</strong> stage, choose a <strong>Schema drift</strong> policy:</p>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>When a batch's columns differ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>Keeps the first batch's columns: new ones are dropped, missing ones are null</td>
+</tr>
+<tr>
+<td><code>additive</code></td>
+<td>Adds the new and retyped columns</td>
+</tr>
+<tr>
+<td><code>strict</code></td>
+<td>Stops the run</td>
+</tr>
+<tr>
+<td><code>drop</code></td>
+<td>Skips the batch</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Choose <strong>On drift</strong>: <code>log</code> and <code>alert</code> log a warning for each changed column; <code>silent</code> says nothing.</p>
+</li>
+</ol>
+<p>The same check can run for the whole pipeline, right after its source, in <code>etl</code> mode only. Set
+<code>"schemaDrift": {"policy": "strict"}</code> in the pipeline's file: see <a href="../../pipeline-file/#schemadrift-optional"><code>schemaDrift</code></a>.</p>
+<p>If <strong>Problems</strong> says <em>Schema drift is not checked in this pipeline</em>, use its fix: <strong>Check it in a Validate
+stage after each source (moves the policy there)</strong>.</p>
+<h2 id="fix-and-replay-failed-rows">Fix and replay failed rows<a class="headerlink" href="#fix-and-replay-failed-rows" title="Permanent link">¶</a></h2>
+<ol>
+<li>
+<p>Open the <strong>Dead letters</strong> tab under the canvas. It lists the failed rows, each with when, the stage and
+   why, and counts them by reason. Filter them by text, run or stage.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/dead-letters.webp" data-desc-position="bottom"><img alt="The Dead letters tab: 14 failed rows from 7 runs, counted by reason, each with when, the stage and why" src="../../images/studio/dead-letters.webp"></a></p>
+</li>
+<li>
+<p>Find the cause, and fix it: the data, or the pipeline, such as a rule that is too strict.</p>
+</li>
+<li>Tick rows and click <strong>⚗ Test at &lt;stage&gt;</strong> to check them at the stage that failed them.</li>
+<li>Click <strong>▷ Replay N from &lt;stage&gt;</strong>. The rows run through the pipeline again from that stage.</li>
+</ol>
+<p>The queue keeps its copy, and marks each replayed row <strong>↻ replayed</strong>, with what came of it. Rows that fail
+again go back to the queue. More in <a href="../../studio/failed-rows/">Handle failed rows</a>.</p>
 <div class="admonition tip">
 <p class="admonition-title">In production</p>
-<p>A deployed engine serves its queue — read, check and replay, edited or not — through the REST API
-when <code>DP_API_DLQ=on</code> and a token is set: see
-<a href="../../rest-api/#replaying-the-dead-letter-queues-rows">Replaying the dead-letter queue's rows</a> and
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/14-dlq-replay-rest-api">ADV-14</a>. Dead letters can hold personal data:
-give the queue the access controls the data has.</p>
+<p>Where the app runs, the pipelines' REST API reads and replays a dead-letter queue. It needs
+<code>DP_API_DLQ=on</code> and a token: see <a href="../../rest-api/#reading-the-dead-letter-queue">Reading the dead-letter queue</a>.
+Dead letters can hold personal data: protect the queue as you protect the target.</p>
 </div>
-<hr>
-<h2 id="check-it-worked">Check it worked<a class="headerlink" href="#check-it-worked" title="Permanent link">¶</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The run's funnel: <strong>failed</strong> rows, and <strong>Why rows failed</strong> with each reason's count.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The <strong>Dead letters</strong> tab lists the same rows, each with its stage and reason.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> <code>flogo-datapipeline -review</code> passes <em>dead-letter queue</em> and <em>quality gate</em>.</li>
-</ul>
 <h2 id="if-something-goes-wrong">If something goes wrong<a class="headerlink" href="#if-something-goes-wrong" title="Permanent link">¶</a></h2>
 <table>
 <thead>
 <tr>
-<th>Symptom</th>
-<th>See</th>
+<th>What you see</th>
+<th>What to do</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>The run is <code>partial</code> (exit code 2)</td>
-<td><a href="../../troubleshooting/runs/#a-run-ends-partial-or-failed">A run ends partial</a></td>
+<td>The run ends <code>partial</code></td>
+<td>Some rows failed and the others were written. Read why in the <strong>Dead letters</strong> tab</td>
 </tr>
 <tr>
 <td><em>no rows were written: 8 of 8 failed</em></td>
-<td><a href="../../troubleshooting/runs/#a-run-ends-partial-or-failed">A run ends partial</a></td>
+<td>Every row failed at the same place. Read the first reason in <strong>Dead letters</strong></td>
 </tr>
 <tr>
-<td>Failed rows are not in the DLQ</td>
-<td><a href="../../troubleshooting/runs/#failed-rows-are-not-in-the-dead-letter-queue">Failed rows are lost</a></td>
+<td>Failed rows are not in the queue</td>
+<td>The pipeline has no dead-letter queue, or the stage drops what it rejects. Add a queue, and set the stage to <code>route</code></td>
 </tr>
 <tr>
 <td>A replay fails again</td>
-<td><a href="../../troubleshooting/runs/#a-replay-fails-again">A replay fails again</a></td>
+<td>The cause is still there. Test the rows at their stage first</td>
 </tr>
 </tbody>
 </table>
-<h2 id="learn-more">Learn more<a class="headerlink" href="#learn-more" title="Permanent link">¶</a></h2>
-<p><a href="../../data-quality/">Data quality</a> · <a href="../../transforms/validate/">Validate</a> ·
-<a href="../../sinks/dlq/">Dead-letter queue</a> · <a href="../../data-contracts/">Data contracts</a> ·
-<a href="../../studio-reference/#dead-letter-queue-inspector">DLQ inspector</a></p>
+<p>More in <a href="../../troubleshooting/runs/">Runs &amp; results</a>.</p>
+<h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="../test-and-debug/">Preview, test &amp; debug</a>: test a Validate stage on rows you choose.</li>
+<li><a href="../../data-quality/">Data quality</a>: the reference of every check.</li>
+<li><a href="../../studio/failed-rows/">Handle failed rows</a>: the Dead letters tab in full.</li>
+</ul>
 
 
 
@@ -5397,7 +5345,7 @@ give the queue the access controls the data has.</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5416,7 +5364,7 @@ give the queue the access controls the data has.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

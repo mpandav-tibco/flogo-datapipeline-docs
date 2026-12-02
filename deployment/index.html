@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Run a Flogo app's executable, its flows and pipelines, in a container or on Kubernetes - its environment, probes, graceful stop, certificates and cloud identities.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -12,7 +12,7 @@
         <link rel="canonical" href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/deployment/">
       
       
-        <link rel="prev" href="../extending/">
+        <link rel="prev" href="../data-contracts/">
       
       
         <link rel="next" href="../configuration/">
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,43 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../pipeline-file/" class="md-tabs__link">
-          
-  
-  
-  Build Pipelines
-
-        </a>
-      </li>
-    
-  
-
-      
-        
   
   
   
@@ -347,14 +316,17 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="./" class="md-tabs__link">
+        <a href="../pipeline-file/" class="md-tabs__link">
           
   
   
-  Deploy &amp; Operate
+  Reference
 
         </a>
       </li>
+    
+  
+
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1958,19 +1580,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -1981,12 +1601,495 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2034,35 +2137,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2096,12 +2171,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2119,8 +2192,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2206,12 +2279,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2229,8 +2300,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2612,12 +2683,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2635,8 +2704,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3122,12 +3191,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3145,8 +3212,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3232,12 +3299,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3255,8 +3320,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3540,7 +3605,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3674,86 +3739,31 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
     
       
-      
-  
-  
-    
-  
-  
-  
-    
-    
-    
-    
       
         
-        
-      
-      
+          
+          
         
       
     
@@ -3762,17 +3772,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3783,12 +3793,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -3863,38 +3873,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#all-in-one-engine" class="md-nav__link">
+  <a href="#the-executable" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All-in-one engine
+        The executable
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="All-in-one engine">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#tibco-general-hooks-app-startupshutdown-triggers" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        TIBCO General hooks (App Startup/Shutdown triggers)
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#per-pipeline-binary-dp-build" class="md-nav__link">
+  <a href="#the-environment" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Per-pipeline binary (dp-build)
+        The environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#app-properties-from-the-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        App properties from the environment
       
     </span>
   </a>
@@ -3921,32 +3925,20 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Kubernetes">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#azure-workload-identity-aks" class="md-nav__link">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#graceful-shutdown" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Azure workload identity (AKS)
+        Graceful shutdown
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#iam-roles-irsa-and-eks-pod-identity" class="md-nav__link">
-    <span class="md-ellipsis">
       
-        IAM roles: IRSA and EKS Pod Identity
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
+        <li class="md-nav__item">
   <a href="#certificates-that-rotate" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3956,8 +3948,30 @@
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
+  <a href="#azure-workload-identity-aks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Azure workload identity (AKS)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iam-roles-irsa-and-eks-pod-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IAM roles: IRSA and EKS Pod Identity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-monitor-dp-monitor" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3967,28 +3981,12 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
-  
-</li>
       
         <li class="md-nav__item">
-  <a href="#secrets" class="md-nav__link">
+  <a href="#tibco-general-hooks-app-startupshutdown-triggers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Secrets
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-studios-package-tab" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Studio's Package tab
+        TIBCO General hooks (App Startup/Shutdown triggers)
       
     </span>
   </a>
@@ -4267,6 +4265,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4294,19 +4594,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4317,12 +4615,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4342,7 +4640,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4482,7 +4780,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4510,7 +4808,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4587,465 +4885,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5088,11 +4927,37 @@
   
     
     
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="./" class="md-path__link">
           
   <span class="md-ellipsis">
-    Deploy &amp; Operate
+    Run &amp; operate
   </span>
 
         </a>
@@ -5112,402 +4977,584 @@
 
 
 <h1 id="deployment">Deployment<a class="headerlink" href="#deployment" title="Permanent link">¶</a></h1>
-<p>A pipeline deploys as a <strong>single self-contained binary</strong> — no JVM, no cluster, no
-runtime to install. There are two ways to produce it: the all-in-one engine, or a binary
-of the pipeline with only the components it uses. The Studio's <strong>Package</strong> tab builds the
-second, its image and its Kubernetes YAML for you to deploy
-(<a href="#the-studios-package-tab">below</a>).</p>
-<h2 id="all-in-one-engine">All-in-one engine<a class="headerlink" href="#all-in-one-engine" title="Permanent link">¶</a></h2>
-<p>The <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/cmd/flogo-datapipeline"><code>cmd/flogo-datapipeline</code></a> binary has <strong>every</strong>
-component compiled in (~80 MB stripped). It runs any <code>.datapipeline</code> and is what the examples
-and the Studio use by default.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>go<span class="w"> </span>build<span class="w"> </span>-o<span class="w"> </span>flogo-datapipeline<span class="w"> </span>./cmd/flogo-datapipeline
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>./flogo-datapipeline<span class="w"> </span>-f<span class="w"> </span>my.datapipeline
-</span></code></pre></div>
-<h3 id="tibco-general-hooks-app-startupshutdown-triggers">TIBCO General hooks (App Startup/Shutdown triggers)<a class="headerlink" href="#tibco-general-hooks-app-startupshutdown-triggers" title="Permanent link">¶</a></h3>
-<p>The plain build above has no private dependencies and works from any clone —
-including CI. It omits two OOTB triggers, App Startup and App Shutdown (the
-correct driver for a long-running streaming source such as the podlog tailer,
-and for final flush/cleanup on stop, respectively): these live in
-<code>github.com/tibco/flogo-general</code>, a TIBCO-internal module not published to any
-public Go proxy — it ships only inside the TIBCO Flogo VS Code extension.</p>
-<p>To build the complete binary with those two triggers registered, you need the
-extension installed locally and a <code>go.work</code> with a <code>replace</code> directive pointing
-at its bundled source (see <code>go.work</code>'s own comment for the exact path), then:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>go<span class="w"> </span>build<span class="w"> </span>-tags<span class="w"> </span>tibco_hooks<span class="w"> </span>-o<span class="w"> </span>flogo-datapipeline<span class="w"> </span>./cmd/flogo-datapipeline
-</span></code></pre></div>
-<p>See <code>cmd/flogo-datapipeline/tibco_hooks.go</code> for the full rationale.</p>
-<h2 id="per-pipeline-binary-dp-build">Per-pipeline binary (<code>dp-build</code>)<a class="headerlink" href="#per-pipeline-binary-dp-build" title="Permanent link">¶</a></h2>
-<p>For production you ship a binary that links <strong>only</strong> the components a specific pipeline
-uses — the datapipeline analogue of <code>flogo build</code>. <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/cmd/dp-build"><code>cmd/dp-build</code></a>
-inspects the <code>.datapipeline</code>, derives the exact import set
-(<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/build/imports.go"><code>build/imports.go</code></a> — sources, sinks, transforms <em>and</em> a
-transform's own error/report sink, the source a join reads its right side from, a
-change detection its current data or a data-quality expectation its reference
-dataset, a graph's own source, sink and transform nodes, the dead-letter sink (and the
-null sink, which <code>-test</code> writes the rows of a DLQ it does not compare to) and a
-data contract's error sink, JDBC drivers (postgres when none is named), checkpoint,
-watermark, metrics, objstore providers, and the bundled triggers the app names), renders a
-minimal <code>main.go</code>, and compiles it.</p>
-<p>A <code>file</code> source or sink links <code>source/file</code> or <code>sink/file</code>, the package of its format
-(<code>source/csv</code>, <code>sink/parquet</code>, …: a format package registers a format of the file stage, no
-stage type of its own) and, for a store's listing or keys, <code>source/objstore</code> or
-<code>sink/objstore</code> with the store's client (<code>objstore/s3</code>, …). The store is the one it names,
-else its connection's type — in a deploy copy, the type the copy's record of the connection
-keeps, also for a stage whose <code>type</code> a placeholder gives —, and every store's when a
-placeholder or an unread connection leaves it unknown. A Go program of your own that runs
-pipelines imports the same: <code>sink/file</code> beside <code>sink/jsonlines</code>.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>go<span class="w"> </span>run<span class="w"> </span>./cmd/dp-build<span class="w"> </span>-f<span class="w"> </span>my.datapipeline<span class="w"> </span>-o<span class="w"> </span>bin/my-pipeline
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>./bin/my-pipeline<span class="w"> </span>-f<span class="w"> </span>my.datapipeline
-</span></code></pre></div>
-<p><code>-all</code> links every component of the all-in-one engine instead (the blank imports of
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/cmd/flogo-datapipeline/main.go"><code>cmd/flogo-datapipeline/main.go</code></a>), and those of the
-app when <code>-f</code> names one. <code>-plugin &lt;dir&gt;</code> (repeatable) links the stages of a plugin module of
-your own besides, <code>-plugin &lt;import path&gt;=&lt;dir&gt;</code> one package of it: see
-<a href="../extending/#an-engine-with-your-plugins-dp-build--plugin">Extending</a>. With the Studio's
-offline sources (a vendor directory) such a build stays offline; <code>-online</code> builds in module
-mode for a plugin needing modules they do not vendor. <code>-functions &lt;dir&gt;</code> links Flogo function
-modules, each in a folder of its own, as Flogo 3's runtime has them
-(<code>&lt;Flogo 3's runtime&gt;/wi-contrib/function</code>: Flogo's categories of functions,
-<code>github.com/project-flogo/contrib/function/&lt;category&gt;</code>, with TIBCO's added): one the engine
-requires stands in for it, another is linked too. The binary then has Flogo 3's functions
-(<code>string.toTitleCase</code>, <code>utility.renderJSON</code>, …) as the app Flogo 3 builds has them; the
-Studio builds its engine so for a Flogo 3 app's pipeline calling one.</p>
-<p>Typical footprint vs the all-in-one engine (linux/amd64, stripped as <code>dp-build</code>
-builds; every binary includes the engine's command line and REST API, ~1.5 MB):</p>
+<p>The app's executable runs its flows and its pipelines. You deploy it as any Flogo app executable: on a
+server, in a container or on Kubernetes. This page lists what it needs where it runs.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Before you start</p>
+<ul>
+<li>Build the executable for where it runs: <strong>Flogo: Build App with Pipelines…</strong>, then <strong>Linux (amd64)</strong>
+  or <strong>Linux (arm64)</strong> for a container. See <a href="../guides/build-run/">Build &amp; run the app</a>.</li>
+</ul>
+</div>
 <table>
 <thead>
 <tr>
-<th>Deployed pipeline</th>
-<th style="text-align: right;">Binary</th>
+<th>Section</th>
+<th>What it covers</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>csv → null</code></td>
-<td style="text-align: right;">~14 MB</td>
+<td><a href="#the-executable">The executable</a></td>
+<td>What it holds, the platforms, where it runs from</td>
 </tr>
 <tr>
-<td><code>csv → postgres</code></td>
-<td style="text-align: right;">~14 MB</td>
+<td><a href="#the-environment">The environment</a></td>
+<td>Every variable it reads</td>
 </tr>
 <tr>
-<td><code>csv → s3 (+parquet)</code></td>
-<td style="text-align: right;">~21 MB</td>
+<td><a href="#app-properties-from-the-environment">App properties from the environment</a></td>
+<td>Each environment's values and secrets</td>
 </tr>
 <tr>
-<td><code>kafka → parquet</code></td>
-<td style="text-align: right;">~21 MB</td>
+<td><a href="#container">Container</a></td>
+<td>An image of the executable</td>
 </tr>
 <tr>
-<td><em>all-in-one engine</em></td>
-<td style="text-align: right;">~80 MB</td>
+<td><a href="#kubernetes">Kubernetes</a></td>
+<td>A Deployment, its Secret and ConfigMap, its probes, sharded scaling</td>
+</tr>
+<tr>
+<td><a href="#graceful-shutdown">Graceful shutdown</a></td>
+<td>What happens to the runs in flight when the app stops</td>
+</tr>
+<tr>
+<td><a href="#certificates-that-rotate">Certificates that rotate</a></td>
+<td>TLS files renewed with no restart</td>
+</tr>
+<tr>
+<td><a href="#azure-workload-identity-aks">Azure workload identity (AKS)</a> · <a href="#iam-roles-irsa-and-eks-pod-identity">IAM roles</a></td>
+<td>Signing in to ADLS and S3 without keys</td>
+</tr>
+<tr>
+<td><a href="#the-monitor-dp-monitor">The monitor (dp-monitor)</a></td>
+<td>Its token, its address, the metrics port</td>
+</tr>
+<tr>
+<td><a href="#tibco-general-hooks-app-startupshutdown-triggers">App Startup and Shutdown triggers</a></td>
+<td>Starting a pipeline as the app starts</td>
 </tr>
 </tbody>
 </table>
-<p>Binaries are CGO-free (statically linked) — every bundled database driver
-(PostgreSQL, MySQL, SQL Server, Oracle, SAP HANA) is pure Go.</p>
-<p>Such a binary runs the engine's own command line
-(<a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/internal/enginecli"><code>internal/enginecli</code></a>) with only those components, so it
-takes the <a href="../configuration/#cli-flags">same flags</a> as the all-in-one engine: it runs
-the pipeline on its trigger (schedule, timer, stream) until it is stopped; <code>-port</code> /
-<code>-api-addr</code> (or <code>PIPELINE_API_ADDR</code>) serve the <a href="../rest-api/">REST API</a> and its
-<code>GET /v1/health</code> and <code>GET /v1/ready</code> probes (in <a href="../rest-api/#modes">ops mode</a> beyond
-loopback); <code>-once</code> runs every pipeline once and exits (a batch job or
-CronJob); <code>-validate</code>, <code>-test</code>, <code>-mcp</code>, <code>-check-connection</code> and <code>-deploy-copy</code> work as
-documented. <code>-describe</code> lists the types the binary carries, and a connection check
-reaches what its components can (a database through the driver its pipeline links,
-Kafka through its Kafka source or sink).</p>
-<h2 id="container">Container<a class="headerlink" href="#container" title="Permanent link">¶</a></h2>
-<p>A distroless image over the prebuilt Linux binary is enough. Run it as the image's
-non-root user, in its home, so the pipeline's relative paths (file sinks, checkpoints,
-a spool) land where it can write:</p>
-<div class="language-dockerfile highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c"># syntax=docker/dockerfile:1</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">FROM</span><span class="w"> </span><span class="s">gcr.io/distroless/static-debian12:nonroot</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="k">COPY</span><span class="w"> </span>--chmod<span class="o">=</span><span class="m">0755</span><span class="w"> </span>my-pipeline<span class="w"> </span>/app/my-pipeline
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="k">COPY</span><span class="w"> </span>--chmod<span class="o">=</span><span class="m">0644</span><span class="w"> </span>my.datapipeline<span class="w"> </span>/app/my.datapipeline
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="k">WORKDIR</span><span class="w"> </span><span class="s">/home/nonroot</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="k">EXPOSE</span><span class="w"> </span><span class="s">9080</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="k">ENTRYPOINT</span><span class="w"> </span><span class="p">[</span><span class="s2">"/app/my-pipeline"</span><span class="p">,</span><span class="s2">"-f"</span><span class="p">,</span><span class="s2">"/app/my.datapipeline"</span><span class="p">,</span><span class="s2">"-port"</span><span class="p">,</span><span class="s2">"9080"</span><span class="p">]</span>
+<h2 id="the-executable">The executable<a class="headerlink" href="#the-executable" title="Permanent link">¶</a></h2>
+<p><strong>Flogo: Build App with Pipelines…</strong> builds one executable of the app: its flows and its pipelines. It
+is in the app's menu in <strong>Flogo3: Workspace Apps Explorer</strong>, the Explorer's <strong>Flogo</strong> menu and the
+Command Palette.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/build-target.webp" data-desc-position="bottom"><img alt="Build orders-app with its pipelines, Where it runs: This machine (darwin/arm64), Linux (amd64) for a container image, Kubernetes and most servers, Linux (arm64), and Windows (amd64)" src="../images/studio/build-target.webp" width="620"></a></p>
+<table>
+<thead>
+<tr>
+<th>Pick</th>
+<th>Builds for</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>This machine</strong></td>
+<td>Your machine's OS and architecture</td>
+<td>Running it here: <strong>Run in Terminal</strong></td>
+</tr>
+<tr>
+<td><strong>Linux (amd64)</strong></td>
+<td><code>linux/amd64</code></td>
+<td>A container image, Kubernetes, most servers</td>
+</tr>
+<tr>
+<td><strong>Linux (arm64)</strong></td>
+<td><code>linux/arm64</code></td>
+<td>Graviton, Apple silicon containers</td>
+</tr>
+<tr>
+<td><strong>Windows (amd64)</strong></td>
+<td><code>windows/amd64</code></td>
+<td>A Windows server</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The executable goes to the app's <code>bin/</code> folder: <em>Built orders-app with its flows and pipelines:
+  bin/…</em>. A failed build says Go's first error; the whole log is <code>bin/&lt;app&gt;-build.log</code>.</li>
+<li>It holds each pipeline with its connections inlined, and the app's properties with their default
+  profile's values. A secret stays encrypted, or bound to a password property.</li>
+<li>Flogo 3.0.2's own <strong>Build Executable</strong>, <strong>Run As Executable</strong> and <strong>Run In Docker</strong> build the app's
+  flows only, unless your Flogo has the build integration. The Studio says so, and offers <strong>Build with
+  Pipelines</strong>.</li>
+<li>A pipeline's relative paths, such as a local file or <code>./state</code>, start at the executable's working
+  directory. <strong>Run in Terminal</strong> runs it in the workspace folder, where the Studio runs the pipelines.</li>
+</ul>
+<h2 id="the-environment">The environment<a class="headerlink" href="#the-environment" title="Permanent link">¶</a></h2>
+<p>The executable reads these variables where it runs. Most are optional.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Default</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FLOGO_APP_PROPS_ENV</code></td>
+<td>unset</td>
+<td><code>auto</code>: each app property takes the value of a variable of its name. <a href="#app-properties-from-the-environment">Below</a>.</td>
+</tr>
+<tr>
+<td><code>PIPELINE_API_ADDR</code></td>
+<td>unset: no API</td>
+<td>Where the pipelines' REST API listens: <code>:9080</code>. Beyond loopback, it serves in ops mode.</td>
+</tr>
+<tr>
+<td><code>DP_API_TOKEN</code></td>
+<td>unset</td>
+<td>The API's credential: comma-separated tokens, to rotate. The actions (run, cancel, suspend, resume) need it.</td>
+</tr>
+<tr>
+<td><code>DP_API_MODE</code></td>
+<td><code>full</code> on loopback, <code>ops</code> beyond</td>
+<td>Which endpoints the API serves: see <a href="../rest-api/#modes">REST API</a></td>
+</tr>
+<tr>
+<td><code>DP_API_DOCS</code></td>
+<td>off</td>
+<td><code>on</code>: the API's OpenAPI spec (<code>/openapi.json</code>) and Swagger UI (<code>/docs/</code>)</td>
+</tr>
+<tr>
+<td><code>DP_API_DLQ</code></td>
+<td>off</td>
+<td><code>on</code>: the API serves and replays the dead-letter queues, with a token only</td>
+</tr>
+<tr>
+<td><code>DP_API_CALLBACK_URLS</code></td>
+<td>none</td>
+<td>Where a run's result may be posted: <a href="../security/#the-rest-api">Security</a></td>
+</tr>
+<tr>
+<td><code>PIPELINE_SHUTDOWN_TIMEOUT</code></td>
+<td><code>30s</code></td>
+<td>How long the runs in flight drain when the app stops: <a href="#graceful-shutdown">Graceful shutdown</a></td>
+</tr>
+<tr>
+<td><code>DP_MONITOR_URL</code>, <code>DP_MONITOR_TOKEN</code>, <code>DP_MONITOR_INTERVAL</code></td>
+<td><code>30s</code></td>
+<td>Push the app's snapshot to a monitor: <a href="#the-monitor-dp-monitor">The monitor</a></td>
+</tr>
+<tr>
+<td><code>DP_APP</code>, <code>POD_NAME</code>, <code>POD_NAMESPACE</code>, <code>DP_INSTANCE_ID</code>, <code>DP_API_ADVERTISE_URL</code></td>
+<td></td>
+<td>How the app names itself to a monitor, and where the monitor reaches its API</td>
+</tr>
+<tr>
+<td><code>INSTANCE_INDEX</code>, <code>INSTANCE_COUNT</code></td>
+<td></td>
+<td>This instance, and how many there are: <a href="../scaling/">sharded and distributed scaling</a></td>
+</tr>
+<tr>
+<td><code>FLOGO_LOG_LEVEL</code></td>
+<td><code>INFO</code></td>
+<td><code>DEBUG</code>, <code>INFO</code>, <code>WARN</code> or <code>ERROR</code></td>
+</tr>
+<tr>
+<td><code>FLOGO_LOG_FORMAT</code></td>
+<td>text</td>
+<td><code>JSON</code>: JSON logs</td>
+</tr>
+<tr>
+<td><code>FLOGO_APP_METRICS_PROMETHEUS</code>, <code>FLOGO_HTTP_SERVICE_PORT</code></td>
+<td>port <code>9090</code></td>
+<td>Prometheus metrics on or off, and their port: <a href="../observability/">Observability</a></td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_*</code>, <code>OPENLINEAGE_URL</code></td>
+<td></td>
+<td>OpenTelemetry and lineage: <a href="../observability/">Observability</a></td>
+</tr>
+</tbody>
+</table>
+<p>The API's variables may also be app properties of the same name: <code>PIPELINE_API_ADDR</code>,
+<code>PIPELINE_SHUTDOWN_TIMEOUT</code>, <code>DP_APP</code>, and those that start with <code>DP_API_</code> or <code>DP_MONITOR_</code>. The
+environment's value wins. The app logs which ones it took from its properties, by name, never by value.</p>
+<h2 id="app-properties-from-the-environment">App properties from the environment<a class="headerlink" href="#app-properties-from-the-environment" title="Permanent link">¶</a></h2>
+<p>The executable starts with the app's properties at their default profile's values. Where it runs, set
+<code>FLOGO_APP_PROPS_ENV=auto</code>: each property then takes the value of a variable of its name.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nv">FLOGO_APP_PROPS_ENV</span><span class="o">=</span>auto<span class="w"> </span><span class="nv">PG_HOST</span><span class="o">=</span>db.internal<span class="w"> </span><span class="nv">ORDERS_DB_PASSWORD</span><span class="o">=</span>…<span class="w"> </span>./orders-app
 </span></code></pre></div>
-<p>Cross-compile with <code>GOOS=linux GOARCH=amd64</code> (or <code>arm64</code>). Publish the API port only
-if you need the <a href="../rest-api/">REST API</a>; on every interface, as here, it serves in
+<ul>
+<li>A property is looked up as it is named, then with its dots as underscores, then in upper case:
+  <code>db.host</code> is read from <code>db.host</code>, <code>db_host</code>, then <code>DB_HOST</code>.</li>
+<li>A connection field bound to a property takes the property's value: see
+  <a href="../connections/#connection-properties">Connections › Connection properties</a>. A few take the value
+  the app was built with, and the build says which.</li>
+<li>A password property holds a secret: give it from a Kubernetes Secret or your secret manager. See
+  <a href="../connections/#secrets-outside-the-studio">Connections › Secrets outside the Studio</a>.</li>
+<li>In a container, <code>localhost</code> is the container itself. Give a system's address in a property, and set
+  it where the app runs.</li>
+</ul>
+<p>See <a href="../configuration/#app-properties">Configuration › App properties</a> for every source of a
+property's value.</p>
+<h2 id="container">Container<a class="headerlink" href="#container" title="Permanent link">¶</a></h2>
+<p>Put the Linux executable in a small image, and run it as the image's non-root user, in its home. The
+pipelines' relative paths, such as a local sink or <code>./state</code>, then land where it can write.</p>
+<div class="language-dockerfile highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c"># syntax=docker/dockerfile:1</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">FROM</span><span class="w"> </span><span class="s">gcr.io/distroless/base-debian12:nonroot</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="c"># The Linux executable that Build App with Pipelines wrote in the app's bin/</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">COPY</span><span class="w"> </span>--chmod<span class="o">=</span><span class="m">0755</span><span class="w"> </span>bin/orders-app<span class="w"> </span>/app/orders-app
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">WORKDIR</span><span class="w"> </span><span class="s">/home/nonroot</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="k">EXPOSE</span><span class="w"> </span><span class="s">9999 9080</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="k">ENTRYPOINT</span><span class="w"> </span><span class="p">[</span><span class="s2">"/app/orders-app"</span><span class="p">]</span>
+</span></code></pre></div>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-p<span class="w"> </span><span class="m">9999</span>:9999<span class="w"> </span>-p<span class="w"> </span><span class="m">9080</span>:9080<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span>-e<span class="w"> </span><span class="nv">FLOGO_APP_PROPS_ENV</span><span class="o">=</span>auto<span class="w"> </span>-e<span class="w"> </span><span class="nv">PG_HOST</span><span class="o">=</span>db.internal<span class="w"> </span>-e<span class="w"> </span><span class="nv">PIPELINE_API_ADDR</span><span class="o">=</span>:9080<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span>orders-app:1.0
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Port</th>
+<th>Publish it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A trigger's port: <code>9999</code> for a REST trigger, unless its <code>.fgtrigger</code> says another</td>
+<td>The app's endpoints</td>
+</tr>
+<tr>
+<td><code>PIPELINE_API_ADDR</code>'s: <code>9080</code></td>
+<td>The probes and the pipelines' REST API</td>
+</tr>
+<tr>
+<td><code>9090</code>, or <code>FLOGO_HTTP_SERVICE_PORT</code></td>
+<td>Prometheus metrics, when a pipeline has them on</td>
+</tr>
+</tbody>
+</table>
+<p>Publish the API port only when something needs it. On every interface, as here, it serves in
 <a href="../rest-api/#modes">ops mode</a>.</p>
 <h2 id="kubernetes">Kubernetes<a class="headerlink" href="#kubernetes" title="Permanent link">¶</a></h2>
-<p>Run the pods as the <em>restricted</em> Pod Security Standard asks — the Studio's manifests do:</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">securityContext</span><span class="p">:</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nt">runAsNonRoot</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="nt">seccompProfile</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">RuntimeDefault</span><span class="w"> </span><span class="p p-Indicator">}</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">  </span><span class="nt">containers</span><span class="p">:</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline</span>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">      </span><span class="nt">securityContext</span><span class="p">:</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">        </span><span class="nt">allowPrivilegeEscalation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
-</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">        </span><span class="nt">capabilities</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> drop</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"ALL"</span><span class="p p-Indicator">]</span><span class="w"> </span><span class="p p-Indicator">}</span>
+<p>Run the app as a <code>Deployment</code>. Its triggers start its pipelines: a REST trigger, a <strong>Timer</strong>, a
+<strong>Kafka Consumer</strong>, the <strong>App Startup Trigger</strong>. Give its properties from a ConfigMap, and its password
+properties from a Secret.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ConfigMap</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nt">metadata</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app-props</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="nt">data</span><span class="p">:</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">PG_HOST</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">db.internal</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">PG_PORT</span><span class="p">:</span><span class="w"> </span><span class="s">"5432"</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="nn">---</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Secret</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="nt">metadata</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app-secrets</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="nt">stringData</span><span class="p">:</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">  </span><span class="nt">ORDERS_DB_PASSWORD</span><span class="p">:</span><span class="w"> </span><span class="s">"…"</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">  </span><span class="nt">DP_API_TOKEN</span><span class="p">:</span><span class="w"> </span><span class="s">"…"</span><span class="w">            </span><span class="c1"># optional: the API's actions</span>
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="nn">---</span>
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">apps/v1</span>
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Deployment</span>
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-app</span>
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="w">  </span><span class="nt">labels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app</span><span class="p p-Indicator">,</span><span class="nt"> app.kubernetes.io/part-of</span><span class="p">:</span><span class="w"> </span><span class="nv">flogo-datapipeline</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="w">  </span><span class="nt">replicas</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1</span>
+</span><span id="__span-3-22"><a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a><span class="w">  </span><span class="nt">selector</span><span class="p">:</span>
+</span><span id="__span-3-23"><a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a><span class="w">    </span><span class="nt">matchLabels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-24"><a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
+</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a><span class="w">    </span><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-3-26"><a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a><span class="w">      </span><span class="nt">labels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app</span><span class="p p-Indicator">,</span><span class="nt"> app.kubernetes.io/part-of</span><span class="p">:</span><span class="w"> </span><span class="nv">flogo-datapipeline</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-27"><a id="__codelineno-3-27" name="__codelineno-3-27" href="#__codelineno-3-27"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-3-28"><a id="__codelineno-3-28" name="__codelineno-3-28" href="#__codelineno-3-28"></a><span class="w">      </span><span class="nt">enableServiceLinks</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+</span><span id="__span-3-29"><a id="__codelineno-3-29" name="__codelineno-3-29" href="#__codelineno-3-29"></a><span class="w">      </span><span class="nt">terminationGracePeriodSeconds</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">60</span>
+</span><span id="__span-3-30"><a id="__codelineno-3-30" name="__codelineno-3-30" href="#__codelineno-3-30"></a><span class="w">      </span><span class="nt">securityContext</span><span class="p">:</span>
+</span><span id="__span-3-31"><a id="__codelineno-3-31" name="__codelineno-3-31" href="#__codelineno-3-31"></a><span class="w">        </span><span class="nt">runAsNonRoot</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-3-32"><a id="__codelineno-3-32" name="__codelineno-3-32" href="#__codelineno-3-32"></a><span class="w">        </span><span class="nt">seccompProfile</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">RuntimeDefault</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-33"><a id="__codelineno-3-33" name="__codelineno-3-33" href="#__codelineno-3-33"></a><span class="w">      </span><span class="nt">containers</span><span class="p">:</span>
+</span><span id="__span-3-34"><a id="__codelineno-3-34" name="__codelineno-3-34" href="#__codelineno-3-34"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app</span>
+</span><span id="__span-3-35"><a id="__codelineno-3-35" name="__codelineno-3-35" href="#__codelineno-3-35"></a><span class="w">          </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">registry.example.com/orders-app:1.0</span>
+</span><span id="__span-3-36"><a id="__codelineno-3-36" name="__codelineno-3-36" href="#__codelineno-3-36"></a><span class="w">          </span><span class="nt">securityContext</span><span class="p">:</span>
+</span><span id="__span-3-37"><a id="__codelineno-3-37" name="__codelineno-3-37" href="#__codelineno-3-37"></a><span class="w">            </span><span class="nt">allowPrivilegeEscalation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+</span><span id="__span-3-38"><a id="__codelineno-3-38" name="__codelineno-3-38" href="#__codelineno-3-38"></a><span class="w">            </span><span class="nt">capabilities</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> drop</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"ALL"</span><span class="p p-Indicator">]</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-39"><a id="__codelineno-3-39" name="__codelineno-3-39" href="#__codelineno-3-39"></a><span class="w">          </span><span class="nt">ports</span><span class="p">:</span>
+</span><span id="__span-3-40"><a id="__codelineno-3-40" name="__codelineno-3-40" href="#__codelineno-3-40"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">http</span><span class="p p-Indicator">,</span><span class="nt"> containerPort</span><span class="p">:</span><span class="w"> </span><span class="nv">9999</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-41"><a id="__codelineno-3-41" name="__codelineno-3-41" href="#__codelineno-3-41"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">api</span><span class="p p-Indicator">,</span><span class="nt"> containerPort</span><span class="p">:</span><span class="w"> </span><span class="nv">9080</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-42"><a id="__codelineno-3-42" name="__codelineno-3-42" href="#__codelineno-3-42"></a><span class="w">          </span><span class="nt">env</span><span class="p">:</span>
+</span><span id="__span-3-43"><a id="__codelineno-3-43" name="__codelineno-3-43" href="#__codelineno-3-43"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">FLOGO_APP_PROPS_ENV</span><span class="p p-Indicator">,</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="nv">auto</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-44"><a id="__codelineno-3-44" name="__codelineno-3-44" href="#__codelineno-3-44"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">PIPELINE_API_ADDR</span><span class="p p-Indicator">,</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="s">":9080"</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-45"><a id="__codelineno-3-45" name="__codelineno-3-45" href="#__codelineno-3-45"></a><span class="w">          </span><span class="nt">envFrom</span><span class="p">:</span>
+</span><span id="__span-3-46"><a id="__codelineno-3-46" name="__codelineno-3-46" href="#__codelineno-3-46"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">configMapRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app-props</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-47"><a id="__codelineno-3-47" name="__codelineno-3-47" href="#__codelineno-3-47"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">secretRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app-secrets</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-48"><a id="__codelineno-3-48" name="__codelineno-3-48" href="#__codelineno-3-48"></a><span class="w">          </span><span class="nt">readinessProbe</span><span class="p">:</span>
+</span><span id="__span-3-49"><a id="__codelineno-3-49" name="__codelineno-3-49" href="#__codelineno-3-49"></a><span class="w">            </span><span class="nt">httpGet</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> path</span><span class="p">:</span><span class="w"> </span><span class="nv">/v1/ready</span><span class="p p-Indicator">,</span><span class="nt"> port</span><span class="p">:</span><span class="w"> </span><span class="nv">api</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-50"><a id="__codelineno-3-50" name="__codelineno-3-50" href="#__codelineno-3-50"></a><span class="w">            </span><span class="nt">periodSeconds</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10</span>
+</span><span id="__span-3-51"><a id="__codelineno-3-51" name="__codelineno-3-51" href="#__codelineno-3-51"></a><span class="w">          </span><span class="nt">livenessProbe</span><span class="p">:</span>
+</span><span id="__span-3-52"><a id="__codelineno-3-52" name="__codelineno-3-52" href="#__codelineno-3-52"></a><span class="w">            </span><span class="nt">httpGet</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> path</span><span class="p">:</span><span class="w"> </span><span class="nv">/v1/health</span><span class="p p-Indicator">,</span><span class="nt"> port</span><span class="p">:</span><span class="w"> </span><span class="nv">api</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-3-53"><a id="__codelineno-3-53" name="__codelineno-3-53" href="#__codelineno-3-53"></a><span class="w">            </span><span class="nt">initialDelaySeconds</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10</span>
+</span><span id="__span-3-54"><a id="__codelineno-3-54" name="__codelineno-3-54" href="#__codelineno-3-54"></a><span class="w">            </span><span class="nt">periodSeconds</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">20</span>
 </span></code></pre></div>
-<p>A volume for state or outputs must be writable by the image's user (uid 65532): add
-<code>fsGroup: 65532</code> to the pod's <code>securityContext</code> where the cluster allows it.</p>
+<table>
+<thead>
+<tr>
+<th>In the manifest</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FLOGO_APP_PROPS_ENV: auto</code> and <code>envFrom</code></td>
+<td>Each app property takes the variable of its name, from the ConfigMap or the Secret.</td>
+</tr>
+<tr>
+<td><code>PIPELINE_API_ADDR: ":9080"</code></td>
+<td>Serves the probes. <code>GET /v1/health</code> and <code>GET /v1/ready</code> need no credential.</td>
+</tr>
+<tr>
+<td><code>readinessProbe</code> on <code>/v1/ready</code></td>
+<td><code>200</code> <code>ready</code> while the app takes runs; <code>503</code> <code>stopping</code> while they drain, so no more work comes.</td>
+</tr>
+<tr>
+<td><code>livenessProbe</code> on <code>/v1/health</code></td>
+<td><code>200</code> with the number of pipelines.</td>
+</tr>
+<tr>
+<td><code>terminationGracePeriodSeconds</code></td>
+<td>Longer than <code>PIPELINE_SHUTDOWN_TIMEOUT</code> (<code>30s</code>), which is Kubernetes' own default too.</td>
+</tr>
+<tr>
+<td><code>enableServiceLinks: false</code></td>
+<td>Kubernetes gives a pod <code>&lt;SVC&gt;_PORT</code> and <code>&lt;SVC&gt;_SERVICE_HOST</code> variables for each Service. With <code>FLOGO_APP_PROPS_ENV=auto</code>, one named like a property would set it.</td>
+</tr>
+<tr>
+<td>The security contexts</td>
+<td>The <em>restricted</em> Pod Security Standard. A volume for state or outputs must be writable by the image's user, uid 65532: add <code>fsGroup: 65532</code> to the pod's <code>securityContext</code>.</td>
+</tr>
+<tr>
+<td><code>app.kubernetes.io/part-of: flogo-datapipeline</code></td>
+<td>The monitor finds the pods it polls by this label.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sharded scaling.</strong> A pipeline with sharded scaling runs as a <code>StatefulSet</code> of N replicas. Each pod
+gives its ordinal as <code>INSTANCE_INDEX</code>, and the replica count as <code>INSTANCE_COUNT</code>. Point the checkpoint at
+<code>redis</code>, and the mark at <code>redis</code> or <code>postgres</code>. See <a href="../scaling/">Scaling &amp; coordination</a>.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">env</span><span class="p">:</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">INSTANCE_INDEX</span><span class="w">   </span><span class="c1"># the pod's ordinal (Kubernetes 1.28+)</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldPath</span><span class="p">:</span><span class="w"> </span><span class="s">"metadata.labels['apps.kubernetes.io/pod-index']"</span><span class="w"> </span><span class="p p-Indicator">}</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">INSTANCE_COUNT</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">"3"</span>
+</span></code></pre></div>
+<p><strong>Only your monitoring reaches the API.</strong> A NetworkPolicy can admit just the monitor's pods. Your CNI
+must enforce NetworkPolicies and still let the kubelet probe. Add rules for a metrics scraper's port, and
+for each port a trigger of the app listens on. A monitor in another namespace needs a
+<code>namespaceSelector</code> beside its <code>podSelector</code>.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">networking.k8s.io/v1</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">NetworkPolicy</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-app-api</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">  </span><span class="nt">podSelector</span><span class="p">:</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="nt">matchLabels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders-app</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">  </span><span class="nt">policyTypes</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">Ingress</span><span class="p p-Indicator">]</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">  </span><span class="nt">ingress</span><span class="p">:</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">from</span><span class="p">:</span>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">podSelector</span><span class="p">:</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">            </span><span class="nt">matchLabels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">dp-monitor</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">      </span><span class="nt">ports</span><span class="p">:</span>
+</span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">9080</span>
+</span></code></pre></div>
+<h2 id="graceful-shutdown">Graceful shutdown<a class="headerlink" href="#graceful-shutdown" title="Permanent link">¶</a></h2>
+<p>When the app stops, on <code>SIGTERM</code> or when Kubernetes ends its pod, its pipelines' runs drain.</p>
+<ol>
+<li>As the app begins to stop, before its triggers stop, each run in flight stops reading. It writes what
+   it read, and ends with its final checkpoint: a restart resumes there, with no row read twice.</li>
+<li><code>GET /v1/ready</code> answers <code>503</code> <code>stopping</code> meanwhile.</li>
+<li>A run still running at ¾ of <code>PIPELINE_SHUTDOWN_TIMEOUT</code> is cancelled. So is a plan that cannot drain,
+   such as a windowed one, which resumes from its checkpointed state. A cancelled run saves no
+   checkpoint: a restart resumes from the last one (at-least-once).</li>
+<li>A run that starts once the drain has begun is cancelled at once.</li>
+<li>A run its REST trigger started answers its request as it ends.</li>
+<li>Once the runs have ended, the API stops. The last snapshot is pushed to the monitor, and the
+   pipelines' metrics, audit logs and lineage are flushed.</li>
+</ol>
+<p>The log says how it went:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>shutdown: 2 in-flight pipeline run(s) ended and closed cleanly
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>shutdown: 1 of 2 pipeline runs still running after 30s; stopping anyway
+</span></code></pre></div>
+<h2 id="certificates-that-rotate">Certificates that rotate<a class="headerlink" href="#certificates-that-rotate" title="Permanent link">¶</a></h2>
+<p>A connection's TLS files are read where the pipeline runs: a CA to trust, a client certificate and its
+key. An HTTP API, S3 or Redis connection reads them again when they change. A Kafka connection reads its
+client certificate again at each new connection to a broker. So <strong>a renewed certificate needs no
+restart</strong>. See <a href="../connections/#tls-and-rotated-certificates">TLS and rotated certificates</a>.</p>
+<p>On Kubernetes, keep the certificate in a Secret, and mount the Secret as a volume. cert-manager writes
+<code>tls.crt</code>, <code>tls.key</code> and <code>ca.crt</code> into the Secret of a <code>Certificate</code>, and renews it before it expires.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">      </span><span class="nt">containers</span><span class="p">:</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">          </span><span class="nt">volumeMounts</span><span class="p">:</span>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="w">              </span><span class="nt">mountPath</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/etc/flogo/tls/orders-api-tls</span>
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="w">              </span><span class="nt">readOnly</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="w">      </span><span class="nt">volumes</span><span class="p">:</span>
+</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
+</span><span id="__span-7-12"><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="w">          </span><span class="nt">secret</span><span class="p">:</span>
+</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="w">            </span><span class="nt">secretName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
+</span></code></pre></div>
+<p>Point the connection's <strong>CA certificate file</strong>, <strong>Client certificate file</strong> and <strong>Client key file</strong> at
+the files. Bind them to app properties when the paths differ per environment.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">"tlsCACertFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/ca.crt"</span><span class="p">,</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nt">"tlsCertFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/tls.crt"</span><span class="p">,</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="nt">"tlsKeyFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/tls.key"</span>
+</span></code></pre></div>
 <ul>
-<li>
-<p><strong>Batch / scheduled</strong> — a <code>Job</code> or <code>CronJob</code> running the binary with <code>-once</code>; use
-    <a href="../reliability/">checkpointing</a> so a restarted pod resumes. A run id makes the retry a
-    retry: <code>-run-id</code> (or <code>DP_RUN_ID</code>) gives each pipeline's run that id, and a retry of the
-    job with the same id resumes those runs. A job of several pods running a
-    <a href="../scaling/#distributed">distributed</a> pipeline needs it, so that its pods run one run
-    (without one they join the first pod's run, but a pod starting after it ended reads the
-    whole source again — <code>-once</code> says so as it starts): give them the job's name, which every
-    pod of a Job carries —</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">env</span><span class="p">:</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DP_RUN_ID</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">      </span><span class="nt">fieldRef</span><span class="p">:</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">        </span><span class="nt">fieldPath</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">metadata.labels['batch.kubernetes.io/job-name']</span>
-</span></code></pre></div>
-<p>(Argo: <code>{{workflow.name}}</code>; Airflow: <code>{{ run_id }}</code>.)</p>
-</li>
-<li>
-<p><strong>Sharded</strong> — a <code>StatefulSet</code> of N replicas; the pod ordinal supplies
-    <code>INSTANCE_INDEX</code> and the replica count <code>INSTANCE_COUNT</code> for
-    <a href="../scaling/">sharded scaling</a>. Point the checkpoint at <code>redis</code> and the watermark at
-    <code>redis</code> or <code>postgres</code>.</p>
-</li>
-<li><strong>Streaming</strong> — a <code>Deployment</code> driven by a Kafka trigger or the startup hook, with a
-    <code>prometheus</code> metrics endpoint scraped by a <code>ServiceMonitor</code>.</li>
+<li>The kubelet updates the files a minute or so after the Secret changes. The engine uses them within
+  seconds.</li>
+<li>Don't mount them with <code>subPath</code>: the kubelet never updates such a file, and the pods keep the
+  certificate they started with until they restart.</li>
+<li>A pod whose Secret is missing waits in <code>ContainerCreating</code>: create the Secret first.</li>
+<li>A Kafka connection's CA file is read when its stage starts. A new CA reaches a streaming Kafka
+  pipeline when its pods restart.</li>
 </ul>
-<p>The Studio's manifests probe liveness on <code>GET /v1/health</code> and readiness on
-<code>GET /v1/ready</code> (<code>503</code> while shutdown drains the runs), label the pods
-<code>app.kubernetes.io/part-of: flogo-datapipeline</code>, and give the API its token from the
-optional <code>DP_API_TOKEN</code> key of the pipeline's <code>&lt;name&gt;-secrets</code> Secret: without it the
-pods start and the API (<a href="../rest-api/#modes">ops mode</a>) answers reads only; with it,
-runs and cancels too. Add one:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>secret<span class="w"> </span>generic<span class="w"> </span>orders-secrets<span class="w"> </span>--from-literal<span class="o">=</span><span class="nv">DP_API_TOKEN</span><span class="o">=</span><span class="s2">"</span><span class="k">$(</span>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">32</span><span class="k">)</span><span class="s2">"</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="c1"># or, to a Secret that already holds the connections' secrets:</span>
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>kubectl<span class="w"> </span>patch<span class="w"> </span>secret<span class="w"> </span>orders-secrets<span class="w"> </span>-p<span class="w"> </span><span class="s2">"{\"stringData\":{\"DP_API_TOKEN\":\"</span><span class="k">$(</span>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">32</span><span class="k">)</span><span class="s2">\"}}"</span>
+<h2 id="azure-workload-identity-aks">Azure workload identity (AKS)<a class="headerlink" href="#azure-workload-identity-aks" title="Permanent link">¶</a></h2>
+<p>On AKS, an ADLS connection can sign in with a Microsoft Entra identity, with no SAS token or key. The pods
+run under a Kubernetes service account federated with a managed identity. The connection's <strong>Sign in
+with</strong> is <strong>Azure default credentials</strong> or <strong>Workload identity</strong>. Set it up once:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>az<span class="w"> </span>identity<span class="w"> </span>create<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>-n<span class="w"> </span>pipeline-writer
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nv">CLIENT_ID</span><span class="o">=</span><span class="k">$(</span>az<span class="w"> </span>identity<span class="w"> </span>show<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>-n<span class="w"> </span>pipeline-writer<span class="w"> </span>--query<span class="w"> </span>clientId<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>az<span class="w"> </span>role<span class="w"> </span>assignment<span class="w"> </span>create<span class="w"> </span>--assignee<span class="w"> </span><span class="s2">"</span><span class="nv">$CLIENT_ID</span><span class="s2">"</span><span class="w"> </span>--role<span class="w"> </span><span class="s2">"Storage Blob Data Contributor"</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">  </span>--scope<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>az<span class="w"> </span>storage<span class="w"> </span>account<span class="w"> </span>show<span class="w"> </span>-n<span class="w"> </span>acmelake<span class="w"> </span>--query<span class="w"> </span>id<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span><span class="s2">/blobServices/default/containers/lake"</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>az<span class="w"> </span>identity<span class="w"> </span>federated-credential<span class="w"> </span>create<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>--identity-name<span class="w"> </span>pipeline-writer<span class="w"> </span>--name<span class="w"> </span>pipelines<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="w">  </span>--issuer<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>az<span class="w"> </span>aks<span class="w"> </span>show<span class="w"> </span>-g<span class="w"> </span>rg-aks<span class="w"> </span>-n<span class="w"> </span>prod<span class="w"> </span>--query<span class="w"> </span>oidcIssuerProfile.issuerUrl<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">  </span>--subject<span class="w"> </span>system:serviceaccount:pipelines:pipeline-writer
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>create<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>annotate<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer<span class="w"> </span>azure.workload.identity/client-id<span class="o">=</span><span class="s2">"</span><span class="nv">$CLIENT_ID</span><span class="s2">"</span>
 </span></code></pre></div>
-<p>The pods also read the monitor's token and address: see <a href="#the-monitor-dp-monitor">The monitor</a>.</p>
-<h3 id="azure-workload-identity-aks">Azure workload identity (AKS)<a class="headerlink" href="#azure-workload-identity-aks" title="Permanent link">¶</a></h3>
-<p>On AKS, the pipeline signs in to Azure Data Lake Storage with a Microsoft Entra identity
-instead of a SAS token or a key: the pods run under a Kubernetes service account federated
-with a managed identity (or an app registration), and the ADLS connection (or stage) signs
-in with the <strong>Azure default credentials</strong> (<code>auth: default</code>) or <strong>workload identity</strong>
-(<code>auth: workloadIdentity</code>). Set it up once, as your platform does — the cluster with its
-OIDC issuer and workload identity on, then the identity, its role on the storage, and its
-federation with the service account:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>az<span class="w"> </span>identity<span class="w"> </span>create<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>-n<span class="w"> </span>pipeline-writer
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nv">CLIENT_ID</span><span class="o">=</span><span class="k">$(</span>az<span class="w"> </span>identity<span class="w"> </span>show<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>-n<span class="w"> </span>pipeline-writer<span class="w"> </span>--query<span class="w"> </span>clientId<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>az<span class="w"> </span>role<span class="w"> </span>assignment<span class="w"> </span>create<span class="w"> </span>--assignee<span class="w"> </span><span class="s2">"</span><span class="nv">$CLIENT_ID</span><span class="s2">"</span><span class="w"> </span>--role<span class="w"> </span><span class="s2">"Storage Blob Data Contributor"</span><span class="w"> </span><span class="se">\</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">  </span>--scope<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>az<span class="w"> </span>storage<span class="w"> </span>account<span class="w"> </span>show<span class="w"> </span>-n<span class="w"> </span>acmelake<span class="w"> </span>--query<span class="w"> </span>id<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span><span class="s2">/blobServices/default/containers/lake"</span>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>az<span class="w"> </span>identity<span class="w"> </span>federated-credential<span class="w"> </span>create<span class="w"> </span>-g<span class="w"> </span>rg-pipelines<span class="w"> </span>--identity-name<span class="w"> </span>pipeline-writer<span class="w"> </span>--name<span class="w"> </span>pipelines<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">  </span>--issuer<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>az<span class="w"> </span>aks<span class="w"> </span>show<span class="w"> </span>-g<span class="w"> </span>rg-aks<span class="w"> </span>-n<span class="w"> </span>prod<span class="w"> </span>--query<span class="w"> </span>oidcIssuerProfile.issuerUrl<span class="w"> </span>-o<span class="w"> </span>tsv<span class="k">)</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">  </span>--subject<span class="w"> </span>system:serviceaccount:pipelines:pipeline-writer
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>create<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>annotate<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer<span class="w"> </span>azure.workload.identity/client-id<span class="o">=</span><span class="s2">"</span><span class="nv">$CLIENT_ID</span><span class="s2">"</span>
+<p>Then run the pods under the service account, with AKS's label. AKS gives them the account's token and
+<code>AZURE_CLIENT_ID</code>, <code>AZURE_TENANT_ID</code> and <code>AZURE_FEDERATED_TOKEN_FILE</code>, which the engine reads.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">      </span><span class="nt">labels</span><span class="p">:</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">        </span><span class="nt">azure.workload.identity/use</span><span class="p">:</span><span class="w"> </span><span class="s">"true"</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">      </span><span class="nt">serviceAccountName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-writer</span>
 </span></code></pre></div>
-<p>Then run the pods under it: <strong>Package › Kubernetes YAML › Service account</strong> (<code>pipeline-writer</code>)
-sets <code>serviceAccountName</code> on the pods — and, for a pipeline with an ADLS stage, the label
-<code>azure.workload.identity/use: "true"</code> that tells AKS to give them the account's token and
-the <code>AZURE_CLIENT_ID</code>, <code>AZURE_TENANT_ID</code> and <code>AZURE_FEDERATED_TOKEN_FILE</code> the engine reads.
-In manifests of your own:</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
-</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="nt">metadata</span><span class="p">:</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">      </span><span class="nt">labels</span><span class="p">:</span>
-</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">        </span><span class="nt">azure.workload.identity/use</span><span class="p">:</span><span class="w"> </span><span class="s">"true"</span>
-</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">      </span><span class="nt">serviceAccountName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-writer</span>
+<ul>
+<li>On a VM, a node pool, Container Apps or App Service, <strong>Managed identity</strong> signs in without a service
+  account. Give <strong>Identity client ID</strong> for a user-assigned one.</li>
+<li>The identity needs <strong>Storage Blob Data Reader</strong> to read, or <strong>Storage Blob Data Contributor</strong> to write.</li>
+<li>The engine logs once how it signs in: <code>adls store: signing in with …</code>.</li>
+</ul>
+<p>See <a href="../connections/#azure-data-lake-signing-in">Azure Data Lake: signing in</a> for every way it signs in.</p>
+<h2 id="iam-roles-irsa-and-eks-pod-identity">IAM roles: IRSA and EKS Pod Identity<a class="headerlink" href="#iam-roles-irsa-and-eks-pod-identity" title="Permanent link">¶</a></h2>
+<p>On EKS, an S3 connection can sign in with an IAM role, with no keys. The pods run under a Kubernetes
+service account the role trusts, and the connection's <strong>Sign in with</strong> is <strong>AWS default credentials</strong>.
+Create the role and its service account once, with <code>eksctl</code> for IAM roles for service accounts:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>eksctl<span class="w"> </span>create<span class="w"> </span>iamserviceaccount<span class="w"> </span>--cluster<span class="w"> </span>prod<span class="w"> </span>--namespace<span class="w"> </span>pipelines<span class="w"> </span>--name<span class="w"> </span>pipeline-writer<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span>--role-name<span class="w"> </span>pipeline-writer<span class="w"> </span>--attach-policy-arn<span class="w"> </span>arn:aws:iam::123456789012:policy/lake-write<span class="w"> </span>--approve
 </span></code></pre></div>
-<p>On a VM, a node pool, Container Apps or App Service, a managed identity signs in without a
-service account (<code>auth: managedIdentity</code>, with <code>clientId</code> for a user-assigned one). The
-engine logs how it signs in once (<code>adls store: signing in with …</code>), and a connection test
-names the identity. See <a href="../sinks/file/stores/#signing-in-adls">Signing in (ADLS)</a> for every
-way it signs in.</p>
-<h3 id="iam-roles-irsa-and-eks-pod-identity">IAM roles: IRSA and EKS Pod Identity<a class="headerlink" href="#iam-roles-irsa-and-eks-pod-identity" title="Permanent link">¶</a></h3>
-<p>On EKS, the pipeline signs in to S3 with an IAM role instead of keys: the pods run under a
-Kubernetes service account the role trusts, and the S3 connection (or stage) signs in with
-the <strong>AWS default credentials</strong> (<code>auth: default</code>, an S3 stage's default). Create the role
-and its service account once, as your platform does — with <code>eksctl</code>, for IAM roles for
-service accounts:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>eksctl<span class="w"> </span>create<span class="w"> </span>iamserviceaccount<span class="w"> </span>--cluster<span class="w"> </span>prod<span class="w"> </span>--namespace<span class="w"> </span>pipelines<span class="w"> </span>--name<span class="w"> </span>pipeline-writer<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span>--role-name<span class="w"> </span>pipeline-writer<span class="w"> </span>--attach-policy-arn<span class="w"> </span>arn:aws:iam::123456789012:policy/lake-write<span class="w"> </span>--approve
+<p>Or, for EKS Pod Identity, associate the role with the service account:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>create<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>aws<span class="w"> </span>eks<span class="w"> </span>create-pod-identity-association<span class="w"> </span>--cluster-name<span class="w"> </span>prod<span class="w"> </span>--namespace<span class="w"> </span>pipelines<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">  </span>--service-account<span class="w"> </span>pipeline-writer<span class="w"> </span>--role-arn<span class="w"> </span>arn:aws:iam::123456789012:role/pipeline-writer
 </span></code></pre></div>
-<p>or, for EKS Pod Identity, an association of the role with the service account:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>pipelines<span class="w"> </span>create<span class="w"> </span>serviceaccount<span class="w"> </span>pipeline-writer
-</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>aws<span class="w"> </span>eks<span class="w"> </span>create-pod-identity-association<span class="w"> </span>--cluster-name<span class="w"> </span>prod<span class="w"> </span>--namespace<span class="w"> </span>pipelines<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">  </span>--service-account<span class="w"> </span>pipeline-writer<span class="w"> </span>--role-arn<span class="w"> </span>arn:aws:iam::123456789012:role/pipeline-writer
-</span></code></pre></div>
-<p>Then run the pods under it: the Studio's <strong>Package › Kubernetes YAML › Service account</strong>
-(<code>pipeline-writer</code>) sets <code>serviceAccountName</code> on the StatefulSet's (or the CronJob's) pods
-of the YAML it writes; in manifests of your own:</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
-</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">      </span><span class="nt">serviceAccountName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-writer</span>
-</span></code></pre></div>
-<p>EKS injects the role's token and settings into those pods, which the engine's AWS SDK reads.
-A role in another account is assumed over it (<code>auth: assumeRole</code>, <code>roleArn</code>, <code>externalId</code>):
-the pod's role must be allowed to assume it. The engine logs how it signs in once
-(<code>s3 store: signing in with …</code>). See <a href="../sinks/file/stores/#signing-in-s3">Signing in (S3)</a> for
-every way it signs in.</p>
-<p>To let only your monitoring reach the API, a NetworkPolicy can admit just its pods.
-Your CNI must enforce NetworkPolicies and still let the kubelet probe; a pod a policy
-selects then admits only what some policy allows — add rules for a metrics scraper's
-port and any port a trigger of the pipeline listens on; and a monitor in another
-namespace needs a <code>namespaceSelector</code> beside its <code>podSelector</code>:</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">networking.k8s.io/v1</span>
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">NetworkPolicy</span>
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="nt">metadata</span><span class="p">:</span>
-</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api</span>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">  </span><span class="nt">podSelector</span><span class="p">:</span>
-</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="w">    </span><span class="nt">matchLabels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">orders</span><span class="w"> </span><span class="p p-Indicator">}</span>
-</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="w">  </span><span class="nt">policyTypes</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">Ingress</span><span class="p p-Indicator">]</span>
-</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="w">  </span><span class="nt">ingress</span><span class="p">:</span>
-</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">from</span><span class="p">:</span>
-</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">podSelector</span><span class="p">:</span>
-</span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a><span class="w">            </span><span class="nt">matchLabels</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="nv">dp-monitor</span><span class="w"> </span><span class="p p-Indicator">}</span>
-</span><span id="__span-12-13"><a id="__codelineno-12-13" name="__codelineno-12-13" href="#__codelineno-12-13"></a><span class="w">      </span><span class="nt">ports</span><span class="p">:</span>
-</span><span id="__span-12-14"><a id="__codelineno-12-14" name="__codelineno-12-14" href="#__codelineno-12-14"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">9080</span>
-</span></code></pre></div>
-<h3 id="certificates-that-rotate">Certificates that rotate<a class="headerlink" href="#certificates-that-rotate" title="Permanent link">¶</a></h3>
-<p>A REST source, REST sink or a join's HTTP reference (or its HTTP API connection) and a Kafka stage read
-their TLS files where the pipeline runs — a CA to trust, a client certificate and its key —
-and read them again when they change: a certificate renewed in its files is used by the
-connections opened after, <strong>with no restart</strong>
-(<a href="../connections/#tls-and-rotated-certificates">TLS and rotated certificates</a>). On
-Kubernetes, keep the certificate in a Secret — cert-manager writes <code>tls.crt</code>, <code>tls.key</code> and
-<code>ca.crt</code> into the Secret of a <code>Certificate</code> and renews it before it expires — and mount it
-as a volume, a directory. The Studio's <strong>Package › Kubernetes YAML › TLS secrets</strong>
-(<code>orders-api-tls, kafka-client-tls</code>) mounts each Secret it names at
-<code>/etc/flogo/tls/&lt;secret&gt;</code>, read-only, in the StatefulSet or CronJob of the YAML it writes.
-The Secrets must be in the namespace first — a pod whose Secret is missing waits in
-<code>ContainerCreating</code> — as the YAML's <code>DEPLOY.md</code> says, with the commands that create them.
-In manifests of your own:</p>
+<p>Then run the pods under it. EKS gives them the role's token and settings, which the engine's AWS SDK
+reads.</p>
 <div class="language-yaml highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nt">spec</span><span class="p">:</span>
 </span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">  </span><span class="nt">template</span><span class="p">:</span>
 </span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">    </span><span class="nt">spec</span><span class="p">:</span>
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">      </span><span class="nt">containers</span><span class="p">:</span>
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline</span>
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">          </span><span class="nt">volumeMounts</span><span class="p">:</span>
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">            </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
-</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">              </span><span class="nt">mountPath</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/etc/flogo/tls/orders-api-tls</span>
-</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">              </span><span class="nt">readOnly</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="w">      </span><span class="nt">volumes</span><span class="p">:</span>
-</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a><span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
-</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="w">          </span><span class="nt">secret</span><span class="p">:</span>
-</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">            </span><span class="nt">secretName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-api-tls</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">      </span><span class="nt">serviceAccountName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-writer</span>
 </span></code></pre></div>
-<p>Point the stage, or its connection, at the files:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nt">"tlsCACertFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/ca.crt"</span><span class="p">,</span>
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="nt">"tlsCertFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/tls.crt"</span><span class="p">,</span>
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="nt">"tlsKeyFile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/flogo/tls/orders-api-tls/tls.key"</span>
-</span></code></pre></div>
-<p>The kubelet updates the files a minute or so after the Secret changes, and the engine uses
-them within seconds. Do not mount them
-with <code>subPath</code>: the kubelet never updates a file mounted that way, so the pods would keep
-the certificate they started with until restarted. A Kafka stage's CA file is read when it
-starts: a new CA reaches a streaming Kafka pipeline when its pods restart.</p>
-<h3 id="the-monitor-dp-monitor">The monitor (dp-monitor)<a class="headerlink" href="#the-monitor-dp-monitor" title="Permanent link">¶</a></h3>
-<p><a href="https://github.com/mpandav-tibco/flogo-datapipeline-monitor">dp-monitor</a>, a project of
-its own, watches the deployed pipelines through their API (it only reads: pipeline
-insights), and takes the snapshots of those it cannot poll; its Grafana pack scrapes
-their metrics and alerts on them. The Studio's manifests are ready for both:</p>
 <ul>
-<li>
-<p><strong>The monitor's token.</strong> The pods read <code>DP_MONITOR_TOKEN</code> from the optional <code>token</code>
-    key of the <code>dp-monitor-token</code> Secret, and the API takes it as it takes
-    <code>DP_API_TOKEN</code> (<a href="../rest-api/#authentication-optional">Authentication</a>); the engine
-    also sends it with what it pushes (below). One Secret in the pipelines' namespace,
-    holding the monitor's token, serves all its pipelines, with no pipeline's own Secret
-    edited; without it nothing changes:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>secret<span class="w"> </span>generic<span class="w"> </span>dp-monitor-token<span class="w"> </span>--from-literal<span class="o">=</span><span class="nv">token</span><span class="o">=</span>…
-</span></code></pre></div>
-</li>
-<li>
-<p><strong>The monitor's address.</strong> The pods read <code>DP_MONITOR_URL</code> from the optional <code>url</code>
-    key of the <code>dp-monitor</code> ConfigMap, and push their snapshot there: as they start, as
-    runs start and end, every 30 s, and as they stop
-    (<a href="../rest-api/#pushing-to-a-monitor">Pushing to a monitor</a>). One ConfigMap in the
-    pipelines' namespace serves all its pipelines; without it nothing is pushed:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>configmap<span class="w"> </span>dp-monitor<span class="w"> </span>--from-literal<span class="o">=</span><span class="nv">url</span><span class="o">=</span>http://dp-monitor.monitoring.svc:8080
-</span></code></pre></div>
-<p>The pods name themselves in it: <code>POD_NAME</code>, <code>POD_NAMESPACE</code>, and <code>DP_APP</code>, the
-manifests' name.</p>
-</li>
-<li>
-<p><strong>The <code>metrics</code> port.</strong> A pipeline with Prometheus on (<code>observability.metrics</code> names
-    <code>prometheus</code>, see <a href="../observability/">Observability</a>) serves its metrics on port
-    9090, the container port named <code>metrics</code>, which the pack's PodMonitor scrapes (at
-    <code>/metrics</code>, the default path): <code>FLOGO_HTTP_SERVICE_PORT=9090</code> sets the port,
-    whatever the pipeline's <code>listenAddr</code> says. With Prometheus off there is no such
-    port.</p>
-</li>
+<li>A role in another account is assumed over it: <strong>Assume a role (STS)</strong>, with <strong>Role ARN</strong> and
+  <strong>External ID</strong>. The pod's role must be allowed to assume it.</li>
+<li>The engine logs once how it signs in: <code>s3 store: signing in with …</code>.</li>
 </ul>
-<p>Both the StatefulSets and a scheduled pipeline's CronJob push. The CronJob's pods matter
-most: with <code>-once</code> the engine serves no API, so the monitor sees their runs only as
-they push them, the last before the pod ends; they also give the job's schedule
-(<code>DP_JOB_SCHEDULE</code>, <code>DP_JOB_TIMEZONE</code>). They have no <code>metrics</code> port: their metrics
-endpoint ends with the run (push those with OpenTelemetry). And their pod template is
-not labelled <code>app.kubernetes.io/part-of: flogo-datapipeline</code>, which the monitor finds
-the pods it polls by: a job's have nothing to poll.</p>
-<p>Out of Kubernetes, the Studio's images carry the same labels,
-<code>app.kubernetes.io/part-of=flogo-datapipeline</code> and <code>app.kubernetes.io/name=&lt;name&gt;</code>,
-which their containers take: the monitor finds the containers of a Docker host by them.
-A container on a host the monitor does not reach pushes instead:
-<code>docker run -e DP_MONITOR_URL=… -e DP_MONITOR_TOKEN=… &lt;image&gt;</code>.</p>
-<h2 id="secrets">Secrets<a class="headerlink" href="#secrets" title="Permanent link">¶</a></h2>
-<p>Never bake secrets into the image or the <code>.datapipeline</code>. Provide them as environment
-variables named by the config (<code>passwordEnv</code>, <code>saslPasswordEnv</code>, <code>apiKeyEnv</code>, …) and
-sourced from a <code>Secret</code>. See <a href="../security/">Security</a>.</p>
-<h2 id="the-studios-package-tab">The Studio's Package tab<a class="headerlink" href="#the-studios-package-tab" title="Permanent link">¶</a></h2>
-<p>The Studio's <strong>Package</strong> tab (and the <strong>Build</strong> command) prepares, from the current
-pipeline, what a deployment takes — it deploys nothing itself: the people and the CI that
-own a cluster apply what it writes.</p>
-<ul>
-<li><strong>Build Binary</strong> — the pipeline's binary for this machine, <code>bin/&lt;pipeline&gt;</code>, compiled from
-    the build sources bundled in the extension (vendored: no module is downloaded), with
-    Go 1.26+. A Go older than 1.26.10, the toolchain <code>go.mod</code> names for its security
-    fixes, fetches that one once (it needs the network; the build log says so); offline,
-    install it, or set <code>GOTOOLCHAIN=local</code> to build with the Go you have. <strong>Run</strong> starts it
-    here, as the image would run: its deploy copy, the chosen environment, and the secrets
-    the copy reads — its connections' from Secret Storage and the run secrets it names, no
-    other saved on the machine —, its API on a free localhost port. <strong>Run locally</strong> gives
-    its container the same secrets, by name.</li>
-<li><strong>Docker Build</strong> — the image, built from the pipeline's Dockerfile in the project,
-    <code>deploy/&lt;pipeline&gt;.Dockerfile</code>, over the linux/amd64 binary it copies
-    (<code>bin/&lt;pipeline&gt;-linux-amd64</code>) and the deploy copy, with a <code>.env.example</code> listing the
-    secrets to provide at runtime — its connections', each one a connection lists whether
-    or not this machine saved it (a cloned project's), and the run secrets the pipeline reads,
-    such as a mask's <code>PII_HASH_KEY</code> — and, commented with their defaults, the connection
-    properties the copy uses (<code>DPX_POSTGRES_HOST=localhost</code>), each to override where it runs. The Studio writes the default and keeps it up to date
-    until you edit it; edited, it is yours, and the image is built from it as it is.
-    <strong>Run locally</strong> runs the image here; publishing it is your CI's.</li>
-<li><strong>Kubernetes YAML</strong> — <code>deploy/&lt;pipeline&gt;.k8s.yaml</code>: a scheduled pipeline's CronJob,
-    or a StatefulSet sharded across replicas with its Service, in the namespace you give,
-    with the environment's values as a ConfigMap and a Secret of its secrets to fill in;
-    <code>deploy/&lt;pipeline&gt;.keda.yaml</code>, a KEDA ScaledObject, for a Kafka source; and
-    <code>deploy/&lt;pipeline&gt;.DEPLOY.md</code>, which says how to build the image and apply them.</li>
-</ul>
-<p>Everything but the binaries goes under the pipeline's folder's <code>deploy/</code>, each
-pipeline's its own: the deploy copy <code>deploy/&lt;pipeline&gt;.deploy.datapipeline</code>, its
-Dockerfile, its YAML. The binaries go under <code>bin/</code> in the project folder — the
-pipeline's folder, or the project's for a pipeline in a project's <code>pipelines/</code> folder —
-which <code>bin/.gitignore</code> keeps out of git (all of a <code>bin/</code> the Studio made, only its own files
-in one the project had). Git ignores the deploy copy and its <code>.env.example</code> as well,
-through <code>deploy/.gitignore</code>: they are made again from the pipeline and its connections at
-each build, and CI makes its own; <code>git add -f</code> one to commit it. The env file filled in
-from the <code>.env.example</code>, <code>&lt;pipeline&gt;.env</code> beside the pipeline (Run locally reads it), holds
-secret values: the <code>.gitignore</code> beside the pipeline names it, unless git ignores it already.
-The Dockerfile, the YAML and DEPLOY.md are for a commit. A file there the Studio did not
-write (a hand-written <code>deploy/Dockerfile</code>) is never overwritten, nor is the pipeline's
-Dockerfile once edited, and nothing is written through a link that leads out of the
-workspace and the project folder. The image builds from the project folder:
-<code>docker build -f deploy/orders.Dockerfile -t orders:1.0 .</code>.</p>
-<p>Each card shows its build as it goes; a failure names the first compiler error and
-leaves no half-written files behind. See <a href="../studio/#package">Studio</a>.</p>
+<p>See <a href="../connections/#amazon-s3-signing-in">Amazon S3: signing in</a> for every way it signs in.</p>
+<h2 id="the-monitor-dp-monitor">The monitor (dp-monitor)<a class="headerlink" href="#the-monitor-dp-monitor" title="Permanent link">¶</a></h2>
+<p><a href="https://github.com/mpandav-tibco/flogo-datapipeline-monitor">dp-monitor</a>, a project of its own,
+watches the deployed apps through their pipelines' API. It only reads. It takes the snapshots of the
+apps it cannot poll, and its Grafana pack scrapes their metrics.</p>
+<table>
+<thead>
+<tr>
+<th>Give the app</th>
+<th>So that</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DP_MONITOR_URL</code>, the monitor's address: <code>http://dp-monitor.monitoring.svc:8080</code></td>
+<td>The app pushes its snapshot there: as it starts, as runs start and end, every <code>DP_MONITOR_INTERVAL</code> (<code>30s</code>), and as it stops. Unset, nothing is pushed.</td>
+</tr>
+<tr>
+<td><code>DP_MONITOR_TOKEN</code>, the monitor's token</td>
+<td>The API takes it as it takes <code>DP_API_TOKEN</code>, and the app sends it with each push.</td>
+</tr>
+<tr>
+<td><code>PIPELINE_API_ADDR</code>, and the label <code>app.kubernetes.io/part-of: flogo-datapipeline</code></td>
+<td>The monitor finds the pods and polls their API.</td>
+</tr>
+<tr>
+<td><code>POD_NAME</code>, <code>POD_NAMESPACE</code>, <code>DP_APP</code></td>
+<td>The app names itself in the snapshot: by <code>DP_INSTANCE_ID</code>, else <code>POD_NAME</code>, else its host name.</td>
+</tr>
+<tr>
+<td>A container port named <code>metrics</code></td>
+<td>The pack's PodMonitor scrapes <code>/metrics</code> on it, when a pipeline has Prometheus on.</td>
+</tr>
+</tbody>
+</table>
+<p>One Secret holding the monitor's token, and one ConfigMap holding its address, can serve every app of a
+namespace:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>secret<span class="w"> </span>generic<span class="w"> </span>dp-monitor-token<span class="w"> </span>--from-literal<span class="o">=</span><span class="nv">token</span><span class="o">=</span>…
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>kubectl<span class="w"> </span>create<span class="w"> </span>configmap<span class="w"> </span>dp-monitor<span class="w"> </span>--from-literal<span class="o">=</span><span class="nv">url</span><span class="o">=</span>http://dp-monitor.monitoring.svc:8080
+</span></code></pre></div>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="nt">env</span><span class="p">:</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DP_MONITOR_TOKEN</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> secretKeyRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">dp-monitor-token</span><span class="p p-Indicator">,</span><span class="nt"> key</span><span class="p">:</span><span class="w"> </span><span class="nv">token</span><span class="p p-Indicator">,</span><span class="nt"> optional</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="w"> </span><span class="p p-Indicator">}</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DP_MONITOR_URL</span>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> configMapKeyRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">dp-monitor</span><span class="p p-Indicator">,</span><span class="nt"> key</span><span class="p">:</span><span class="w"> </span><span class="nv">url</span><span class="p p-Indicator">,</span><span class="nt"> optional</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="w"> </span><span class="p p-Indicator">}</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">POD_NAME</span>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldPath</span><span class="p">:</span><span class="w"> </span><span class="nv">metadata.name</span><span class="w"> </span><span class="p p-Indicator">}</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">POD_NAMESPACE</span>
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="w">    </span><span class="nt">valueFrom</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldRef</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> fieldPath</span><span class="p">:</span><span class="w"> </span><span class="nv">metadata.namespace</span><span class="w"> </span><span class="p p-Indicator">}</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DP_APP</span>
+</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="w">    </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orders-app</span>
+</span></code></pre></div>
+<p>A container on a host the monitor does not reach pushes instead:
+<code>docker run -e DP_MONITOR_URL=… -e DP_MONITOR_TOKEN=… &lt;image&gt;</code>. See
+<a href="../rest-api/#pushing-to-a-monitor">Pushing to a monitor</a> and <a href="../security/#pushing-to-the-monitor">Security</a>.</p>
+<h2 id="tibco-general-hooks-app-startupshutdown-triggers">TIBCO General hooks (App Startup/Shutdown triggers)<a class="headerlink" href="#tibco-general-hooks-app-startupshutdown-triggers" title="Permanent link">¶</a></h2>
+<p>The <strong>App Startup Trigger</strong> and the <strong>App Shutdown Trigger</strong> are Flogo's own triggers, from TIBCO's
+General category. Add them to the app like any trigger. <strong>Build App with Pipelines</strong> builds them into the
+executable, with the Flogo extension's other triggers.</p>
+<table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>Fires</th>
+<th>For a pipeline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>App Startup Trigger</strong></td>
+<td>Once, before the app's other triggers start</td>
+<td>Start a pipeline as the app starts: a streaming source that reads until the app stops, such as Kafka or pod logs.</td>
+</tr>
+<tr>
+<td><strong>App Shutdown Trigger</strong></td>
+<td>Once, after the app's other triggers have stopped</td>
+<td>By then the pipelines' runs are draining, and a run that starts is cancelled at once: <a href="#graceful-shutdown">Graceful shutdown</a>. Use it for a flow's clean-up.</td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="../guides/triggers/">Start a pipeline from a trigger</a>.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../scaling/">Scaling</a> · <a href="../reliability/">Reliability</a> · <a href="../observability/">Observability</a></li>
-<li><a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/01-retail-lakehouse-landing"><code>examples/use-cases/01-retail-lakehouse-landing</code></a></li>
+<li><a href="../guides/build-run/">Build &amp; run the app</a> · <a href="../guides/deploy/">Deploy the app</a></li>
+<li><a href="../security/">Security</a> · <a href="../connections/">Connections</a> · <a href="../rest-api/">REST API</a> ·
+  <a href="../observability/">Observability</a></li>
 </ul>
 
 
@@ -5515,6 +5562,9 @@ leaves no half-written files behind. See <a href="../studio/#package">Studio</a>
 
 
 
+
+  
+  
 
 
 
@@ -5546,7 +5596,7 @@ leaves no half-written files behind. See <a href="../studio/#package">Studio</a>
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../extending/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Extending the engine">
+          <a href="../data-contracts/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Data contracts">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -5556,7 +5606,7 @@ leaves no half-written files behind. See <a href="../studio/#package">Studio</a>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Extending the engine
+                Data contracts
               </div>
             </div>
           </a>
@@ -5604,7 +5654,7 @@ leaves no half-written files behind. See <a href="../studio/#package">Studio</a>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5623,7 +5673,7 @@ leaves no half-written files behind. See <a href="../studio/#package">Studio</a>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

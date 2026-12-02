@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Resume an interrupted run from its checkpoint, and read only the rows that are new on each run with a high-water mark.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../flogo3-apps/" class="md-tabs__link">
+        <a href="../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,43 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../pipeline-file/" class="md-tabs__link">
-          
-  
-  
-  Build Pipelines
-
-        </a>
-      </li>
-    
-  
-
-      
-        
   
   
   
@@ -347,14 +316,17 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../deployment/" class="md-tabs__link">
+        <a href="../pipeline-file/" class="md-tabs__link">
           
   
   
-  Deploy &amp; Operate
+  Reference
 
         </a>
       </li>
+    
+  
+
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1958,19 +1580,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -1981,12 +1601,495 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2034,35 +2137,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2096,12 +2171,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2119,8 +2192,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2206,12 +2279,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2229,8 +2300,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2612,12 +2683,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2635,8 +2704,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3122,12 +3191,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3145,8 +3212,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3232,12 +3299,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3255,8 +3320,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3540,7 +3605,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3674,86 +3739,31 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
     
       
-      
-  
-  
-    
-  
-  
-  
-    
-    
-    
-    
       
         
-        
-      
-      
+          
+          
         
       
     
@@ -3762,17 +3772,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3783,12 +3793,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -3931,6 +3941,39 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#interval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interval
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deleteonsuccess" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        deleteOnSuccess
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The key
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#backends" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3975,10 +4018,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#window-state-format-upgrade--rollback" class="md-nav__link">
+  <a href="#window-state" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Window state format (upgrade / rollback)
+        Window state
       
     </span>
   </a>
@@ -3986,43 +4029,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#file-sources-row-counts-upgrade" class="md-nav__link">
+  <a href="#checkpoints-per-pipeline" class="md-nav__link">
     <span class="md-ellipsis">
       
-        File sources' row counts (upgrade)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#file-sources-input-read-otherwise-upgrade" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        File sources' input read otherwise (upgrade)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#json-numbers-read-exactly-upgrade" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        JSON numbers read exactly (upgrade)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#checkpoints-kept-per-pipeline-upgrade" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Checkpoints kept per pipeline (upgrade)
+        Checkpoints per pipeline
       
     </span>
   </a>
@@ -4051,6 +4061,17 @@
     <span class="md-ellipsis">
       
         Loading everything again: a full load
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-a-mark-misses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a mark misses
       
     </span>
   </a>
@@ -4344,6 +4365,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4371,19 +4694,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4394,12 +4715,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4419,7 +4740,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4559,7 +4880,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4587,7 +4908,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4664,465 +4985,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5165,11 +5027,37 @@
   
     
     
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../deployment/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Deploy &amp; Operate
+    Run &amp; operate
   </span>
 
         </a>
@@ -5189,114 +5077,294 @@
 
 
 <h1 id="reliability--incremental-load">Reliability &amp; incremental load<a class="headerlink" href="#reliability--incremental-load" title="Permanent link">¶</a></h1>
-<p>Two independent mechanisms keep long runs correct across interruptions and across
-schedules:</p>
+<p>Two mechanisms keep a pipeline's runs correct across interruptions and schedules. Use either, or
+both: a large incremental load can also checkpoint within its run.</p>
 <ul>
-<li><strong>Checkpointing</strong> — resume an <em>interrupted</em> run from where it stopped.</li>
-<li><strong>Incremental load (HWM)</strong> — on each <em>scheduled</em> run, read only rows newer than the
-    last run.</li>
+<li><strong>Checkpointing</strong> resumes an <em>interrupted</em> run from where it stopped.</li>
+<li><strong>Incremental load</strong> (a high-water mark) reads, on each run, only the rows newer than the last
+  run's.</li>
 </ul>
-<p>They compose: a large incremental load can also checkpoint within a run.</p>
+<p>For the steps in the Studio, see <a href="../guides/incremental-and-resume/">Incremental loads &amp; recovery</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#checkpointing">Checkpointing</a></td>
+<td>The <code>checkpoint</code> block, its key and its stores</td>
+</tr>
+<tr>
+<td><a href="#resuming-and-sinks">Resuming and sinks</a></td>
+<td>What a resumed run does with each sink's rows</td>
+</tr>
+<tr>
+<td><a href="#graph-pipelines">Graph pipelines</a></td>
+<td>Checkpoints of a graph that reads several sources</td>
+</tr>
+<tr>
+<td><a href="#checkpoints-and-the-mark">Checkpoints and the mark</a></td>
+<td>When a checkpoint of an incremental load resumes</td>
+</tr>
+<tr>
+<td><a href="#window-state">Window state</a></td>
+<td>The state of aggregates, dedupes and unions in a checkpoint</td>
+</tr>
+<tr>
+<td><a href="#checkpoints-per-pipeline">Checkpoints per pipeline</a></td>
+<td>Where a checkpoint is kept, and whose it is</td>
+</tr>
+<tr>
+<td><a href="#incremental-load-high-water-mark">Incremental load</a></td>
+<td>The <code>incremental</code> block, full loads, what a mark misses</td>
+</tr>
+<tr>
+<td><a href="#which-source-reads-from-the-mark">Which source reads from the mark</a>, <a href="#observing-after-a-stage">Observing after a stage</a></td>
+<td>The source and the stage that give the mark</td>
+</tr>
+<tr>
+<td><a href="#watermark-backends">Watermark backends</a></td>
+<td>Where the mark is kept</td>
+</tr>
+<tr>
+<td><a href="#corrupt-input-files">Corrupt input files</a></td>
+<td>A file that is not of its format</td>
+</tr>
+<tr>
+<td><a href="#one-run-at-a-time">One run at a time</a></td>
+<td>The lock on a pipeline's state</td>
+</tr>
+<tr>
+<td><a href="#choosing-backends">Choosing backends</a></td>
+<td>Which store for one instance, or several</td>
+</tr>
+</tbody>
+</table>
 <h2 id="checkpointing">Checkpointing<a class="headerlink" href="#checkpointing" title="Permanent link">¶</a></h2>
-<p>The engine periodically saves the source position so a crashed or cancelled run
-resumes instead of restarting. The token is <code>{format, payload, rowsProcessed, rowsVersion}</code>. A Kafka
-source and a watched object-store prefix resume at the saved cursor, and a pod-log source at
-the per-file positions of its <code>positionFile</code>; other sources skip the <code>rowsProcessed</code> rows — a
-Parquet source without a <code>filter</code> whole row groups unread, a JDBC source with an <code>orderKey</code> by
-one <code>OFFSET</code> query to its key, the others by reading them again (an SAP HANA read without
-<code>orderKey</code> is not resumed: see the <a href="../sources/jdbc/#sap-hana">jdbc source</a>).</p>
+<p>The engine saves the source's position as a run goes. A run that crashes or is cancelled resumes
+from it, instead of starting again.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/studio/settings-checkpoint.webp" data-desc-position="bottom"><img alt="The Checkpoint &amp; resume area of a pipeline's settings in the Studio" src="../images/studio/settings-checkpoint.webp"></a></p>
-<p><em>In the Studio: <strong>⚙ Pipeline settings → Reliability · Checkpoint &amp; resume</strong> in a Flogo 3 app; <strong>⚙ Settings → Checkpoint &amp; resume</strong> in a standalone pipeline.</em></p>
+<p><em>In the Studio: <strong>⚙ Pipeline settings → Reliability · Checkpoint &amp; resume</strong>.</em></p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">"checkpoint"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"redis"</span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"intervalRows"</span><span class="p">:</span><span class="w"> </span><span class="mi">10000</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">"intervalSeconds"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"deleteOnSuccess"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://redis.fgconn"</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"intervalRows"</span><span class="p">:</span><span class="w"> </span><span class="mi">10000</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="nt">"intervalSeconds"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="nt">"deleteOnSuccess"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">}</span>
 </span></code></pre></div>
 <table>
 <thead>
 <tr>
 <th>Key</th>
 <th>Default</th>
-<th>Notes</th>
+<th>What it does</th>
+<th>In the Studio</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>type</code></td>
 <td><code>none</code></td>
-<td><code>file</code> | <code>redis</code> | <code>none</code></td>
+<td>The store: <code>file</code>, <code>redis</code> or <code>none</code> (<a href="#backends">Backends</a>)</td>
+<td><strong>Checkpoint store</strong></td>
 </tr>
 <tr>
 <td><code>intervalRows</code></td>
 <td><code>10000</code></td>
-<td>save every N rows. Each save pauses the source and flushes every sink (a rolling object-store sink closes its open objects), so a pipeline reading tens of thousands of rows a second saves several times a second: raise it and let <code>intervalSeconds</code> pace the saves (the stage buffers then stay fuller: more memory in use). A <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/use-cases/09-k8s-log-shipping#sizing">Kubernetes log collector</a> at peak, saving every 500,000 rows instead: 23% more rows a second, a third of the S3 requests; more in <a href="../performance/#checkpoint-interval">Performance tuning</a></td>
+<td>Save every N rows (<a href="#interval">Interval</a>)</td>
+<td><strong>Checkpoint every N rows</strong></td>
 </tr>
 <tr>
 <td><code>intervalSeconds</code></td>
 <td><code>30</code></td>
-<td>…or every N seconds (whichever first)</td>
+<td>Or every N seconds, whichever comes first</td>
+<td><strong>Checkpoint every N seconds</strong></td>
 </tr>
 <tr>
 <td><code>deleteOnSuccess</code></td>
-<td>—</td>
-<td>drop the checkpoint after a clean finish, once the source is acknowledged (a Kafka source's offsets committed); an acknowledgement that fails fails the run and keeps the checkpoint, for a restart to resume from. A scaled run's partition checkpoints go once the whole run completes: a run that failed keeps them, so its retry reads only the partitions it did not finish (<a href="../scaling/#resuming-a-scaled-run">Scaling</a>)</td>
+<td>off</td>
+<td>Delete the checkpoint after a clean finish, once the source is acknowledged: a Kafka source's offsets committed</td>
+<td><strong>Delete checkpoint on success</strong></td>
 </tr>
 <tr>
 <td><code>key</code></td>
 <td><code>&lt;pipeline&gt;/&lt;runId&gt;</code></td>
-<td>where the checkpoint is stored. By default every run has its own key — its id in the pipeline's namespace, the pipeline's name as a <a href="../scaling/#distributed">derived run id</a> begins — so only a retry of the <strong>same run</strong> resumes it (<code>POST /v1/pipelines/{ref}/run</code> with the same <code>runId</code>, or a job run again with the same <a href="../configuration/#cli-flags"><code>-once -run-id</code></a>). Set a stable key (e.g. the pipeline name) so a <strong>restarted process</strong> resumes where the previous one stopped. With a stable key on a bounded source, also set <code>deleteOnSuccess: true</code>, or the next run resumes after the last row of the completed one — but for an <a href="#checkpoints-and-the-mark">incremental load</a> whose source reads from the mark, whose next run reads past another mark. A source watching for new files (<code>watch: true</code>) requires a stable key and refuses <code>deleteOnSuccess</code>: its checkpoint is the record of the files done. A key is its pipeline's: a checkpoint records the pipeline that saved it, and another pipeline given the same key fails its run, naming both and the key, rather than go on where the first stopped (<a href="#checkpoints-kept-per-pipeline-upgrade">below</a>)</td>
+<td>Where the checkpoint is kept (<a href="#the-key">The key</a>)</td>
+<td><strong>Resume key</strong></td>
 </tr>
 <tr>
 <td><code>onCorrupt</code></td>
 <td><code>fail</code></td>
-<td>unreadable stored checkpoint at run start: <code>fail</code> (stop) or <code>reset</code> (move aside, start without it; file backend)</td>
+<td>A stored checkpoint that cannot be read, at the run's start: <code>fail</code> stops the run. <code>reset</code> moves it aside and starts without it (file store)</td>
+<td><strong>If the checkpoint is unreadable</strong></td>
 </tr>
 <tr>
 <td><code>onSaveError</code></td>
 <td><code>continue</code></td>
-<td>what a failed save does: <code>continue</code> (log; previous checkpoint retained, replay window grows) or <code>fail</code> (stop the run so a broken checkpoint store is noticed)</td>
+<td>A save that fails: <code>continue</code> logs it and keeps the previous checkpoint, so the replay grows. <code>fail</code> stops the run, so a broken store is noticed</td>
+<td><strong>If saving a checkpoint fails</strong></td>
 </tr>
 </tbody>
 </table>
+<p>How each source resumes:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>How it resumes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kafka, a watched object-store prefix</td>
+<td>At the saved cursor: the offsets, the files done</td>
+</tr>
+<tr>
+<td>Kubernetes pod logs</td>
+<td>At each file's position in its <code>positionFile</code></td>
+</tr>
+<tr>
+<td>Parquet, without a <code>filter</code></td>
+<td>Skips the <code>rowsProcessed</code> rows by whole row groups, unread</td>
+</tr>
+<tr>
+<td>JDBC with an <code>orderKey</code></td>
+<td>Goes on after the last key the checkpoint read. A checkpoint without it: one <code>ORDER BY</code> key <code>LIMIT 1 OFFSET</code> query finds the key</td>
+</tr>
+<tr>
+<td>JDBC without an <code>orderKey</code></td>
+<td>Skips the <code>rowsProcessed</code> rows with an <code>OFFSET</code> in its first query</td>
+</tr>
+<tr>
+<td>Any other</td>
+<td>Reads the <code>rowsProcessed</code> rows again, and skips them</td>
+</tr>
+</tbody>
+</table>
+<p>An SAP HANA read without <code>orderKey</code> is not resumed: see the <a href="../sources/jdbc/">JDBC source</a>.</p>
+<p>A checkpoint is a small JSON document, a <em>token</em>:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>format</code>, <code>payload</code></td>
+<td>The source's position: a byte offset, a row group, offsets</td>
+</tr>
+<tr>
+<td><code>rowsProcessed</code></td>
+<td>The rows the source read up to it</td>
+</tr>
+<tr>
+<td><code>rowsVersion</code></td>
+<td>How the source counted those rows</td>
+</tr>
+<tr>
+<td><code>windowState</code></td>
+<td>The state of the stateful stages (<a href="#window-state">Window state</a>)</td>
+</tr>
+<tr>
+<td><code>sinkState</code></td>
+<td>Each resumable sink's output position: a local file's size</td>
+</tr>
+<tr>
+<td><code>ended</code></td>
+<td>Set when the run read its input to its end</td>
+</tr>
+<tr>
+<td><code>pipeline</code></td>
+<td>The pipeline that saved it (<a href="#checkpoints-per-pipeline">Checkpoints per pipeline</a>)</td>
+</tr>
+<tr>
+<td><code>mark</code></td>
+<td>The high-water mark the run read from (<a href="#checkpoints-and-the-mark">Checkpoints and the mark</a>)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="interval">Interval<a class="headerlink" href="#interval" title="Permanent link">¶</a></h3>
+<p>Each save pauses the source and flushes every sink. A rolling object-store sink closes its open
+objects. So a pipeline reading tens of thousands of rows a second saves several times a second.</p>
+<ul>
+<li>Raise <code>intervalRows</code>, and let <code>intervalSeconds</code> pace the saves.</li>
+<li>The stage buffers then stay fuller: more memory is in use.</li>
+<li>Example: a Kubernetes log collector at peak, saving every 500,000 rows, read 23% more rows a
+  second and made a third of the S3 requests.</li>
+</ul>
+<p>See <a href="../performance/">Performance tuning</a>.</p>
+<h3 id="deleteonsuccess"><code>deleteOnSuccess</code><a class="headerlink" href="#deleteonsuccess" title="Permanent link">¶</a></h3>
+<ul>
+<li>An acknowledgement that fails fails the run and keeps the checkpoint, for a restart to resume
+  from.</li>
+<li>A scaled run's partition checkpoints go once the whole run completes. A run that failed keeps
+  them, so its retry reads only the partitions it did not finish
+  (<a href="../scaling/#resuming-a-scaled-run">Resuming a scaled run</a>).</li>
+<li>A source watching for new files (<code>watch: true</code>) refuses <code>deleteOnSuccess</code>: its checkpoint is the
+  record of the files done.</li>
+</ul>
+<h3 id="the-key">The key<a class="headerlink" href="#the-key" title="Permanent link">¶</a></h3>
+<p>By default every run has its own key: its run id in the pipeline's namespace
+(<a href="#checkpoints-per-pipeline">Checkpoints per pipeline</a>). So only a retry of the <strong>same run</strong> resumes
+it:</p>
+<ul>
+<li>a handler that maps the same <code>runId</code>;</li>
+<li><code>POST /v1/pipelines/{ref}/run</code> with the same <code>runId</code> (<a href="../rest-api/">REST API</a>);</li>
+<li>a job run again with the same <code>-once -run-id</code> (<a href="../reference/cli/">Command line</a>).</li>
+</ul>
+<p>Set a stable key, such as the pipeline's name, so that a <strong>restarted process</strong> resumes where the
+previous one stopped.</p>
+<ul>
+<li>With a stable key on a bounded source, also set <code>deleteOnSuccess: true</code>. Otherwise the next run
+  resumes after the last row of the completed one. For an incremental load, see
+  <a href="#checkpoints-and-the-mark">Checkpoints and the mark</a>.</li>
+<li>A source watching for new files (<code>watch: true</code>) requires a stable key.</li>
+<li>A key is its pipeline's. Another pipeline given the same key fails its run, naming both and the
+  key (<a href="#checkpoints-per-pipeline">Checkpoints per pipeline</a>).</li>
+</ul>
 <h3 id="backends">Backends<a class="headerlink" href="#backends" title="Permanent link">¶</a></h3>
 <table>
 <thead>
 <tr>
 <th>Backend</th>
-<th>Config</th>
+<th>Settings</th>
 <th>Scope</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>file</code></td>
-<td><code>path</code> (temp dir default)</td>
-<td>single instance; atomic temp-then-rename, one JSON file per partition</td>
+<td><code>path</code>: the folder (Studio: <strong>Directory</strong>). Default: the system's temp folder</td>
+<td>One instance. Writes a temp file, then renames it. One JSON file per partition</td>
 </tr>
 <tr>
 <td><code>redis</code></td>
-<td><code>connection</code> (a Redis connection: its address, sign-in, database and TLS), <code>keyPrefix</code> (<code>flogo:pipeline:ckpt</code>), <code>ttlSeconds</code> (<code>604800</code>)</td>
-<td>multi-instance safe</td>
+<td><code>connection</code>: a Redis connection of the app, which gives its address, sign-in, database and TLS. <code>keyPrefix</code> (<code>flogo:pipeline:ckpt</code>), <code>ttlSeconds</code> (<code>604800</code>: 7 days)</td>
+<td>Several instances</td>
 </tr>
 </tbody>
 </table>
-<p>A Redis checkpoint store binds a <strong>Redis connection</strong> — <code>"checkpoint": {"type": "redis",
-"connection": "dpx-redis", "keyPrefix": "orders:ckpt"}</code> — which gives it <code>addr</code>,
-<code>username</code>, <code>db</code>, <code>password</code> and TLS (<a href="../connections/#bind-a-pipelines-own-settings">Connections</a>).
-Unbound, with no <code>addr</code> of its own, it connects to <code>localhost:6379</code>: <code>-validate</code> reports
-an error, and the MCP tools refuse it; a run still takes it.
-The engine still reads those settings written into the checkpoint — the form a deploy copy
-has, the connection inlined —, <code>password</code> over <code>passwordEnv</code>. A test run, a preview or a
-golden test opens no checkpoint store, and needs no connection for it.</p>
-<p>See the runnable <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/07-checkpoint-file-resume"><code>examples/advanced/07-checkpoint-file-resume</code></a>.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">"checkpoint"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"redis"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://redis.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"keyPrefix"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders:ckpt"</span><span class="w"> </span><span class="p">}</span>
+</span></code></pre></div>
+<ul>
+<li>A Redis store with no connection, and no <code>addr</code> of its own, connects to <code>localhost:6379</code>.
+  <code>-validate</code> reports it as an error, and the MCP tools refuse it. A run still takes it.</li>
+<li>A file store in the temp folder is lost with the container or the machine. Keep it in a folder
+  of the app's own.</li>
+<li>A test run, a preview or a golden test opens no checkpoint store, and needs no connection for it.</li>
+</ul>
+<p>See <a href="../guides/connections-and-secrets/">Connections, properties &amp; secrets</a> to make the Redis
+connection.</p>
 <h3 id="resuming-and-sinks">Resuming and sinks<a class="headerlink" href="#resuming-and-sinks" title="Permanent link">¶</a></h3>
-<p>The full table, with sources and how to get once-only results, is in
-<a href="../delivery-guarantees/">Delivery guarantees</a>.</p>
-<p>A checkpoint is taken only after every sink (and the DLQ) has flushed, so the
-rows before it are in the sinks. What a resumed run does with the rows
-written <em>after</em> the last checkpoint depends on the sink:</p>
+<p>A checkpoint is taken only after every sink, and the DLQ, has flushed. So the rows before it are
+in the sinks. What a resumed run does with the rows written <em>after</em> it depends on the sink:</p>
 <table>
 <thead>
 <tr>
@@ -5306,44 +5374,73 @@ written <em>after</em> the last checkpoint depends on the sink:</p>
 </thead>
 <tbody>
 <tr>
-<td>A <code>file</code> sink of format <code>jsonlines</code>, <code>csv</code> or <code>tsv</code> writing one local file, and a DLQ writing to one</td>
-<td>The checkpoint records the file's size. The resumed run cuts the file back to it and appends: <strong>exactly once</strong>, no row lost or duplicated, one CSV header. If the file is shorter than at the checkpoint (changed since, or an OS crash lost unflushed pages), the run stops and says so instead of leaving rows out. A file kept across runs that another pipeline wrote to after the checkpoint (a shared DLQ) is not cut back — that would remove its rows — and the resumed run's own rows after the checkpoint are written again: at least once, logged.</td>
+<td><code>file</code> of format <code>jsonlines</code>, <code>csv</code> or <code>tsv</code>, writing one local file. A DLQ writing one</td>
+<td><strong>Exactly once.</strong> The checkpoint records the file's size. The resumed run cuts the file back to it and appends: no row lost or duplicated, one CSV header</td>
 </tr>
 <tr>
-<td>A <code>file</code> sink of format <code>parquet</code>, <code>avro</code> or <code>template</code> writing one local file; one writing a store's keys (<code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code>, <code>sftp</code>) that do not roll — the pipeline's, a graph's sink nodes, or a stage's own (a broadcast's sink, an error sink of type <code>dlq</code> writing one)</td>
-<td>The output is written in one piece when the sink closes — a local file beside its path, moved there once whole, so an interrupted run leaves the previous output at the path — so the rows before the interruption are not in any file a run could continue. The engine <strong>reprocesses from the start</strong> instead of resuming (said in the run log): no checkpoint is saved as the run goes, and a restart puts the outputs that keep their rows across runs (a DLQ file, a file with <code>append</code>) back where the interrupted run began. A DLQ writing one (Parquet, Avro, an object that does not roll) makes the run reprocess too. A source acknowledged for what a checkpoint covers (Kafka offsets, pod-log positions, a watched prefix's files) is acknowledged only once that output — the DLQ's too — is written: the run saves no checkpoint until it ends, so an interrupted run is read again from where it began. Under a stream nothing reaches that output while the run lives: use a rolling object-store sink or a JSON Lines / CSV file instead — <code>-validate</code> and the run log say so of a DLQ written in one piece under a stream.</td>
+<td><code>file</code> of format <code>parquet</code>, <code>avro</code> or <code>template</code>, writing one local file. A <code>file</code> sink writing a store's keys that do not roll</td>
+<td><strong>Reprocesses</strong> from the start: the output is written in one piece when the sink closes</td>
 </tr>
 <tr>
-<td>A <code>file</code> sink writing a store's keys that roll</td>
-<td>Every checkpoint uploads (or spools) the open objects; replayed rows go into new objects: <strong>at least once</strong>.</td>
+<td><code>file</code> writing a store's keys that roll</td>
+<td><strong>At least once.</strong> Every checkpoint uploads, or spools, the open objects. Replayed rows go into new objects</td>
 </tr>
 <tr>
 <td><code>jdbc</code>, <code>kafka</code>, <code>rest</code></td>
-<td>Rows after the checkpoint are written again: <strong>at least once</strong>. <code>jdbc</code> with <code>upsert</code> (or <code>ignore</code>) on a key makes the replay idempotent.</td>
+<td><strong>At least once.</strong> Rows after the checkpoint are written again. A <code>jdbc</code> sink with <code>upsert</code> or <code>ignore</code> on a key makes the replay idempotent</td>
 </tr>
 </tbody>
 </table>
-<p>Sinks resume this way in single-instance runs. With <code>scaling.mode</code> sharded or
-distributed, each partition replays from its own checkpoint and a restarted
-run's file sinks append to the output they already have: <strong>at least once</strong>. A
-scaled run with a sink that writes its output in one piece (the second row
-above) takes no checkpoints: a restart processes every partition again from its
-start (said in the run log), so that the output holds every row.</p>
+<p><strong>A local file written exactly once:</strong></p>
+<ul>
+<li>A file shorter than at the checkpoint stops the run, which says so, rather than leave rows out.
+  It changed since, or an OS crash lost pages not yet flushed.</li>
+<li>A file kept across runs that another pipeline wrote to after the checkpoint, such as a shared
+  DLQ, is not cut back: that would remove the other pipeline's rows. The resumed run's own rows
+  after the checkpoint are written again: at least once, and logged.</li>
+</ul>
+<p><strong>An output written in one piece</strong> may be the pipeline's sink, a graph's sink node or a stage's own
+sink: a broadcast's sink, an error sink of type <code>dlq</code> writing one. A store's keys do not roll on
+<code>dir</code>, <code>s3</code>, <code>gcs</code>, <code>adls</code> or <code>sftp</code> without <code>rollMaxBytes</code> or <code>rollMaxSeconds</code>.</p>
+<ul>
+<li>A local file is written beside its path and moved there once whole. An interrupted run leaves the
+  previous output at the path.</li>
+<li>The rows before the interruption are in no file a run could continue. So the engine reprocesses
+  from the start instead of resuming, and says so in the run log.</li>
+<li>No checkpoint is saved as the run goes. A restart puts the outputs that keep their rows across
+  runs, a DLQ file or a file with <code>append</code>, back where the interrupted run began.</li>
+<li>A DLQ writing one (Parquet, Avro, an object that does not roll) makes the run reprocess too.</li>
+<li>A source acknowledged for what a checkpoint covers (Kafka offsets, pod-log positions, a watched
+  prefix's files) is acknowledged only once that output, and the DLQ's, is written. An interrupted
+  run is read again from where it began.</li>
+<li>Under a stream, nothing reaches that output while the run lives. Use a rolling object-store sink,
+  or a JSON Lines or CSV file. <code>-validate</code> and the run log say so of a DLQ written in one piece under
+  a stream.</li>
+</ul>
+<p><strong>Scaled runs.</strong> Sinks resume this way in a run of one instance. With <code>scaling.mode</code> <code>sharded</code> or
+<code>distributed</code>, each partition replays from its own checkpoint. A restarted run's file sinks append
+to the output they already have: at least once. A scaled run with a sink that writes its output in
+one piece takes no checkpoints. A restart processes every partition again from its start, as the
+run log says, so that the output holds every row.</p>
+<p>The full table, with the sources and how to get once-only results, is in
+<a href="../delivery-guarantees/">Delivery guarantees</a>.</p>
 <h3 id="graph-pipelines">Graph pipelines<a class="headerlink" href="#graph-pipelines" title="Permanent link">¶</a></h3>
-<p>A pipeline that runs as a graph (nodes of its own, a stage inserted on a link,
-a second source…) checkpoints the same way, with the position counting the
-rows of <strong>one source</strong>: the graph's only source or, in a graph that also reads
-sources of its own (a <em>lane</em>), the pipeline's <code>source</code> node. Every
-<code>intervalRows</code> rows (or <code>intervalSeconds</code>) that source pauses and sends a
-barrier down the links its rows take; a node where several of those links meet
-waits for it on each, and the checkpoint is saved once every sink its rows
-reach has flushed — and every stage that ends its branch, with no outbound
-link, its rows going no further than its sinks of its own — then
-a Kafka source commits its offsets and a watched folder acknowledges its
-files, as in a linear pipeline. A Kafka source in <code>commitMode: auto</code> with no
-checkpoint is acknowledged the same way. The other sources read
-on meanwhile: the checkpoint keeps no position of them.</p>
-<p>A resumed run continues that source and reads the others from their start:</p>
+<p>A graph checkpoints the same way, with a position that counts the rows of <strong>one source</strong>:</p>
+<ul>
+<li>its only source;</li>
+<li>or, in a graph that also reads sources of its own (a <em>lane</em>), the pipeline's <code>source</code> node.</li>
+</ul>
+<p>Every <code>intervalRows</code> rows, or <code>intervalSeconds</code>, that source pauses and sends a barrier down the
+links its rows take.</p>
+<ol>
+<li>A node where several of those links meet waits for the barrier on each.</li>
+<li>The checkpoint is saved once every sink its rows reach has flushed. So has every stage that ends
+   its branch: no link out, its rows going no further than its own sinks.</li>
+<li>Then a Kafka source commits its offsets and a watched folder acknowledges its files. A Kafka
+   source in <code>commitMode: auto</code> with no checkpoint is acknowledged the same way.</li>
+</ol>
+<p>The other sources read on meanwhile: the checkpoint keeps no position of them. A resumed run
+continues the position source, and reads the others from their start:</p>
 <table>
 <thead>
 <tr>
@@ -5354,315 +5451,359 @@ on meanwhile: the checkpoint keeps no position of them.</p>
 <tbody>
 <tr>
 <td>Sinks and stages only the position source feeds</td>
-<td>Continue from the checkpoint, as in a linear pipeline.</td>
+<td>Continue from the checkpoint</td>
 </tr>
 <tr>
 <td>Sinks only the other sources feed</td>
-<td>Go back to where they were when the interrupted run began, and the other sources write them again: a local file holds each of their rows once. After a completed run they start afresh, as in any run.</td>
+<td>Go back to where they were when the interrupted run began. The other sources write them again: a local file holds each of their rows once. After a completed run they start afresh, as in any run</td>
 </tr>
 <tr>
 <td>Stateful stages only the other sources feed</td>
-<td>Start afresh.</td>
+<td>Start afresh</td>
 </tr>
 <tr>
-<td>A sink both feed (the DLQ among them)</td>
-<td>Continues from the checkpoint, so the other sources' rows written before it are written again: <strong>at least once</strong> for those.</td>
+<td>A sink both feed, the DLQ among them</td>
+<td>Continues from the checkpoint. The other sources' rows written before it are written again: <strong>at least once</strong> for those</td>
 </tr>
 <tr>
 <td>A stage keeping state (<code>aggregate</code>, <code>dedupe</code>, a top-N <code>sort</code>, a <code>validate</code> with expectations, <code>union</code>) both feed</td>
-<td>The other sources go on feeding it while a barrier waits, so the checkpoint is saved only when the run ends; a run resumed from it reads the other sources' rows into its state again.</td>
+<td>The other sources go on feeding it while a barrier waits. So the checkpoint is saved only when the run ends. A run resumed from it reads the other sources' rows into its state again</td>
 </tr>
 <tr>
 <td>A <code>join</code> whose reference (<code>right</code> port) another source feeds</td>
-<td>Loads the reference whole before it takes the position source's rows, on every run. A run stopped by shutdown reads it to its end first, so the rows joined before the stop are joined against all of it.</td>
+<td>Loads the reference whole before it takes the position source's rows, on every run. A run stopped by shutdown reads it to its end first, so the rows joined before the stop are joined against all of it</td>
 </tr>
 </tbody>
 </table>
-<p>A run is <strong>never resumed</strong> — every source is read from its start, and a
-completed run keeps no checkpoint — when no single position covers it: a graph
-of its own sources only (several, none of them the pipeline's), or one whose
-position source feeds a join's reference port (the join needs all of its rows,
-and takes its other port only once they have ended).</p>
+<p>A run is <strong>never resumed</strong> when no single position covers it. Every source is then read from its
+start, and a completed run keeps no checkpoint:</p>
+<ul>
+<li>a graph of its own sources only: several, none of them the pipeline's <code>source</code> node. A pipeline
+  drawn on the canvas with two sources, <code>xsource-1</code> and <code>xsource-2</code>, is one;</li>
+<li>a graph whose position source feeds a join's reference port. The join needs all of its rows, and
+  takes its other port only once they have ended.</li>
+</ul>
+<p><strong>A stream as a lane.</strong> A lane is read from its start, so it suits a source that can be read again:
+a file, a table, an object prefix. A stream beside the position source (a Kafka topic, a watched
+folder, pod logs) is not read from its start.</p>
+<ul>
+<li>It is acknowledged, its offsets committed or its files done, only when a run ends well:
+  completed, or drained by a shutdown. No barrier counts its rows.</li>
+<li>A run that stops (a crash, a sink's destination down) leaves what it read of it to the next run.
+  That run reads it again from where the last run that ended well left it: no row is lost.</li>
+<li>The sinks only the stream feeds go back to where they were when the run began. A sink both feed
+  gets those rows again.</li>
+<li>A long-running stream as a lane is acknowledged only at shutdown. Read it as the pipeline's
+  source, or in a pipeline of its own, to have it acknowledged as the run goes.</li>
+<li>A pipeline with a stage that holds rows (an aggregate, by window or not, or a dedupe keeping each
+  key's last row) cannot drain at shutdown. A lane that never ends (a Kafka topic, pod logs, a
+  watched folder) is refused there when the pipeline loads: it would never be acknowledged.</li>
+<li>A stream whose rows are a join's reference is never acknowledged: it is read in full every run.</li>
+</ul>
+<p><strong>A <code>jdbc</code> sink with <code>exactlyOnce</code></strong> skips the replayed rows by count, which needs them in their
+original order. A graph keeps that order for a sink one source feeds along one path: a chain of
+nodes, a join's output. Where rows of two sources, or of branches that meet again, reach the sink,
+it writes the replay again: at least once (<a href="../delivery-guarantees/">Delivery guarantees</a>).</p>
+<p>The run log says which of these apply when the run starts, and a <code>jdbc</code> sink when it resumes. The
+Studio shows them under <strong>Problems</strong>.</p>
 <h3 id="checkpoints-and-the-mark">Checkpoints and the mark<a class="headerlink" href="#checkpoints-and-the-mark" title="Permanent link">¶</a></h3>
-<p>Where the <a href="#incremental-load-high-water-mark">incremental mark</a> filters what the
-source reads — a <code>jdbc</code> source's query, a <code>rest</code> source sending it
-(<code>hwmQueryParam</code>) —, a checkpoint is a place in the rows past the mark its run
-read from, and records it. A run resumes only a checkpoint of the mark it reads
-from: the next attempt of an interrupted run, whose mark has not moved. One
-reading from another mark reads from its start, saying so in its log (<code>not
-resuming … its positions are places in other rows</code>): a <a href="#loading-everything-again-a-full-load">full
-load</a>, which reads every row, after a run
-that stopped; a run after a full load that stopped; a run under a stable key
-after a completed one, its mark moved since. Resuming, each would skip rows of
-its own read. A Kafka source reads from its offsets, which the mark does not
-move, and resumes as ever; so do a checkpoint an earlier release saved, and the
+<p>Where the <a href="#incremental-load-high-water-mark">incremental mark</a> filters what the source reads, a
+checkpoint is a place in the rows past that mark. That is a <code>jdbc</code> source's query, or a <code>rest</code>
+source sending the mark (<code>hwmQueryParam</code>). The checkpoint records the mark its run read from
+(<code>mark</code>).</p>
+<p>A run resumes only a checkpoint of the mark it reads from: the next attempt of an interrupted run,
+whose mark has not moved. A run reading from another mark reads from its start, and says so in its
+log: <code>not resuming … its positions are places in other rows</code>. Resuming, each of these would skip
+rows of its own read:</p>
+<ul>
+<li>a <a href="#loading-everything-again-a-full-load">full load</a>, which reads every row, after a run that
+  stopped;</li>
+<li>a run after a full load that stopped;</li>
+<li>a run under a stable key after a completed run, the mark moved since.</li>
+</ul>
+<p>A Kafka source reads from its offsets, which the mark does not move: it resumes normally. So do the
 attempts of one full load.</p>
-<p>A lane is read from its start, so it suits a source that can be read again: a
-file, a table, an object prefix. A stream beside the position source — a Kafka
-topic, a watched folder, pod logs — is not read from its start: it is
-acknowledged (its offsets committed, its files done) only when a run ends well,
-completed or drained by a shutdown — no barrier counts its rows, so none is
-acknowledged as the run goes. A run that stops (a crash, a sink's destination
-down) leaves what it read of it to the next, which reads it again from where the
-last run that ended well left it: no row is lost, and the sinks only it feeds go
-back to where they were when the run began; a sink both feed gets those rows
-again. A long-running stream as a lane is so acknowledged only at shutdown: read
-it as the pipeline's source, or in a pipeline of its own, to have it
-acknowledged as the run goes. A pipeline with a stage that holds rows (an
-aggregate, by window or not, a dedupe keeping each key's last row) cannot drain at
-shutdown, so a lane that never ends (a Kafka topic, pod logs, a watched folder)
-would never be acknowledged there: it is refused when the pipeline loads. One whose rows are a join's reference is
-never acknowledged: it is read in full every run.</p>
-<p>A <code>jdbc</code> sink with <code>exactlyOnce</code> skips the replayed rows by count, which needs
-them in their original order: a graph keeps it for a sink one source feeds
-along one path (a chain of nodes, a join's output). Where rows of two sources,
-or of branches that meet again, reach the sink, it writes the replay again —
-at least once (see <a href="../delivery-guarantees/">Delivery guarantees</a>).</p>
-<p>The run log says which of these apply when the run starts (a <code>jdbc</code> sink, when
-it resumes), and the Studio shows them under Problems.</p>
-<h3 id="window-state-format-upgrade--rollback">Window state format (upgrade / rollback)<a class="headerlink" href="#window-state-format-upgrade--rollback" title="Permanent link">¶</a></h3>
-<p>Checkpoints of pipelines with stateful stages (<code>aggregate</code>, <code>dedupe</code>, <code>union</code>)
-carry their state, each stage's under its identity: its type and a fingerprint of
-the settings its state depends on (a window's spec, <code>groupBy</code> and aggregations; an
-aggregate's <code>groupBy</code>, aggregations and <code>emit</code>; a dedupe's <code>keys</code>, <code>keep</code> and
-<code>orderBy</code>; any other stage's whole config), in the order of the stateful stages.
-Adding, removing or changing a stateless stage (a filter, a map) keeps the
-checkpoint usable, as does tuning a setting the state does not depend on
-(<code>emitEveryMs</code>, <code>state</code> spilling, late-row routing, a dedupe's <code>ttlMs</code>).</p>
-<p>A checkpoint whose stateful stages no longer match the pipeline — one added,
-removed, replaced or reconfigured — or whose state cannot be read <strong>stops the run</strong>
-with an error saying which stage differs. Both alternatives are worse: the source
-resumes after the rows that state holds, so starting the stage afresh would lose
-them (an aggregate's totals, the rows a <code>keep: last</code> dedupe holds), and restoring
-the state into another stage would give wrong results. Restore the pipeline's
-stateful stages as they were, or delete the pipeline's checkpoint to start afresh.
-That includes a stateful stage added since a checkpoint saved before the end of
-its run's input — mid-run, or by a run a shutdown drained (a deploy, a SIGTERM) —
-even when the pipeline had no stateful stage then, or its stateful stages held
-nothing (an empty union, a window between its windows): the added stage would
-start empty past the rows before the position.
-State that holds nothing fits any pipeline: after a completed run's last flush, a
-an aggregate keeps no window or group, so the next run of a changed
-pipeline goes on (an aggregate by window still keeps its watermark), and a stateful stage added
-for it starts afresh — as after a completed run without stateful stages.</p>
-<p>A checkpoint an earlier release wrote (master and before: no <code>rowsVersion</code>) does not say whether
-its run had ended, and keeps no state of a <code>union</code>: a union there is taken as
-having added its rows with the run's first rows, and a stateful stage added
-since starts afresh with a warning — if that run was interrupted rather than
-completed, the stage misses the rows before its position: delete the pipeline's
-checkpoint to process the input again from its start.
-A stage gets the state saved under its id: a stage's <code>t&lt;n&gt;</code> is its own, which
-adding, removing or moving stages around it leaves as it is (see
-<a href="../pipeline-file/">the pipeline file</a>), so a stage moved keeps its state; so do a
-node of the graph's own and a stage the engine adds (<code>schemadrift</code>, <code>contract</code>).</p>
-<p>Since snapshot version 2, typed values (64-bit integers, decimals, timestamps) are
-tagged so they survive a restore with their exact type and precision. State an
-engine saved before every run was a graph run (each stage's state kept as its
-chain's, or by node id alone) is not restored: the run stops and says to delete
-the pipeline's checkpoint. An earlier release cannot read this state either: when
-rolling back, delete the checkpoints of windowed pipelines (or let them restart
-from the source) rather than resuming from them.</p>
-<p>With <code>state.incremental</code> (version 3), a stage's state in the checkpoint refers to
-its spilled keys in files under its <code>spillDir</code> instead of holding them (see
-<a href="../transforms/aggregate/#checkpoints-of-spilled-state">checkpoints of spilled state</a>):
-those files are part of the checkpoint, and a resume that does not find them stops.
-A release before version 3 refuses such a checkpoint rather than restore it without
-those keys.</p>
-<p>Checkpoints of pipelines with a validate stage with
-<a href="../transforms/validate/#expectations-batch-and-run">expectations</a> carry its run state as
-well. A linear pipeline with both a window and such a stage keeps
-the two under <code>stages</code>; a checkpoint holding the window's state alone (written by
-an earlier release) is not restored, and the window starts afresh.</p>
-<h3 id="file-sources-row-counts-upgrade">File sources' row counts (upgrade)<a class="headerlink" href="#file-sources-row-counts-upgrade" title="Permanent link">¶</a></h3>
-<p>A checkpoint's <code>rowsProcessed</code> counts the rows the source read, and these file sources of
-this release read other rows than an earlier release did — lines it read as rows they skip,
-or the other way round, and rows a Parquet filter selected:</p>
+<h3 id="window-state">Window state<a class="headerlink" href="#window-state" title="Permanent link">¶</a></h3>
+<p>Checkpoints of pipelines with stateful stages (<code>aggregate</code>, <code>dedupe</code>, <code>union</code>) carry their state.
+Each stage's state is kept under its identity: its type, and a fingerprint of the settings its
+state depends on.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Settings its state depends on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An aggregate by window</td>
+<td>The window's spec, <code>groupBy</code> and the aggregations</td>
+</tr>
+<tr>
+<td>Any other aggregate</td>
+<td><code>groupBy</code>, the aggregations and <code>emit</code></td>
+</tr>
+<tr>
+<td>A dedupe</td>
+<td><code>keys</code>, <code>keep</code> and <code>orderBy</code></td>
+</tr>
+<tr>
+<td>Any other stateful stage</td>
+<td>Its whole config</td>
+</tr>
+</tbody>
+</table>
+<p>These changes keep the checkpoint usable:</p>
 <ul>
-<li><strong>fixedwidth</strong>: a blank line (a row of nulls before) and, with a <code>recordLength</code>, a longer
-    line with more than blanks past it;</li>
-<li><strong>jsonlines</strong>: a <code>null</code> line (a row of nulls before), and a first line a byte order mark
-    begins (malformed before);</li>
-<li><strong>sectioned</strong>, with a <code>bodyDelimiter</code> other than blanks: a line with an empty field (one
-    of fewer fields before, skipped), and a line of more fields, empty ones (read before);</li>
-<li><strong>parquet</strong>, with a <code>filter</code> on an unsigned integer column: it read the column's values
-    from 2^31 (32 bits) or 2^63 (64 bits) on as negative, compared those, and pruned row
-    groups by their statistics read so — other rows. With a quoted value compared with a
-    number column (<code>id &gt; '3'</code>), it pruned row groups by their text, which dropped rows the
-    filter selects.</li>
+<li>adding, removing or changing a stage that keeps no state: a filter, a map;</li>
+<li>tuning a setting the state does not depend on: <code>emitEveryMs</code>, <code>state</code> spilling, late-row
+  routing, a dedupe's <code>ttlMs</code>.</li>
 </ul>
-<p>So that a run resumes after the same lines, a token now carries <code>rowsVersion</code>. Resuming
-from a token without it — one an earlier release wrote — these sources count its rows
-again, as they count them now, reading the file a second time up to the checkpoint (a
-Parquet file's filter column only; the run log says so when the count changes). Not
-recounted: these formats read of a store's listing (a file source of store <code>dir</code>, <code>s3</code>, <code>gcs</code>,
-<code>adls</code> or <code>sftp</code>), a watched
-prefix's file in progress too: a resume from such a token skips its count in rows as they
-are counted now, which can pass rows the earlier run never read (lost) or read again rows it
-did. Before upgrading such a pipeline whose objects hold such lines or values, let its run
-finish or drain it, then delete its checkpoint. An earlier release resumes from a token this
-release wrote at its count, as one of its own: when rolling back, delete the checkpoints of
-these pipelines too.</p>
-<h3 id="file-sources-input-read-otherwise-upgrade">File sources' input read otherwise (upgrade)<a class="headerlink" href="#file-sources-input-read-otherwise-upgrade" title="Permanent link">¶</a></h3>
-<p>Some input the file sources read otherwise than an earlier release, as their pages say:</p>
+<p>A checkpoint whose stateful stages no longer match the pipeline <strong>stops the run</strong>, with an error
+naming the stage that differs. So does one whose state cannot be read. A stage added, removed,
+replaced or reconfigured no longer matches.</p>
 <ul>
-<li><strong>csv</strong>: sloppy quotes it read as meant with lazy quotes keep their quotes now —
-    <code>"say "hi" now"</code> is that text, quotes and all, as is a TSV file's <code>1\t  "x"</code>, blanks
-    before the quote (<code>"x"</code>). A blank other than a space or a tab — a non-breaking space —
-    before a quote leaves the field unquoted: its delimiters split it, and the run stops on
-    the field count (<code>1,\u00a0"a,b"</code>). See <a href="../sources/file/csv/#behavior">CSV</a>.</li>
-<li><strong>xml</strong>: an entity a document type definition declares (<code>&amp;co;</code> after
-    <code>&lt;!ENTITY co "Acme"&gt;</code>) fails the run, naming the line, where it read <code>&amp;co;</code> as text. See
-    <a href="../sources/file/xml/#behavior">XML</a>.</li>
+<li><strong>Why:</strong> the source resumes after the rows that state holds. Starting the stage afresh would lose
+  them: an aggregate's totals, the rows a <code>keep: last</code> dedupe holds. Restoring the state into
+  another stage would give wrong results.</li>
+<li><strong>Fix:</strong> restore the pipeline's stateful stages as they were, or delete the pipeline's checkpoint
+  to start afresh.</li>
 </ul>
-<h3 id="json-numbers-read-exactly-upgrade">JSON numbers read exactly (upgrade)<a class="headerlink" href="#json-numbers-read-exactly-upgrade" title="Permanent link">¶</a></h3>
-<p>An earlier release's <a href="../sources/file/jsonlines/#behavior">jsonlines</a> and
-<a href="../sources/kafka/#behavior">kafka</a> (<code>json</code>, <code>debezium</code>) sources read every number as a
-float64, which changed those a float64 does not hold: an id past 2^53 lost its last digits
-(9007199254740993 became 9007199254740992), a decimal of more digits was rounded. They now
-read such a number exactly, as a 64-bit integer or a decimal, and give each <code>any</code> column's
-numbers one type for the run. Columns of numbers a float64 holds — most — are float64s as before; a column of
-64-bit ids or long decimals is now typed an integer or a decimal by a stage that types its
-columns from its first rows (map) and by a typed sink (a table a JDBC sink's <code>autoMigrate</code>
-creates gets <code>BIGINT</code> or <code>NUMERIC</code> for it, not <code>DOUBLE PRECISION</code>). A number out of a
-float64's range (<code>1e400</code>) is a decimal, where the line or message could not be decoded.
-To type a column whatever its first numbers, give its field a type (<code>fields</code>). The rows a
-<a href="../rest-api/#replaying-rows-from-a-stage">replay</a>, a trace or a stage test is given (the
-REST API's and the MCP server's <code>test_stage</code> and <code>trace_rows</code>), a dead-lettered row read
-back for one and the values a <a href="../rest-api/#replaying-the-dead-letter-queues-rows">DLQ edit</a>
-sets keep their numbers so too: a replay converting such an id to its <code>int</code> column writes
-it as it was. The Studio sends a dead-lettered row's numbers back as the engine wrote them,
-from the DLQ inspector and the Test tab alike (a cell edited there as edited).</p>
-<h3 id="checkpoints-kept-per-pipeline-upgrade">Checkpoints kept per pipeline (upgrade)<a class="headerlink" href="#checkpoints-kept-per-pipeline-upgrade" title="Permanent link">¶</a></h3>
-<p>An earlier release kept a run's checkpoints under its run id alone (<code>&lt;runId&gt;</code>,
-<code>&lt;runId&gt;:&lt;partition id&gt;</code>, <code>&lt;runId&gt;:plan</code>…): the runs of two pipelines that shared an id and
-a checkpoint store took each other's, the second going on where the first stopped — past rows
-it never read. They are kept in the pipeline's namespace now, <code>&lt;pipeline&gt;/&lt;runId&gt;</code> (the file
-backend names the file <code>orders%2Fjob-42.ckpt.json</code>), and each records the ref of the
-pipeline that saved it (<code>"pipeline"</code>):</p>
+<p>The run stops too for a stateful stage added since a checkpoint saved before the end of its run's
+input. That is a checkpoint saved mid-run, or by a run a shutdown drained (a deploy, a SIGTERM). It
+stops even when the pipeline had no stateful stage then, or when its stateful stages held nothing:
+an empty union, a window between its windows. The added stage would start empty, past the rows
+before the position.</p>
+<p>State that holds nothing fits any pipeline. After a completed run's last flush, an aggregate keeps
+no window or group, so the next run of a changed pipeline goes on. An aggregate by window still
+keeps its watermark. A stateful stage added since starts afresh, as after a completed run without
+stateful stages.</p>
 <ul>
-<li>A run interrupted before the upgrade resumes: a key holding no checkpoint falls back to the
-    key without the namespace, and the checkpoint found there moves under the new key — one
-    saved before the upgrade, which records no pipeline. One recording a pipeline was saved by
-    this release under a stable <code>checkpoint.key</code> that the run's id happens to be — job <code>orders</code>
-    running pipeline <code>orders</code>, whose key is <code>orders</code>, and <code>orders-archive</code>, keyed by run: it is
-    no run's checkpoint, and stays where it is, its pipeline's; the run finds none. A stable
-    key's checkpoint saved before the upgrade records no pipeline, though: the first run of
-    another pipeline under that id takes it, going on where the key's pipeline stopped, which
-    then starts afresh. Run the key's pipeline once after the upgrade first — its checkpoint
-    then records it — or give it a key no run id is.</li>
-<li>A checkpoint another pipeline saved is refused, under a stable <code>checkpoint.key</code> too: the run
-    fails, reading nothing — <code>checkpoint "nightly" is pipeline res://pipeline:orders's, not
-    res://pipeline:refunds's: … give each pipeline its own checkpoint.key (or store:
-    checkpoint.path, checkpoint.keyPrefix), or its runs ids of their own</code>. One saved before the
-    upgrade records no pipeline and is taken, as it was.</li>
-<li>A pipeline renamed is another pipeline to the checkpoint it saved under a stable key, and
-    its run is refused. To carry the checkpoint over, remove its <code>pipeline</code> field
-    (<code>&lt;path&gt;/&lt;key&gt;.ckpt.json</code>, or the Redis key <code>&lt;keyPrefix&gt;:&lt;key&gt;</code>): the next run takes it,
-    and records the new name.</li>
-<li>An earlier release, rolled back to, finds no checkpoint for a run interrupted after the
-    upgrade under a key of its run id, and reads that run again from its start; a checkpoint
-    under a stable key it resumes, as before.</li>
-<li>While an upgrade rolls out, an instance of the earlier release reads from its start a
-    partition of a <a href="../scaling/#a-rolling-upgrade">distributed</a> run that an instance of this
-    release checkpointed — its rows before the checkpoint written again — as it looks for the
-    checkpoint under the key without the namespace: roll the release out between runs to
-    have none.</li>
+<li><strong>Stage ids.</strong> A stage gets the state saved under its id. A stage's <code>t&lt;n&gt;</code> is its own: adding,
+  removing or moving stages around it leaves it as it is (<a href="../pipeline-file/">The pipeline file</a>).
+  So a stage you move keeps its state. So do a node of the graph's own, and a stage the engine adds
+  (<code>schemadrift</code>, <code>contract</code>).</li>
+<li><strong>Extracted stages.</strong> Stages you extract to a subpipeline keep their state: the subpipeline
+  stage's <code>formerIds</code> give their former ids (<a href="../subpipelines/">Subpipelines</a>).</li>
+<li><strong>Types.</strong> Typed values (64-bit integers, decimals, timestamps) are tagged, so they survive a
+  restore with their exact type and precision.</li>
+<li><strong>Spilled state.</strong> With <code>state.incremental</code>, a stage's state in the checkpoint refers to its
+  spilled keys in files under its <code>spillDir</code>, instead of holding them
+  (<a href="../transforms/aggregate/">Aggregate</a>). Those files are part of the checkpoint: a resume that
+  does not find them stops.</li>
+<li><strong>Expectations.</strong> Checkpoints of pipelines with a validate stage with
+  <a href="../transforms/validate/#expectations">expectations</a> carry its run state as well.</li>
+</ul>
+<h3 id="checkpoints-per-pipeline">Checkpoints per pipeline<a class="headerlink" href="#checkpoints-per-pipeline" title="Permanent link">¶</a></h3>
+<p>A run's checkpoints are kept in its pipeline's namespace: <code>&lt;pipeline&gt;/&lt;runId&gt;</code>. A scaled run's
+partitions and plan add a suffix: <code>&lt;pipeline&gt;/&lt;runId&gt;:&lt;partition id&gt;</code>, <code>&lt;pipeline&gt;/&lt;runId&gt;:plan</code>
+(<a href="../scaling/#resuming-a-scaled-run">Resuming a scaled run</a>).</p>
+<p><code>&lt;pipeline&gt;</code> is the pipeline's name made into lower-case words joined by hyphens, then 8 hex digits
+of a hash of its ref. For <code>pipelines/orders.fgpipeline</code>, a run with the id <code>job-42</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Store</th>
+<th>The checkpoint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>file</code></td>
+<td><code>&lt;path&gt;/orders-fgpipeline-ea2ef458%2Fjob-42.ckpt.json</code></td>
+</tr>
+<tr>
+<td><code>redis</code></td>
+<td>The key <code>&lt;keyPrefix&gt;:orders-fgpipeline-ea2ef458/job-42</code></td>
+</tr>
+</tbody>
+</table>
+<p>A checkpoint under a stable <code>key</code> is kept under that key: <code>&lt;path&gt;/&lt;key&gt;.ckpt.json</code>, or the Redis key
+<code>&lt;keyPrefix&gt;:&lt;key&gt;</code>.</p>
+<p>Each checkpoint records the ref of the pipeline that saved it:
+<code>"pipeline": "res://pipeline:orders.fgpipeline"</code>. A checkpoint another pipeline saved is refused,
+under a stable <code>checkpoint.key</code> too. The run fails and reads nothing:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>checkpoint "nightly" is pipeline res://pipeline:orders.fgpipeline's, not res://pipeline:refunds.fgpipeline's: … give each pipeline its own checkpoint.key (or store: checkpoint.path, checkpoint.keyPrefix), or its runs ids of their own
+</span></code></pre></div>
+<ul>
+<li><strong>Two pipelines, one key.</strong> Give each pipeline its own <code>checkpoint.key</code>, or its own store
+  (<code>checkpoint.path</code>, <code>checkpoint.keyPrefix</code>), or give their runs ids of their own.</li>
+<li><strong>A pipeline renamed</strong> is another pipeline to the checkpoint it saved under a stable key, and its
+  run is refused. To carry the checkpoint over, remove its <code>pipeline</code> field: the next run takes it,
+  and records the new name.</li>
+<li><strong>Environments.</strong> Pipelines of the same name in two environments keep their checkpoints under
+  the same keys. Where they share a Redis, give each environment its own <code>checkpoint.keyPrefix</code>.</li>
 </ul>
 <h2 id="incremental-load-high-water-mark">Incremental load (high-water mark)<a class="headerlink" href="#incremental-load-high-water-mark" title="Permanent link">¶</a></h2>
-<p>For pipelines that run on a schedule against a growing table or feed, set
-<code>incremental.mode: hwm</code>. For sources that support it, the engine supplies the stored
-mark so the source reads rows past it; it keeps the latest value of <code>column</code> among
-the rows the source reads — before any stage, whatever then becomes of them, unless
-<a href="#observing-after-a-stage"><code>observeAfter</code></a> names a stage whose rows give it — and
-advances the mark to it, never back: a run that read only rows before it (a Kafka topic's
-late messages) keeps it. The mark is advanced only when a run reads to its end, whatever became of its
-rows — written, dropped or kept by a dead-letter queue: <code>completed</code>, <code>partial</code>, or <code>failed</code>
-because every row failed — not when it stopped with an error or was cancelled; never at a
-mid-run checkpoint, since a resumed run re-queries with the stored mark and
-skips the checkpointed rows.</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"initialValue"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1970-01-01T00:00:00Z"</span><span class="p">,</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="nt">"storeType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"postgres"</span><span class="p">,</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="nt">"storeOptions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"meta-db"</span><span class="p">,</span><span class="w"> </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
+<p>For a pipeline that runs on a schedule against a growing table or feed, set
+<code>incremental.mode: hwm</code>. The engine keeps a <strong>mark</strong>: the latest value of <code>column</code> it has seen. A
+source that supports it reads only the rows past the mark.</p>
+<!-- shot: ⚙ Pipeline settings → Reliability · Incremental load, open: Incremental load "High-water mark — incremental load", Watermark column, Value type, Initial value, Watermark store, and the ↺ Run a full load… button -->
+
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"initialValue"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1970-01-01T00:00:00Z"</span><span class="p">,</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">"storeType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"postgres"</span><span class="p">,</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">  </span><span class="nt">"storeOptions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://meta-db.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="p">}</span>
 </span></code></pre></div>
 <table>
 <thead>
 <tr>
 <th>Key</th>
-<th>Notes</th>
+<th>Default</th>
+<th>What it does</th>
+<th>In the Studio</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>mode</code></td>
-<td><code>hwm</code> | <code>none</code></td>
+<td><code>none</code></td>
+<td><code>hwm</code> or <code>none</code></td>
+<td><strong>Incremental load</strong></td>
 </tr>
 <tr>
 <td><code>column</code></td>
-<td>monotonic column tracked as the mark; a row without it, or with a null or a value not of <code>valueType</code>, leaves the mark as it is</td>
+<td>—</td>
+<td>The column kept as the mark: one whose values only grow. A row without it, or with a null or a value not of <code>valueType</code>, leaves the mark as it is</td>
+<td><strong>Watermark column</strong></td>
 </tr>
 <tr>
 <td><code>valueType</code></td>
-<td>how its values compare: <code>datetime</code> (the latest instant) | <code>int</code> | <code>decimal</code> (exactly, as a NUMERIC) | <code>string</code> (text order; the default)</td>
+<td><code>string</code></td>
+<td>How its values compare: <code>datetime</code> (the latest instant), <code>int</code>, <code>decimal</code> (exactly, as a NUMERIC) or <code>string</code> (text order)</td>
+<td><strong>Value type</strong></td>
 </tr>
 <tr>
 <td><code>initialValue</code></td>
-<td>mark used on the very first run</td>
+<td>—</td>
+<td>The mark of the very first run</td>
+<td><strong>Initial value</strong></td>
 </tr>
 <tr>
 <td><code>storeType</code></td>
-<td><code>file</code> | <code>redis</code> | <code>postgres</code></td>
+<td><code>file</code></td>
+<td>Where the mark is kept: <code>file</code>, <code>redis</code> or <code>postgres</code> (<a href="#watermark-backends">Watermark backends</a>)</td>
+<td><strong>Watermark store</strong></td>
 </tr>
 <tr>
 <td><code>storeOptions</code></td>
-<td>the store's settings: a Redis or PostgreSQL store binds a connection (<code>connection</code>), which gives its address, sign-in and TLS (<a href="../connections/#bind-a-pipelines-own-settings">Connections</a>) — see <a href="../pipeline-file/#incremental"><code>storeOptions</code> by backend</a></td>
+<td>—</td>
+<td>The store's settings. A Redis or PostgreSQL store binds a connection (<code>connection</code>), which gives its address, sign-in and TLS. See <a href="../pipeline-file/#incremental"><code>storeOptions</code> by backend</a></td>
+<td><strong>Directory</strong>, the connection, <strong>Key prefix</strong>, <strong>Schema</strong></td>
 </tr>
 <tr>
 <td><code>source</code></td>
-<td>in a <a href="../graph/">graph</a> with several sources: the id of the source node that reads from the mark — see <a href="#which-source-reads-from-the-mark">Which source reads from the mark</a></td>
+<td>—</td>
+<td>In a <a href="../graph/">graph</a> with several sources: the id of the source node that reads from the mark (<a href="#which-source-reads-from-the-mark">Which source reads from the mark</a>)</td>
+<td><strong>Reads from the mark</strong></td>
 </tr>
 <tr>
 <td><code>observeAfter</code></td>
-<td>rarely needed: the id of the stage whose rows give the mark instead of the source's — see <a href="#observing-after-a-stage">Observing after a stage</a></td>
+<td>—</td>
+<td>Rarely needed: the id of the stage whose rows give the mark (<a href="#observing-after-a-stage">Observing after a stage</a>)</td>
+<td><strong>Observe after</strong></td>
 </tr>
 </tbody>
 </table>
-<p>No stage tracks the mark: the engine reads <code>column</code> on the rows of the source that reads
-from the mark (see <a href="#which-source-reads-from-the-mark">below</a>), in every mode — <code>etl</code>, <code>el</code>
-and <code>elt</code>, or from the rows of the stage <a href="#observing-after-a-stage"><code>observeAfter</code></a> names. The JDBC
-source puts the mark into its <code>WHERE</code> (table mode; a raw <code>query</code> must hold the predicate
-itself), a <a href="../sources/rest/#incremental-reads">REST source</a> with <code>hwmQueryParam</code>
-sends it to an API that implements the corresponding filter, and the Kafka source skips the messages at or
-before it on a partition its consumer group has no committed offset for (from one, the
-offsets say what is new: a late message too); an unconfigured REST source or other source reads every row each
-run, which <code>-validate</code> warns about. The mark is <code>{column, value, valueType, savedAt}</code>.</p>
-<p>With a <a href="#checkpointing">checkpoint</a> under a stable <code>key</code>, set <code>deleteOnSuccess: true</code>:
-kept after a completed run, the checkpoint makes the next run skip as many rows as this one
-read — of a query that now returns only the rows past the new mark, so new rows are
-skipped. <code>-validate</code>, the run log and the Studio warn about it for JDBC and opted-in REST; a crashed run still
-resumes from its checkpoint.</p>
+<p><strong>How the mark moves:</strong></p>
+<ul>
+<li>The engine keeps the latest value of <code>column</code> among the rows the source reads, before any stage,
+  whatever then becomes of them. <a href="#observing-after-a-stage"><code>observeAfter</code></a> takes it from a stage's
+  rows instead.</li>
+<li>No stage tracks the mark: the engine reads <code>column</code> in every mode, <code>etl</code>, <code>el</code> and <code>elt</code>.</li>
+<li>The mark moves forward, never back. A run that read only rows before it, such as a Kafka topic's
+  late messages, keeps it.</li>
+<li>The mark moves only when a run reads to its end, whatever became of its rows: written, dropped or
+  dead-lettered. That is a run <code>completed</code>, <code>partial</code>, or <code>failed</code> because every row failed.</li>
+<li>It does not move when a run stopped with an error or was cancelled. It never moves at a mid-run
+  checkpoint: a resumed run queries with the stored mark again, and skips the checkpointed rows.</li>
+<li>The stored mark is <code>{column, value, valueType, savedAt}</code>.</li>
+</ul>
+<p><strong>How each source reads from the mark:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Reads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JDBC</td>
+<td>Puts the mark into its <code>WHERE</code>, in table mode. A raw <code>query</code> must hold the predicate itself</td>
+</tr>
+<tr>
+<td>REST with <code>hwmQueryParam</code></td>
+<td>Sends the mark to an API that filters by it (<a href="../sources/rest/">REST source</a>)</td>
+</tr>
+<tr>
+<td>Kafka</td>
+<td>Skips the messages at or before the mark on a partition its consumer group has no committed offset for. From an offset, the offsets say what is new: a late message too</td>
+</tr>
+<tr>
+<td>Any other source, a REST source without <code>hwmQueryParam</code></td>
+<td>Every row, each run. <code>-validate</code> warns</td>
+</tr>
+</tbody>
+</table>
+<p><strong>With a checkpoint</strong> under a stable <code>key</code>, set <code>deleteOnSuccess: true</code>. A crashed run still
+resumes from its checkpoint. For JDBC, and for REST with <code>hwmQueryParam</code>, <code>-validate</code>, the run log
+and the Studio warn when it is off:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>a checkpoint kept after a completed run, under a fixed key, makes the next incremental run skip as many of its new rows as this run read: set checkpoint.deleteOnSuccess true (a crashed run still resumes from its checkpoint)
+</span></code></pre></div>
 <h3 id="loading-everything-again-a-full-load">Loading everything again: a full load<a class="headerlink" href="#loading-everything-again-a-full-load" title="Permanent link">¶</a></h3>
-<p>A run can set the stored mark aside, once: a <strong>full load</strong> reads as the pipeline's first run
-does — every row, or the rows past <code>initialValue</code> when it sets one — and at its end saves the
-mark it read up to, as any run does, replacing the stored one whether it is past it or not. A
-table loaded again from scratch, or a mark past every row (copied from another environment, or
-left by data since removed), whose incremental runs read nothing, is so read again; the runs
-after it read from the new mark. Ask for one with the <a href="../rest-api/#run-a-pipeline">REST API</a>'s
-<code>"fullLoad": true</code> or <a href="../configuration/#cli-flags"><code>-once -full-load</code></a>: the run's <code>incremental</code>
-says <code>"reload": true</code>, and its log <code>incremental load — full load: the stored mark … is set aside
-for this run</code>. Only the source reading from the mark reads otherwise: a Kafka source still reads
-from its consumer group's committed offsets (the mark filters only a partition the group has
-none of), and a source that reads every row anyway reads as ever. A replay reads no mark: a full
-load changes nothing of it.</p>
-<p>A high-water mark is not CDC: rows deleted from a table, updates that do not
-raise the mark, and late rows or ties at or below the stored mark can be missed.
-Keyset or offset pagination and checkpoint resume also require a sufficiently
-stable result set and ordering. Use a genuine change feed where lossless change
-capture is required.</p>
+<p>A <strong>full load</strong> sets the stored mark aside, for one run. It reads as the pipeline's first run does:
+every row, or the rows past <code>initialValue</code> when it sets one. At its end it saves the mark it read up
+to, as any run does, replacing the stored one whether it is past it or not. The runs after it read
+from the new mark.</p>
+<p>Use it to read every row again, once:</p>
+<ul>
+<li>the target table was loaded again from scratch;</li>
+<li>the stored mark is past every row: copied from another environment, or left by data since
+  removed;</li>
+<li>a mapping was fixed, and every row must go through it again.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Ask for one</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Studio</td>
+<td><strong>↺ Run a full load…</strong> in <strong>⚙ Pipeline settings → Reliability · Incremental load</strong>, or right-click the canvas</td>
+</tr>
+<tr>
+<td>The <a href="../rest-api/">REST API</a></td>
+<td><code>"fullLoad": true</code> in the run request</td>
+</tr>
+<tr>
+<td>The <a href="../reference/cli/">command line</a></td>
+<td><code>-once -full-load</code></td>
+</tr>
+</tbody>
+</table>
+<p>The run's <code>incremental</code> says <code>"reload": true</code>, and its log says:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>incremental load — full load: the stored mark … is set aside for this run, and the mark it reads up to replaces it
+</span></code></pre></div>
+<p>Only the source reading from the mark reads otherwise. A Kafka source still reads from its consumer
+group's committed offsets: the mark filters only a partition the group has none of. A source that
+reads every row anyway reads as ever. A replay reads no mark, so a full load changes nothing of it.</p>
+<h3 id="what-a-mark-misses">What a mark misses<a class="headerlink" href="#what-a-mark-misses" title="Permanent link">¶</a></h3>
+<p>A high-water mark is not change data capture (CDC). It can miss:</p>
+<ul>
+<li>rows deleted from a table;</li>
+<li>updates that do not raise the mark;</li>
+<li>late rows, and ties, at or below the stored mark.</li>
+</ul>
+<p>Keyset or offset pagination and checkpoint resume also need a stable result set and order. Use a
+real change feed where you need every change.</p>
 <table>
 <thead>
 <tr>
@@ -5674,158 +5815,249 @@ capture is required.</p>
 <tbody>
 <tr>
 <td>Database (JDBC)</td>
-<td>Table queries filter by high-water mark; raw queries supply their own predicate.</td>
-<td>Row polling, not deletes or database-log CDC.</td>
+<td>Table queries filter by the mark. Raw queries supply their own predicate</td>
+<td>Row polling: no deletes, no database-log CDC</td>
 </tr>
 <tr>
 <td>Kafka</td>
-<td>Consumer-group offsets, or a checkpoint; Debezium messages can carry change events.</td>
-<td>Message offsets and producer-provided changes, not database-log capture by the engine.</td>
+<td>Consumer-group offsets, or a checkpoint. Debezium messages can carry change events</td>
+<td>Message offsets and the changes the producer sends: no database-log capture by the engine</td>
 </tr>
 <tr>
 <td>REST API</td>
-<td>An opted-in API filter receives the high-water mark.</td>
-<td>Row polling only when the API honors the filter and stable pagination contract.</td>
+<td>An API filter given the mark (<code>hwmQueryParam</code>)</td>
+<td>Row polling, only when the API honours the filter and a stable pagination</td>
 </tr>
 <tr>
-<td>Folder or object store, including SFTP</td>
-<td>Watch tracks completed file versions and resumes a partial file using a checkpoint.</td>
-<td>File-level changes, not row changes; a changed file is reread and removed files do not emit deletes.</td>
+<td>Folder or object store, SFTP too</td>
+<td>Watch mode tracks the file versions done, and resumes a partial file with a checkpoint</td>
+<td>File-level changes, not row changes. A changed file is read again. A removed file emits no delete</td>
 </tr>
 <tr>
-<td>Local single file</td>
-<td>A checkpoint resumes an interrupted read.</td>
-<td>A new run reads the file again; it is not an append tailer.</td>
+<td>One local file</td>
+<td>A checkpoint resumes an interrupted read</td>
+<td>A new run reads the file again: it does not follow a growing file</td>
 </tr>
 <tr>
 <td>Kubernetes pod logs</td>
-<td>A position registry tracks log file offsets and rotations.</td>
-<td>Log records, with at-least-once delivery; unavailable deleted logs cannot be recovered.</td>
+<td>A position registry tracks log file offsets and rotations</td>
+<td>Log records, at least once. Deleted logs no longer there cannot be read</td>
 </tr>
 </tbody>
 </table>
 <h3 id="which-source-reads-from-the-mark">Which source reads from the mark<a class="headerlink" href="#which-source-reads-from-the-mark" title="Permanent link">¶</a></h3>
-<p>A pipeline reads from the mark through one source. A pipeline of one source reads through
-it; in a <a href="../graph/">graph</a> with several — a database table and a file drop, both feeding the
-same stages — it is:</p>
+<p>A pipeline reads from the mark through one source. A pipeline of one source reads through it. In a
+<a href="../graph/">graph</a> with several, such as a database table and a file drop feeding the same stages,
+it is:</p>
 <ol>
 <li>the source node <code>incremental.source</code> names;</li>
 <li>else the graph's node <code>source</code>;</li>
-<li>else the graph's only source (a join's reference side aside);</li>
-<li>else its only source that can read from a mark — a JDBC or Kafka source, or a REST
-    source with <code>hwmQueryParam</code>.</li>
+<li>else the graph's only source, a join's reference side aside;</li>
+<li>else its only source that can read from a mark: a JDBC or Kafka source, or a REST source with
+   <code>hwmQueryParam</code>.</li>
 </ol>
-<p>A pipeline drawn on the Studio's canvas names its sources <code>xsource-1</code>, <code>xsource-2</code>…: with
-one database source among file drops, rule 4 picks it. With several that could and none
-named, no source reads from the mark — no mark is kept, every run reads every row — and
-<code>-validate</code>, the run's log and Problems say so, naming them; Problems offers to pick each.
-The other sources read every row on each run. <code>incremental.source</code> naming no source of the
-graph refuses the pipeline as it loads; naming one that does not run — no link leads from
-it, or its rows go only to the reference side of a join that does not run — refuses a run
-of it, the mark never moving: the pipeline loads, to be previewed and tested as you link
-it, and <code>-validate</code> and Problems say it as an error (not while no source is linked yet:
-nothing runs, which they say).</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span><span class="w"> </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span><span class="w"> </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsource-2"</span><span class="w"> </span><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span><span class="w"> </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span><span class="w"> </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span><span class="w"> </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"xsource-2"</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
-<p>In the Studio: <strong>⚙ Settings › Incremental load › Reads from the mark</strong> lists the sources by
-name (shown when the graph has more than one), and <strong>Watermark column</strong> lists that source's
-columns with their types — picking one sets the value type.</p>
+<p>A pipeline drawn on the canvas names its sources <code>xsource-1</code>, <code>xsource-2</code>… With one database
+source among file drops, rule 4 picks it. The other sources read every row on each run.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Several sources could, none named</td>
+<td>No source reads from the mark: no mark is kept, and every run reads every row. <code>-validate</code>, the run's log and <strong>Problems</strong> say so, naming them. <strong>Problems</strong> offers to pick each</td>
+</tr>
+<tr>
+<td><code>incremental.source</code> names no source of the graph</td>
+<td>The pipeline is refused as it loads</td>
+</tr>
+<tr>
+<td>It names a source that does not run: no link leads from it, or its rows go only to the reference side of a join that does not run</td>
+<td>A run of it is refused, and the mark never moves. The pipeline loads, to be previewed and tested as you link it. <code>-validate</code> and <strong>Problems</strong> say it as an error, except while no source is linked yet: nothing runs, which they say</td>
+</tr>
+</tbody>
+</table>
+<p>In the Studio, <strong>⚙ Pipeline settings → Reliability · Incremental load</strong>:</p>
+<ul>
+<li><strong>Reads from the mark</strong> lists the sources by name. It shows when the graph has more than one.</li>
+<li><strong>Watermark column</strong> lists that source's columns with their types. Picking one sets the value
+  type.</li>
+</ul>
 <h3 id="observing-after-a-stage">Observing after a stage<a class="headerlink" href="#observing-after-a-stage" title="Permanent link">¶</a></h3>
-<p>A pipeline rarely needs <code>observeAfter</code>. Set to a stage's id (in a graph, a node's), the
-mark is the latest value of <code>column</code> among the rows that stage passes on — not those it
-removes, fails or routes aside — instead of among the rows the source reads. A row the
-stages before it removed then does not move the mark, so a later run reads it again. In a
-graph, the rows a node passes on are its whole output, before its links route it: a row
-whose link condition cannot be worked out fails at the node (dead-lettered with its id,
-or lost without a DLQ), but the node passed it on, so it moves the mark and a later run
-does not read it, nor dead-letter it, again. The
-value <code>schemaDrift</code> names the schema check the pipeline's <a href="../pipeline-file/#schemadrift-optional"><code>schemaDrift</code></a>
-adds right after the source: a batch it drops (policy <code>drop</code>), or the column it leaves
-out (policy <code>project</code>, a column the first batch did not have), does not move the mark,
-and the next run reads those rows again. A run that adds no such check — mode <code>el</code> or
-<code>elt</code>, or no <code>schemaDrift</code> policy (<code>-validate</code> warns) — takes the mark from the rows the
-source reads.</p>
-<p><code>-validate</code> refuses an <code>observeAfter</code> that names no stage — as the pipeline is refused when
-it loads — or a node no row passes through — in a graph that runs down its edges, one no
-link from a source reaches: the mark would never be saved, and every run would read every
-row again —, an error that refuses a run of it; the pipeline still loads, so one being built
-(a link into that node taken out to put a stage before it) is previewed, sampled, tested and
-traced. It also says when the stage it names passes on no <code>column</code> — the mark
-would never move. A <code>column</code>, <code>valueType</code> or <code>observeAfter</code> given as a placeholder
-(<code>${VAR}</code>, <code>$property[…]</code>) is checked once it resolves, and a run whose placeholder did
-not resolve fails, naming it.</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"observeAfter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"paid"</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">}</span>
+<p>A pipeline rarely needs <code>observeAfter</code>. Set it to a stage's id (in a graph, a node's id). The mark
+is then the latest value of <code>column</code> among the rows that stage passes on, instead of among the rows
+the source reads.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">"incremental"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nt">"mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hwm"</span><span class="p">,</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span><span class="nt">"column"</span><span class="p">:</span><span class="w"> </span><span class="s2">"updated_at"</span><span class="p">,</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">  </span><span class="nt">"valueType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"datetime"</span><span class="p">,</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">  </span><span class="nt">"observeAfter"</span><span class="p">:</span><span class="w"> </span><span class="s2">"paid"</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="p">}</span>
 </span></code></pre></div>
+<ul>
+<li>The rows a stage passes on are not those it removes, fails or routes aside. A row the stages
+  before it removed does not move the mark, so a later run reads it again.</li>
+<li>In a graph, the rows a node passes on are its whole output, before its links route it. A row whose
+  link condition cannot be worked out fails at the node: dead-lettered with its id, or lost without
+  a DLQ. The node passed it on, so it moves the mark: a later run neither reads it nor dead-letters
+  it again.</li>
+<li>The value <code>schemaDrift</code> names the schema check the pipeline's
+  <a href="../pipeline-file/#schemadrift-optional"><code>schemaDrift</code></a> adds right after the source. A batch it
+  drops (policy <code>drop</code>), or a column it leaves out (policy <code>project</code>: a column the first batch did
+  not have), does not move the mark. The next run reads those rows again.</li>
+<li>A run that adds no such check takes the mark from the rows the source reads. That is mode <code>el</code> or
+  <code>elt</code>, or no <code>schemaDrift</code> policy, which <code>-validate</code> warns about.</li>
+</ul>
+<p>What <code>-validate</code> checks:</p>
+<table>
+<thead>
+<tr>
+<th><code>observeAfter</code> names</th>
+<th><code>-validate</code> says</th>
+<th>And</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No stage</td>
+<td>An error</td>
+<td>The pipeline is refused as it loads</td>
+</tr>
+<tr>
+<td>A node no row passes through: in a graph, one no link from a source reaches</td>
+<td>An error: the mark would never be saved, and every run would read every row again</td>
+<td>A run of it is refused. The pipeline still loads, so one being built (a link taken out to put a stage before the node) is previewed, sampled, tested and traced</td>
+</tr>
+<tr>
+<td>A stage that passes on no <code>column</code></td>
+<td>An error: the mark would never move, and every run would read the same rows again</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>A <code>column</code>, <code>valueType</code> or <code>observeAfter</code> given as a placeholder (<code>${VAR}</code>, <code>$property[…]</code>) is
+checked once it resolves. A run whose placeholder did not resolve fails, naming it.</p>
 <h3 id="watermark-backends">Watermark backends<a class="headerlink" href="#watermark-backends" title="Permanent link">¶</a></h3>
 <table>
 <thead>
 <tr>
 <th>Backend</th>
-<th>Config</th>
+<th>Settings</th>
 <th>Scope</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>file</code></td>
-<td><code>path</code></td>
-<td>single instance; atomic writes, one file per pipeline</td>
+<td><code>path</code>: the folder (Studio: <strong>Directory</strong>). Default: the system's temp folder</td>
+<td>One instance. Atomic writes, one file per pipeline</td>
 </tr>
 <tr>
 <td><code>redis</code></td>
-<td><code>connection</code> (a Redis connection), <code>keyPrefix</code> (<code>flogo:pipeline:hwm</code>)</td>
-<td>multi-instance; no TTL</td>
+<td><code>connection</code>: a Redis connection. <code>keyPrefix</code> (<code>flogo:pipeline:hwm</code>)</td>
+<td>Several instances. No TTL</td>
 </tr>
 <tr>
 <td><code>postgres</code></td>
-<td><code>connection</code> (a PostgreSQL connection), <code>schema</code> (where its table is kept, created when missing; default the database's own)</td>
-<td>multi-instance, auditable; auto-creates <code>flogo_pipeline_watermarks</code>, upserts via <code>ON CONFLICT</code></td>
+<td><code>connection</code>: a PostgreSQL connection. <code>schema</code>: where its table is kept, created when missing. Default: the database's own</td>
+<td>Several instances, auditable. Creates <code>flogo_pipeline_watermarks</code> when missing, and upserts with <code>ON CONFLICT</code></td>
 </tr>
 </tbody>
 </table>
-<p>See <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/advanced/10-incremental-hwm-postgres-store"><code>examples/advanced/10-incremental-hwm-postgres-store</code></a>.</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">"storeType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"redis"</span><span class="p">,</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nt">"storeOptions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://redis.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"keyPrefix"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders:hwm"</span><span class="w"> </span><span class="p">}</span>
+</span></code></pre></div>
+<p>A <code>file</code> store with no <code>path</code> keeps the mark in the system's temp folder. A reboot or a new
+container empties it, and the next run reads every row again. Every pipeline of the same id on the
+machine shares it: the same pipeline file in another app reads the mark this one saved. Keep it in a
+folder of the app's own, or in PostgreSQL or Redis. The Studio warns about it.</p>
 <h2 id="corrupt-input-files">Corrupt input files<a class="headerlink" href="#corrupt-input-files" title="Permanent link">¶</a></h2>
-<p>One bad file must not stop a feed for good, nor pass for success. A file source listing a
-store's prefix — once, or watching it — fails the run on a file that is not
-of its format (a Parquet file cut short, a corrupt gzip stream, malformed XML), and every
-restart fails again on the same file, as long as it is there. With
-<a href="../sources/file/stores/#corrupt-files"><code>onFileError: skip</code></a> the file is refused instead and the
-read goes on: logged as an error with why, counted (the run's <code>filesRefused</code>, which ends it
-<code>partial</code>), and — watched — recorded in the checkpoint, so it is not read again until it
-changes. With <code>quarantine</code> it is also moved to a quarantine, a <code>&lt;key&gt;.error.json</code> beside it
-saying why, once the rows it gave are durable — after the checkpoint covering them, or a read
-once at the end of a run that ended well; a crash in between leaves the restart to move it.
-Only the file's own errors count: an error fetching it (a network failure, the
-store's 5xx, a timeout, the run ending) stops the run as before, and a restart reads it again;
-so does a setting the files cannot satisfy (a filter or a column they do not have, a filter of
-another type than its column), which every file would meet — refusing them all would empty the
-feed into the quarantine.
-The rows it gave before its error stay delivered; a change detection writes no deletes after
-it. Keep <code>fail</code> for files applied in order (CDC exports, incremental dumps): reading on past one
-leaves the target wrong.</p>
+<p>One bad file must not stop a feed for good, nor pass for success. A file source listing a store's
+prefix, once or watching it, fails the run on a file that is not of its format. That is a Parquet
+file cut short, a corrupt gzip stream, malformed XML. Every restart fails again on the same file, as
+long as it is there.</p>
+<table>
+<thead>
+<tr>
+<th><a href="../sources/file/stores/"><code>onFileError</code></a></th>
+<th>The file</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fail</code> (default)</td>
+<td>Fails the run</td>
+</tr>
+<tr>
+<td><code>skip</code></td>
+<td>Is refused, and the read goes on. It is logged as an error with why, and counted: the run's <code>filesRefused</code>, which ends it <code>partial</code>. When watched, it is recorded in the checkpoint, and not read again until it changes</td>
+</tr>
+<tr>
+<td><code>quarantine</code></td>
+<td>As <code>skip</code>, and moved to a quarantine with a <code>&lt;key&gt;.error.json</code> beside it saying why. It moves once the rows it gave are durable: after the checkpoint covering them, or, read once, at the end of a run that ended well. A crash in between leaves the restart to move it</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Only the file's own errors count. An error fetching it (a network failure, the store's 5xx, a
+  timeout, the run ending) stops the run, and a restart reads it again.</li>
+<li>So does a setting the files cannot satisfy: a filter or a column they do not have, a filter of
+  another type than its column. Every file would meet it, and refusing them all would empty the feed
+  into the quarantine.</li>
+<li>The rows a refused file gave before its error stay delivered. A change detection writes no
+  deletes after it.</li>
+<li>Keep <code>fail</code> for files applied in order, such as CDC exports or incremental dumps: reading on past
+  one leaves the target wrong.</li>
+</ul>
 <h2 id="one-run-at-a-time">One run at a time<a class="headerlink" href="#one-run-at-a-time" title="Permanent link">¶</a></h2>
-<p>The state a run keeps — its high-water mark, and its checkpoint when kept under a stable
-<code>key</code> — is one run's at a time, whichever process starts them: the Studio's engine, an
-MCP server (the Design Assistant), a scheduler, another machine sharing the store. A
-second run of the pipeline while the first holds it stops before it reads anything,
-naming the holder: <code>another run of res://pipeline:orders holds its high-water mark in
-the postgres store (postgres session 4242 from 10.0.0.5 since 2026-11-13T09:00:00Z): two
-runs at once would read the same rows and overwrite each other's mark — wait for it to
-finish or stop it, or run this one isolated</code>. The lock is the store's own, and a crashed
-holder does not keep it: a file lock next to the mark or checkpoint (<code>file</code>; the
-operating system drops it with the process), a session-level advisory lock (<code>postgres</code>;
-dropped with the session), a lease renewed every 20 s (<code>redis</code>; it expires a minute after
-its holder stops renewing it). Isolated runs (golden tests, an <code>isolated</code> MCP run) keep
-no state and are not stopped; scaled runs (<code>sharded</code>, <code>distributed</code>) share their state by
-partition through their coordinator. The error is transient to <code>restart.retryOn</code>, so a
-restarting pipeline takes over once the other run ends. Through the REST API, a run request's
-<code>overlap</code> waits its turn instead (<code>queue</code>) or is refused at once (<code>skip</code>): see
-<a href="../rest-api/#runs-at-once-overlap">Runs at once</a>.</p>
+<p>The state a run keeps is one run's at a time: its high-water mark, and its checkpoint when kept
+under a stable <code>key</code>. That holds whichever process starts the runs: the Studio's engine, the Design
+Assistant, the app where it runs, another machine sharing the store.</p>
+<p>A second run of the pipeline, while the first holds the state, stops before it reads anything. It
+names the holder:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>another run of res://pipeline:orders.fgpipeline holds its high-water mark in the postgres store (postgres session 4242 from 10.0.0.5 since 2026-11-13T09:00:00Z): two runs at once would read the same rows and overwrite each other's mark — wait for it to finish or stop it, or run this one isolated
+</span></code></pre></div>
+<p>The lock is the store's own, and a crashed holder does not keep it:</p>
+<table>
+<thead>
+<tr>
+<th>Store</th>
+<th>Lock</th>
+<th>When its holder stops</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>file</code></td>
+<td>A file lock next to the mark or checkpoint</td>
+<td>The operating system drops it with the process</td>
+</tr>
+<tr>
+<td><code>postgres</code></td>
+<td>A session-level advisory lock</td>
+<td>Dropped with the session</td>
+</tr>
+<tr>
+<td><code>redis</code></td>
+<td>A lease renewed every 20 s</td>
+<td>It expires a minute after its holder stops renewing it</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Isolated runs keep no state and are not stopped: golden tests, an <code>isolated</code> run of the Design
+  Assistant's tools.</li>
+<li>Scaled runs (<code>sharded</code>, <code>distributed</code>) share their state by partition, through their coordinator.</li>
+<li>The error is transient to <code>restart.retryOn</code>: a restarting pipeline takes over once the other run
+  ends.</li>
+<li>Through the <a href="../rest-api/">REST API</a>, a run request's <code>overlap</code> waits its turn (<code>queue</code>) or is
+  refused at once (<code>skip</code>).</li>
+</ul>
 <h2 id="choosing-backends">Choosing backends<a class="headerlink" href="#choosing-backends" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5837,17 +6069,17 @@ restarting pipeline takes over once the other run ends. Through the REST API, a 
 </thead>
 <tbody>
 <tr>
-<td>one instance, local disk</td>
+<td>One instance, local disk</td>
 <td><code>file</code></td>
 <td><code>file</code></td>
 </tr>
 <tr>
-<td>several replicas</td>
+<td>Several replicas</td>
 <td><code>redis</code></td>
 <td><code>redis</code> or <code>postgres</code></td>
 </tr>
 <tr>
-<td>an audit requirement</td>
+<td>An audit requirement</td>
 <td><code>redis</code></td>
 <td><code>postgres</code> (records <code>saved_at</code>)</td>
 </tr>
@@ -5855,9 +6087,11 @@ restarting pipeline takes over once the other run ends. Through the REST API, a 
 </table>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../scaling/">Scaling</a> — multi-instance execution (use a shared backend)</li>
-<li><a href="../configuration/">Configuration</a> — performance / memory knobs</li>
-<li><a href="../FEATURES/#checkpoint-backends">Feature reference</a></li>
+<li><a href="../guides/incremental-and-resume/">Incremental loads &amp; recovery</a>: the steps in the Studio</li>
+<li><a href="../delivery-guarantees/">Delivery guarantees</a>: each sink and source on resume</li>
+<li><a href="../scaling/">Scaling &amp; coordination</a>: several instances, with a shared store</li>
+<li><a href="../performance/">Performance tuning</a>: the checkpoint interval, memory</li>
+<li><a href="../FEATURES/">Feature matrix</a></li>
 </ul>
 
 
@@ -5865,6 +6099,9 @@ restarting pipeline takes over once the other run ends. Through the REST API, a 
 
 
 
+
+  
+  
 
 
 
@@ -5954,7 +6191,7 @@ restarting pipeline takes over once the other run ends. Through the REST API, a 
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5973,7 +6210,7 @@ restarting pipeline takes over once the other run ends. Through the REST API, a 
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The words the Studio and this manual use — pipelines, stages, graphs, connections, properties, secrets, triggers, the dead-letter queue, checkpoints, watermarks and more.">
+        <meta name="description" content="The words the Studio and this manual use — Flogo apps, pipelines, stages, links, triggers, connections, app properties, secrets, run parameters, the dead-letter queue, checkpoints and watermarks.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -15,7 +15,7 @@
         <link rel="prev" href="../first-pipeline/">
       
       
-        <link rel="next" href="../command-line/">
+        <link rel="next" href="../examples/">
       
       
         
@@ -267,11 +267,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -306,20 +306,7 @@
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +318,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +341,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -537,7 +487,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -565,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -676,10 +626,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#pipelines-and-their-file" class="md-nav__link">
+  <a href="#the-app-and-its-pipelines" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pipelines and their file
+        The app and its pipelines
       
     </span>
   </a>
@@ -720,10 +670,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#deploying" class="md-nav__link">
+  <a href="#building-and-running-the-app" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Deploying
+        Building and running the app
       
     </span>
   </a>
@@ -734,34 +684,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -850,442 +772,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1303,8 +793,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1362,12 +852,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1385,8 +1045,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1564,12 +1224,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1587,8 +1245,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1682,68 +1340,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1772,34 +1368,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1828,19 +1396,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1851,16 +1417,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1876,7 +1470,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -2065,19 +1687,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Studio
   
 
     
@@ -2088,12 +1708,487 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2141,35 +2236,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2203,12 +2270,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2226,8 +2291,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2313,12 +2378,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2336,8 +2399,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2719,12 +2782,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2742,8 +2803,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3229,12 +3290,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3252,8 +3311,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3339,12 +3398,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3362,8 +3419,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3647,7 +3704,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3781,71 +3838,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3864,19 +3866,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3887,12 +3887,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4178,6 +4178,302 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4205,19 +4501,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4228,12 +4522,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4253,7 +4547,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4393,7 +4687,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4421,7 +4715,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4478,465 +4772,6 @@
     
   
     Get help
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
   
 
     
@@ -5023,10 +4858,9 @@
 
 
 <h1 id="key-concepts">Key concepts<a class="headerlink" href="#key-concepts" title="Permanent link">¶</a></h1>
-<p>Read this page once; every guide uses these words. Each concept links to the page that describes
-it in full.</p>
+<p>Read this page once: every guide uses these words. Each concept links to the page that covers it in full.</p>
 <pre class="mermaid"><code>graph LR
-    T["Trigger&lt;br/&gt;schedule · timer · REST · Kafka"] --&gt; S["Source"]
+    T["Trigger&lt;br/&gt;REST · Timer · Kafka · file"] --&gt; S["Source"]
     S --&gt; F["Stage&lt;br/&gt;filter"] --&gt; M["Stage&lt;br/&gt;map"] --&gt; K["Sink"]
     M -- "condition" --&gt; K2["Another sink"]
     F -. "error" .-&gt; D["Dead-letter queue"]
@@ -5035,21 +4869,21 @@ it in full.</p>
     P[["App properties&lt;br/&gt;&amp; secrets"]] -.- S
     ST[("Checkpoint&lt;br/&gt;&amp; watermark")] -.- S</code></pre>
 <hr>
-<h2 id="pipelines-and-their-file">Pipelines and their file<a class="headerlink" href="#pipelines-and-their-file" title="Permanent link">¶</a></h2>
+<h2 id="the-app-and-its-pipelines">The app and its pipelines<a class="headerlink" href="#the-app-and-its-pipelines" title="Permanent link">¶</a></h2>
 <dl>
-<dt><strong>Pipeline</strong></dt>
-<dd>A dataflow that reads rows from a <strong>source</strong>, passes them through <strong>stages</strong> and writes them to one
-or more <strong>sinks</strong>. It runs as a whole: a <strong>run</strong> reads the source to its end (or until stopped, for
-a stream) and reports what happened.</dd>
-<dt><strong>Pipeline file</strong> (<code>&lt;name&gt;.datapipeline</code>)</dt>
-<dd>The JSON file that holds a pipeline — a Flogo app, so Flogo's triggers start it. The Studio reads
-and writes it for you; you keep it in Git. One file can hold several pipelines.
+<dt><strong>Flogo app</strong></dt>
+<dd>A folder that Flogo builds into one executable: its flows, its pipelines, its triggers, its connections
+and its properties (<code>app.fgmd</code>, <code>app.fgprops</code>, <code>flows/</code>, <code>pipelines/</code>, <code>triggers/</code>, <code>connections/</code>…).
+You keep it in Git.</dd>
+<dt><strong>Pipeline</strong> (<code>pipelines/&lt;name&gt;.fgpipeline</code>)</dt>
+<dd>A dataflow that reads rows from a <strong>source</strong>, passes them through <strong>stages</strong> and writes them to one or
+more <strong>sinks</strong>. A <strong>run</strong> reads the source to its end (or until stopped, for a stream) and reports what
+happened. You design it on the Studio's canvas; the file holds the pipeline as JSON.
 → <a href="../../pipeline-file/">The pipeline file</a></dd>
 <dt><strong>Graph, nodes and links</strong></dt>
 <dd>
-<p>A pipeline is a <strong>graph</strong>: its <strong>nodes</strong> are the source (<code>source</code>), the stages (<code>t0</code>, <code>t1</code>, …) and
-the sink (<code>sink</code>), plus any other node of its own — a second source, another sink. Its <strong>links</strong>
-(edges) carry rows from node to node:</p>
+<p>A pipeline is a <strong>graph</strong>. Its <strong>nodes</strong> are its sources, stages and sinks. Its <strong>links</strong> carry rows from
+node to node:</p>
 <table>
 <thead>
 <tr>
@@ -5060,7 +4894,7 @@ the sink (<code>sink</code>), plus any other node of its own — a second source
 <tbody>
 <tr>
 <td><strong>Success</strong></td>
-<td>Every row the node processed — two success links from one node copy every row to both (a fan-out)</td>
+<td>Every row the node processed. Two success links from one node copy every row to both</td>
 </tr>
 <tr>
 <td><strong>Condition</strong></td>
@@ -5076,145 +4910,125 @@ the sink (<code>sink</code>), plus any other node of its own — a second source
 </tr>
 </tbody>
 </table>
-<p>→ <a href="../../graph/">Graph (DAG) execution</a></p>
+<p>→ <a href="../../graph/">Graph execution</a></p>
 </dd>
 <dt><strong>Stage</strong> (transform)</dt>
-<dd>A step between the source and the sink: filter, map, validate, parse, explode, join, union,
-aggregate, detect changes, dedupe, mask, sort or broadcast. → <a href="../../transforms/">Transforms</a></dd>
+<dd>A step between a source and a sink: filter, map, validate, parse, explode, join, union, aggregate,
+detect changes, dedupe, mask, sort or broadcast. → <a href="../../transforms/">Transforms</a></dd>
+<dt><strong>Subpipeline</strong></dt>
+<dd>A named piece of a pipeline — a few stages with inputs and outputs — that pipelines run as one stage.
+It can be shared with other apps in a Flogo library (<code>.fglib</code>). → <a href="../../subpipelines/">Subpipelines</a></dd>
 <dt><strong>Execution mode</strong></dt>
-<dd><strong>ETL</strong> (the default) runs the stages in flight. <strong>EL</strong> loads rows as they are read and ignores the
-stages; <strong>ELT</strong> does the same and leaves the transformation to the target database.
-→ <a href="../../configuration/#execution-mode-etl--elt--el">Execution mode</a></dd>
+<dd><strong>ETL</strong> (the default) runs the stages as rows flow. <strong>EL</strong> loads rows as they are read, without stages;
+<strong>ELT</strong> does the same and leaves the transformation to the target database.</dd>
 </dl>
 <hr>
 <h2 id="data">Data<a class="headerlink" href="#data" title="Permanent link">¶</a></h2>
 <dl>
 <dt><strong>Rows and columns</strong></dt>
 <dd>A source emits rows of named columns. A file source <strong>declares</strong> its columns and their types
-(<code>string</code>, <code>int</code>, <code>float</code>, <code>decimal</code> with a scale, <code>bool</code>, <code>date</code> with a format, …); a database,
-Parquet or Avro source reads them from the data. The inspector's <strong>Schema</strong> tab shows the columns
-leaving every stage. → <a href="../../sources/#declared-column-types">Declared column types</a></dd>
+(<code>string</code>, <code>int</code>, <code>float</code>, <code>decimal</code>, <code>bool</code>, <code>date</code>…); a database, Parquet or Avro source reads them from
+the data. A stage's <strong>Schema</strong> tab shows the columns it gives. → <a href="../../sources/#declared-column-types">Declared column types</a></dd>
 <dt><strong>Expressions and conditions</strong></dt>
-<dd>A map's fields are expressions (<code>=upper($customer)</code>); a filter's, a link's or a rule's condition is
-a SQL-like predicate (<code>amount &gt; 100 AND status != 'CANCELLED'</code>, with <code>IS NULL</code>, <code>IN</code>, <code>LIKE</code>).
-→ <a href="../../transforms/expression-language/">Expression language</a> · <a href="../../transforms/conditions/">Conditions</a></dd>
+<dd>A Map stage's fields are <strong>Flogo mapper</strong> expressions (<code>string.toUpper($pipeline.customer)</code>). A filter's,
+a link's or a rule's <strong>condition</strong> is a SQL-like predicate (<code>amount &gt; 100 AND status != 'CANCELLED'</code>).
+→ <a href="../../guides/mapper/">Map data in Flogo's mapper</a> · <a href="../../transforms/conditions/">Conditions</a></dd>
 <dt><strong>Data quality</strong></dt>
-<dd>A <strong>validate</strong> stage checks each row against <strong>rules</strong>, the whole run against <strong>expectations</strong>
-(with a quality score and a gate), and each batch's columns against the <strong>schema</strong> (drift). A
-<strong>data contract</strong> bundles a schema, quality rules and an SLA. → <a href="../../data-quality/">Data quality</a> ·
+<dd>A <strong>validate</strong> stage checks each row against <strong>rules</strong>, the whole run against <strong>expectations</strong> (with a
+quality score and a gate), and the columns against the expected <strong>schema</strong> (drift). A <strong>data contract</strong>
+bundles a schema, quality rules and an SLA. → <a href="../../data-quality/">Data quality</a> ·
 <a href="../../data-contracts/">Data contracts</a></dd>
 <dt><strong>Dead-letter queue (DLQ)</strong></dt>
-<dd>Where failed rows are kept — a file, a table, an object-store prefix or a topic — each with the
-stage, the reason and the row as it was, so you can fix it and <strong>replay</strong> it. Without one, failed
-rows are counted and lost. → <a href="../../sinks/dlq/">Dead-letter queue</a></dd>
+<dd>Where failed rows are kept — a file, a table, an object-store folder or a topic — each with the stage,
+the reason and the row as it was, so you can fix and <strong>replay</strong> it. Without one, failed rows are
+counted, then lost. → <a href="../../studio/failed-rows/">Handle failed rows</a></dd>
 </dl>
 <hr>
 <h2 id="connections-properties-and-secrets">Connections, properties and secrets<a class="headerlink" href="#connections-properties-and-secrets" title="Permanent link">¶</a></h2>
 <dl>
-<dt><strong>Connection</strong> (<code>connections/&lt;id&gt;.fgconn</code>)</dt>
-<dd>A reusable definition of how to reach a database, a broker, an object store, an SFTP server or an
-API, bound <strong>by name</strong> on any stage (<code>"connection": "orders-db"</code>). The file holds no secret: the
-Studio keeps passwords and keys in VS Code's <strong>Secret Storage</strong>, and a deployed pipeline reads them
-from environment variables named after the connection and the field (<code>ORDERS_DB_PASSWORD</code>).
-→ <a href="../../connections/">Connections</a></dd>
-<dt><strong>Connection property</strong></dt>
-<dd>Each non-secret field of a connection (<code>orders-db.host</code>) can be overridden where the engine runs
-by a variable named the same way (<code>ORDERS_DB_HOST</code>) — so one file works on a laptop, in a container
-and in a pod. → <a href="../../connections/#connection-properties">Connection properties</a></dd>
-<dt><strong>App property</strong> (<code>$property[NAME]</code>)</dt>
-<dd>A named value a setting is bound to — a path, a prefix, a table, a size — that changes per
-environment. <strong>⚡</strong> on a field binds it; the <strong>⚡ Properties</strong> page lists them.
-→ <a href="../../configuration/#app-properties">App properties</a></dd>
-<dt><strong>Environment</strong> (<code>&lt;pipeline&gt;.&lt;env&gt;.props.json</code>)</dt>
-<dd>A set of property values for one place the pipeline runs — <code>dev</code>, <code>test</code>, <code>prod</code>. The Package page
-builds and runs a pipeline with the environment you choose.</dd>
-<dt><strong>Run secret</strong> (<code>${NAME}</code>)</dt>
-<dd>An environment variable a setting reads at run time — a token written as <code>${PARTNER_TOKEN}</code>, a
-mask's hash key (<code>hashKeyEnv</code>). The Studio asks for a missing one before a run and keeps it in
-Secret Storage; a deployment sets it in the environment. → <a href="../../security/">Security</a></dd>
-<dt><strong>Run parameter</strong> (<code>params</code>)</dt>
-<dd>A value given to one run — by the REST call or the trigger that starts it — that a source's path
-template (<code>${date}</code>), a database source's filter or query (<code>LOAD_ID = :load_id</code>) and a file sink's
-key (<code>${params.load_id}</code>) can use. → <a href="../../rest-api/#run-a-pipeline">Run a pipeline</a> ·
-<a href="../../sources/jdbc/#run-parameters">Run parameters</a></dd>
+<dt><strong>Connection</strong> (<code>connections/&lt;name&gt;.fgconn</code>)</dt>
+<dd>How to reach a database, a broker, an object store, an SFTP server or an API. You make it in <strong>Flogo's
+connection editor</strong>, with the <em>Data Pipeline</em> connectors, and test it there. A stage binds it as
+<code>conn://&lt;name&gt;.fgconn</code>. → <a href="../../guides/connections-and-secrets/">Connections, properties &amp; secrets</a></dd>
+<dt><strong>Secret</strong></dt>
+<dd>A password, a key or a token. It is never in a file in clear: it is <strong>encrypted in the connection</strong>
+(<code>SECRET:…</code>), or it is an <strong>app property of type password</strong> that each environment gives.</dd>
+<dt><strong>App property and profile</strong> (<code>$property[NAME]</code>)</dt>
+<dd>A named value of the app, in <code>app.fgprops</code> — a host, a path, a table, a batch size — with a value per
+<strong>profile</strong> (<code>dev</code>, <code>prod</code>). <strong>⚡ bind</strong> on a stage's setting reads it. Where the app runs, a variable
+of the same name can override it. → <a href="../../configuration/#app-properties">App properties</a></dd>
+<dt><strong>Run parameter</strong></dt>
+<dd>A value given to one run — a business date, a load id — declared in <strong>Pipeline Inputs &amp; Outputs</strong> and
+mapped by the trigger's handler from the request. A database query (<code>:load_id</code>), a file path or an
+object key (<code>${params.load_id}</code>) can use it. → <a href="../../guides/triggers/">Start a pipeline from a trigger</a></dd>
 </dl>
 <hr>
 <h2 id="running">Running<a class="headerlink" href="#running" title="Permanent link">¶</a></h2>
 <dl>
-<dt><strong>Engine</strong></dt>
-<dd><code>flogo-datapipeline</code>, the program that runs pipeline files: the Studio starts one on
-<code>127.0.0.1</code>; from a terminal or CI it runs with flags such as <code>-once</code>, <code>-validate</code> or <code>-test</code>.
-→ <a href="../command-line/">Command line</a></dd>
-<dt><strong>Trigger</strong></dt>
-<dd>What starts a run of a deployed pipeline: a <strong>schedule</strong> (cron, in a time zone), a <strong>timer</strong>, a
-<strong>REST</strong> call, a <strong>Kafka</strong> message, or the app's <strong>startup</strong> (for a long-running stream). In the
-Studio, <strong>▷ Run</strong> starts a run on demand. → <a href="../../guides/schedule/">Schedule &amp; trigger runs</a></dd>
+<dt><strong>Trigger and handler</strong></dt>
+<dd>A trigger of the app — <strong>REST</strong> (<em>Receive HTTP Message</em>), <strong>Timer</strong> (an interval or a cron schedule),
+<strong>Kafka Consumer</strong>, <strong>File Poller</strong> — starts a pipeline through a <strong>handler</strong>. You set the handler up in
+<strong>Flogo's trigger panel</strong>. → <a href="../../guides/triggers/">Start a pipeline from a trigger</a> ·
+<a href="../../guides/schedule/">Schedule runs</a></dd>
 <dt><strong>Preview, Debug, Test and Run</strong></dt>
-<dd><strong>Preview</strong> and <strong>Debug</strong> read the source but write nothing; a stage's <strong>Test</strong> runs one stage on
-a sample; <strong>Run</strong> runs the pipeline for real and writes to its sinks.</dd>
+<dd>On the canvas, <strong>Preview</strong> and <strong>Debug</strong> read the source but write nothing. A stage's <strong>Test</strong> runs one
+stage on sample rows. <strong>▷ Run</strong> runs the pipeline for real and writes to its sinks.</dd>
 <dt><strong>Run result</strong></dt>
 <dd>
-<p>Every run ends with a status and its counts. <strong>read = written + dropped + failed</strong> (+ <em>copied</em> when a
-stage copies rows):</p>
+<p>Every run ends with a status and its counts: <strong>read = written + dropped + failed</strong>.</p>
 <table>
 <thead>
 <tr>
 <th>Status</th>
 <th>Means</th>
-<th style="text-align: center;"><code>-once</code> exit code</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>completed</code></td>
 <td>Every row was written, or dropped on purpose</td>
-<td style="text-align: center;"><code>0</code></td>
 </tr>
 <tr>
 <td><code>partial</code></td>
-<td>Some rows failed or were dead-lettered, the others were written</td>
-<td style="text-align: center;"><code>2</code></td>
+<td>Some rows failed or went to the dead-letter queue; the others were written</td>
 </tr>
 <tr>
 <td><code>failed</code></td>
 <td>An error stopped the run, or rows failed and none was written</td>
-<td style="text-align: center;"><code>1</code></td>
 </tr>
 <tr>
 <td><code>cancelled</code> / <code>skipped</code></td>
-<td>Stopped, or a distributed run found the work already taken</td>
-<td style="text-align: center;"><code>1</code></td>
+<td>Stopped, or the work was already taken by another instance</td>
 </tr>
 </tbody>
 </table>
-<p>→ <a href="../../pipeline-file/#run-output">Run output</a></p>
 </dd>
 <dt><strong>Checkpoint</strong></dt>
-<dd>The source's position, saved as the run goes, so an interrupted run <strong>resumes</strong> where it stopped
-instead of starting again. → <a href="../../reliability/#checkpointing">Checkpointing</a></dd>
+<dd>The source's position, saved as the run goes, so an interrupted run <strong>resumes</strong> where it stopped.
+→ <a href="../../reliability/#checkpointing">Checkpointing</a></dd>
 <dt><strong>Watermark</strong> (high-water mark)</dt>
-<dd>The highest value of a column (<code>updated_at</code>, an id) a run has loaded, kept between runs so the next
-run reads only <strong>new rows</strong> — an incremental load. → <a href="../../reliability/#incremental-load-high-water-mark">Incremental load</a></dd>
+<dd>The highest value of a column (<code>updated_at</code>, an id) that a run has loaded. The next run reads only rows
+above it: an <strong>incremental load</strong>. → <a href="../../guides/incremental-and-resume/">Incremental loads &amp; recovery</a></dd>
 <dt><strong>Delivery guarantee</strong></dt>
-<dd>What a sink does with rows it already wrote when a run resumes — exactly once, effectively once or
-at least once. → <a href="../../delivery-guarantees/">Delivery guarantees</a></dd>
+<dd>What a sink does with rows it already wrote when a run resumes: exactly once, effectively once or at
+least once. → <a href="../../delivery-guarantees/">Delivery guarantees</a></dd>
 </dl>
 <hr>
-<h2 id="deploying">Deploying<a class="headerlink" href="#deploying" title="Permanent link">¶</a></h2>
+<h2 id="building-and-running-the-app">Building and running the app<a class="headerlink" href="#building-and-running-the-app" title="Permanent link">¶</a></h2>
 <dl>
-<dt><strong>Deploy copy</strong> (<code>deploy/&lt;pipeline&gt;.deploy.datapipeline</code>)</dt>
-<dd>A copy of the pipeline with its connections written in and their secrets as <code>${VAR}</code> placeholders —
-what a binary, an image or CI runs. It is made again at each build; edit the pipeline, not the copy.</dd>
-<dt><strong>Pipeline binary</strong> (<code>bin/&lt;pipeline&gt;</code>)</dt>
-<dd>The pipeline's own executable, built by <code>dp-build</code> with only the stages it uses. It takes the
-engine's flags. → <a href="../../deployment/">Deployment</a></dd>
+<dt><strong>Build App with Pipelines</strong></dt>
+<dd>The Studio's command that builds the app — its flows and its pipelines — into one executable, for this
+machine, Linux or Windows. → <a href="../../guides/build-run/">Build &amp; run the app</a></dd>
+<dt><strong>Pipeline settings</strong></dt>
+<dd>How a pipeline runs: its mode, checkpoints, incremental loads, contract, performance, scaling and
+observability, under <strong>⚙ Pipeline settings</strong> on the canvas. Each can be bound to an app property.
+→ <a href="../../studio/settings/">Pipeline settings</a></dd>
 <dt><strong>Scaling mode</strong></dt>
 <dd><strong>single</strong> (one instance), <strong>sharded</strong> (each instance takes its share of the partitions) or
-<strong>distributed</strong> (instances claim partitions from a shared work queue). → <a href="../../scaling/">Scaling</a></dd>
-<dt><strong>REST API and its modes</strong></dt>
-<dd>With <code>-port</code>, the engine serves a REST API: <strong>full</strong> mode for the Studio on <code>127.0.0.1</code>, <strong>ops</strong>
-mode for a deployment (health, runs, status, cancel; a token for what changes things).
-→ <a href="../../rest-api/">REST API</a></dd>
+<strong>distributed</strong> (instances take work from a shared queue). → <a href="../../scaling/">Scaling</a></dd>
+<dt><strong>The pipelines' REST API</strong></dt>
+<dd>Where the app runs with <code>PIPELINE_API_ADDR</code> set, it serves an API for its pipelines: health and
+readiness probes, runs and their status, and actions protected by a token. → <a href="../../rest-api/">REST API</a></dd>
 </dl>
 <hr>
 <p>See the <a href="../../reference/glossary/">Glossary</a> for every other term, from <em>broadcast</em> to <em>watch mode</em>.</p>
@@ -5275,13 +5089,13 @@ mode for a deployment (health, runs, status, cancel; a token for what changes th
         
         
           
-          <a href="../command-line/" class="md-footer__link md-footer__link--next" aria-label="Next: Run from the command line">
+          <a href="../examples/" class="md-footer__link md-footer__link--next" aria-label="Next: Explore the examples">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Run from the command line
+                Explore the examples
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -5316,7 +5130,7 @@ mode for a deployment (health, runs, status, cancel; a token for what changes th
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5335,7 +5149,7 @@ mode for a deployment (health, runs, status, cancel; a token for what changes th
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

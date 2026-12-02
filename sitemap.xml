@@ -5,15 +5,7 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/ARCHITECTURE/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/FEATURES/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/ROADMAP/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
@@ -41,15 +33,7 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/development/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/extending/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
@@ -105,10 +89,6 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/stream-processing/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio-reference/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
@@ -129,47 +109,7 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/design/engine-unification/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/design/monitoring/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/build-run/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/connections-properties/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/convert/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/first-app/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/mapper/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/flogo3-apps/triggers/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/get-started/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/get-started/command-line/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
@@ -197,7 +137,15 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/build-run/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/ci-cd/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/command-line/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
@@ -229,6 +177,10 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/mapper/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/monitor/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
@@ -257,7 +209,7 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
-         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/about-docs/</loc>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/triggers/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
@@ -382,6 +334,42 @@
     </url>
     <url>
          <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/sources/file/xml/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/debug/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/design/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/failed-rows/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/history/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/preview/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/run/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/settings/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/stages/</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://mpandav-tibco.github.io/flogo-datapipeline-docs/studio/test/</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>

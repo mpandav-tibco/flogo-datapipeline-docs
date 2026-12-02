@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The user manual of Flogo Data Pipeline — the Studio for VS Code and the engine: install, design, run, test, deploy and operate ETL / ELT / EL pipelines, and get help.">
+        <meta name="description" content="Read a Kafka topic as a consumer group, up to its current end or as a stream, in JSON, Avro, raw bytes or Debezium change events.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Kafka - Flogo Data Pipeline</title>
+        <title>Kafka source - Flogo Data Pipeline</title>
       
     
     
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Kafka
+              Kafka source
             
           </span>
         </div>
@@ -265,11 +265,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../flogo3-apps/" class="md-tabs__link">
+        <a href="../../guides/" class="md-tabs__link">
           
   
   
-  Flogo 3 Apps
+  Guides
 
         </a>
       </li>
@@ -301,23 +301,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
-        <a href="../../guides/" class="md-tabs__link">
-          
-  
-  
-  Guides
-
-        </a>
-      </li>
-    
-  
-
       
-        
   
   
   
@@ -331,30 +320,13 @@
           
   
   
-  Build Pipelines
+  Reference
 
         </a>
       </li>
     
   
 
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../deployment/" class="md-tabs__link">
-          
-  
-  
-  Deploy &amp; Operate
-
-        </a>
-      </li>
     
   
 
@@ -371,27 +343,7 @@
           
   
   
-  Troubleshooting
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../FEATURES/" class="md-tabs__link">
-          
-  
-  
-  Reference
+  Help
 
         </a>
       </li>
@@ -486,9 +438,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -534,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    Overview &amp; checklist
+    Overview
   
 
     
@@ -562,7 +512,7 @@
   <span class="md-ellipsis">
     
   
-    Install the Studio
+    Install
   
 
     
@@ -619,34 +569,6 @@
     
   
     Key concepts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../get-started/command-line/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run from the command line
   
 
     
@@ -743,442 +665,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Flogo 3 Apps
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flogo 3 Apps
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/first-app/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Your first pipeline in an app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/triggers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Triggers &amp; run parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/connections-properties/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Connections, properties &amp; secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map stages in Flogo 3's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/build-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Build, run &amp; deploy the app
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3-apps/convert/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Convert a standalone project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Studio
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio guide
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../studio-reference/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Studio reference
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/studio-commands/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Commands, shortcuts &amp; settings
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../mcp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI assistants (MCP)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1196,8 +686,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1255,12 +745,182 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
-          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build in a Flogo app
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build in a Flogo app
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/triggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a pipeline from a trigger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedule runs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse work with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
             
   
   
@@ -1278,8 +938,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1457,12 +1117,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
         
           
-          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
             
   
   
@@ -1480,8 +1138,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1575,68 +1233,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Run it reliably
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Run it reliably
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1665,34 +1261,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../guides/schedule/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Schedule &amp; trigger runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1721,19 +1289,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
     
@@ -1744,16 +1310,44 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ship and operate
+    Build, deploy &amp; operate
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/build-run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build &amp; run the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1769,7 +1363,35 @@
   <span class="md-ellipsis">
     
   
-    Package &amp; deploy
+    Deploy the app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/command-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check pipelines from the command line
   
 
     
@@ -1942,6 +1564,429 @@
       
   
   
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design on the canvas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/stages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configure a stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/preview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preview data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/debug/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debug a pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test stages &amp; pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/failed-rows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Handle failed rows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipeline settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio/history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Run history
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../studio-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Studio reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/studio-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands, shortcuts &amp; settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistants (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -1963,17 +2008,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Build Pipelines
+    Reference
   
 
     
@@ -1984,12 +2029,69 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build Pipelines
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipelines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pipelines
   
 
           </label>
@@ -2037,35 +2139,7 @@
   <span class="md-ellipsis">
     
   
-    Graph (DAG) execution
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Subpipelines
+    Graph execution
   
 
     
@@ -2094,20 +2168,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_3" id="__nav_5_1_3_label" tabindex="0">
             
   
   
@@ -2125,8 +2196,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_1_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2212,12 +2283,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_3_3">
         
           
-          <label class="md-nav__link" for="__nav_6_4_3" id="__nav_6_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_3_3" id="__nav_5_1_3_3_label" tabindex="0">
             
   
   
@@ -2235,8 +2304,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2575,6 +2644,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#add-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#configuration" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2596,6 +2676,105 @@
   
     <nav class="md-nav" aria-label="Behavior">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deserializers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deserializers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Numbers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tombstones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tombstones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#batch-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Batch mode
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#offsets-and-commits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Offsets and commits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-second-kafka-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A second Kafka source
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-topic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The topic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#errors-of-the-consumer-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errors of the consumer group
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#incremental-load" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Incremental load
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#message-metadata-includemetadata" class="md-nav__link">
@@ -2776,22 +2955,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_4">
         
           
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_4" id="__nav_5_1_4_label" tabindex="0">
             
   
   
@@ -2809,8 +2983,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3289,22 +3463,17 @@
       
       
         
-          
-          
-        
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5">
         
           
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
             
   
   
@@ -3322,8 +3491,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3409,12 +3578,10 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1_5_3">
         
           
-          <label class="md-nav__link" for="__nav_6_6_3" id="__nav_6_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_1_5_3" id="__nav_5_1_5_3_label" tabindex="0">
             
   
   
@@ -3432,8 +3599,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6_3">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_1_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3717,7 +3884,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink — null
+    Null sink
   
 
     
@@ -3851,71 +4018,16 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../extending/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Extending the engine
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -3926,27 +4038,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7">
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
     
@@ -3957,12 +4070,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Deploy &amp; Operate
+    Run &amp; operate
   
 
           </label>
@@ -4248,6 +4361,308 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line &amp; environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extend
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Go SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../extending/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extending the engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../FEATURES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feature matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versions &amp; compatibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4275,19 +4690,17 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Troubleshooting
+    Help
   
 
     
@@ -4298,12 +4711,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Troubleshooting
+    Help
   
 
           </label>
@@ -4323,7 +4736,7 @@
   <span class="md-ellipsis">
     
   
-    Start here
+    Troubleshooting
   
 
     
@@ -4463,7 +4876,7 @@
   <span class="md-ellipsis">
     
   
-    Containers &amp; Kubernetes
+    Builds, containers &amp; Kubernetes
   
 
     
@@ -4491,7 +4904,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo 3 apps
+    Flogo apps
   
 
     
@@ -4568,465 +4981,6 @@
   
 
     
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9">
-        
-          
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../FEATURES/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature matrix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/cli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Command line &amp; environment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/glossary/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/versions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Versions &amp; compatibility
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ARCHITECTURE/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Architecture
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9_6">
-        
-          
-          <label class="md-nav__link" for="__nav_9_6" id="__nav_9_6_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design notes
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Design notes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../flogo3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data pipelines in Flogo 3 apps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/engine-unification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Engine unification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../design/monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../stream-processing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Stream processing
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ROADMAP/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Roadmap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../development/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Development
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../help/about-docs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About these docs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
   </ul>
 </nav>
                   </div>
@@ -5069,11 +5023,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
         <a href="../../pipeline-file/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build Pipelines
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../pipeline-file/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Pipelines
   </span>
 
         </a>
@@ -5111,26 +5091,60 @@
 
 
 <h1 id="kafka-source--kafka">Kafka source — <code>kafka</code><a class="headerlink" href="#kafka-source--kafka" title="Permanent link">¶</a></h1>
-<p>Consumes a Kafka topic as a consumer group, in continuous <strong>streaming</strong> mode or one-shot
-<strong>batch</strong> mode. Pure Go (IBM Sarama, no CGO). Implemented in
-<a href="https://github.com/mpandav-tibco/flogo-datapipeline/blob/master/source/kafka/source.go"><code>source/kafka/source.go</code></a>; registered as <code>kafka</code>.</p>
+<p>Consumes a Kafka topic as a consumer group: as a continuous <strong>stream</strong>, or in <strong>batch</strong> mode up to a
+stop. Use it for events, and for database changes that Debezium captures.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/sources/kafka.webp" data-desc-position="bottom"><img alt="The Kafka source selected on the canvas: its connection, topic, consumer group, start offset and read mode in the inspector's Config tab" src="../../images/sources/kafka.webp"></a></p>
 <ul>
-<li><strong>Reads:</strong> consumer-group topic consumption</li>
-<li><strong>Partitionable:</strong> no (the consumer group assigns partitions)</li>
-<li><strong>Streaming:</strong> yes (streaming mode) or bounded (batch mode)</li>
-<li><strong>Checkpoint / resume:</strong> with a pipeline checkpoint, offsets are committed only after the
-    checkpoint is saved and a resumed run seeks to the checkpointed offsets
-    (<code>commitMode: checkpoint</code>, the default then); see <a href="../../delivery-guarantees/">delivery guarantees</a>.
-    In a graph, that is the source whose rows the checkpoint counts; a Kafka node beside the
-    pipeline's source keeps <code>auto</code> and is not resumed by the checkpoint: it commits what it read
-    when a run ends well — completed, or drained by a shutdown — and nothing as the run goes, so
-    a run that stops reads it again from there; one whose rows are a join's reference commits
-    nothing, and is read in full every run (see
-    <a href="../../reliability/#graph-pipelines">graph pipelines</a>). One that never ends, in a pipeline
-    with a stage that holds rows, is refused: such a run never ends well</li>
+<li><strong>Reads:</strong> a topic, as a consumer group.</li>
+<li><strong>Partitionable:</strong> no. The consumer group assigns the partitions.</li>
+<li><strong>Streaming:</strong> yes in <code>streaming</code> mode; bounded in <code>batch</code> mode.</li>
+<li><strong>Checkpoint and resume:</strong> with a pipeline checkpoint, offsets are committed only after the
+  checkpoint is saved, and a resumed run seeks to the checkpointed offsets (<code>commitMode: checkpoint</code>,
+  then the default). See <a href="../../delivery-guarantees/">delivery guarantees</a> and
+  <a href="#a-second-kafka-source">a second Kafka source</a>.</li>
 </ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/sources/kafka.webp" data-desc-position="bottom"><img alt="The Kafka source selected on the Studio canvas, its settings in the inspector" src="../../images/sources/kafka.webp"></a></p>
-<p><em>In the Studio: <strong>Kafka</strong> under <strong>Sources</strong> in the component palette. Select the card to set it up in the inspector.</em></p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#add-it">Add it</a></td>
+<td>The source on the canvas</td>
+</tr>
+<tr>
+<td><a href="#configuration">Configuration</a></td>
+<td>Every setting</td>
+</tr>
+<tr>
+<td><a href="#behavior">Behavior</a></td>
+<td>Deserializers, numbers, batch mode, offsets, the topic, errors, incremental loads, metadata, idle and stalled sources, a topic created again, previews</td>
+</tr>
+<tr>
+<td><a href="#consuming-cdc-change-streams-deserializer-debezium">Consuming CDC change streams</a></td>
+<td>Debezium change events, and mirroring them</td>
+</tr>
+<tr>
+<td><a href="#example--streaming-json">Examples</a></td>
+<td>Streaming JSON, a batch drain with SASL and TLS</td>
+</tr>
+</tbody>
+</table>
+<h2 id="add-it">Add it<a class="headerlink" href="#add-it" title="Permanent link">¶</a></h2>
+<ol>
+<li>Click <strong>Sources</strong> on the left rail, and drag <strong>Kafka</strong> onto the canvas.</li>
+<li>Pick its connection in the list that opens, or <strong>New connection…</strong> to make an <strong>Apache Kafka</strong>
+   connection in Flogo's connection editor.</li>
+<li>In the inspector's <strong>Config</strong> tab, set the <strong>Topic</strong>: <strong>⤓ Topics</strong> lists them. Check the
+   <strong>Consumer group</strong>, which starts as <code>dp-&lt;pipeline&gt;</code>.</li>
+<li>Choose the <strong>Read mode</strong> and the <strong>Deserializer</strong>. A new Kafka source reads in <code>batch</code> mode, from the
+   <code>earliest</code> offset up to the topic's current end (<strong>Drain to current end</strong>).</li>
+<li>Open <strong>Preview Data</strong> and click <strong>▷ Preview Sample</strong>. A preview reads in a consumer group of its own,
+   and commits nothing.</li>
+</ol>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -5148,28 +5162,28 @@
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>The <a href="../../connections/">connection</a> to read through, by name: a Kafka one. It gives the <code>brokers</code>, the security settings (<code>securityProtocol</code>, <code>saslMechanism</code>, <code>saslUser</code>, <code>saslPassword</code>), the TLS files it holds and, with a Schema Registry, the <code>schemaRegistry…</code> settings below (<a href="../../connections/#kafka-security-and-the-schema-registry">Kafka: security and the Schema Registry</a>).</td>
+<td>The app's <a href="../../connections/">connection</a> to read through, <code>conn://&lt;name&gt;.fgconn</code>: a Kafka one. It gives the <code>brokers</code>, the security settings (<code>securityProtocol</code>, <code>saslMechanism</code>, <code>saslUser</code>, <code>saslPassword</code>), the TLS files it holds and, with a Schema Registry, the <code>schemaRegistry…</code> settings below.</td>
 </tr>
 <tr>
 <td><code>brokers</code></td>
 <td>string or <code>[]string</code></td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Broker <code>host:port</code> list: an array, or one comma-separated string (<code>"b1:9092, b2:9092"</code>).</td>
+<td>The brokers' <code>host:port</code>: a list, or one string separated by commas (<code>"b1:9092, b2:9092"</code>).</td>
 </tr>
 <tr>
 <td><code>topic</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>Topic to consume. It must exist: the source never creates it.</td>
+<td>The topic to consume. It must exist: the source never creates it.</td>
 </tr>
 <tr>
 <td><code>groupId</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">✅</td>
-<td>Consumer group ID — one per pipeline (the Studio starts it as <code>dp-&lt;pipeline&gt;</code>): pipelines sharing a group move each other's offsets, so a run can skip messages. <code>-validate</code> warns about <code>dp-consumer</code>, the group every Studio pipeline once shared. Previews read in a group of their own that commits nothing — see <a href="#previews-and-reads">Previews and reads</a>.</td>
+<td>The consumer group's ID, one per pipeline. The Studio starts it as <code>dp-&lt;pipeline&gt;</code>. Pipelines that share a group move each other's offsets, so a run can skip messages. <code>-validate</code> warns about the group <code>dp-consumer</code>. Previews read in a group of their own that commits nothing: see <a href="#previews-and-reads">Previews and reads</a>.</td>
 </tr>
 <tr>
 <td><code>startOffset</code></td>
@@ -5183,7 +5197,7 @@
 <td>string</td>
 <td><code>streaming</code></td>
 <td style="text-align: center;">—</td>
-<td><code>streaming</code> (run forever) or <code>batch</code> (stop on a condition).</td>
+<td><code>streaming</code> (run for ever) or <code>batch</code> (stop on a condition).</td>
 </tr>
 <tr>
 <td><code>stopOffset</code></td>
@@ -5197,14 +5211,14 @@
 <td>string (RFC3339)</td>
 <td>—</td>
 <td style="text-align: center;">—</td>
-<td><strong>Batch:</strong> stop when a message timestamp ≥ this.</td>
+<td><strong>Batch:</strong> stop at a message whose timestamp is at or after this.</td>
 </tr>
 <tr>
 <td><code>stopAtCurrentEnd</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td><strong>Batch:</strong> drain to each partition's end-of-log snapshotted at open.</td>
+<td><strong>Batch:</strong> read each partition up to its end of log, as it was when the source opened.</td>
 </tr>
 <tr>
 <td><code>deserializer</code></td>
@@ -5218,77 +5232,77 @@
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>Confluent Schema Registry (required for <code>avro</code>). A bound Kafka connection with a registry gives it, and its sign-in (<a href="../../connections/#kafka-security-and-the-schema-registry">Connections</a>).</td>
+<td>The Confluent Schema Registry, required for <code>avro</code>. A Kafka connection with a registry gives it, and its sign-in.</td>
 </tr>
 <tr>
 <td><code>schemaRegistryAuth</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>How it signs in to the registry: <code>none</code>, <code>basic</code> (a user and password; Confluent Cloud: the registry's API key and secret) or <code>bearer</code> (a token). Unset: a token means bearer, else a user or password basic auth.</td>
+<td>How the source signs in to the registry: <code>none</code>, <code>basic</code> (a user and a password; Confluent Cloud: the registry's API key and secret) or <code>bearer</code> (a token). Unset: a token means <code>bearer</code>, a user or a password <code>basic</code>.</td>
 </tr>
 <tr>
 <td><code>schemaRegistryUserEnv</code> / <code>schemaRegistryPasswordEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var names</strong> holding registry basic-auth credentials.</td>
+<td><strong>The names of environment variables</strong> that hold the registry's basic-auth credentials.</td>
 </tr>
 <tr>
 <td><code>schemaRegistryTokenEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding a bearer token for the registry.</td>
+<td><strong>The name of an environment variable</strong> that holds a bearer token for the registry.</td>
 </tr>
 <tr>
 <td><code>schemaRegistryUser</code> / <code>schemaRegistryPassword</code> / <code>schemaRegistryToken</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The registry's user, password or bearer token itself: usually <code>${ENV}</code> (expanded at load); each wins over its <code>…Env</code>. A connection gives them this way.</td>
+<td>The registry's user, password or bearer token itself. Each wins over its <code>…Env</code>. A connection gives them this way: a secret encrypted in the connection, or from a password app property.</td>
 </tr>
 <tr>
 <td><code>opColumnName</code></td>
 <td>string</td>
 <td><code>__op</code></td>
 <td style="text-align: center;">—</td>
-<td><code>debezium</code> only: metadata column carrying the change type (<code>c</code>/<code>u</code>/<code>d</code>/<code>r</code>).</td>
+<td><code>debezium</code> only: the metadata column that carries the change type (<code>c</code>, <code>u</code>, <code>d</code>, <code>r</code>).</td>
 </tr>
 <tr>
 <td><code>includeMetadata</code></td>
 <td>bool</td>
 <td><code>false</code></td>
 <td style="text-align: center;">—</td>
-<td>Add the message's <code>__key</code>, <code>__partition</code>, <code>__offset</code>, <code>__timestamp</code> and <code>__headers</code> as columns, after the message's own — see <a href="#message-metadata-includemetadata">Message metadata</a>.</td>
+<td>Add the message's <code>__key</code>, <code>__partition</code>, <code>__offset</code>, <code>__timestamp</code> and <code>__headers</code> as columns, after the message's own. See <a href="#message-metadata-includemetadata">Message metadata</a>.</td>
 </tr>
 <tr>
 <td><code>fields</code></td>
 <td>array</td>
 <td>the messages' keys</td>
 <td style="text-align: center;">—</td>
-<td><code>json</code> and <code>debezium</code> only: the columns, in order — each a key, or <code>{name, type, format, scale}</code> for a column of a type, its values converted to it from the number or text written (<a href="../#declared-column-types">declared column types</a>); a key alone, or no <code>type</code>, is <code>any</code>. Other keys are not read. With <code>debezium</code> the <code>opColumnName</code> column follows them unless they name it. Refused with <code>avro</code> and <code>raw</code>. (<code>columns</code> is not read: the Studio records there the columns it knows of.)</td>
+<td><code>json</code> and <code>debezium</code> only: the columns, in order. Each is a key, or <code>{name, type, format, scale}</code> for a column of a type: its values are converted to it from the number or text written (<a href="../#declared-column-types">declared column types</a>). A key alone, or no <code>type</code>, is <code>any</code>. Other keys are not read. With <code>debezium</code>, the <code>opColumnName</code> column follows them, unless they name it. Refused with <code>avro</code> and <code>raw</code>. <code>columns</code> is not read: the Studio records there the columns it knows of.</td>
 </tr>
 <tr>
 <td><code>commitMode</code></td>
 <td>string</td>
 <td><code>checkpoint</code> with a pipeline checkpoint, else <code>auto</code></td>
 <td style="text-align: center;">—</td>
-<td><code>checkpoint</code>: offsets are committed only once the rows before them are written and the checkpoint is saved; a resumed run seeks to the checkpointed offsets. <code>auto</code>: offsets are committed about every second, of the rows the sinks have written by then (with no checkpoint the run pauses its reads every second until they have); a run with a stage that holds rows (a window, an aggregate, a pivot, a dedupe keeping each key's last row) or a sink that writes its output in one piece commits at its end, once it completes. A stream — <code>streaming</code> mode, or <code>batch</code> without a stop — never completes: with such a stage and no checkpoint it would never commit an offset, so it is refused when the pipeline loads (and by <code>-validate</code>, and the Studio's Problems says so at the stage): configure a checkpoint, which commits with the stage's state, or read in <code>batch</code> mode with a stop. A run that stops — a sink's destination down, a crash — leaves the rows it had not written to the next run. Messages it only read ahead, or whose batch it could not hand on (<code>onDeserializeError: fail</code>), are not committed.</td>
+<td><code>checkpoint</code>: offsets are committed only once the rows before them are written and the checkpoint is saved. A resumed run seeks to the checkpointed offsets. <code>auto</code>: the offsets of the rows that the sinks have written are committed about every second. With no checkpoint, the run pauses its reads every second until the sinks have written them. See <a href="#offsets-and-commits">offsets and commits</a> for the runs that commit only at their end, and for streams that are refused.</td>
 </tr>
 <tr>
 <td><code>onDeserializeError</code></td>
 <td>string</td>
 <td><code>skip</code></td>
 <td style="text-align: center;">—</td>
-<td><code>skip</code> logs, counts and skips a message that cannot be decoded (its offset is still committed, so it is not redelivered on restart); <code>fail</code> stops the pipeline with an error naming the partition and offset.</td>
+<td><code>skip</code>: a message that cannot be decoded is logged, counted and skipped. Its offset is still committed, so it is not delivered again on a restart. <code>fail</code>: the pipeline stops, with an error naming the partition and the offset.</td>
 </tr>
 <tr>
 <td><code>pollTimeoutMs</code> / <code>pollMs</code></td>
 <td>int</td>
 <td><code>500</code></td>
 <td style="text-align: center;">—</td>
-<td>Poll window in milliseconds (<code>pollMs</code> is read when <code>pollTimeoutMs</code> is not set).</td>
+<td>The poll window, in milliseconds. <code>pollMs</code> is read when <code>pollTimeoutMs</code> is not set.</td>
 </tr>
 <tr>
 <td><code>batchSize</code></td>
@@ -5309,163 +5323,261 @@
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>SASL username.</td>
+<td>The SASL user name.</td>
 </tr>
 <tr>
 <td><code>saslPasswordEnv</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><strong>Env var name</strong> holding the SASL password.</td>
+<td><strong>The name of an environment variable</strong> that holds the SASL password.</td>
 </tr>
 <tr>
 <td><code>saslPassword</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>The SASL password itself, usually <code>${ENV}</code> (expanded at load); wins over <code>saslPasswordEnv</code>. A connection gives it this way.</td>
+<td>The SASL password itself. It wins over <code>saslPasswordEnv</code>. A connection gives it this way: encrypted in the connection, or from a password app property.</td>
 </tr>
 <tr>
 <td><code>tlsCertFile</code> / <code>tlsKeyFile</code> / <code>tlsCACertFile</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td>TLS client certificate, its key and the CA: PEM files — those the connection holds. The client certificate is read again when its files change: a renewed one is used by the next connections to the brokers, with no restart (<a href="../../deployment/#certificates-that-rotate">Certificates that rotate</a>).</td>
+<td>The TLS client certificate, its key, and the CA: PEM files, those the connection holds. The client certificate is read again when its files change: the next connections to the brokers use a renewed one, with no restart (<a href="../../deployment/#certificates-that-rotate">Certificates that rotate</a>).</td>
 </tr>
 <tr>
 <td><code>securityProtocol</code></td>
 <td>string</td>
 <td>—</td>
 <td style="text-align: center;">given by the connection</td>
-<td><code>PLAINTEXT</code>, <code>SSL</code>, <code>SASL_PLAINTEXT</code> or <code>SASL_SSL</code>. <code>SSL</code> and <code>SASL_SSL</code> turn TLS on, verified against the system's CAs unless <code>tlsCACertFile</code> is set (managed clusters: Confluent Cloud, MSK); the <code>SASL_</code> ones need a <code>saslMechanism</code>. TLS is also on whenever a CA or client certificate file is set.</td>
+<td><code>PLAINTEXT</code>, <code>SSL</code>, <code>SASL_PLAINTEXT</code> or <code>SASL_SSL</code>. <code>SSL</code> and <code>SASL_SSL</code> turn TLS on, checked against the system's CAs unless <code>tlsCACertFile</code> is set (managed clusters: Confluent Cloud, MSK). The <code>SASL_</code> ones need a <code>saslMechanism</code>. TLS is also on whenever a CA or client certificate file is set.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="behavior">Behavior<a class="headerlink" href="#behavior" title="Permanent link">¶</a></h2>
+<p>The source uses the pure-Go IBM Sarama client.</p>
+<h3 id="deserializers">Deserializers<a class="headerlink" href="#deserializers" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th><code>deserializer</code></th>
+<th>A message becomes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>json</code></td>
+<td>An object: a row of its keys</td>
+</tr>
+<tr>
+<td><code>raw</code></td>
+<td><code>{key, value}</code>, both strings</td>
+</tr>
+<tr>
+<td><code>avro</code></td>
+<td>The Confluent wire format (a magic byte, a schema ID, then Avro binary), read with the schema the registry gives</td>
+</tr>
+<tr>
+<td><code>debezium</code></td>
+<td>A Debezium or Kafka Connect change-event envelope, flattened to a row (see <a href="#consuming-cdc-change-streams-deserializer-debezium">below</a>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Avro.</strong></p>
 <ul>
-<li><strong>Deserializers:</strong> <code>json</code> → object; <code>raw</code> → <code>{key, value}</code> strings; <code>avro</code> → Confluent
-    wire format (magic byte + schema ID + Avro binary) resolved against the registry;
-    <code>debezium</code> → a Debezium / Kafka Connect change-event envelope (see below).</li>
-<li><strong>Avro:</strong> each message is decoded with the schema it was written with (any Avro type,
-    union order and logical type). The columns come from the schema, typed and in field order,
-    as the <a href="../file/avro/">Avro source</a> maps them, and each value is one of its column's type:
-    <code>decimal</code> logical values are exact decimals at their scale, dates and timestamps dates
-    (not their text), a time of day its clock text, <code>bytes</code> strings, nested
-    records/arrays/maps nested values. When a later message's schema adds fields (the
-    producer's schema evolved), they are added as columns; earlier rows have nulls in them.
-    A field whose type a later schema changed keeps its column's type — the first schema's —
-    and its values are converted to it (<a href="../#declared-column-types">declared column types</a>):
-    a <code>double</code> that was a <code>long</code> is an int when whole; one that does not convert is null,
-    counted and logged.
-    A message whose schema the registry does not give — it is down, overloaded or
-    unreachable, or does not know the schema's id — is not undecodable and never skipped:
-    while the failure may pass the registry is asked again (for about 15 s), then the run
-    stops with an error naming the message's partition and offset, and a restart reads it
-    again. A schema the registry gives that the source cannot read — not an Avro one
-    (Protobuf, JSON Schema), one with references to other subjects' schemas (it does not fetch
-    them), one that is no record — stops the run at once, whatever <code>onDeserializeError</code> says:
-    no message of it could be read, and skipped they would all be committed past.</li>
-<li><strong>JSON, raw and Debezium:</strong> with <code>json</code> and <code>debezium</code> every column is <code>any</code> and keeps the
-    JSON value as it is (objects and arrays as they are) — add a <a href="../../transforms/map/#keep-and-types">map</a> with <code>keep</code> and <code>types</code>
-    to type them, or declare their types in <code>fields</code>; with <code>raw</code> the <code>key</code> and <code>value</code> columns
-    are strings. Without <code>fields</code> the columns are the first message's keys, sorted; a later
-    message with a key they lack (a column added upstream) adds it as a column, after the
-    others — earlier rows have nulls in it — as a schema that evolved does with <code>avro</code>. A
-    <code>json</code> message that is not a JSON object (<code>null</code>, an array, a number) cannot be decoded.</li>
-<li><strong>Numbers</strong> are exact, and each <code>any</code> column's of one type for the run, as the
-    <a href="../rest/">rest</a> source reads them: from the first batch with numbers in the column, they are
-    <strong>float64s</strong> when a float64 holds every one of them exactly (prices, counts, ids up to
-    2^53), <strong>64-bit integers</strong> when they are whole and some are past 2^53 (Snowflake-style ids,
-    a Debezium <code>BIGINT</code> key or <code>NanoTimestamp</code> — a <code>0</code> among them is an integer too), and
-    <strong>decimals</strong> when a float64 would change others (more digits than it holds). A later number
-    that type does not hold exactly — an id past 2^53 in a column of float64s — keeps an exact
-    type of its own, logged once per column; numbers in objects and arrays are float64s when a
-    float64 holds them, else exact. A batch is what one poll returns, so a column's first
-    numbers may be few: declare the column's type in <code>fields</code> (<code>int</code>, <code>decimal</code>) for one type in
-    every row whatever comes first. A field of a type converts the number as written: an <code>int</code>
-    is exact over the whole 64-bit range, a <code>decimal</code> exact and at its <code>scale</code>, a number in a
-    <code>string</code> column its text (<code>1.50</code>), and a value that does not convert is null, counted and
-    logged. The high-water mark compares a number as the number it is. A message holding a
-    number of more than 1024 characters — more digits than any column type holds, which would
-    take long to make exact — cannot be decoded: it is skipped and counted, or stops the run,
-    as <code>onDeserializeError</code> says.</li>
-<li><strong>Tombstones:</strong> a message with no value — how a compacted topic marks a delete — holds no
-    row. <code>json</code>, <code>avro</code> and <code>debezium</code> skip it, also with <code>onDeserializeError: fail</code>: it is not
-    an undecodable message. The first is logged as a warning, and how many there were when the
-    source closes. With <code>raw</code> it is a row, its <code>value</code> empty. (A value that is empty but not
-    null is no tombstone: with <code>json</code> it cannot be decoded.)</li>
-<li><strong>Batch mode</strong> needs at least one of <code>stopOffset</code> (above 0), <code>stopTimestamp</code>, or
-    <code>stopAtCurrentEnd</code> (true); the first condition met wins. Without one it never ends, like
-    streaming (a stage that needs the input to end, such as a sort, is refused). Use it
-    for one-shot backfills. The stops are read only in batch mode: a streaming source
-    never stops at them, and <code>-validate</code> (and the Studio) warns about one set there. A stop
-    may come from a <code>${VAR}</code>, as text: <code>"stopOffset": "${STOP_AT}"</code>, <code>"stopAtCurrentEnd":
-    "${DRAIN}"</code> (<code>true</code> or <code>false</code>). A value that is none of these — an offset that is no
-    whole number, a time that is not RFC 3339 — is refused when the pipeline loads.</li>
-<li>Offsets: in <code>checkpoint</code> commit mode they are committed with each pipeline checkpoint and at
-    the end of the run; in <code>auto</code> mode those of the rows written auto-commit (~1 s), and what the
-    run read is committed at its end too. A commit goes to the consumer-group session that holds the
-    partition then, and is read back from the group's coordinator: one that has not landed
-    within 30 s — no session holds the partition, the coordinator refuses it — is an error
-    naming the partitions and offsets, logged and counted, never lost in silence. The group's
-    own errors (an auto-commit refused, a fetch that failed) are logged too, at most one
-    every 10 s.</li>
-<li><strong>Topic:</strong> the source never creates its topic, also where brokers create a topic a client
-    asks for (<code>auto.create.topics.enable</code>, Kafka's default): a topic that is not there —
-    mistyped, deleted, not created yet — fails the run, instead of being created empty, with
-    the brokers' default partitions, and waited on. A batch run that stops at the current end
-    fails at once, any other run after the topic has been unknown for 15 s (below). Create a
-    topic before the pipelines that read it start — or let the pipeline that writes it run
-    first: the <a href="../../sinks/kafka/#behavior">Kafka sink</a>'s first send creates its topic where
-    brokers create topics. A <a href="../../pipeline-file/#restart-optional">restart policy</a> with the default
-    <code>retryOn: any</code> restarts the run, so a reader that starts before its topic exists starts
-    reading once the topic is created.</li>
-<li><strong>Errors of the consumer group:</strong> joining the group again after an error waits ¼ s,
-    doubling up to 15 s. An error no further attempt changes fails the run with it (one a
-    restart policy with <code>retryOn: transient</code> does not retry): the client not allowed to read the topic or use the
-    group (ACLs), its sign-in refused, a topic or group name refused, or a topic still
-    unknown after 15 s (mistyped, deleted, not created yet) — at every attempt to join the group
-    meanwhile, three at the least; a partition a running session reports unknown (a leader
-    moving) does not count. Others — brokers unreachable, a coordinator moving — are tried again
-    for as long as they last.</li>
-<li><strong>Batch mode</strong> drains every partition to its end before stopping; a partition that finishes
-    early stays in the consumer-group session (so the others are not restarted). A stop
-    (<code>stopOffset</code>, <code>stopTimestamp</code>) ends the run: no partition hands on more, and the session
-    stays until the source closes, so the run's offsets are committed at its end. With
-    <code>stopAtCurrentEnd</code> a partition is done once nothing before its end of log at open is left
-    to read: its last message is read, or only transaction markers are left (a transactional
-    producer's commits, which a consumer never receives — the source asks the broker when a
-    partition has delivered nothing for a second or two short of its end), or it starts past it —
-    <code>startOffset: latest</code> with a group that has no committed offset reads nothing and ends at
-    once. A message produced after the source opened is never read.</li>
-<li>Deserialization errors are logged (WARN) and skipped — unless <code>onDeserializeError</code> is
-    <code>fail</code> — and counted in the run's <code>rowsSkipped</code>.</li>
-<li>
-<p><strong>Incremental load</strong> (<code>incremental.mode: hwm</code>): the source reads from its consumer
-    group's committed offsets — every message after them is new, also a late one whose mark
-    column is before the mark. The mark only filters a partition the group has no committed
-    offset for (a new group, or offsets the broker expired), and there only the messages its
-    log held when the run opened, which an earlier run may have loaded: one at or before the
-    mark — compared as the engine compares the incremental column's values, a decimal exactly, a time as
-    the instant it is — is skipped, logged and counted; one produced since is new, and so is one
-    whose column is null or not of the mark's type. A run stopped before it is
-    through them commits its offset with where they end (in the offset's metadata), and the
-    next run filters up to there too.</p>
+<li>Each message is decoded with the schema it was written with: any Avro type, union order and logical
+  type.</li>
+<li>The columns come from the schema, typed and in field order, as the <a href="../file/avro/">Avro format</a> maps
+  them. Each value is of its column's type:<ul>
+<li><code>decimal</code> logical values are exact decimals at their scale;</li>
+<li>dates and timestamps are dates, not their text;</li>
+<li>a time of day is its clock text;</li>
+<li><code>bytes</code> are strings;</li>
+<li>nested records, arrays and maps are nested values.</li>
+</ul>
 </li>
-<li>
-<p><strong>Message metadata</strong> is opt-in: a row carries the message's value only, unless <code>includeMetadata</code> is
-    <code>true</code> (<a href="#message-metadata-includemetadata">below</a>).</p>
+<li>When a later message's schema adds fields (the producer's schema evolved), they are added as columns.
+  Earlier rows have nulls in them.</li>
+<li>A field whose type a later schema changed keeps its column's type, the first schema's. Its values are
+  converted to it (<a href="../#declared-column-types">declared column types</a>): a <code>double</code> that was a
+  <code>long</code> is an int when whole. One that does not convert is null, counted and logged.</li>
+<li>A message whose schema the registry does not give is not undecodable, and never skipped. The registry
+  may be down, overloaded or unreachable, or not know the schema's id. While the failure may pass, the
+  registry is asked again for about 15 s. Then the run stops with an error naming the message's
+  partition and offset, and a restart reads it again.</li>
+<li>A schema that the registry gives but the source cannot read stops the run at once, whatever
+  <code>onDeserializeError</code> says. No message of it could be read, and skipping them would commit past them
+  all. Such a schema is not an Avro one (Protobuf, JSON Schema), or has references to other subjects'
+  schemas (the source does not fetch them), or is no record.</li>
+</ul>
+<p><strong>JSON, raw and Debezium.</strong></p>
+<ul>
+<li>With <code>json</code> and <code>debezium</code>, every column is <code>any</code>, and keeps the JSON value as it is, objects and
+  arrays too. To type them, declare their types in <code>fields</code>, or add a <a href="../../transforms/map/">map</a> with
+  <code>keep</code> and <code>types</code>.</li>
+<li>With <code>raw</code>, the <code>key</code> and <code>value</code> columns are strings.</li>
+<li>Without <code>fields</code>, the columns are the first message's keys, sorted. A later message with a key they
+  lack (a column added upstream) adds it as a column, after the others. Earlier rows have nulls in it, as
+  with a schema that evolved under <code>avro</code>.</li>
+<li>A <code>json</code> message that is not a JSON object (<code>null</code>, an array, a number) cannot be decoded.</li>
+</ul>
+<h3 id="numbers">Numbers<a class="headerlink" href="#numbers" title="Permanent link">¶</a></h3>
+<p>Numbers are exact, and each <code>any</code> column keeps one type for the run, as the <a href="../rest/">REST</a> source reads
+them. From the first batch with numbers in the column, they are:</p>
+<table>
+<thead>
+<tr>
+<th>The column's numbers</th>
+<th>Their type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A float64 holds every one exactly: prices, counts, ids up to 2^53</td>
+<td><strong>float64</strong></td>
+</tr>
+<tr>
+<td>Whole, and some are past 2^53: Snowflake-style ids, a Debezium <code>BIGINT</code> key or <code>NanoTimestamp</code> (a <code>0</code> among them is an integer too)</td>
+<td><strong>64-bit integer</strong></td>
+</tr>
+<tr>
+<td>A float64 would change some: more digits than it holds</td>
+<td><strong>decimal</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>A later number that the column's type does not hold exactly, such as an id past 2^53 in a column of
+  float64s, keeps an exact type of its own. It is logged once per column.</li>
+<li>Numbers in objects and arrays are float64s when a float64 holds them, else exact.</li>
+<li>A batch is what one poll returns, so a column's first numbers may be few. Declare the column's type in
+  <code>fields</code> (<code>int</code>, <code>decimal</code>) for one type in every row, whatever comes first.</li>
+<li>A field of a type converts the number as written. An <code>int</code> is exact over the whole 64-bit range, a
+  <code>decimal</code> exact and at its <code>scale</code>, and a number in a <code>string</code> column is its text (<code>1.50</code>). A value
+  that does not convert is null, counted and logged.</li>
+<li>The high-water mark compares a number as the number it is.</li>
+<li>A message that holds a number of more than 1024 characters cannot be decoded: more digits than any
+  column type holds, which would take long to make exact. It is skipped and counted, or stops the run,
+  as <code>onDeserializeError</code> says.</li>
+</ul>
+<h3 id="tombstones">Tombstones<a class="headerlink" href="#tombstones" title="Permanent link">¶</a></h3>
+<p>A message with no value holds no row: it is how a compacted topic marks a delete.</p>
+<ul>
+<li><code>json</code>, <code>avro</code> and <code>debezium</code> skip it, also with <code>onDeserializeError: fail</code>: it is not an undecodable
+  message. The first one is logged as a warning, and the count when the source closes.</li>
+<li>With <code>raw</code>, it is a row, its <code>value</code> empty.</li>
+<li>A value that is empty but not null is no tombstone. With <code>json</code>, it cannot be decoded.</li>
+</ul>
+<h3 id="batch-mode">Batch mode<a class="headerlink" href="#batch-mode" title="Permanent link">¶</a></h3>
+<ul>
+<li>Batch mode needs at least one stop: <code>stopOffset</code> (above 0), <code>stopTimestamp</code>, or <code>stopAtCurrentEnd</code>
+  (true). The first one met wins.</li>
+<li>Without a stop, it never ends, as in streaming. A stage that needs its input to end, such as a sort,
+  is then refused.</li>
+<li>Use it for one-shot backfills.</li>
+<li>The stops are read only in batch mode: a streaming source never stops at them. <code>-validate</code>, and the
+  Studio, warn about a stop set there.</li>
+<li>A stop may come from an app property, <code>"stopOffset": "$property[STOP_AT]"</code>. Or from an environment
+  variable, as text: <code>"stopOffset": "${STOP_AT}"</code>, <code>"stopAtCurrentEnd": "${DRAIN}"</code> (<code>true</code> or
+  <code>false</code>). A value that is none of these, such as an offset that is no whole number or a time not in
+  RFC 3339, is refused when the pipeline loads.</li>
+<li>Batch mode reads every partition up to its end before it stops. A partition that finishes early stays
+  in the consumer-group session, so the others are not restarted.</li>
+<li>A stop (<code>stopOffset</code>, <code>stopTimestamp</code>) ends the run: no partition hands on more. The session stays
+  until the source closes, so the run's offsets are committed at its end.</li>
+<li>With <code>stopAtCurrentEnd</code>, a partition is done once nothing before its end of log at open is left to
+  read:<ul>
+<li>its last message is read;</li>
+<li>or only transaction markers are left: a transactional producer's commits, which a consumer never
+  receives. The source asks the broker when a partition has delivered nothing for a second or two,
+  short of its end;</li>
+<li>or it starts past it. <code>startOffset: latest</code>, with a group that has no committed offset, reads
+  nothing and ends at once.</li>
+</ul>
 </li>
-<li><strong>A silent source</strong> (connected, nothing to read) reports how long it has been idle, and one that
-    stops receiving while messages wait is a stall — see <a href="#idle-and-stalled">Idle and stalled</a>.</li>
-<li><strong>A topic deleted and created again</strong> under a run (its offsets start at 0 again), or a log that lost
-    its end, is read again from where none of its messages is skipped, with a warning — the source does
-    not stay at the old topic's offsets — see
-    <a href="#a-topic-deleted-and-created-again">A topic deleted and created again</a>.</li>
+<li>A message produced after the source opened is never read.</li>
+</ul>
+<h3 id="offsets-and-commits">Offsets and commits<a class="headerlink" href="#offsets-and-commits" title="Permanent link">¶</a></h3>
+<ul>
+<li>In <code>checkpoint</code> commit mode, offsets are committed with each pipeline checkpoint, and at the end of the
+  run.</li>
+<li>In <code>auto</code> mode, the offsets of the rows written are committed about every second, and what the run
+  read is committed at its end too.</li>
+<li>In <code>auto</code> mode, a run that holds rows commits only at its end, once it completes. It holds rows when a
+  stage does (a window, an aggregate, a pivot, a dedupe that keeps each key's last row), or when a sink
+  writes its output in one piece.</li>
+<li>A stream never completes: <code>streaming</code> mode, or <code>batch</code> mode without a stop. With such a stage and no
+  checkpoint, it would never commit an offset. So it is refused when the pipeline loads, by <code>-validate</code>,
+  and at the stage in <strong>Problems</strong>. Configure a checkpoint, which commits with the stage's state, or
+  read in <code>batch</code> mode with a stop.</li>
+<li>A run that stops (a sink's destination down, a crash) leaves the rows it had not written to the next
+  run. Messages it only read ahead, or whose batch it could not hand on (<code>onDeserializeError: fail</code>),
+  are not committed.</li>
+<li>A commit goes to the consumer-group session that holds the partition then, and is read back from the
+  group's coordinator. One that has not landed within 30 s is an error, logged and counted, never lost
+  in silence: no session holds the partition, or the coordinator refuses it. The error names the
+  partitions and the offsets.</li>
+<li>The group's own errors (an auto-commit refused, a fetch that failed) are logged too, at most one every
+  10 s.</li>
+</ul>
+<h3 id="a-second-kafka-source">A second Kafka source<a class="headerlink" href="#a-second-kafka-source" title="Permanent link">¶</a></h3>
+<p>In a pipeline's graph, the checkpoint counts the rows of one source. A second Kafka source, beside it:</p>
+<ul>
+<li>keeps <code>commitMode: auto</code>, and is not resumed by the checkpoint;</li>
+<li>commits what it read when a run ends well (completed, or drained by a shutdown), and nothing as the run
+  goes. A run that stops reads it again from there;</li>
+<li>commits nothing when its rows are a join's reference, and is read in full every run (see
+  <a href="../../reliability/">Reliability</a>);</li>
+<li>is refused when it never ends in a pipeline with a stage that holds rows: such a run never ends well.</li>
+</ul>
+<h3 id="the-topic">The topic<a class="headerlink" href="#the-topic" title="Permanent link">¶</a></h3>
+<ul>
+<li>The source never creates its topic, even where brokers create a topic that a client asks for
+  (<code>auto.create.topics.enable</code>, Kafka's default).</li>
+<li>A topic that is not there fails the run: mistyped, deleted, or not created yet. It is not created
+  empty with the brokers' default partitions, and waited on.</li>
+<li>A batch run that stops at the current end fails at once. Any other run fails once the topic has been
+  unknown for 15 s (see <a href="#errors-of-the-consumer-group">the consumer group's errors</a>).</li>
+<li>Create a topic before the pipelines that read it start, or let the pipeline that writes it run first:
+  the <a href="../../sinks/kafka/">Kafka sink</a>'s first send creates its topic, where brokers create topics.</li>
+<li>A <a href="../../pipeline-file/#restart-optional">restart policy</a> with the default <code>retryOn: any</code> restarts the
+  run. So a reader that starts before its topic exists starts reading once the topic is created.</li>
+</ul>
+<h3 id="errors-of-the-consumer-group">Errors of the consumer group<a class="headerlink" href="#errors-of-the-consumer-group" title="Permanent link">¶</a></h3>
+<ul>
+<li>After an error, joining the group again waits ¼ s, doubling up to 15 s.</li>
+<li>An error that no further attempt changes fails the run with it. A restart policy with
+  <code>retryOn: transient</code> does not retry it. Such errors are:<ul>
+<li>the client not allowed to read the topic or use the group (ACLs);</li>
+<li>its sign-in refused;</li>
+<li>a topic or group name refused;</li>
+<li>a topic still unknown after 15 s (mistyped, deleted, not created yet), at every attempt to join the
+  group meanwhile, three at the least. A partition that a running session reports unknown (a leader
+  moving) does not count.</li>
+</ul>
+</li>
+<li>Other errors are tried again for as long as they last: brokers unreachable, a coordinator moving.</li>
+<li>Deserialization errors are logged (WARN) and skipped, unless <code>onDeserializeError</code> is <code>fail</code>. They are
+  counted in the run's <code>rowsSkipped</code>.</li>
+</ul>
+<h3 id="incremental-load">Incremental load<a class="headerlink" href="#incremental-load" title="Permanent link">¶</a></h3>
+<p>With <code>incremental.mode: hwm</code>:</p>
+<ul>
+<li>The source reads from its consumer group's committed offsets. Every message after them is new, also a
+  late one whose mark column is before the mark.</li>
+<li>The mark only filters a partition that the group has no committed offset for: a new group, or offsets
+  the broker expired. There it filters only the messages its log held when the run opened, which an
+  earlier run may have loaded.</li>
+<li>Such a message at or before the mark is skipped, logged and counted. It is compared as the engine
+  compares the incremental column's values: a decimal exactly, a time as the instant it is.</li>
+<li>A message produced since is new, and so is one whose column is null or not of the mark's type.</li>
+<li>A run stopped before it is through them commits its offset with where they end, in the offset's
+  metadata. The next run filters up to there too.</li>
 </ul>
 <h3 id="message-metadata-includemetadata">Message metadata (<code>includeMetadata</code>)<a class="headerlink" href="#message-metadata-includemetadata" title="Permanent link">¶</a></h3>
-<p>With <code>includeMetadata: true</code>, every row also carries the Kafka message's own data, in five columns
-after the message's columns, with any deserializer (<code>json</code>, <code>avro</code>, <code>raw</code>, <code>debezium</code>):</p>
+<p>With <code>includeMetadata: true</code>, every row also carries the Kafka message's own data, in five columns after
+the message's columns, with any deserializer (<code>json</code>, <code>avro</code>, <code>raw</code>, <code>debezium</code>):</p>
 <table>
 <thead>
 <tr>
@@ -5502,44 +5614,65 @@ after the message's columns, with any deserializer (<code>json</code>, <code>avr
 </tr>
 </tbody>
 </table>
-<p>The names follow the Debezium op column's (<code>__op</code>). A message's own column of one of these names is
-replaced by the metadata (the value of <code>__offset</code> is always the Kafka offset). Without
-<code>includeMetadata</code> the columns are not there and the output is unchanged. The columns are in the
-source's schema (the Studio's column list, <code>-validate</code>'s column checks), so a transform or a sink
-can name them: <code>partition</code> and <code>offset</code> together identify a message, <code>__key</code> is the partitioning
-key.</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"events"</span><span class="p">,</span><span class="w"> </span><span class="nt">"topic"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"groupId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dp-orders"</span><span class="p">,</span>
+<ul>
+<li>The names follow the Debezium op column's (<code>__op</code>).</li>
+<li>A message's own column of one of these names is replaced by the metadata: <code>__offset</code> is always the
+  Kafka offset.</li>
+<li>Without <code>includeMetadata</code>, the columns are not there, and the output is unchanged.</li>
+<li>The columns are in the source's schema (the inspector's columns, <code>-validate</code>'s column checks), so a
+  transform or a sink can name them. <code>__partition</code> and <code>__offset</code> together identify a message; <code>__key</code>
+  is the partitioning key.</li>
+</ul>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka"</span><span class="p">,</span><span class="w"> </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://events.fgconn"</span><span class="p">,</span><span class="w"> </span><span class="nt">"topic"</span><span class="p">:</span><span class="w"> </span><span class="s2">"orders"</span><span class="p">,</span><span class="w"> </span><span class="nt">"groupId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dp-orders"</span><span class="p">,</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"includeMetadata"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 <h3 id="idle-and-stalled">Idle and stalled<a class="headerlink" href="#idle-and-stalled" title="Permanent link">¶</a></h3>
-<p>A streaming source reports its <strong>idle time</strong>: the seconds since a message last arrived (since the
-source opened, if none has), <code>0</code> while messages wait to be read. It is the gauge
-<code>flogo_pipeline_source_idle_seconds{pipeline}</code> and <code>idleSeconds</code> in the in-flight run's <code>flow</code> (the
-<a href="../../rest-api/">REST API's</a> run status) — alert on it staying high where the topic should never be
-quiet. A source that is idle for more than <a href="../../observability/#stall-detection"><code>stallSeconds</code></a>
-(default 30) <strong>while messages wait at the broker</strong> — lag above 0 — is <em>stalled</em> (a consumer group that
-cannot get its partitions, a broker that does not answer): a <code>read</code> stall is counted
-(<code>flogo_pipeline_stalls_total{stage="read"}</code>) and logged, once for as long as it lasts. A topic with no
-messages is quiet, not stalled: <code>stallSeconds</code> does not flag it. The lag the source reports
-(<code>flogo_pipeline_source_lag_records</code>) is a difference of offsets, read from the broker every second also
-while no message comes: from a group's first start at the oldest offset it counts from the log's start the
-broker reports, and the transaction markers of a transactional producer (and messages compaction removed) at the
-end of a partition stay in it as a lag of 1 for ever. So the stall check also asks the broker whether a message
-the consumer delivers is left to read between the source's position and the end of the partition, and only then
-calls it a stall. The broker is asked once a second at most, in the background, each request bounded to 5 seconds (a
-broker that does not answer never holds up the metrics, the status or the end of a run) and not repeated for 10
-seconds after a failure; an answer is kept while it stands — a message found, until the pipeline moves past it; none
-found, until the partition's end moves. A partition a rebalance takes away is no lag of this consumer's any more.
-Limit: until the first answer, and when the broker cannot be asked (it is down, ACLs refuse the fetch), nothing is flagged as stalled — the idle gauge still grows, and the consumer group's errors are logged.</p>
+<p><strong>Idle.</strong> A streaming source reports its <strong>idle time</strong>: the seconds since a message last arrived (since
+the source opened, if none has), <code>0</code> while messages wait to be read.</p>
+<ul>
+<li>It is the gauge <code>flogo_pipeline_source_idle_seconds{pipeline}</code>, and <code>idleSeconds</code> in the run's <code>flow</code>
+  while it runs (the <a href="../../rest-api/">REST API's</a> run status).</li>
+<li>Alert on it staying high where the topic should never be quiet.</li>
+</ul>
+<p><strong>Stalled.</strong> A source idle for more than <a href="../../observability/#stall-detection"><code>stallSeconds</code></a>
+(default 30) <strong>while messages wait at the broker</strong> (lag above 0) is <em>stalled</em>. A consumer group that
+cannot get its partitions, or a broker that does not answer, stalls it.</p>
+<ul>
+<li>A <code>read</code> stall is counted (<code>flogo_pipeline_stalls_total{stage="read"}</code>) and logged, once for as long as
+  it lasts.</li>
+<li>A topic with no messages is quiet, not stalled: <code>stallSeconds</code> does not flag it.</li>
+</ul>
+<p><strong>How the lag is checked.</strong> The lag the source reports (<code>flogo_pipeline_source_lag_records</code>) is a
+difference of offsets, read from the broker every second, also while no message comes. It can be above
+0 with nothing to read:</p>
+<ul>
+<li>from a group's first start at the oldest offset, it counts from the log's start that the broker
+  reports;</li>
+<li>a transactional producer's transaction markers, and messages that compaction removed, at the end of a
+  partition stay in it as a lag of 1 for ever.</li>
+</ul>
+<p>So the stall check also asks the broker whether a message the consumer delivers is left to read, between
+the source's position and the end of the partition. Only then does it call it a stall.</p>
+<ul>
+<li>The broker is asked once a second at most, in the background.</li>
+<li>Each request is bounded to 5 seconds, so a broker that does not answer never holds up the metrics, the
+  status or the end of a run.</li>
+<li>A request is not repeated for 10 seconds after a failure.</li>
+<li>An answer is kept while it stands: a message found, until the pipeline moves past it; none found, until
+  the partition's end moves.</li>
+<li>A partition that a rebalance takes away is no longer this consumer's lag.</li>
+</ul>
+<p>Limit: until the first answer, and when the broker cannot be asked (it is down, ACLs refuse the fetch),
+nothing is flagged as stalled. The idle gauge still grows, and the consumer group's errors are logged.</p>
 <h3 id="a-topic-deleted-and-created-again">A topic deleted and created again<a class="headerlink" href="#a-topic-deleted-and-created-again" title="Permanent link">¶</a></h3>
-<p>A topic deleted and created again while a pipeline reads it — a script that resets it, an operator's
-<code>kafka-topics --delete</code> and <code>--create</code> — starts its offsets at 0 again, below the positions the pipeline
-holds of the old topic: what it read, its checkpoint, its consumer group's committed offsets. The source
-does not stay at them, which would skip the new topic's messages below them and keep committing (and
-checkpointing) offsets of a log that is gone. Each start of the group's session (joining the group, a
-rebalance) compares every partition it claims with its log as it is now, and starts one whose log is not
-the one its position is of again — the position, the next checkpoint and the group's committed offset
-move to where it starts:</p>
+<p>A topic deleted and created again while a pipeline reads it starts its offsets at 0 again: a script that
+resets it, an operator's <code>kafka-topics --delete</code> and <code>--create</code>. That is below the positions the pipeline
+holds of the old topic: what it read, its checkpoint, its consumer group's committed offsets.</p>
+<p>The source does not stay at them. That would skip the new topic's messages below them, and keep
+committing and checkpointing offsets of a log that is gone. Instead, each start of the group's session
+(joining the group, a rebalance) compares every partition it claims with its log as it is now. It starts
+again a partition whose log is not the one its position is of. The position, the next checkpoint and the
+group's committed offset move to where it starts:</p>
 <table>
 <thead>
 <tr>
@@ -5561,84 +5694,107 @@ move to where it starts:</p>
 </tr>
 <tr>
 <td>A log that ends before the position, for a reason the ID does not tell (a broker without topic IDs, or a position an earlier run held: the checkpoint, the committed offset)</td>
-<td>The log's start, so that none of its messages is skipped — if it is the same log, the messages already read are read again</td>
+<td>The log's start, so that none of its messages is skipped. If it is the same log, the messages already read are read again</td>
 <td>For the partition</td>
 </tr>
 </tbody>
 </table>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>WARN topic "orders" was deleted and created again (its ID changed from … to …): the positions the pipeline held (0:17692 1:16872 2:20038) were of the old topic — partitions 0, 1, 2 are read from the new topic's start (0:0 1:0 2:0), so that none of its messages is skipped
 </span></code></pre></div>
-<p><code>startOffset</code> does not apply here: it is where a group with no committed offset starts. While the source
-reads, a topic created again with a log shorter than the offset it reads at shows at once: the offset is
-out of range, and the group's session starts again. One whose new log already holds that offset gives no
-error, so the source also asks the broker the topic's ID every 5 seconds (every second for 30 seconds
-after the group reported the topic unknown or an offset out of range), and starts the group's session
-again when it changed (logged at INFO). A batch run that stops at the current end reads such a partition
-to the new log's end.</p>
-<p>Once the topic's ID changed, a session starts only when it can start every partition it claims again:
-when the broker does not say where one's new log starts (it is still being created, its leader is not
-elected yet), the session does not start, and the group is joined again — the attempts logged as the
-group's errors are — rather than read a partition at the old topic's position. A commit of the old
-topic's offsets still under way when the topic was created again is not committed on the new one, and
-the <a href="#behavior">high-water mark</a> filters none of a new log: the end of the log it filtered up to was the
-old one's. With several replicas in the group, a partition another replica holds when the topic is
-created again is that replica's to start again; the source forgets what it read of it, so a later
-rebalance that gives it the partition starts it at the offset the group committed for the new topic.</p>
+<ul>
+<li><code>startOffset</code> does not apply here: it is where a group with no committed offset starts.</li>
+<li>While the source reads, a topic created again with a log shorter than the offset it reads at shows at
+  once. The offset is out of range, and the group's session starts again.</li>
+<li>A topic whose new log already holds that offset gives no error. So the source also asks the broker the
+  topic's ID every 5 seconds, and every second for 30 seconds after the group reported the topic unknown
+  or an offset out of range. It starts the group's session again when the ID changed (logged at INFO).</li>
+<li>A batch run that stops at the current end reads such a partition to the new log's end.</li>
+<li>Once the topic's ID changed, a session starts only when it can start again every partition it claims.
+  When the broker does not say where a partition's new log starts (it is still being created, its leader
+  is not elected yet), the session does not start. The group is joined again, and the attempts are logged
+  as the group's errors are. A partition is never read at the old topic's position.</li>
+<li>A commit of the old topic's offsets still under way when the topic was created again is not committed
+  on the new one.</li>
+<li>The <a href="#incremental-load">high-water mark</a> filters none of a new log: the end of the log it filtered up to
+  was the old one's.</li>
+<li>With several replicas in the group, a partition that another replica holds when the topic is created
+  again is that replica's to start again. The source forgets what it read of it. A later rebalance that
+  gives it the partition starts it at the offset the group committed for the new topic.</li>
+</ul>
 <p>Limits:</p>
 <ul>
 <li>Topic IDs need Kafka 2.8 or later. Without them, a topic created again whose new log already holds more
-    messages than the position the pipeline held is not told apart from the old one: it is read from that
-    position, and its messages below it are not read.</li>
+  messages than the position the pipeline held is not told apart from the old one. It is read from that
+  position, and its messages below it are not read.</li>
 <li>The messages of the new topic read in the seconds before its new ID was read are read again from its
-    start: read twice.</li>
-<li>Kafka deletes a group's committed offsets of a topic it deletes, so a topic deleted and created again
-    while the pipeline is stopped is read as <code>startOffset</code> says — unless the run resumes from a checkpoint
-    (<code>commitMode: checkpoint</code>), whose offsets are the old topic's: a partition whose new log ends before
-    its offset is read from its start (above), one that already holds more messages than that from the
-    checkpoint's offset.</li>
-<li>Give a pipeline's topic to it alone: a test or reset script that deletes and creates again the topic a
-    running pipeline reads makes it read the new topic, whatever the script meant.</li>
+  start: read twice.</li>
+<li>Kafka deletes a group's committed offsets of a topic it deletes. So a topic deleted and created again
+  while the pipeline is stopped is read as <code>startOffset</code> says, unless the run resumes from a checkpoint
+  (<code>commitMode: checkpoint</code>), whose offsets are the old topic's. Then a partition whose new log ends
+  before its offset is read from its start (above), and one that already holds more messages is read
+  from the checkpoint's offset.</li>
+<li>Give a pipeline's topic to it alone. A test or reset script that deletes and creates again the topic a
+  running pipeline reads makes it read the new topic, whatever the script meant.</li>
 </ul>
 <h3 id="previews-and-reads">Previews and reads<a class="headerlink" href="#previews-and-reads" title="Permanent link">¶</a></h3>
-<p>A preview, a stage's sample, the Design Assistant's <code>preview</code> and <code>inspect_source</code>, and the
-REST API's <a href="../../rest-api/#reading-rows-from-a-source-config">reads</a> read the topic without
-changing anything a run relies on: in a consumer group of their own,
-<code>&lt;groupId&gt;-read-&lt;random id&gt;</code>, that commits nothing, from the earliest offset up to the end
-of each partition as it is when the read starts — whatever the pipeline's <code>mode</code>,
-<code>startOffset</code> and <code>commitMode</code>. The pipeline's group is never joined, so a running pipeline
-is not rebalanced and its offsets do not move. They start at the earliest offset even when
-the pipeline starts at the latest: a read that stops at the current end would read nothing
-from there. A cluster whose ACLs name consumer groups must let the principal use the groups
-prefixed with the pipeline's <code>groupId</code> (a <code>PREFIXED</code> ACL) for them to read.</p>
+<p>These reads don't change anything a run relies on:</p>
+<ul>
+<li>a preview, and a stage's sample;</li>
+<li>the Design Assistant's <code>preview</code> and <code>inspect_source</code>;</li>
+<li>the <a href="../../rest-api/">REST API's</a> reads of a source config.</li>
+</ul>
+<p>They read the topic in a consumer group of their own, <code>&lt;groupId&gt;-read-&lt;random id&gt;</code>, that commits nothing.
+They read from the earliest offset up to the end of each partition as it is when the read starts,
+whatever the pipeline's <code>mode</code>, <code>startOffset</code> and <code>commitMode</code>.</p>
+<ul>
+<li>The pipeline's group is never joined, so a running pipeline is not rebalanced, and its offsets don't
+  move.</li>
+<li>They start at the earliest offset even when the pipeline starts at the latest: a read that stops at the
+  current end would read nothing from there.</li>
+<li>A cluster whose ACLs name consumer groups must let the principal use the groups prefixed with the
+  pipeline's <code>groupId</code> (a <code>PREFIXED</code> ACL) for them to read.</li>
+</ul>
 <h2 id="consuming-cdc-change-streams-deserializer-debezium">Consuming CDC change streams (<code>deserializer: "debezium"</code>)<a class="headerlink" href="#consuming-cdc-change-streams-deserializer-debezium" title="Permanent link">¶</a></h2>
-<p>Rather than this engine implementing CDC capture itself, the <code>debezium</code>
-deserializer lets it <strong>consume</strong> a real change stream captured by
-<a href="https://debezium.io">Debezium</a> (or anything emitting the same Kafka Connect
-envelope): compose with the ecosystem's CDC engine instead of duplicating it.</p>
-<p>For each message it accepts either the "unwrapped" envelope
-(<code>connect.json.converter.schemas.enable=false</code>) or the default "wrapped" form
-(nested under a top-level <code>payload</code> key alongside <code>schema</code>), and flattens it to
-a row: the changed record's columns (<code>after</code> for create/update/snapshot,
-<code>before</code> for a delete — <code>after</code> is null on a delete, so <code>before</code> is the only
-place the deleted row's key survives) plus a metadata column (<code>opColumnName</code>,
-default <code>__op</code>) carrying the raw op code <code>c</code>/<code>u</code>/<code>d</code>/<code>r</code>.</p>
-<p>Pair it with the <a href="../../sinks/jdbc/">JDBC sink</a>'s <code>opColumn</code> delete-capable mode
-(same default column name and the same <code>"d"</code>/<code>"delete"</code> vocabulary) to mirror
-upstream inserts, updates, <strong>and deletes</strong> into a target table — a working
-CDC-to-target pipeline without this engine ever performing log-based capture.
-A raw Kafka tombstone (the log-compaction delete marker: an empty value with no
-envelope) is skipped — the preceding <code>op:"d"</code> envelope message already carried the
-full delete — also with <code>onDeserializeError: fail</code>: it is not an undecodable message.
-The first one is logged as a warning, and how many there were when the source closes.
-A logical-decoding message (op <code>m</code>, what Postgres's <code>pg_logical_emit_message</code> writes into the
-stream) changes no row: it is skipped the same way, counted apart. A truncate (op <code>t</code>: every
-row of a table deleted at once) stops the run, whatever <code>onDeserializeError</code> says: no sink
-applies it to the rows it holds, and a mirror would keep the rows the table no longer has. The
-error names the table and the message's partition and offset: re-snapshot the table into its
-mirror, then move the group past that offset (or give the pipeline a new <code>groupId</code>) to go on.</p>
+<p>The <code>debezium</code> deserializer reads a change stream that <a href="https://debezium.io">Debezium</a> captured, or
+anything that emits the same Kafka Connect envelope. The engine itself performs no log-based capture.</p>
+<p>For each message, it accepts the "unwrapped" envelope (<code>connect.json.converter.schemas.enable=false</code>), or
+the default "wrapped" form, nested under a top-level <code>payload</code> key beside <code>schema</code>. It flattens it to a
+row:</p>
+<ul>
+<li>the changed record's columns: <code>after</code> for a create, an update or a snapshot, and <code>before</code> for a delete.
+  <code>after</code> is null on a delete, so <code>before</code> is the only place where the deleted row's key survives;</li>
+<li>a metadata column, <code>opColumnName</code> (default <code>__op</code>), that carries the raw op code: <code>c</code>, <code>u</code>, <code>d</code> or <code>r</code>.</li>
+</ul>
+<p>To mirror inserts, updates <strong>and deletes</strong> into a target table, pair it with the
+<a href="../../sinks/jdbc/">JDBC sink</a>'s <code>opColumn</code> mode, which deletes. It uses the same default column name, and
+the same <code>"d"</code>/<code>"delete"</code> words.</p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What the source does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A raw Kafka tombstone: the log-compaction delete marker, an empty value with no envelope</td>
+<td>Skipped, also with <code>onDeserializeError: fail</code>: it is not an undecodable message. The <code>op: "d"</code> envelope before it already carried the delete. The first is logged as a warning, and the count when the source closes.</td>
+</tr>
+<tr>
+<td>A logical-decoding message: op <code>m</code>, what Postgres's <code>pg_logical_emit_message</code> writes into the stream</td>
+<td>Changes no row. Skipped the same way, counted apart.</td>
+</tr>
+<tr>
+<td>A truncate: op <code>t</code>, every row of a table deleted at once</td>
+<td>Stops the run, whatever <code>onDeserializeError</code> says: no sink applies it to the rows it holds, and a mirror would keep the rows the table no longer has. The error names the table, and the message's partition and offset.</td>
+</tr>
+</tbody>
+</table>
+<p>After a truncate: take a new snapshot of the table into its mirror. Then move the group past that offset,
+or give the pipeline a new <code>groupId</code>, to go on.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka"</span><span class="p">,</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"events"</span><span class="p">,</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://events.fgconn"</span><span class="p">,</span>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">"topic"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dbserver1.inventory.customers"</span><span class="p">,</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">"groupId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dp-cdc-consumer"</span><span class="p">,</span>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span><span class="nt">"deserializer"</span><span class="p">:</span><span class="w"> </span><span class="s2">"debezium"</span>
@@ -5647,7 +5803,7 @@ mirror, then move the group past that offset (or give the pipeline a new <code>g
 <h2 id="example--streaming-json">Example — streaming JSON<a class="headerlink" href="#example--streaming-json" title="Permanent link">¶</a></h2>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka"</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"events"</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://events.fgconn"</span><span class="p">,</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">"topic"</span><span class="p">:</span><span class="w"> </span><span class="s2">"events"</span><span class="p">,</span>
 </span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"groupId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"my-pipeline"</span><span class="p">,</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">"startOffset"</span><span class="p">:</span><span class="w"> </span><span class="s2">"latest"</span><span class="p">,</span>
@@ -5656,11 +5812,11 @@ mirror, then move the group past that offset (or give the pipeline a new <code>g
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="example--batch-drain-with-sasltls">Example — batch drain with SASL/TLS<a class="headerlink" href="#example--batch-drain-with-sasltls" title="Permanent link">¶</a></h2>
-<p>The connection <code>kafka-prod</code> says <code>SASL_SSL</code> with <code>SCRAM-SHA-256</code>, its user and password,
-and the cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
+<p>The connection <code>kafka-prod</code> says <code>SASL_SSL</code> with <code>SCRAM-SHA-256</code>, its user and password, and the
+cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka"</span><span class="p">,</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"kafka-prod"</span><span class="p">,</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conn://kafka-prod.fgconn"</span><span class="p">,</span>
 </span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">  </span><span class="nt">"topic"</span><span class="p">:</span><span class="w"> </span><span class="s2">"transactions"</span><span class="p">,</span>
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">  </span><span class="nt">"groupId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"batch-loader"</span><span class="p">,</span>
 </span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">  </span><span class="nt">"startOffset"</span><span class="p">:</span><span class="w"> </span><span class="s2">"earliest"</span><span class="p">,</span>
@@ -5670,8 +5826,8 @@ and the cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
 </span></code></pre></div>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../">Sources index</a> · <a href="../../sinks/kafka/">Kafka sink</a></li>
-<li>Demo: <a href="https://github.com/mpandav-tibco/flogo-datapipeline/tree/master/examples/sources/10-kafka-orders-json"><code>examples/sources/10-kafka-orders-json</code></a></li>
+<li><a href="../">Sources</a> · <a href="../../sinks/kafka/">Kafka sink</a></li>
+<li><a href="../../guides/kafka/">Kafka streams</a>: read a topic step by step</li>
 </ul>
 
 
@@ -5679,6 +5835,9 @@ and the cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
 
 
 
+
+  
+  
 
 
 
@@ -5768,7 +5927,7 @@ and the cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
     
     
     
-    <a href="https://github.com/mpandav-tibco/flogo-datapipeline/issues/new/choose" target="_blank" rel="noopener" title="Ask for help" class="md-social__link">
+    <a href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/help/get-help/" target="_blank" rel="noopener" title="Get help" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"></path></svg>
     </a>
   
@@ -5787,7 +5946,7 @@ and the cluster's own CA certificate file (<code>/etc/kafka/ca.crt</code>):</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.tabs.link", "content.code.copy", "content.code.annotate", "content.tooltips", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
