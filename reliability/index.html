@@ -5884,18 +5884,25 @@ source that supports it reads only the rows past the mark.</p>
 <li>A checkpoint saved mid-run says whether rows read through the mark had gone nowhere before it. A run
   that resumes from one saying so, after a shutdown or a failure stopped the run that saved it, keeps the
   stored mark too, and no checkpoint, whatever its own links: once the stage is linked, the next run reads
-  those rows again. It warns (<em>the run resumed from the checkpoint of a run stopped mid-way, some of whose
-  rows read through the mark went nowhere …</em>), and its report lists where its own rows go nowhere, <code>0</code>
-  where none went. A checkpoint saying none had is taken at its word. One an earlier release saved does not
-  say: a run resuming from it keeps the mark when rows read through the mark can reach such a stage (<em>…
-  whose rows may have gone nowhere …</em>), and moves it when its links take every row on.</li>
+  those rows again. It warns (<em>rows read through the mark went nowhere before the run resumed …</em>), and its
+  report says <code>incremental.nowhereBefore</code> <code>yes</code>. A checkpoint saying none had is taken at its word.</li>
+<li>An older checkpoint, saved before checkpoints said it, does not say. A run resuming from it keeps the
+  mark when rows read through the mark can reach such a stage, as they may have gone nowhere there
+  (<em>… does not say whether rows read through the mark went nowhere before it …: they may have</em>). When
+  its links take every row on, it cannot know, as the stage may have been linked since: it moves the
+  mark, and warns once that such rows are not read again, and that a
+  <a href="#loading-everything-again-a-full-load">full load</a> reads them. Either way its report says
+  <code>nowhereBefore</code> <code>unknown</code>.</li>
+<li>A report lists where the run's own rows go nowhere, <code>0</code> where none went: the rows before the
+  checkpoint are in no count.</li>
 <li>Only rows read through the mark count: those of the source that reads from it, and those of the stage
   <code>observeAfter</code> names, down their links. Another source's rows that go nowhere do not hold it: the mark
   filters none of them.</li>
 <li>Nor does a source that goes on from a position of its own hold it: a Kafka source reads on from its
   committed offsets, not from the mark, so the next run would not read those rows again. The run saves the
   mark and warns that they are lost (<em>… keeps its own position, past them</em>); its report lists them in
-  <code>incremental.nowhere</code>. Link the stage, and read them again from the topic by other means.</li>
+  <code>incremental.nowhere</code>, and says <code>ownPosition</code>. Link the stage, and read them again from the topic by
+  other means: a full load reads on from the offsets too.</li>
 <li>The stored mark is <code>{column, value, valueType, savedAt}</code>.</li>
 </ul>
 <p><strong>How each source reads from the mark:</strong></p>

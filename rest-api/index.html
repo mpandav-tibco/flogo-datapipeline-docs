@@ -6383,7 +6383,15 @@ high-water mark) is what the run did with the mark:</p>
 </tr>
 <tr>
 <td><code>nowhere</code></td>
-<td>Where rows read through the mark went nowhere, no link taking them on (omitted when none did): each item the <code>stage</code> they left (an inlined stage's id, <code>t0/small</code>), the <code>output</code> of a subpipeline stage they left by, or the <code>input</code> they entered it by, which its subpipeline links to nothing, and how many <code>rows</code>. A run that resumed from the checkpoint of a run stopped mid-way, some of whose rows went nowhere or may have, lists each such stage the mark's rows reach, with its own <code>rows</code> there, <code>0</code> where none went; none when its links take every row on. A full load, which saves the mark all the same, says them too, and so does a run whose source goes on from a position of its own, such as a Kafka source's offsets: it saves the mark, and those rows are lost</td>
+<td>Where rows read through the mark went nowhere, no link taking them on (omitted when none did): each item the <code>stage</code> they left (an inlined stage's id, <code>t0/small</code>), the <code>output</code> of a subpipeline stage they left by, or the <code>input</code> they entered it by, which its subpipeline links to nothing, and how many <code>rows</code>. A run that resumed from a checkpoint saved mid-run (<code>nowhereBefore</code>) lists each such stage the mark's rows reach, with its own <code>rows</code> there, <code>0</code> where none went; none when its links take every row on. A full load, which saves the mark all the same, says them too, and so does a run whose source goes on from a position of its own, such as a Kafka source's offsets: it saves the mark, and those rows are lost</td>
+</tr>
+<tr>
+<td><code>nowhereBefore</code></td>
+<td>What the checkpoint the run resumed from, saved mid-run, said of the rows read through the mark before it, where that keeps the mark: <code>yes</code> (some went nowhere in the run or runs whose checkpoint it resumed from, so the mark stays and the next run reads them again) or <code>unknown</code> (the checkpoint, an earlier engine's, does not say, and rows can go nowhere in the run's graph, so they may have). Omitted otherwise. None of those rows is counted in <code>nowhere</code></td>
+</tr>
+<tr>
+<td><code>ownPosition</code></td>
+<td><code>true</code> when the source that reads from the mark goes on from a position of its own, which the run acknowledges as it ends: a Kafka source's committed offsets, a watched folder's files. Rows of it that went nowhere are not read again from the mark, nor by a full load, which reads on from that position too: read them again from the source by other means. Omitted otherwise</td>
 </tr>
 </tbody>
 </table>
