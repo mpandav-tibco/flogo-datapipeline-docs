@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Every environment variable a Flogo app's pipelines, the engine's command line and the Studio read - its default, what it does, and the page that explains it.">
+        <meta name="description" content="The environment variables the pipeline engine supports - the feature each one turns on or off, the values it takes, its default, and what the engine does with each value.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Environment variables - Flogo Data Pipeline</title>
+        <title>Engine environment variables - Flogo Data Pipeline</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#environment-variables" class="md-skip">
+        <a href="#engine-environment-variables" class="md-skip">
           Skip to content
         </a>
       
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Environment variables
+              Engine environment variables
             
           </span>
         </div>
@@ -4031,7 +4031,7 @@
   <span class="md-ellipsis">
     
   
-    Environment variables
+    Engine environment variables
   
 
     
@@ -4049,7 +4049,7 @@
   <span class="md-ellipsis">
     
   
-    Environment variables
+    Engine environment variables
   
 
     
@@ -4077,10 +4077,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#where-the-variables-apply" class="md-nav__link">
+  <a href="#set-a-variable" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Where the variables apply
+        Set a variable
       
     </span>
   </a>
@@ -4088,10 +4088,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#app-properties-and-secrets" class="md-nav__link">
+  <a href="#prometheus-metrics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        App properties and secrets
+        Prometheus metrics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opentelemetry-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OpenTelemetry metrics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#traces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Traces
       
     </span>
   </a>
@@ -4110,10 +4132,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#monitor" class="md-nav__link">
+  <a href="#monitor-push" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Monitor
+        Monitor push
       
     </span>
   </a>
@@ -4121,10 +4143,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#runs-shutdown-and-scaling" class="md-nav__link">
+  <a href="#audit-log-and-lineage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Runs, shutdown and scaling
+        Audit log and lineage
       
     </span>
   </a>
@@ -4143,10 +4165,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#metrics" class="md-nav__link">
+  <a href="#shutdown-scaling-and-time" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Metrics
+        Shutdown, scaling and time
       
     </span>
   </a>
@@ -4154,10 +4176,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tracing" class="md-nav__link">
+  <a href="#command-line" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tracing
+        Command line
       
     </span>
   </a>
@@ -4165,43 +4187,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#audit-and-lineage" class="md-nav__link">
+  <a href="#mcp-server" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Audit and lineage
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#cloud-sign-in" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cloud sign-in
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#variables-a-pipeline-names" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Variables a pipeline names
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#design-assistant-and-mcp" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Design Assistant and MCP
+        MCP server
       
     </span>
   </a>
@@ -4213,17 +4202,6 @@
     <span class="md-ellipsis">
       
         Set by the Studio
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#flogos-other-variables" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Flogo's other variables
       
     </span>
   </a>
@@ -5157,10 +5135,11 @@
 
 
 
-<h1 id="environment-variables">Environment variables<a class="headerlink" href="#environment-variables" title="Permanent link">¶</a></h1>
-<p>Every environment variable the pipelines read: in a Flogo app where it runs, on the engine's command
-line, and in the Studio. Each row gives the variable's default and what it does, with a link to the
-page that explains it.</p>
+<h1 id="engine-environment-variables">Engine environment variables<a class="headerlink" href="#engine-environment-variables" title="Permanent link">¶</a></h1>
+<p>The pipeline engine reads these variables where it runs: in a Flogo app built with its pipelines, on
+the command line, and in the Studio. Each one turns a feature on or off, or says how it behaves. Its
+rows give every value it takes, and what the engine does with each one. <em>(default)</em> marks what the
+engine does when the variable is not set.</p>
 <table>
 <thead>
 <tr>
@@ -5170,583 +5149,837 @@ page that explains it.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="#where-the-variables-apply">Where the variables apply</a></td>
-<td>The app, the command line and the Studio</td>
+<td><a href="#set-a-variable">Set a variable</a></td>
+<td>Where the engine reads them, and how to set them</td>
 </tr>
 <tr>
-<td><a href="#app-properties-and-secrets">App properties and secrets</a></td>
-<td><code>FLOGO_APP_PROPS_…</code>, <code>FLOGO_DATA_SECRET_KEY</code></td>
+<td><a href="#prometheus-metrics">Prometheus metrics</a></td>
+<td><code>FLOGO_APP_METRICS_PROMETHEUS</code>, <code>FLOGO_HTTP_SERVICE_PORT</code></td>
+</tr>
+<tr>
+<td><a href="#opentelemetry-metrics">OpenTelemetry metrics</a></td>
+<td><code>FLOGO_OTEL_METRICS</code>, <code>FLOGO_OTEL_…</code>, <code>OTEL_…</code></td>
+</tr>
+<tr>
+<td><a href="#traces">Traces</a></td>
+<td><code>FLOGO_OTEL_TRACE</code>, <code>FLOGO_OTEL_…</code>, <code>OTEL_…</code></td>
 </tr>
 <tr>
 <td><a href="#pipelines-rest-api">Pipelines REST API</a></td>
 <td><code>PIPELINE_API_ADDR</code>, <code>DP_API_…</code>, <code>DP_DEBUG_TOKEN</code>, <code>DP_LIVE_DEBUG</code></td>
 </tr>
 <tr>
-<td><a href="#monitor">Monitor</a></td>
+<td><a href="#monitor-push">Monitor push</a></td>
 <td><code>DP_MONITOR_…</code>, <code>DP_APP</code>, <code>DP_INSTANCE_ID</code>, <code>POD_NAME</code>, <code>POD_NAMESPACE</code>, <code>DP_JOB_…</code></td>
 </tr>
 <tr>
-<td><a href="#runs-shutdown-and-scaling">Runs, shutdown and scaling</a></td>
-<td><code>PIPELINE_FILE</code>, <code>DP_RUN_ID</code>, <code>PIPELINE_SHUTDOWN_TIMEOUT</code>, <code>INSTANCE_INDEX</code>, <code>INSTANCE_COUNT</code>, <code>TZ</code></td>
+<td><a href="#audit-log-and-lineage">Audit log and lineage</a></td>
+<td><code>DP_AUDIT</code>, <code>DP_AUDIT_FILE</code>, <code>DP_LINEAGE</code>, <code>OPENLINEAGE_…</code></td>
 </tr>
 <tr>
 <td><a href="#logs">Logs</a></td>
 <td><code>FLOGO_LOG_LEVEL</code>, <code>FLOGO_LOG_FORMAT</code></td>
 </tr>
 <tr>
-<td><a href="#metrics">Metrics</a></td>
-<td><code>FLOGO_APP_METRICS_PROMETHEUS</code>, <code>FLOGO_HTTP_SERVICE_PORT</code>, <code>FLOGO_OTEL_…</code>, <code>OTEL_…</code></td>
+<td><a href="#shutdown-scaling-and-time">Shutdown, scaling and time</a></td>
+<td><code>PIPELINE_SHUTDOWN_TIMEOUT</code>, <code>INSTANCE_INDEX</code>, <code>INSTANCE_COUNT</code>, <code>TZ</code></td>
 </tr>
 <tr>
-<td><a href="#tracing">Tracing</a></td>
-<td><code>FLOGO_OTEL_TRACE…</code>, <code>OTEL_…</code></td>
+<td><a href="#command-line">Command line</a></td>
+<td><code>PIPELINE_FILE</code>, <code>DP_RUN_ID</code>, <code>FLOGO_DATA_SECRET_KEY</code></td>
 </tr>
 <tr>
-<td><a href="#audit-and-lineage">Audit and lineage</a></td>
-<td><code>DP_AUDIT</code>, <code>DP_AUDIT_FILE</code>, <code>DP_LINEAGE</code>, <code>OPENLINEAGE_…</code></td>
-</tr>
-<tr>
-<td><a href="#cloud-sign-in">Cloud sign-in</a></td>
-<td><code>AWS_…</code>, <code>AZURE_…</code>, <code>GOOGLE_APPLICATION_CREDENTIALS</code></td>
-</tr>
-<tr>
-<td><a href="#variables-a-pipeline-names">Variables a pipeline names</a></td>
-<td>The settings ending in <code>Env</code>, and <code>${NAME}</code></td>
-</tr>
-<tr>
-<td><a href="#design-assistant-and-mcp">Design Assistant and MCP</a></td>
+<td><a href="#mcp-server">MCP server</a></td>
 <td><code>FLOGO_DATA_PIPELINE_MCP_TITLE</code>, <code>FLOGO_DATA_PIPELINE_SECRET_ENV</code></td>
 </tr>
 <tr>
 <td><a href="#set-by-the-studio">Set by the Studio</a></td>
-<td>The variables the Studio gives its own engine: don't set them</td>
-</tr>
-<tr>
-<td><a href="#flogos-other-variables">Flogo's other variables</a></td>
-<td>The app's flows, runner and mappings</td>
+<td>The variables the Studio gives its own engine</td>
 </tr>
 </tbody>
 </table>
-<h2 id="where-the-variables-apply">Where the variables apply<a class="headerlink" href="#where-the-variables-apply" title="Permanent link">¶</a></h2>
+<p>Three kinds of variable are described elsewhere:</p>
+<ul>
+<li>The values of the app's properties: <code>FLOGO_APP_PROPS_ENV=auto</code> with a variable for each property,
+  <code>FLOGO_APP_PROPS_JSON</code> and <code>FLOGO_APP_PROPS_OVERRIDE</code>. See
+  <a href="../../configuration/#where-the-app-runs">Configuration › Where the app runs</a>.</li>
+<li>The variables a pipeline's own settings name, such as <code>"hashKeyEnv": "PII_HASH_KEY"</code>. See
+  <a href="../../configuration/#variables-a-setting-names">Configuration › Variables a setting names</a>.</li>
+<li>The cloud SDKs' own variables for a store's default credentials, such as <code>AWS_REGION</code>,
+  <code>AZURE_CLIENT_ID</code> or <code>GOOGLE_APPLICATION_CREDENTIALS</code>. See
+  <a href="../../sinks/file/stores/#signing-in-s3">Signing in (S3)</a>,
+  <a href="../../sinks/file/stores/#signing-in-adls">Signing in (ADLS)</a> and
+  <a href="../../sinks/file/stores/#gcs-keys">GCS keys</a>.</li>
+</ul>
+<h2 id="set-a-variable">Set a variable<a class="headerlink" href="#set-a-variable" title="Permanent link">¶</a></h2>
 <table>
 <thead>
 <tr>
-<th>Where</th>
-<th>What reads them</th>
+<th>Where the engine runs</th>
+<th>How to set a variable</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>The app</strong></td>
-<td>The executable that <strong>Flogo: Build App with Pipelines…</strong> makes, where it runs: a server, a container or a pod</td>
+<td><strong>A Flogo app</strong>, the executable that <strong>Flogo: Build App with Pipelines…</strong> makes</td>
+<td>In the container's or the pod's <code>env</code>, or before the executable: <code>FLOGO_LOG_LEVEL=DEBUG ./bin/orders-app</code></td>
 </tr>
 <tr>
-<td><strong>The command line</strong></td>
-<td><code>flogo-datapipeline</code> in a terminal or a CI job: <code>-validate</code>, <code>-test</code>, <code>-once</code>. See <a href="../cli/">Command line (CLI)</a></td>
+<td><strong>The command line</strong>, <code>flogo-datapipeline</code> in a terminal or a CI job</td>
+<td>Before the command: <code>FLOGO_LOG_LEVEL=DEBUG flogo-datapipeline -once -f pipelines/orders.fgpipeline</code></td>
 </tr>
 <tr>
-<td><strong>The Studio</strong></td>
-<td>Its runs, previews and tests on the canvas. They take VS Code's environment, with a few <a href="#set-by-the-studio">variables of the Studio's own</a></td>
+<td><strong>The Studio</strong>: its runs, previews and tests</td>
+<td>In your shell's profile, or in the terminal you start VS Code from. The Studio's runs take VS Code's environment</td>
 </tr>
 </tbody>
 </table>
-<p>A variable applies to all three, unless its row or its section says otherwise. To give the Studio's
-runs a variable, set it in your shell's profile, or start VS Code from a terminal that sets it. For a
-variable a pipeline names, the Studio asks you for its value: see <a href="#variables-a-pipeline-names">Variables a pipeline names</a>.</p>
-<h2 id="app-properties-and-secrets">App properties and secrets<a class="headerlink" href="#app-properties-and-secrets" title="Permanent link">¶</a></h2>
-<p>The first four rows give the app's properties their values. The first that gives a value wins, in
-this order. Else a property keeps its default profile's value. See
-<a href="../../configuration/#where-the-app-runs">Configuration › Where the app runs</a>.</p>
+<p>On Kubernetes, give the variables in the container's <code>env</code>:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">env</span><span class="p">:</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FLOGO_APP_METRICS_PROMETHEUS</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">"true"</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FLOGO_HTTP_SERVICE_PORT</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">"7777"</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PIPELINE_API_ADDR</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">":9080"</span>
+</span></code></pre></div>
+<ul>
+<li>Set a variable before the app starts. The engine reads it as the app and its pipelines start.</li>
+<li>In a Flogo app, <code>PIPELINE_API_ADDR</code>, <code>PIPELINE_SHUTDOWN_TIMEOUT</code>, <code>DP_APP</code> and every <code>DP_API_…</code> and
+  <code>DP_MONITOR_…</code> variable may also be an app property of the same name. The environment's value wins.</li>
+<li>A switch's value is read in any case, and the spaces around it are ignored: <code>TRUE</code> is <code>true</code>.</li>
+</ul>
+<h2 id="prometheus-metrics">Prometheus metrics<a class="headerlink" href="#prometheus-metrics" title="Permanent link">¶</a></h2>
+<p>The pipelines' metrics in Prometheus's format, at an endpoint that Prometheus scrapes. These variables
+win over each pipeline's own settings: <strong>⚙ Pipeline settings</strong> → <strong>Observability</strong> → <strong>Prometheus</strong>.
+See <a href="../../observability/#prometheus">Metrics, logs &amp; tracing › Prometheus</a>.</p>
+<div class="env-vars">
 <table>
 <thead>
 <tr>
 <th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>FLOGO_APP_PROPS_OVERRIDE</code></td>
-<td>unset</td>
-<td><code>NAME=value,NAME2=value2</code>: values that win over every other source. The command line and the Studio only. A value is cut at a comma: give such a value in a <code>FLOGO_APP_PROPS_JSON</code> file</td>
-</tr>
-<tr>
-<td><code>FLOGO_APP_PROPS_ENV</code></td>
-<td>unset</td>
-<td><code>auto</code>: each app property takes the value of a variable named like it. <code>db.host</code> is read from <code>db.host</code>, then <code>db_host</code>, then <code>DB_HOST</code></td>
-</tr>
-<tr>
-<td>A variable named like a property</td>
-<td>unset</td>
-<td>With <code>FLOGO_APP_PROPS_ENV=auto</code>, the value of that property: <code>MIN_AMOUNT=500</code>. Give a password property's value from your secret store or a Kubernetes Secret</td>
-</tr>
-<tr>
-<td><code>FLOGO_APP_PROPS_JSON</code></td>
-<td>unset</td>
-<td>Comma-separated flat JSON files of values, such as <code>{"MIN_AMOUNT": 500}</code>. A later file wins</td>
-</tr>
-<tr>
-<td><code>FLOGO_DATA_SECRET_KEY</code></td>
-<td>unset</td>
-<td>On the command line: the key that decodes the values Flogo encrypted (<code>SECRET:…</code>). The app decodes its own, and the Studio has Flogo decrypt them</td>
-</tr>
-</tbody>
-</table>
-<h2 id="pipelines-rest-api">Pipelines REST API<a class="headerlink" href="#pipelines-rest-api" title="Permanent link">¶</a></h2>
-<p>The app and the command line serve the pipelines' REST API when <code>PIPELINE_API_ADDR</code> is set. In the app,
-<code>PIPELINE_API_ADDR</code> and each <code>DP_API_…</code> variable may also be an app property of the same name. The
-environment's value wins. See <a href="../../rest-api/">Pipelines REST API</a>.</p>
-<table>
-<thead>
-<tr>
-<th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>PIPELINE_API_ADDR</code></td>
-<td>unset: no API</td>
-<td>Where the API listens: <code>:9080</code> on every interface, <code>127.0.0.1:9080</code> on this machine only. It has a port of its own, beside Flogo's HTTP service</td>
-</tr>
-<tr>
-<td><code>DP_API_MODE</code></td>
-<td><code>full</code> on loopback, else <code>ops</code></td>
-<td>Which endpoints the API serves: <code>full</code> or <code>ops</code>. See <a href="../../rest-api/#modes">Modes</a></td>
-</tr>
-<tr>
-<td><code>DP_API_TOKEN</code></td>
-<td>unset: no credential</td>
-<td>The API's credential, or a comma-separated list of them to rotate. Every request but the probes and the docs carries one. In <code>ops</code> mode, a run or a cancel needs it</td>
-</tr>
-<tr>
-<td><code>DP_API_DOCS</code></td>
-<td>off</td>
-<td><code>on</code> (or <code>true</code>, <code>yes</code>, <code>1</code>): serves the OpenAPI spec at <code>/openapi.json</code> and Swagger UI at <code>/docs/</code>, with no credential. See <a href="../../rest-api/#api-docs-openapi-and-swagger-ui">API docs</a></td>
-</tr>
-<tr>
-<td><code>DP_API_DLQ</code></td>
-<td>off</td>
-<td><code>on</code>: serves the dead-letter queues' rows and their replay, to a request with a token only. See <a href="../../rest-api/#reading-the-dead-letter-queue">Reading the dead-letter queue</a></td>
-</tr>
-<tr>
-<td><code>DP_API_CALLBACK_URLS</code></td>
-<td>none</td>
-<td>Comma-separated URLs a run's result may be posted to: a run request's <code>callbackUrl</code>. Without them, an API in <code>ops</code> mode posts none</td>
-</tr>
-<tr>
-<td><code>DP_API_ADVERTISE_URL</code></td>
-<td>unset</td>
-<td>Where a monitor reaches this API, such as <code>http://orders-0.orders.data.svc:9080</code>. The snapshot's <code>instance.url</code></td>
-</tr>
-<tr>
-<td><code>DP_DEBUG_TOKEN</code></td>
-<td>unset</td>
-<td>Debug previews in <code>ops</code> mode: each request carries it in <code>X-Debug-Token</code>, beside the API token. It must differ from the API token. Environment only</td>
-</tr>
-<tr>
-<td><code>DP_LIVE_DEBUG</code></td>
-<td>off</td>
-<td><code>on</code>: a debug session may attach to a run in flight. Environment only. See <a href="../../rest-api/#live-run-attachment">Live run attachment</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="monitor">Monitor<a class="headerlink" href="#monitor" title="Permanent link">¶</a></h2>
-<p>The app pushes its ops snapshot to a monitor, such as dp-monitor, when <code>DP_MONITOR_URL</code> is set. The
-other variables name the instance in the snapshot. See <a href="../../rest-api/#pushing-to-a-monitor">Pushing to a monitor</a>.</p>
-<table>
-<thead>
-<tr>
-<th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>DP_MONITOR_URL</code></td>
-<td>unset: no push</td>
-<td>The monitor's address, such as <code>http://dp-monitor.monitoring.svc:8080</code>. The app pushes to <code>&lt;url&gt;/api/v1/ingest</code> as it starts, as runs start and end, and as it stops</td>
-</tr>
-<tr>
-<td><code>DP_MONITOR_TOKEN</code></td>
-<td>unset</td>
-<td>The monitor's credential, in <code>DP_API_TOKEN</code>'s format. The push sends the first one. The API takes them too</td>
-</tr>
-<tr>
-<td><code>DP_MONITOR_INTERVAL</code></td>
-<td><code>30s</code></td>
-<td>How often the app pushes while no run starts or ends: a Go duration, at least <code>1s</code></td>
-</tr>
-<tr>
-<td><code>DP_APP</code></td>
-<td>the app's name</td>
-<td>The app the snapshot names: <code>instance.app</code></td>
-</tr>
-<tr>
-<td><code>DP_INSTANCE_ID</code></td>
-<td><code>POD_NAME</code>, else the host's name</td>
-<td>The instance's id: <code>instance.id</code>. Environment only</td>
-</tr>
-<tr>
-<td><code>POD_NAME</code>, <code>POD_NAMESPACE</code></td>
-<td>unset</td>
-<td>The pod's name and namespace: <code>instance.id</code> and <code>instance.namespace</code>. <code>POD_NAME</code> also names the instance in a distributed run. Give them from the pod's <code>metadata</code> with a <code>fieldRef</code></td>
-</tr>
-<tr>
-<td><code>DP_JOB_SCHEDULE</code>, <code>DP_JOB_TIMEZONE</code></td>
-<td>unset</td>
-<td>With <code>-once</code>: the job's schedule and its time zone, such as its CronJob's <code>30 2 * * *</code> and <code>Europe/Berlin</code>. The snapshot names them <code>instance.schedule</code> and <code>instance.timeZone</code></td>
-</tr>
-</tbody>
-</table>
-<p>In the app, <code>DP_APP</code> and each <code>DP_MONITOR_…</code> variable may also be an app property of the same name.</p>
-<h2 id="runs-shutdown-and-scaling">Runs, shutdown and scaling<a class="headerlink" href="#runs-shutdown-and-scaling" title="Permanent link">¶</a></h2>
-<table>
-<thead>
-<tr>
-<th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>PIPELINE_FILE</code></td>
-<td>unset</td>
-<td>On the command line: the default of <code>-f</code>, the pipeline file</td>
-</tr>
-<tr>
-<td><code>DP_RUN_ID</code></td>
-<td>unset</td>
-<td>With <code>-once</code>: the run's id, the default of <code>-run-id</code>. A retry with the same id retries that run. The pods of one job, given the same id, run one run together</td>
-</tr>
-<tr>
-<td><code>PIPELINE_SHUTDOWN_TIMEOUT</code></td>
-<td><code>30s</code></td>
-<td>How long a stop (<code>SIGTERM</code>, <code>SIGINT</code>) gives the runs in flight: a Go duration. In the app, it may also be an app property. See <a href="../../deployment/#graceful-shutdown">Graceful shutdown</a></td>
-</tr>
-<tr>
-<td><code>INSTANCE_INDEX</code>, <code>INSTANCE_COUNT</code></td>
-<td>unset</td>
-<td>This instance's index, from <code>0</code>, and the number of instances, for a sharded or distributed pipeline. They win over the pipeline's settings. See <a href="../../scaling/">Scaling across instances</a></td>
-</tr>
-<tr>
-<td><code>TZ</code></td>
-<td>the machine's time zone</td>
-<td>The time zone of the machine, such as <code>Europe/Berlin</code>. A Timer's <strong>Cron Expression</strong> with no <code>CRON_TZ=</code> runs in it. See <a href="../../guides/schedule/">Run on a schedule</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="logs">Logs<a class="headerlink" href="#logs" title="Permanent link">¶</a></h2>
-<p>Flogo's logger writes every line of the app: its engine's, its flows' and its pipelines'. See
-<a href="../../configuration/#logging">Configuration › Logging</a>.</p>
-<table>
-<thead>
-<tr>
-<th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>FLOGO_LOG_LEVEL</code></td>
-<td><code>INFO</code></td>
-<td><code>DEBUG</code>, <code>INFO</code>, <code>WARN</code> or <code>ERROR</code></td>
-</tr>
-<tr>
-<td><code>FLOGO_LOG_FORMAT</code></td>
-<td>text: one line per event</td>
-<td><code>JSON</code>: one JSON object per line, for a log collector</td>
-</tr>
-</tbody>
-</table>
-<h2 id="metrics">Metrics<a class="headerlink" href="#metrics" title="Permanent link">¶</a></h2>
-<p>These turn a pipeline's metrics on or off where it runs, and say where they go. Set, they win over
-the pipeline's settings. See <a href="../../observability/#where-it-runs-flogos-environment-variables">Metrics, logs &amp; tracing</a>.</p>
-<table>
-<thead>
-<tr>
-<th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
+<th>Value</th>
+<th>What the engine does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>FLOGO_APP_METRICS_PROMETHEUS</code></td>
-<td>unset</td>
-<td><code>true</code> or <code>false</code>: Prometheus on or off</td>
+<td>unset <em>(default)</em></td>
+<td>Each pipeline's own settings decide whether it has Prometheus metrics</td>
+</tr>
+<tr>
+<td></td>
+<td><code>true</code>, <code>yes</code>, <code>on</code>, <code>1</code></td>
+<td>Prometheus on for every pipeline, even one whose settings don't turn it on</td>
+</tr>
+<tr>
+<td></td>
+<td><code>false</code>, <code>no</code>, <code>off</code>, <code>0</code></td>
+<td>Prometheus off for every pipeline, even one whose settings turn it on</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td>Ignored, with a warning in the log. The pipelines' settings decide</td>
 </tr>
 <tr>
 <td><code>FLOGO_HTTP_SERVICE_PORT</code></td>
-<td>unset</td>
-<td>In the app: the port of Flogo's HTTP service. With <code>FLOGO_APP_METRICS_PROMETHEUS=true</code>, the pipelines' series join its <code>/metrics</code>. Otherwise they keep their own address, <code>:9090</code> by default. On the command line and in the Studio: the port Prometheus listens on</td>
+<td>unset <em>(default)</em></td>
+<td>The pipelines' endpoint listens on its own address: the pipeline's <strong>Listen address</strong>, <code>:9090</code> by default</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_METRICS</code></td>
-<td>unset</td>
-<td><code>true</code> or <code>false</code>: OpenTelemetry metrics on or off</td>
+<td></td>
+<td>A port, such as <code>7777</code>, in a Flogo app with <code>FLOGO_APP_METRICS_PROMETHEUS=true</code></td>
+<td>The port of Flogo's own HTTP service, which serves <code>/metrics</code>. The pipelines' series join Flogo's there: one endpoint to scrape</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_METRICS_OTLP_ENDPOINT</code>, <code>FLOGO_OTEL_OTLP_ENDPOINT</code></td>
-<td>unset</td>
-<td>The collector, the first one set wins: <code>host:port</code> is OTLP/gRPC, <code>http(s)://…</code> is OTLP/HTTP</td>
+<td></td>
+<td>A port, in a Flogo app without <code>FLOGO_APP_METRICS_PROMETHEUS=true</code></td>
+<td>Flogo's HTTP service serves no <code>/metrics</code>, so the pipelines keep their own address. One set to that same port is left out, with a warning</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_OTLP_HEADERS</code></td>
-<td>unset</td>
-<td>Headers sent with every export, <code>k=v,k=v</code>, their values percent-decoded. Keep credentials here, not in the pipeline</td>
+<td></td>
+<td>A port, on the command line or in the Studio</td>
+<td>The pipelines' endpoint listens on that port</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_TLS_SERVER_CERT</code></td>
-<td>unset</td>
-<td>A CA certificate to trust: <code>file://&lt;path&gt;</code>, a PEM, or its base64</td>
-</tr>
-<tr>
-<td><code>FLOGO_OTEL_METRICS_ATTRIBUTES</code></td>
-<td>unset</td>
-<td>Resource attributes on every metric, <code>k=v,k=v</code></td>
-</tr>
-<tr>
-<td><code>OTEL_SERVICE_NAME</code>, <code>OTEL_RESOURCE_ATTRIBUTES</code></td>
-<td><code>flogo-datapipeline</code></td>
-<td>OpenTelemetry's own: the metrics' <code>service.name</code>, and more resource attributes</td>
-</tr>
-<tr>
-<td><code>OTEL_METRIC_EXPORT_INTERVAL</code></td>
-<td><code>15000</code></td>
-<td>OpenTelemetry's own: how often metrics are pushed, in milliseconds</td>
-</tr>
-<tr>
-<td><code>OTEL_EXPORTER_OTLP_METRICS_…</code>, <code>OTEL_EXPORTER_OTLP_…</code></td>
-<td>unset</td>
-<td>OpenTelemetry's own, over OTLP/HTTP: <code>…_HEADERS</code>, <code>…_CERTIFICATE</code>, <code>…_CLIENT_CERTIFICATE</code> with <code>…_CLIENT_KEY</code>, and <code>…_TIMEOUT</code> in milliseconds. The <code>METRICS</code> one wins</td>
+<td></td>
+<td>Not a port from <code>1</code> to <code>65535</code></td>
+<td>Ignored, with a warning. The endpoint keeps its address</td>
 </tr>
 </tbody>
 </table>
-<p><code>FLOGO_APP_METRICS</code>, which Flogo's Helm chart sets for Flogo's own app metrics, is not read by the
-pipelines.</p>
-<h2 id="tracing">Tracing<a class="headerlink" href="#tracing" title="Permanent link">¶</a></h2>
-<p>Each pipeline run is an OpenTelemetry span when <code>FLOGO_OTEL_TRACE</code> is <code>true</code>. See
-<a href="../../observability/#traces">Metrics, logs &amp; tracing › Traces</a>.</p>
+</div>
+<p>The app's log says where to scrape, once, as it starts:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Metrics        →  http://localhost:7777/metrics  (Flogo's HTTP service)
+</span></code></pre></div>
+<h2 id="opentelemetry-metrics">OpenTelemetry metrics<a class="headerlink" href="#opentelemetry-metrics" title="Permanent link">¶</a></h2>
+<p>The pipelines' metrics pushed over OTLP to an OpenTelemetry collector. These variables win over each
+pipeline's own settings, and over the OTLP connection it binds. See
+<a href="../../observability/#opentelemetry">Metrics, logs &amp; tracing › OpenTelemetry</a>.</p>
+<div class="env-vars">
 <table>
 <thead>
 <tr>
 <th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FLOGO_OTEL_METRICS</code></td>
+<td>unset <em>(default)</em></td>
+<td>Each pipeline's own settings decide whether it has OpenTelemetry metrics</td>
+</tr>
+<tr>
+<td></td>
+<td><code>true</code>, <code>yes</code>, <code>on</code>, <code>1</code></td>
+<td>OpenTelemetry metrics on for every pipeline, even one whose settings don't turn them on</td>
+</tr>
+<tr>
+<td></td>
+<td><code>false</code>, <code>no</code>, <code>off</code>, <code>0</code></td>
+<td>Off for every pipeline, even one whose settings turn them on</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td>Ignored, with a warning. The pipelines' settings decide</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_METRICS_OTLP_ENDPOINT</code>, then <code>FLOGO_OTEL_OTLP_ENDPOINT</code></td>
+<td>unset <em>(default)</em></td>
+<td>The pipeline's collector, from its settings or its OTLP connection, else <code>localhost:4317</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>host:port</code>, such as <code>otel-collector:4317</code></td>
+<td>OTLP/gRPC to that collector, instead of the pipeline's. The headers and TLS of the pipeline's connection are not used</td>
+</tr>
+<tr>
+<td></td>
+<td><code>http://…</code> or <code>https://…</code></td>
+<td>OTLP/HTTP to that URL, instead of the pipeline's collector</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_OTLP_HEADERS</code></td>
+<td><code>k=v,k=v</code>, the values percent-decoded</td>
+<td>Headers on every export, added to the pipeline's. A name given here wins. An entry that is not <code>k=v</code> is ignored, with a warning</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_TLS_SERVER_CERT</code></td>
+<td><code>file://&lt;path&gt;</code>, a PEM, or its base64</td>
+<td>The CA certificate to trust, instead of the pipeline's. One that is no certificate stops the pipeline from loading</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_METRICS_ATTRIBUTES</code></td>
+<td><code>k=v,k=v</code></td>
+<td>Resource attributes on every metric, added to the pipeline's. A name given here wins</td>
+</tr>
+<tr>
+<td><code>OTEL_METRIC_EXPORT_INTERVAL</code></td>
+<td>unset <em>(default)</em></td>
+<td>A push every 15 seconds</td>
+</tr>
+<tr>
+<td></td>
+<td>Milliseconds, such as <code>60000</code></td>
+<td>A push at that interval</td>
+</tr>
+<tr>
+<td><code>OTEL_SERVICE_NAME</code></td>
+<td>A name</td>
+<td>The metrics' <code>service.name</code>, when the pipeline gives none. Default: <code>flogo-datapipeline</code></td>
+</tr>
+<tr>
+<td><code>OTEL_RESOURCE_ATTRIBUTES</code></td>
+<td><code>k=v,k=v</code></td>
+<td>More resource attributes, as OpenTelemetry defines them</td>
+</tr>
+<tr>
+<td><code>OTEL_EXPORTER_OTLP_METRICS_…</code>, then <code>OTEL_EXPORTER_OTLP_…</code></td>
+<td><code>…_HEADERS</code>, <code>…_CERTIFICATE</code>, <code>…_CLIENT_CERTIFICATE</code> with <code>…_CLIENT_KEY</code></td>
+<td>OpenTelemetry's own, over OTLP/HTTP: the headers and certificates, where the pipeline and the variables above give none. With an <code>https://</code> collector, a file that can't be read stops the pipeline from loading, naming it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>…_TIMEOUT</code>, in milliseconds</td>
+<td>The export's timeout. <code>0</code> is none. Default: 10 seconds</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="traces">Traces<a class="headerlink" href="#traces" title="Permanent link">¶</a></h2>
+<p>Each pipeline run is an OpenTelemetry span, exported over OTLP. Only these variables turn traces on:
+a pipeline has no setting for them. See <a href="../../observability/#traces">Metrics, logs &amp; tracing › Traces</a>.</p>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>FLOGO_OTEL_TRACE</code></td>
-<td><code>false</code></td>
-<td><code>true</code>: each run is a span, exported over OTLP</td>
+<td>unset <em>(default)</em>, <code>false</code>, <code>no</code>, <code>off</code>, <code>0</code></td>
+<td>No span is exported. A run's log lines still carry its caller's trace, from a W3C <code>traceparent</code> header</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_TRACE_OTLP_ENDPOINT</code>, <code>FLOGO_OTEL_OTLP_ENDPOINT</code></td>
-<td><code>localhost:4317</code></td>
-<td>The collector, the first one set wins: <code>host:port</code> is OTLP/gRPC, <code>http(s)://…</code> is OTLP/HTTP</td>
+<td></td>
+<td><code>true</code>, <code>yes</code>, <code>on</code>, <code>1</code></td>
+<td>Each run is a span, exported over OTLP. A run that checkpoints also has a <code>checkpoints</code> span</td>
 </tr>
 <tr>
-<td><code>FLOGO_OTEL_OTLP_HEADERS</code>, <code>FLOGO_OTEL_TLS_SERVER_CERT</code></td>
-<td>unset</td>
-<td>As for metrics: the headers of every export, and a CA certificate to trust</td>
+<td></td>
+<td>Any other value</td>
+<td>No span is exported, with a warning</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_TRACE_OTLP_ENDPOINT</code>, then <code>FLOGO_OTEL_OTLP_ENDPOINT</code></td>
+<td>unset <em>(default)</em></td>
+<td><code>localhost:4317</code>, over OTLP/gRPC</td>
+</tr>
+<tr>
+<td></td>
+<td><code>host:port</code></td>
+<td>OTLP/gRPC to that collector, plaintext unless a CA certificate is given</td>
+</tr>
+<tr>
+<td></td>
+<td><code>http://…</code> or <code>https://…</code></td>
+<td>OTLP/HTTP to that URL. <code>https://</code> uses TLS</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_OTLP_HEADERS</code></td>
+<td><code>k=v,k=v</code>, the values percent-decoded</td>
+<td>Headers on every export</td>
+</tr>
+<tr>
+<td><code>FLOGO_OTEL_TLS_SERVER_CERT</code></td>
+<td><code>file://&lt;path&gt;</code>, a PEM, or its base64</td>
+<td>The CA certificate to trust. One that is no certificate turns traces off, with an error in the log</td>
 </tr>
 <tr>
 <td><code>FLOGO_OTEL_TRACE_ATTRIBUTES</code></td>
-<td>unset</td>
-<td>Resource attributes on every span, <code>k=v,k=v</code></td>
+<td><code>k=v,k=v</code></td>
+<td>Resource attributes on every span</td>
 </tr>
 <tr>
 <td><code>OTEL_SERVICE_NAME</code></td>
-<td><code>flogo-datapipeline</code></td>
-<td>The spans' <code>service.name</code></td>
+<td>A name</td>
+<td>The spans' <code>service.name</code>. Default: a <code>service.name</code> among the attributes or in <code>OTEL_RESOURCE_ATTRIBUTES</code>, else <code>flogo-datapipeline</code></td>
 </tr>
 <tr>
-<td><code>OTEL_TRACES_SAMPLER</code>, <code>OTEL_TRACES_SAMPLER_ARG</code></td>
-<td><code>parentbased_always_on</code></td>
-<td>The sampler, as OpenTelemetry defines them</td>
+<td><code>OTEL_TRACES_SAMPLER</code></td>
+<td>unset <em>(default)</em>, <code>parentbased_always_on</code></td>
+<td>Every run is sampled, unless its caller's trace was not</td>
 </tr>
 <tr>
-<td><code>OTEL_EXPORTER_OTLP_TRACES_INSECURE</code>, <code>OTEL_EXPORTER_OTLP_INSECURE</code></td>
-<td>unset</td>
-<td><code>true</code>: no TLS, even to <code>https://</code> or with a CA certificate</td>
+<td></td>
+<td><code>always_on</code>, <code>always_off</code></td>
+<td>Every run is sampled, or none is</td>
+</tr>
+<tr>
+<td></td>
+<td><code>traceidratio</code>, <code>parentbased_traceidratio</code>, <code>parentbased_always_off</code></td>
+<td>As OpenTelemetry defines them. A ratio sampler keeps the share <code>OTEL_TRACES_SAMPLER_ARG</code> gives</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td><code>parentbased_always_on</code>, with a warning</td>
+</tr>
+<tr>
+<td><code>OTEL_TRACES_SAMPLER_ARG</code></td>
+<td>unset <em>(default)</em></td>
+<td>A ratio sampler keeps every trace: <code>1</code></td>
+</tr>
+<tr>
+<td></td>
+<td>A ratio from <code>0</code> to <code>1</code>, such as <code>0.1</code></td>
+<td>The share of traces a ratio sampler keeps</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td><code>1</code>, with a warning</td>
+</tr>
+<tr>
+<td><code>OTEL_EXPORTER_OTLP_TRACES_INSECURE</code>, then <code>OTEL_EXPORTER_OTLP_INSECURE</code></td>
+<td>unset <em>(default)</em>, <code>false</code></td>
+<td>TLS as the endpoint and the certificate say</td>
+</tr>
+<tr>
+<td></td>
+<td><code>true</code></td>
+<td>No TLS, even to an <code>https://</code> endpoint or with a CA certificate: the log warns of it</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td>Read as <code>false</code>, with a warning</td>
 </tr>
 </tbody>
 </table>
-<h2 id="audit-and-lineage">Audit and lineage<a class="headerlink" href="#audit-and-lineage" title="Permanent link">¶</a></h2>
+</div>
+<h2 id="pipelines-rest-api">Pipelines REST API<a class="headerlink" href="#pipelines-rest-api" title="Permanent link">¶</a></h2>
+<p>The engine serves the pipelines' REST API when <code>PIPELINE_API_ADDR</code> is set. See
+<a href="../../rest-api/">Pipelines REST API</a>.</p>
+<div class="env-vars">
 <table>
 <thead>
 <tr>
 <th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PIPELINE_API_ADDR</code></td>
+<td>unset <em>(default)</em></td>
+<td>No API. A push to a monitor still works</td>
+</tr>
+<tr>
+<td></td>
+<td><code>:9080</code></td>
+<td>The API on every interface, in <code>ops</code> mode unless <code>DP_API_MODE</code> says otherwise</td>
+</tr>
+<tr>
+<td></td>
+<td><code>127.0.0.1:9080</code>, <code>localhost:9080</code></td>
+<td>The API on this machine only, in <code>full</code> mode unless <code>DP_API_MODE</code> says otherwise</td>
+</tr>
+<tr>
+<td></td>
+<td>An address it can't listen on</td>
+<td>An error in the log. The app runs on, without the API</td>
+</tr>
+<tr>
+<td><code>DP_API_MODE</code></td>
+<td>unset <em>(default)</em></td>
+<td><code>full</code> when the API listens on loopback only, else <code>ops</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>full</code></td>
+<td>Every endpoint, the design-time ones too: previews, stage tests, introspection</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ops</code></td>
+<td>What a running app needs: the probes, the pipelines, their runs and, with a token, the actions. The design-time endpoints answer <code>404</code>. See <a href="../../rest-api/#modes">Modes</a></td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td><code>ops</code></td>
+</tr>
+<tr>
+<td><code>DP_API_TOKEN</code></td>
+<td>unset <em>(default)</em></td>
+<td>No credential is asked. In <code>ops</code> mode, the actions answer <code>403</code>: run, cancel, suspend, resume and the log level</td>
+</tr>
+<tr>
+<td></td>
+<td>A token, or <code>token1,token2</code></td>
+<td>Every request but <code>/v1/health</code>, <code>/v1/ready</code> and the docs carries one: <code>Authorization: Bearer &lt;token&gt;</code> or <code>X-Api-Key: &lt;token&gt;</code>. Without it, the API answers <code>401</code>. A list lets you rotate them. The API also takes <code>DP_MONITOR_TOKEN</code>'s tokens</td>
+</tr>
+<tr>
+<td><code>DP_API_DOCS</code></td>
+<td>unset <em>(default)</em>, or any other value</td>
+<td>No docs: <code>/openapi.json</code> and <code>/docs/</code> answer <code>404</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>on</code>, <code>true</code>, <code>yes</code>, <code>1</code></td>
+<td>The OpenAPI spec at <code>/openapi.json</code> and Swagger UI at <code>/docs/</code>, with no credential. See <a href="../../rest-api/#api-docs-openapi-and-swagger-ui">API docs</a></td>
+</tr>
+<tr>
+<td><code>DP_API_DLQ</code></td>
+<td>unset <em>(default)</em>, or any other value</td>
+<td>The dead-letter queues are not served</td>
+</tr>
+<tr>
+<td></td>
+<td><code>on</code>, <code>true</code>, <code>yes</code>, <code>1</code></td>
+<td>Their rows are served and replayed, to a request with a token. With no token set, they stay off, with a warning. See <a href="../../rest-api/#reading-the-dead-letter-queue">Reading the dead-letter queue</a></td>
+</tr>
+<tr>
+<td><code>DP_API_CALLBACK_URLS</code></td>
+<td>unset <em>(default)</em></td>
+<td>A run's result may be posted to any <code>callbackUrl</code> in <code>full</code> mode, and to none in <code>ops</code> mode: such a request answers <code>400</code></td>
+</tr>
+<tr>
+<td></td>
+<td>URLs, such as <code>https://flows.internal:9999/hooks</code></td>
+<td>Only to a <code>callbackUrl</code> under one of them: the same scheme, host and port, and that path or one below it. An entry that is no http(s) URL, or holds credentials, a query or a fragment, is left out, with a warning</td>
+</tr>
+<tr>
+<td><code>DP_DEBUG_TOKEN</code></td>
+<td>unset <em>(default)</em></td>
+<td>No debug preview in <code>ops</code> mode</td>
+</tr>
+<tr>
+<td></td>
+<td>A token</td>
+<td>Debug previews in <code>ops</code> mode, each request with it in <code>X-Debug-Token</code>, beside the API token. It needs an API token, and must differ from it: else it is turned off, with a warning</td>
+</tr>
+<tr>
+<td><code>DP_LIVE_DEBUG</code></td>
+<td>unset <em>(default)</em></td>
+<td>No debug session attaches to a run in flight</td>
+</tr>
+<tr>
+<td></td>
+<td><code>on</code>: no other value</td>
+<td>A debug session may attach to a run in flight. It needs an API token and <code>DP_DEBUG_TOKEN</code>. See <a href="../../rest-api/#live-run-attachment">Live run attachment</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="monitor-push">Monitor push<a class="headerlink" href="#monitor-push" title="Permanent link">¶</a></h2>
+<p>The app pushes its ops snapshot to a monitor, such as dp-monitor, when <code>DP_MONITOR_URL</code> is set. The
+other variables name the instance in the snapshot. See <a href="../../rest-api/#pushing-to-a-monitor">Pushing to a monitor</a>.</p>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DP_MONITOR_URL</code></td>
+<td>unset <em>(default)</em></td>
+<td>No push</td>
+</tr>
+<tr>
+<td></td>
+<td><code>http://…</code> or <code>https://…</code>, such as <code>http://dp-monitor.monitoring.svc:8080</code></td>
+<td>Pushes the snapshot to <code>&lt;url&gt;/api/v1/ingest</code>: as the app starts, as runs start and end, and as it stops</td>
+</tr>
+<tr>
+<td></td>
+<td>Anything else</td>
+<td>No push, with a warning</td>
+</tr>
+<tr>
+<td><code>DP_MONITOR_TOKEN</code></td>
+<td>unset <em>(default)</em></td>
+<td>The push sends no credential, with a warning. A monitor that asks for one refuses it</td>
+</tr>
+<tr>
+<td></td>
+<td>A token, or a comma-separated list</td>
+<td>The push sends the first. The API takes them all, as it takes <code>DP_API_TOKEN</code>'s</td>
+</tr>
+<tr>
+<td><code>DP_MONITOR_INTERVAL</code></td>
+<td>unset <em>(default)</em></td>
+<td>A push every 30 seconds while no run starts or ends</td>
+</tr>
+<tr>
+<td></td>
+<td>A Go duration, such as <code>1m</code></td>
+<td>A push at that interval, at least <code>1s</code> apart</td>
+</tr>
+<tr>
+<td></td>
+<td>Not a duration</td>
+<td>Every 30 seconds, with a warning</td>
+</tr>
+<tr>
+<td><code>DP_APP</code></td>
+<td>unset <em>(default)</em></td>
+<td>The snapshot names the app by its name</td>
+</tr>
+<tr>
+<td></td>
+<td>A name</td>
+<td>The app's name in the snapshot: <code>instance.app</code></td>
+</tr>
+<tr>
+<td><code>DP_INSTANCE_ID</code></td>
+<td>unset <em>(default)</em></td>
+<td>The instance's id is <code>POD_NAME</code>, else the host's name</td>
+</tr>
+<tr>
+<td></td>
+<td>An id</td>
+<td>The instance's id: <code>instance.id</code></td>
+</tr>
+<tr>
+<td><code>POD_NAME</code>, <code>POD_NAMESPACE</code></td>
+<td>The pod's name and namespace</td>
+<td><code>instance.id</code> and <code>instance.namespace</code>. <code>POD_NAME</code> also names the instance in a distributed run. Give them from the pod's <code>metadata</code>, with a <code>fieldRef</code></td>
+</tr>
+<tr>
+<td><code>DP_API_ADVERTISE_URL</code></td>
+<td>A URL, such as <code>http://orders-0.orders.data.svc:9080</code></td>
+<td>Where a monitor reaches this instance's API: <code>instance.url</code></td>
+</tr>
+<tr>
+<td><code>DP_JOB_SCHEDULE</code>, <code>DP_JOB_TIMEZONE</code></td>
+<td>A schedule and a time zone, such as <code>30 2 * * *</code> and <code>Europe/Berlin</code></td>
+<td>With <code>-once</code> on the command line: the job's schedule, <code>instance.schedule</code> and <code>instance.timeZone</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="audit-log-and-lineage">Audit log and lineage<a class="headerlink" href="#audit-log-and-lineage" title="Permanent link">¶</a></h2>
+<p>These can turn the audit log and lineage on for every pipeline, never off. Each pipeline's own settings
+are in <strong>⚙ Pipeline settings</strong> → <strong>Observability</strong>, under <strong>Audit &amp; lineage</strong>. See
+<a href="../../observability/#audit-log">Audit log</a> and <a href="../../observability/#lineage-openlineage">Lineage</a>.</p>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>DP_AUDIT</code></td>
-<td>off</td>
-<td><code>on</code> (or <code>true</code>, <code>yes</code>, <code>1</code>): the audit log is on, whatever the pipeline's settings say. Each run writes a record as it starts and as it ends. See <a href="../../observability/#audit-log">Audit log</a></td>
+<td>unset <em>(default)</em>, or any other value</td>
+<td>Each pipeline's <strong>Audit log</strong> setting decides</td>
+</tr>
+<tr>
+<td></td>
+<td><code>on</code>, <code>true</code>, <code>yes</code>, <code>1</code></td>
+<td>The audit log on for every pipeline: a record as each run starts and as it ends</td>
 </tr>
 <tr>
 <td><code>DP_AUDIT_FILE</code></td>
-<td>the pipeline's <strong>Audit file</strong>, else stdout</td>
-<td>The file the audit log is appended to</td>
+<td>unset <em>(default)</em></td>
+<td>The pipeline's <strong>Audit file</strong>, else stdout</td>
+</tr>
+<tr>
+<td></td>
+<td>A path</td>
+<td>When the audit log is on: the file the records are appended to, its folder made when missing. A file that can't be opened stops the pipeline from loading</td>
 </tr>
 <tr>
 <td><code>DP_LINEAGE</code></td>
-<td>off</td>
-<td><code>on</code> (or <code>true</code>, <code>yes</code>, <code>1</code>): OpenLineage events for each run, naming its source and sink datasets. See <a href="../../observability/#lineage-openlineage">Lineage (OpenLineage)</a></td>
+<td>unset <em>(default)</em>, or any other value</td>
+<td>Each pipeline's lineage setting decides</td>
+</tr>
+<tr>
+<td></td>
+<td><code>on</code>, <code>true</code>, <code>yes</code>, <code>1</code></td>
+<td>Lineage on for every pipeline: OpenLineage events naming each run's source and sink datasets. They go where the pipeline's transport says: JSON on stdout by default</td>
 </tr>
 <tr>
 <td><code>OPENLINEAGE_URL</code></td>
-<td>unset</td>
-<td>The collector the events go to, over HTTP. Set, it turns lineage on, and wins over the pipeline's connection</td>
+<td>unset <em>(default)</em></td>
+<td>The pipeline's collector</td>
+</tr>
+<tr>
+<td></td>
+<td>A URL</td>
+<td>Lineage on for every pipeline. A pipeline that names no transport, or <code>http</code>, posts its events to this collector, with none of its connection's sign-in or TLS</td>
 </tr>
 <tr>
 <td><code>OPENLINEAGE_NAMESPACE</code></td>
-<td><code>flogo-datapipeline</code></td>
+<td>unset <em>(default)</em></td>
+<td>The pipeline's namespace, else <code>flogo-datapipeline</code></td>
+</tr>
+<tr>
+<td></td>
+<td>A name</td>
 <td>The events' namespace, when the pipeline gives none</td>
 </tr>
 </tbody>
 </table>
-<h2 id="cloud-sign-in">Cloud sign-in<a class="headerlink" href="#cloud-sign-in" title="Permanent link">¶</a></h2>
-<p>A store whose connection signs in with the <strong>default credentials</strong> takes them from its cloud's SDK,
-where the app runs. Each SDK reads its own variables:</p>
-<table>
-<thead>
-<tr>
-<th>Store</th>
-<th>Variables</th>
-<th>See</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Amazon S3</td>
-<td><code>AWS_ACCESS_KEY_ID</code>, <code>AWS_SECRET_ACCESS_KEY</code> and <code>AWS_SESSION_TOKEN</code>; <code>AWS_REGION</code>; <code>AWS_ROLE_ARN</code> and <code>AWS_WEB_IDENTITY_TOKEN_FILE</code> for IAM roles for service accounts; and the rest of the AWS default chain</td>
-<td><a href="../../sinks/file/stores/#signing-in-s3">Signing in (S3)</a>, <a href="../../deployment/#iam-roles-irsa-and-eks-pod-identity">IAM roles</a></td>
-</tr>
-<tr>
-<td>Azure Data Lake (ADLS Gen2)</td>
-<td><code>AZURE_CLIENT_ID</code>, <code>AZURE_TENANT_ID</code> and <code>AZURE_CLIENT_SECRET</code>; <code>AZURE_FEDERATED_TOKEN_FILE</code> for workload identity; <code>AZURE_AUTHORITY_HOST</code> for a sovereign cloud</td>
-<td><a href="../../sinks/file/stores/#signing-in-adls">Signing in (ADLS)</a>, <a href="../../deployment/#azure-workload-identity-aks">Azure workload identity</a></td>
-</tr>
-<tr>
-<td>Google Cloud Storage</td>
-<td><code>GOOGLE_APPLICATION_CREDENTIALS</code>: the path of a service-account JSON, for Application Default Credentials</td>
-<td><a href="../../sinks/file/stores/#gcs-keys">GCS keys</a></td>
-</tr>
-</tbody>
-</table>
-<p>A connection can name a variable of its own instead, such as <code>accessKeyIdEnv</code>: see the next section.</p>
-<h2 id="variables-a-pipeline-names">Variables a pipeline names<a class="headerlink" href="#variables-a-pipeline-names" title="Permanent link">¶</a></h2>
-<p>A pipeline reads the variables you name, in two ways. See
-<a href="../../configuration/#variables-a-setting-names">Configuration › Variables a setting names</a>.</p>
-<table>
-<thead>
-<tr>
-<th>Written</th>
-<th>Reads</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A setting ending in <code>Env</code>: <code>"hashKeyEnv": "PII_HASH_KEY"</code></td>
-<td>The variable it names. Write the name, not <code>${PII_HASH_KEY}</code></td>
-</tr>
-<tr>
-<td><code>${NAME}</code> in any other text: <code>"Authorization": "Bearer ${CRM_TOKEN}"</code></td>
-<td>The variable's value, put in as the pipeline loads</td>
-</tr>
-</tbody>
-</table>
-<p>These settings name a variable:</p>
-<table>
-<thead>
-<tr>
-<th>Connection or stage</th>
-<th>Settings</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Database (JDBC)</td>
-<td><code>passwordEnv</code></td>
-</tr>
-<tr>
-<td>Kafka</td>
-<td><code>saslPasswordEnv</code>, <code>schemaRegistryUserEnv</code>, <code>schemaRegistryPasswordEnv</code>, <code>schemaRegistryTokenEnv</code></td>
-</tr>
-<tr>
-<td>REST API, HTTP API, a Join that asks an HTTP API</td>
-<td><code>bearerTokenEnv</code>, <code>apiKeyEnv</code>, <code>basicUserEnv</code>, <code>basicPasswordEnv</code>, <code>clientIdEnv</code>, <code>clientSecretEnv</code></td>
-</tr>
-<tr>
-<td>Amazon S3</td>
-<td><code>accessKeyIdEnv</code>, <code>secretAccessKeyEnv</code>, <code>sessionTokenEnv</code></td>
-</tr>
-<tr>
-<td>Azure Data Lake (ADLS Gen2)</td>
-<td><code>accountKeyEnv</code>, <code>sasTokenEnv</code>, <code>clientSecretEnv</code>, <code>clientCertificatePasswordEnv</code></td>
-</tr>
-<tr>
-<td>Google Cloud Storage</td>
-<td><code>credentialsFileEnv</code></td>
-</tr>
-<tr>
-<td>SFTP</td>
-<td><code>passwordEnv</code>, <code>privateKeyEnv</code>, <code>passphraseEnv</code></td>
-</tr>
-<tr>
-<td>Checkpoint store, scaling coordinator</td>
-<td><code>passwordEnv</code></td>
-</tr>
-<tr>
-<td>Mask PII</td>
-<td><code>hashKeyEnv</code></td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li>Prefer a connection, or an app property of type <code>password</code>. It has a value for each profile, and a
-  password property is encrypted.</li>
-<li>On the canvas, these variables are the pipeline's <strong>run secrets</strong>. The Studio asks once for each one
-  VS Code's environment does not set, and keeps its value in Secret Storage. <strong>⚙ Pipeline settings</strong>
-  lists them under <strong>Run secrets</strong>.</li>
-</ul>
-<h2 id="design-assistant-and-mcp">Design Assistant and MCP<a class="headerlink" href="#design-assistant-and-mcp" title="Permanent link">¶</a></h2>
-<p>The engine's MCP server, <code>flogo-datapipeline -mcp</code>, reads these. The Studio gives its own server a
-title. Set them for another AI client. See <a href="../../mcp/">Design Assistant &amp; MCP tools</a>.</p>
+</div>
+<h2 id="logs">Logs<a class="headerlink" href="#logs" title="Permanent link">¶</a></h2>
+<p>Flogo's own variables: they set the level and the format of every line of the app, the pipelines'
+too. See <a href="../../configuration/#logging">Configuration › Logging</a>.</p>
+<div class="env-vars">
 <table>
 <thead>
 <tr>
 <th>Variable</th>
-<th>Default</th>
-<th>What it does</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FLOGO_LOG_LEVEL</code></td>
+<td>unset <em>(default)</em></td>
+<td><code>INFO</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>TRACE</code>, <code>DEBUG</code>, <code>INFO</code>, <code>WARN</code> or <code>ERROR</code>, in any case</td>
+<td>The lowest level written</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td><code>INFO</code></td>
+</tr>
+<tr>
+<td><code>FLOGO_LOG_FORMAT</code></td>
+<td>unset <em>(default)</em></td>
+<td>Text: one line per event</td>
+</tr>
+<tr>
+<td></td>
+<td><code>JSON</code>, in any case</td>
+<td>One JSON object per line, for a log collector</td>
+</tr>
+<tr>
+<td></td>
+<td>Any other value</td>
+<td>Text</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="shutdown-scaling-and-time">Shutdown, scaling and time<a class="headerlink" href="#shutdown-scaling-and-time" title="Permanent link">¶</a></h2>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PIPELINE_SHUTDOWN_TIMEOUT</code></td>
+<td>unset <em>(default)</em></td>
+<td>30 seconds</td>
+</tr>
+<tr>
+<td></td>
+<td>A Go duration, such as <code>2m</code></td>
+<td>How long a stop (<code>SIGTERM</code>, <code>SIGINT</code>) gives the runs in flight. A run still going at ¾ of it is cancelled. See <a href="../../deployment/#graceful-shutdown">Graceful shutdown</a></td>
+</tr>
+<tr>
+<td></td>
+<td>Not a duration, or <code>0</code></td>
+<td>30 seconds</td>
+</tr>
+<tr>
+<td><code>INSTANCE_INDEX</code>, <code>INSTANCE_COUNT</code></td>
+<td>unset <em>(default)</em></td>
+<td>Each pipeline's scaling settings give this instance's index and the number of instances</td>
+</tr>
+<tr>
+<td></td>
+<td>Whole numbers, such as <code>2</code> and <code>4</code></td>
+<td>This instance's index, from <code>0</code>, and the number of instances, for a sharded or distributed pipeline. They win over the pipeline's settings. See <a href="../../scaling/">Scaling across instances</a></td>
+</tr>
+<tr>
+<td></td>
+<td>Not a whole number</td>
+<td>Ignored</td>
+</tr>
+<tr>
+<td><code>TZ</code></td>
+<td>unset <em>(default)</em></td>
+<td>The machine's time zone</td>
+</tr>
+<tr>
+<td></td>
+<td>A time zone, such as <code>Europe/Berlin</code></td>
+<td>The time zone a Timer's <strong>Cron Expression</strong> runs in when it has no <code>CRON_TZ=</code>. See <a href="../../guides/schedule/">Run on a schedule</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="command-line">Command line<a class="headerlink" href="#command-line" title="Permanent link">¶</a></h2>
+<p>These apply to <code>flogo-datapipeline</code> on the command line only. See <a href="../cli/">Command line (CLI)</a>.</p>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PIPELINE_FILE</code></td>
+<td>A pipeline file</td>
+<td>The default of <code>-f</code></td>
+</tr>
+<tr>
+<td><code>DP_RUN_ID</code></td>
+<td>unset <em>(default)</em></td>
+<td>Each run of <code>-once</code> takes an id of its own</td>
+</tr>
+<tr>
+<td></td>
+<td>An id</td>
+<td>With <code>-once</code>: the run's id, the default of <code>-run-id</code>. A retry with the same id retries that run. Without <code>-once</code>, ignored</td>
+</tr>
+<tr>
+<td></td>
+<td>An id with another character, or over 128 characters</td>
+<td>The command stops with an error, exit code <code>1</code>. An id is letters, digits and <code>. _ - : + @ = ~</code>, starting with a letter or a digit</td>
+</tr>
+<tr>
+<td><code>FLOGO_DATA_SECRET_KEY</code></td>
+<td>unset <em>(default)</em></td>
+<td>A value Flogo encrypted (<code>SECRET:…</code>) can't be decoded: the pipeline fails, with an error that names this variable</td>
+</tr>
+<tr>
+<td></td>
+<td>The app's key</td>
+<td>The engine decodes the values Flogo encrypted with it. The app decodes its own where it runs, and the Studio has Flogo decrypt them</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="mcp-server">MCP server<a class="headerlink" href="#mcp-server" title="Permanent link">¶</a></h2>
+<p>The engine's MCP server, <code>flogo-datapipeline -mcp</code>, for an AI assistant. The Studio gives its own
+server a title. See <a href="../../mcp/">Design Assistant &amp; MCP tools</a>.</p>
+<div class="env-vars">
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+<th>What the engine does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>FLOGO_DATA_PIPELINE_MCP_TITLE</code></td>
-<td><em>Flogo Data Pipeline (host)</em></td>
-<td>The title the server gives itself, shown in the client's tool picker</td>
+<td>unset <em>(default)</em></td>
+<td>The server's title is <em>Flogo Data Pipeline (host)</em>, with the machine's name</td>
+</tr>
+<tr>
+<td></td>
+<td>A title</td>
+<td>The title the AI client shows in its tool picker</td>
 </tr>
 <tr>
 <td><code>FLOGO_DATA_PIPELINE_SECRET_ENV</code></td>
-<td>unset</td>
-<td>The comma-separated names of variables that hold secrets: no tool result shows their values. The server also hides the value of every variable whose name says it holds a secret, such as <code>…PASSWORD</code> or <code>…TOKEN…</code></td>
+<td>Comma-separated variable names</td>
+<td>No tool result shows their values: each is replaced with <code>***</code>. The server also hides every variable whose name says it holds a secret</td>
 </tr>
 </tbody>
 </table>
+</div>
 <h2 id="set-by-the-studio">Set by the Studio<a class="headerlink" href="#set-by-the-studio" title="Permanent link">¶</a></h2>
 <p>The Studio sets these for the engine and the MCP server it starts. Don't set them yourself.</p>
+<div class="env-vars">
 <table>
 <thead>
 <tr>
@@ -5777,20 +6010,17 @@ title. Set them for another AI client. See <a href="../../mcp/">Design Assistant
 </tr>
 </tbody>
 </table>
+</div>
 <p>The Studio's engine also takes <code>PIPELINE_API_ADDR</code> on a loopback port, <code>DP_API_MODE=full</code>, no
 <code>DP_API_TOKEN</code>, and the pipeline's file as <code>PIPELINE_FILE</code>, whatever VS Code's environment says.
 <code>DP_API_DOCS</code> follows the setting <code>flogoDataPipelineStudio.apiDocs</code>.</p>
-<h2 id="flogos-other-variables">Flogo's other variables<a class="headerlink" href="#flogos-other-variables" title="Permanent link">¶</a></h2>
-<p>Flogo reads variables of its own for the app's flows, its runner and its mappings, such as
-<code>FLOGO_RUNNER_WORKERS</code> and <code>FLOGO_MAPPING_SKIP_MISSING</code>. They are Flogo's, not the pipelines': TIBCO
-Flogo's documentation describes them.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../../configuration/">Configuration &amp; app properties</a>: app properties, and the variables a setting names</li>
-<li><a href="../../deployment/">Deployment</a>: the environment of the app in a container and on Kubernetes</li>
-<li><a href="../cli/">Command line (CLI)</a>: the engine's flags</li>
-<li><a href="../../rest-api/">Pipelines REST API</a>: the API, its modes and the ops snapshot</li>
 <li><a href="../../observability/">Metrics, logs &amp; tracing</a>: metrics, traces, audit and lineage</li>
+<li><a href="../../rest-api/">Pipelines REST API</a>: the API, its modes and the ops snapshot</li>
+<li><a href="../../deployment/">Deployment</a>: the app in a container and on Kubernetes</li>
+<li><a href="../../configuration/">Configuration &amp; app properties</a>: app properties, and the variables a setting names</li>
+<li><a href="../cli/">Command line (CLI)</a>: the engine's flags</li>
 </ul>
 
 

@@ -62,3 +62,9 @@
 .md-typeset .grid.cards > ul > li {
   transition: border-color 125ms, box-shadow 125ms;
 }
+
+/* Engine environment variables: a variable's name stays whole in its column, never broken mid-name. */
+.md-typeset .env-vars td:first-child code {
+  overflow-wrap: normal;
+  word-break: normal;
+}
