@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Find the slowest stage, tune the pipeline's batches, workers and memory, then share a run between several instances of the app with partitions or a work queue.">
+        <meta name="description" content="Run several instances of the app, and let them share a run, by partition or through a work queue.">
       
       
         <meta name="author" content="Flogo Data Pipeline team">
@@ -12,10 +12,10 @@
         <link rel="canonical" href="https://mpandav-tibco.github.io/flogo-datapipeline-docs/guides/scale/">
       
       
-        <link rel="prev" href="../monitor/">
+        <link rel="prev" href="../tune/">
       
       
-        <link rel="next" href="../security/">
+        <link rel="next" href="../build-run/">
       
       
         
@@ -26,7 +26,7 @@
     
     
       
-        <title>Scale &amp; tune - Flogo Data Pipeline</title>
+        <title>Scale out to more instances - Flogo Data Pipeline</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#scale--tune" class="md-skip">
+        <a href="#scale-out-to-more-instances" class="md-skip">
           Skip to content
         </a>
       
@@ -124,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Scale &amp; tune
+              Scale out to more instances
             
           </span>
         </div>
@@ -761,7 +761,7 @@
   <span class="md-ellipsis">
     
   
-    Build in a Flogo app
+    Start pipelines
   
 
     
@@ -777,7 +777,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Build in a Flogo app
+    Start pipelines
   
 
           </label>
@@ -825,63 +825,7 @@
   <span class="md-ellipsis">
     
   
-    Schedule runs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mapper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Map data in Flogo's mapper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../subpipelines/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reuse work with subpipelines
+    Run on a schedule
   
 
     
@@ -936,7 +880,7 @@
   <span class="md-ellipsis">
     
   
-    Connect to your data
+    Design pipelines
   
 
     
@@ -949,6 +893,153 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Design pipelines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mapper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map data in Flogo's mapper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../subpipelines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reuse stages with subpipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design with the AI assistant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect to your data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -972,7 +1063,7 @@
   <span class="md-ellipsis">
     
   
-    Connections, properties &amp; secrets
+    Connections, app properties &amp; secrets
   
 
     
@@ -1056,7 +1147,7 @@
   <span class="md-ellipsis">
     
   
-    Kafka streams
+    Kafka
   
 
     
@@ -1129,17 +1220,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
         
           
-          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Shape and check the data
+    Transform &amp; validate data
   
 
     
@@ -1150,12 +1241,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Shape and check the data
+    Transform &amp; validate data
   
 
           </label>
@@ -1203,7 +1294,7 @@
   <span class="md-ellipsis">
     
   
-    Data quality &amp; failed rows
+    Validate data &amp; handle failed rows
   
 
     
@@ -1306,10 +1397,244 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" checked="">
         
           
-          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance tuning
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Performance tuning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Speed up a slow pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scale out to more instances
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scale out to more instances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#choose-how-the-instances-share-a-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choose how the instances share a run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#split-one-run-across-instances-sharded" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Split one run across instances (sharded)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#share-the-work-through-a-queue-distributed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share the work through a queue (distributed)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-it-worked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check it worked
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#if-something-goes-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If something goes wrong
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7">
+        
+          
+          <label class="md-nav__link" for="__nav_3_7" id="__nav_3_7_label" tabindex="">
             
   
   
@@ -1327,8 +1652,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1408,7 +1733,7 @@
   <span class="md-ellipsis">
     
   
-    Check pipelines from the command line
+    Validate &amp; test from the command line
   
 
     
@@ -1464,7 +1789,7 @@
   <span class="md-ellipsis">
     
   
-    Monitor &amp; operate
+    Monitor pipelines
   
 
     
@@ -1473,188 +1798,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scale &amp; tune
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scale &amp; tune
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
-      
-        <li class="md-nav__item">
-  <a href="#find-the-slowest-stage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Find the slowest stage
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tune-the-pipelines-settings" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Tune the pipeline's settings
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tune-the-source-and-the-sink" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Tune the source and the sink
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-several-instances-of-the-app" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run several instances of the app
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Run several instances of the app">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#share-a-run-by-partition-sharded" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Share a run by partition: sharded
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#share-a-run-through-a-work-queue-distributed" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Share a run through a work queue: distributed
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#check-it-worked" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Check it worked
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#if-something-goes-wrong" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        If something goes wrong
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -1674,35 +1817,7 @@
   <span class="md-ellipsis">
     
   
-    Protect sensitive data
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ai/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Design with AI
+    Secure pipelines &amp; data
   
 
     
@@ -2133,7 +2248,7 @@
   <span class="md-ellipsis">
     
   
-    AI assistants (MCP)
+    Design Assistant &amp; MCP tools
   
 
     
@@ -2300,7 +2415,7 @@
   <span class="md-ellipsis">
     
   
-    Graph execution
+    Branches, merges &amp; fan-out
   
 
     
@@ -2913,34 +3028,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../transforms/filter/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Filter
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../transforms/map/" class="md-nav__link">
         
   
@@ -2948,35 +3035,7 @@
   <span class="md-ellipsis">
     
   
-    Map
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../transforms/validate/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Validate
+    Mapper
   
 
     
@@ -3033,6 +3092,146 @@
     
   
     Explode
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transforms/mask/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mask PII
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transforms/filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transforms/validate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Validate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transforms/dedupe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dedupe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transforms/sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sort / Top N
   
 
     
@@ -3144,91 +3343,7 @@
   <span class="md-ellipsis">
     
   
-    Changes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../transforms/dedupe/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dedupe
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../transforms/mask/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mask
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../transforms/sort/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Sort
+    Compare snapshots
   
 
     
@@ -3256,7 +3371,7 @@
   <span class="md-ellipsis">
     
   
-    Broadcast
+    Sequential sinks
   
 
     
@@ -3284,7 +3399,7 @@
   <span class="md-ellipsis">
     
   
-    Conditions
+    Condition syntax
   
 
     
@@ -3768,7 +3883,7 @@
   <span class="md-ellipsis">
     
   
-    Null sink
+    Discard
   
 
     
@@ -4004,7 +4119,7 @@
   <span class="md-ellipsis">
     
   
-    Configuration
+    Configuration &amp; app properties
   
 
     
@@ -4032,7 +4147,7 @@
   <span class="md-ellipsis">
     
   
-    Reliability &amp; incremental load
+    Checkpoints, restarts &amp; incremental loads
   
 
     
@@ -4088,7 +4203,7 @@
   <span class="md-ellipsis">
     
   
-    Scaling &amp; coordination
+    Scaling across instances
   
 
     
@@ -4116,7 +4231,7 @@
   <span class="md-ellipsis">
     
   
-    Performance tuning
+    Performance settings &amp; benchmarks
   
 
     
@@ -4144,7 +4259,7 @@
   <span class="md-ellipsis">
     
   
-    Observability
+    Metrics, logs &amp; tracing
   
 
     
@@ -4200,7 +4315,7 @@
   <span class="md-ellipsis">
     
   
-    REST API
+    Pipelines REST API
   
 
     
@@ -4228,7 +4343,7 @@
   <span class="md-ellipsis">
     
   
-    Pipeline review
+    Production readiness review
   
 
     
@@ -4256,7 +4371,7 @@
   <span class="md-ellipsis">
     
   
-    Command line &amp; environment
+    Command line (CLI)
   
 
     
@@ -4337,34 +4452,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Go SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../extending/" class="md-nav__link">
         
   
@@ -4372,7 +4459,7 @@
   <span class="md-ellipsis">
     
   
-    Extending the engine
+    Add your own stages
   
 
     
@@ -4779,7 +4866,7 @@
   <span class="md-ellipsis">
     
   
-    Flogo apps
+    Flogo apps &amp; triggers
   
 
     
@@ -4917,10 +5004,10 @@
     
     
       <li class="md-path__item">
-        <a href="../build-run/" class="md-path__link">
+        <a href="../tune/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Build, deploy &amp; operate
+    Performance tuning
   </span>
 
         </a>
@@ -4939,116 +5026,19 @@
 
 
 
-<h1 id="scale--tune">Scale &amp; tune<a class="headerlink" href="#scale--tune" title="Permanent link">¶</a></h1>
-<p>Tune before you scale. Most slow pipelines have one slow stage, and a setting that fixes it. When one
-instance of the app is not enough, run several, and let them share the work.</p>
+<h1 id="scale-out-to-more-instances">Scale out to more instances<a class="headerlink" href="#scale-out-to-more-instances" title="Permanent link">¶</a></h1>
+<p>When one instance of the app is not fast enough, run several, and let them share the work. Tune the
+pipeline first: most slow pipelines have one slow stage, and a setting that fixes it. See
+<a href="../tune/">Speed up a slow pipeline</a>.</p>
 <div class="admonition abstract">
 <p class="admonition-title">Before you start</p>
 <ul>
-<li>A pipeline that runs: see <a href="../../studio/run/">Run a pipeline</a>.</li>
+<li>A pipeline that runs, and that you have tuned: see <a href="../tune/">Speed up a slow pipeline</a>.</li>
+<li>A source that can be split: a folder or a bucket of files, a database table with an <code>orderKey</code>, or
+  a Kafka topic.</li>
 </ul>
 </div>
-<h2 id="find-the-slowest-stage">Find the slowest stage<a class="headerlink" href="#find-the-slowest-stage" title="Permanent link">¶</a></h2>
-<ol>
-<li>Run the pipeline with <strong>▷ Run</strong>.</li>
-<li>
-<p>In the <strong>Run</strong> tab, read <strong>Where the time went</strong>: the time each stage spent working. The slowest stage
-   is marked <strong>bottleneck</strong>.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/run-summary.webp" data-desc-position="bottom"><img alt="The Run tab after a run: what was read, written, dropped and failed, which reconciles; Where the time went, stage by stage; and the validation rules over the whole run" src="../../images/studio/run-summary.webp"></a></p>
-</li>
-<li>
-<p>Where the app runs, read the same in the log, at the end of each run:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>time by stage — source csv 2648ms (49%) · sink parquet 2718ms (51%)
-</span></code></pre></div>
-<p>The stages run at once, so their times overlap. The largest is the bottleneck.</p>
-</li>
-</ol>
-<p>With Prometheus on, <code>flogo_pipeline_queue_fill_ratio</code> shows each stage's input queue. A queue that stays
-full is a stage that cannot keep up. To time the source and the stages alone, link them to a <strong>Null</strong>
-sink, which writes nothing.</p>
-<h2 id="tune-the-pipelines-settings">Tune the pipeline's settings<a class="headerlink" href="#tune-the-pipelines-settings" title="Permanent link">¶</a></h2>
-<p>Click <strong>⚙ Pipeline settings</strong> under the pipeline's name, and open <strong>Load strategy · Performance</strong>:</p>
-<table>
-<thead>
-<tr>
-<th>Setting</th>
-<th>Default</th>
-<th>Raise it when</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Batch size (rows)</strong></td>
-<td><code>5000</code></td>
-<td>Rows are small, and the sink writes a batch at a time: databases, object stores</td>
-</tr>
-<tr>
-<td><strong>Transform workers</strong></td>
-<td><code>1</code></td>
-<td>The stages that keep no state are the bottleneck: filter, map, parse, mask. Several cores then share them, in read order</td>
-</tr>
-<tr>
-<td><strong>Read-ahead buffer (batches)</strong></td>
-<td><code>4</code></td>
-<td>The source is bursty</td>
-</tr>
-<tr>
-<td><strong>Sink buffer (batches)</strong></td>
-<td><code>4</code></td>
-<td>The sink is bursty</td>
-</tr>
-<tr>
-<td><strong>Max in-flight memory (MB)</strong></td>
-<td><code>512</code></td>
-<td>Wide rows wait for a slow stage. It caps the batches in flight, not the app's memory</td>
-</tr>
-<tr>
-<td><strong>Parquet row-group parallelism</strong></td>
-<td><code>4</code></td>
-<td>A Parquet source decodes slowly. Shown when a source reads Parquet</td>
-</tr>
-</tbody>
-</table>
-<p>A checkpoint costs time too: each save pauses the source and flushes the sinks. A fast pipeline that
-saves every 10,000 rows saves several times a second. Raise <strong>Checkpoint every N rows</strong>, and let <strong>Checkpoint
-every N seconds</strong> set the pace.</p>
-<h2 id="tune-the-source-and-the-sink">Tune the source and the sink<a class="headerlink" href="#tune-the-source-and-the-sink" title="Permanent link">¶</a></h2>
-<table>
-<thead>
-<tr>
-<th>Where</th>
-<th>The biggest wins</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Database source</td>
-<td>An <code>orderKey</code>, to read in pages. Only the columns you need. A filter in the database</td>
-</tr>
-<tr>
-<td>Database sink</td>
-<td>PostgreSQL's <code>COPY</code> for plain inserts, used by default, with <code>concurrency</code> up to 16. A larger <code>batchSize</code></td>
-</tr>
-<tr>
-<td>Parquet</td>
-<td>Reading: <code>rowGroupParallelism</code>. Writing: <code>rowGroupSize</code></td>
-</tr>
-<tr>
-<td>Object stores</td>
-<td>Fewer, larger objects: the checkpoint interval and <code>rollMaxBytes</code> set their size. <code>uploadPartSizeMB</code> above <code>rollMaxBytes</code> makes one upload per object. <code>compression</code>. <code>manifest: false</code> for small objects</td>
-</tr>
-<tr>
-<td>Kafka</td>
-<td>Source: <code>batchSize</code>, its read-ahead. Sink: <code>compressionCodec</code>, <code>idempotent</code></td>
-</tr>
-<tr>
-<td>REST</td>
-<td><code>maxRequestsPerSecond</code> up to the API's limit. A join's <code>concurrency</code> and <code>cacheSize</code></td>
-</tr>
-</tbody>
-</table>
-<p><a href="../../performance/">Performance tuning</a> measures each setting, source and sink, with a checklist.</p>
-<h2 id="run-several-instances-of-the-app">Run several instances of the app<a class="headerlink" href="#run-several-instances-of-the-app" title="Permanent link">¶</a></h2>
+<h2 id="choose-how-the-instances-share-a-run">Choose how the instances share a run<a class="headerlink" href="#choose-how-the-instances-share-a-run" title="Permanent link">¶</a></h2>
 <p>Each instance of the app runs every trigger of the app. With the <strong>Single</strong> scaling mode, each instance runs
 the whole pipeline over the whole source. So set the pipeline to share its runs before you add instances:</p>
 <table>
@@ -5080,7 +5070,7 @@ the whole pipeline over the whole source. So set the pipeline to share its runs 
 <p>A partition is a file of a folder or a bucket, or a range of a database table by its <code>orderKey</code>. Any other
 source is read whole by every instance: the run logs it, and <code>-validate</code> warns. A Kafka source shares its
 topic's partitions through its consumer group instead: add instances to the group.</p>
-<h3 id="share-a-run-by-partition-sharded">Share a run by partition: sharded<a class="headerlink" href="#share-a-run-by-partition-sharded" title="Permanent link">¶</a></h3>
+<h2 id="split-one-run-across-instances-sharded">Split one run across instances (sharded)<a class="headerlink" href="#split-one-run-across-instances-sharded" title="Permanent link">¶</a></h2>
 <ol>
 <li>Click <strong>⚙ Pipeline settings</strong>, open <strong>Scaling</strong>, and set <strong>Scaling mode</strong> to <strong>Sharded — fixed instance
    set</strong>.</li>
@@ -5091,7 +5081,7 @@ topic's partitions through its consumer group instead: add instances to the grou
    PostgreSQL.</li>
 </ol>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/studio/settings-scaling.webp" data-desc-position="bottom"><img alt="The Scaling area of the pipeline's settings" src="../../images/studio/settings-scaling.webp"></a></p>
-<h3 id="share-a-run-through-a-work-queue-distributed">Share a run through a work queue: distributed<a class="headerlink" href="#share-a-run-through-a-work-queue-distributed" title="Permanent link">¶</a></h3>
+<h2 id="share-the-work-through-a-queue-distributed">Share the work through a queue (distributed)<a class="headerlink" href="#share-the-work-through-a-queue-distributed" title="Permanent link">¶</a></h2>
 <ol>
 <li>In <strong>Scaling</strong>, set <strong>Scaling mode</strong> to <strong>Distributed — work-queue coordinator</strong>.</li>
 <li>Choose the <strong>Coordinator</strong>, PostgreSQL or Redis, and its connection. Make the connection in Flogo's
@@ -5110,19 +5100,18 @@ topic's partitions through its consumer group instead: add instances to the grou
 </ul>
 <p>A slow or failed instance strands nothing: another claims its partition once its lease expires. A
 partition that fails <strong>Max retries</strong> times fails the run, and a retry of the run reads only those
-partitions. See <a href="../../scaling/">Scaling &amp; coordination</a>, and <a href="../../scaling/#an-abandoned-run">An abandoned run</a>.</p>
+partitions. See <a href="../../scaling/">Scaling across instances</a>, and <a href="../../scaling/#an-abandoned-run">An abandoned run</a>.</p>
 <div class="admonition warning">
 <p class="admonition-title">Stages that need every row</p>
 <p>Each instance runs the whole pipeline over its share of the rows. So a scaled mode refuses the stages
-that need every row: <strong>Dedupe</strong>, <strong>Aggregate</strong> with a group-by, <strong>Sort</strong>, <strong>Changes</strong>, and a <strong>Union</strong> that
-adds datasets. Run those pipelines in <strong>Single</strong> mode.</p>
+that need every row: <strong>Dedupe</strong>, <strong>Aggregate</strong> with a group-by, <strong>Sort / Top N</strong>, <strong>Compare snapshots</strong>, and a <strong>Union</strong>
+that adds datasets. Run those pipelines in <strong>Single</strong> mode.</p>
 </div>
 <h2 id="check-it-worked">Check it worked<a class="headerlink" href="#check-it-worked" title="Permanent link">¶</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The rows per second went up in <strong>History</strong>, or in <code>flogo_pipeline_throughput_rows_per_second</code>.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The bottleneck moved to another stage in <strong>Where the time went</strong>.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> Scaled: the instances' totals add up to the source. Each instance's log says its share:
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The instances' totals add up to the source. Each instance's log says its share:
       <code>scaling.mode=sharded — instance 0/3 owns 4 of 12 partition(s)</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled="" checked=""><span class="task-list-indicator"></span></label> The rows per second went up in <strong>History</strong>, or in <code>flogo_pipeline_throughput_rows_per_second</code>.</li>
 </ul>
 <h2 id="if-something-goes-wrong">If something goes wrong<a class="headerlink" href="#if-something-goes-wrong" title="Permanent link">¶</a></h2>
 <table>
@@ -5145,18 +5134,14 @@ adds datasets. Run those pipelines in <strong>Single</strong> mode.</p>
 <td>Instances read the same rows twice</td>
 <td>Their state is not shared, or their runs have different ids. Share the checkpoint and the mark, and give one run one id</td>
 </tr>
-<tr>
-<td>The app runs out of memory</td>
-<td>Lower <strong>Max in-flight memory (MB)</strong> or <strong>Batch size (rows)</strong>. A join, sort or aggregate holds its rows in memory</td>
-</tr>
 </tbody>
 </table>
 <p>More in <a href="../../troubleshooting/runs/">Runs &amp; results</a>.</p>
 <h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">¶</a></h2>
 <ul>
-<li><a href="../../scaling/">Scaling &amp; coordination</a>: every mode and setting.</li>
-<li><a href="../../performance/">Performance tuning</a>: measured settings and a checklist.</li>
-<li><a href="../monitor/">Monitor &amp; operate</a>: the metrics that show a bottleneck.</li>
+<li><a href="../../scaling/">Scaling across instances</a>: every mode and setting.</li>
+<li><a href="../tune/">Speed up a slow pipeline</a>: find and fix the slowest stage.</li>
+<li><a href="../monitor/">Monitor pipelines</a>: the metrics that show each instance's share.</li>
 </ul>
 
 
@@ -5198,7 +5183,7 @@ adds datasets. Run those pipelines in <strong>Single</strong> mode.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../monitor/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Monitor &amp; operate">
+          <a href="../tune/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Speed up a slow pipeline">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -5208,20 +5193,20 @@ adds datasets. Run those pipelines in <strong>Single</strong> mode.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Monitor &amp; operate
+                Speed up a slow pipeline
               </div>
             </div>
           </a>
         
         
           
-          <a href="../security/" class="md-footer__link md-footer__link--next" aria-label="Next: Protect sensitive data">
+          <a href="../build-run/" class="md-footer__link md-footer__link--next" aria-label="Next: Build &amp; run the app">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Protect sensitive data
+                Build &amp; run the app
               </div>
             </div>
             <div class="md-footer__button md-icon">
