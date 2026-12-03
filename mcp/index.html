@@ -4232,6 +4232,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../reference/environment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Environment variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../reliability/" class="md-nav__link">
         
   
@@ -5757,7 +5785,7 @@ as a <code>claude mcp add</code> command:</p>
   <code>preview</code>, <code>test_stage</code>, <code>trace_rows</code> and <code>read_dlq</code> return rows. Treat the assistant as having your access
   to the data.</li>
 <li><strong>No tool result shows a secret of the server's environment.</strong> The server replaces with <code>***</code> the value of
-  each variable the Studio gives it as a secret (<code>FLOGO_DATA_PIPELINE_SECRET_ENV</code> names them). It does the
+  each variable that <code>FLOGO_DATA_PIPELINE_SECRET_ENV</code> names, a comma-separated list. It does the
   same for every variable whose name says it holds one: <code>…PASSWORD</code>, <code>…PASSWD</code>, <code>…PASSPHRASE</code>, <code>…SECRET…</code>,
   <code>…TOKEN…</code>, <code>…API_KEY</code>, <code>…ACCESS_KEY</code>, <code>…PRIVATE_KEY</code>, <code>…CREDENTIAL…</code>, <code>…_KEY</code>. Only values of 6 characters
   or more, and not <code>true</code>, <code>false</code>, <code>null</code>, a number or a word the tools print themselves, such as <code>postgres</code>.</li>
